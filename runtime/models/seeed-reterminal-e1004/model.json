@@ -1,0 +1,512 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-reterminal-e1004",
+  "unit": "mm",
+  "binary": "geometry.bin",
+  "strideFloats": 6,
+  "parts": [
+    {
+      "name": "outer-frame",
+      "color": "#262a27",
+      "role": "shell",
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ],
+      "sourceFile": null,
+      "sourceComponents": [],
+      "byteOffset": 0,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -155.5,
+          -188.0,
+          -20.0
+        ],
+        [
+          155.5,
+          188.0,
+          20.0
+        ]
+      ]
+    },
+    {
+      "name": "white-mat",
+      "color": "#eceee7",
+      "role": "glass",
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ],
+      "sourceFile": null,
+      "sourceComponents": [],
+      "byteOffset": 2304,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -147.5,
+          -180.0,
+          16.5
+        ],
+        [
+          147.5,
+          180.0,
+          18.5
+        ]
+      ]
+    },
+    {
+      "name": "rear-panel",
+      "color": "#343935",
+      "role": "shell",
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ],
+      "sourceFile": null,
+      "sourceComponents": [],
+      "byteOffset": 4608,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -147.5,
+          -180.0,
+          -17.5
+        ],
+        [
+          147.5,
+          180.0,
+          -15.5
+        ]
+      ]
+    },
+    {
+      "name": "electronics-cover",
+      "color": "#292e2a",
+      "role": "shell",
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ],
+      "sourceFile": null,
+      "sourceComponents": [],
+      "byteOffset": 5472,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          29.5,
+          -90.0,
+          -20.0
+        ],
+        [
+          124.5,
+          90.0,
+          -17.0
+        ]
+      ]
+    },
+    {
+      "name": "display-backing",
+      "color": "#dfe5da",
+      "role": "glass",
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ],
+      "sourceFile": null,
+      "sourceComponents": [],
+      "byteOffset": 6336,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -102.34600067138672,
+          -130.1280059814453,
+          14.5
+        ],
+        [
+          102.34600067138672,
+          142.1280059814453,
+          16.5
+        ]
+      ]
+    }
+  ],
+  "derivedParts": [
+    {
+      "id": "pcb-unknown",
+      "kind": "pcb-placeholder",
+      "color": "#7f9180",
+      "geometry": {
+        "sizeMm": [
+          70,
+          150,
+          1.6
+        ],
+        "centerMm": [
+          77,
+          0,
+          -12.9
+        ],
+        "labelSide": "both"
+      },
+      "basis": "estimated-UNKNOWN",
+      "notes": "The teardown locates the board under the removable electronics cover. Width, height, thickness and seating depth are explicitly estimated. The substrate reaches the vertical USB-C seating plane.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-rtc-teardown"
+      ]
+    },
+    {
+      "id": "rear-fastener-34-84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          34,
+          84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-fastener-120-84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          120,
+          84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-fastener-34--84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          34,
+          -84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-fastener-120--84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          120,
+          -84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-usb-c-visual",
+      "kind": "connector-visual",
+      "connectorType": "USB-C",
+      "allowConnections": false,
+      "geometry": {
+        "centerMm": [
+          77,
+          -73,
+          -20.2
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ],
+        "depthMm": 6.5
+      },
+      "basis": "photo-estimate",
+      "notes": "The exterior mating plane retains its existing photo-estimated location. The schematic and access-cover video support a vertical board receptacle. The simplified visual sleeve uses an estimated 6.5 mm seating depth.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-rtc-teardown",
+        "official-e1004-schematic"
+      ],
+      "housingVariant": "recessed"
+    }
+  ],
+  "dimensions": {
+    "width": 311,
+    "height": 376,
+    "depth": 40,
+    "unit": "mm",
+    "basis": "official-envelope-with-photo-estimated-details",
+    "scope": "Published portrait enclosure envelope."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      311,
+      376,
+      40
+    ],
+    "screen": {
+      "sizeMm": [
+        202.692,
+        270.256
+      ],
+      "positionMm": [
+        0,
+        6,
+        18.52
+      ],
+      "basis": "official-diagonal-and-photo-estimate",
+      "notes": "13.3-inch3:4 nominal active size from published diagonal. Portrait1200×1600 framebuffer. Center and mat inset estimated from official front photograph; no calibrated photogrammetry."
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-display",
+        "parts": [
+          "outer-frame",
+          "white-mat",
+          "display-backing",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          150
+        ],
+        "sourceIds": [
+          "reference-front-jpeg",
+          "reference-overview-png",
+          "official-specification"
+        ],
+        "notes": "The photo-informed outer frame, mat and display remain one modeled front assembly. A larger viewing offset gives the board clearance past the projected portrait frame."
+      },
+      {
+        "id": "pcba",
+        "parts": [
+          "pcb-unknown",
+          "rear-usb-c-visual"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          7
+        ],
+        "sourceIds": [
+          "official-rtc-teardown",
+          "official-e1004-schematic"
+        ],
+        "notes": "The estimated PCB and its upright USB-C receptacle retain their common seating geometry. The manufacturer video shows the access cover opening over the board."
+      },
+      {
+        "id": "rear-housing",
+        "parts": [
+          "rear-panel",
+          "electronics-cover",
+          "rear-fastener-34-84",
+          "rear-fastener-120-84",
+          "rear-fastener-34--84",
+          "rear-fastener-120--84"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -125
+        ],
+        "sourceIds": [
+          "reference-front-jpeg",
+          "reference-overview-png",
+          "official-specification",
+          "official-rtc-teardown"
+        ],
+        "notes": "The modeled rear panel travels with its electronics access cover and visible fastener heads."
+      }
+    ]
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "scale": 1,
+    "note": "Procedural geometry follows published envelope and explicitly estimated visible features. There is no manufacturer CAD or claimed native assembly."
+  },
+  "referencePhotos": [
+    {
+      "file": "reference-front.jpeg",
+      "sourceId": "reference-front-jpeg",
+      "sourceSha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+      "view": "official-reference"
+    },
+    {
+      "file": "reference-overview.png",
+      "sourceId": "reference-overview-png",
+      "sourceSha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+      "view": "official-multiple-views"
+    }
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        400
+      ],
+      "span": 507.6
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -400
+      ],
+      "span": 507.6
+    },
+    "side": {
+      "position": [
+        400,
+        0,
+        0
+      ],
+      "span": 507.6
+    }
+  },
+  "omittedComponents": [],
+  "provenance": {
+    "kind": "photo-dimension-reconstruction",
+    "sources": [
+      {
+        "id": "reference-front-jpeg",
+        "file": "reference-front.jpeg",
+        "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T06:53:55.284206Z",
+        "mediaType": "image/jpeg",
+        "bytes": 200032,
+        "sha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+        "kind": "product-photo"
+      },
+      {
+        "id": "reference-overview-png",
+        "file": "reference-overview.png",
+        "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T06:53:55.544786Z",
+        "mediaType": "image/png",
+        "bytes": 3393457,
+        "sha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+        "kind": "product-photo"
+      },
+      {
+        "id": "official-specification",
+        "status": "linked",
+        "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+        "kind": "manufacturer-specification",
+        "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+      },
+      {
+        "id": "official-rtc-teardown",
+        "status": "fetched",
+        "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+        "fetchedAt": "2026-11-23T12:47:02.589424Z",
+        "mediaType": "video/mp4",
+        "bytes": 48404612,
+        "sha256": "0b76129a40e269b4cbcbce328d277b33df02f1bb11ea63630d038a081bab83e1",
+        "kind": "manufacturer-assembly-video",
+        "notes": "At 12.90 seconds the lifted access cover shows the USB opening and the underlying board assembly. The fetched original identifies the observation. The video is hosted by Seeed."
+      },
+      {
+        "id": "official-e1004-schematic",
+        "status": "linked",
+        "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+        "kind": "manufacturer-schematic",
+        "notes": "USB1 is listed as the U263-16XN-4BQC65 surface-mount receptacle."
+      }
+    ],
+    "generator": "tools/build-seeed-models.py",
+    "tessellation": {
+      "deflectionMm": 0.12,
+      "angleRadians": 0.35,
+      "engine": "trimesh procedural geometry",
+      "units": "mm",
+      "selection": "Explicitly estimated boxes and aperture frames; no manufacturer CAD."
+    },
+    "materialBasis": "Source CAD colors where available, otherwise explicitly approximate visual materials.",
+    "licenseFile": "SOURCE-RIGHTS.txt"
+  },
+  "limitations": [
+    "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
+    "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
+    "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
+    "No official CAD model was found in the consulted official resources. This is a dimensioned photo reconstruction, not manufacturer CAD.",
+    "Outer311×376×40mm envelope follows published dimensions. Frame width, bevel, mat, rear electronics cover, fasteners and port placement are estimates from two official views.",
+    "Internal PCB and mechanical attachments are unknown; no hidden circuitry, mounting holes or threads are invented.",
+    "The official photos show different perspective and apparent proportions; no orthographic camera calibration, side-view measurement or manufacturing-fit claim is made."
+  ],
+  "artifacts": {
+    "reference-front.jpeg": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+    "reference-overview.png": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+    "geometry.bin": "dfba35513afa9f4d777a833cb359b57f318e7d9096bd729d1afc932df0d9b5c9",
+    "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+    "model-plan.json": "b327f130576fce3974dc6bf0abbaef41dc2b344365f2155dacc48acfcf2da7ef",
+    "source-manifest.json": "6a44ddf0285d68411ab7b7928107641162f0489cdb18217618158f50a24da352"
+  }
+}

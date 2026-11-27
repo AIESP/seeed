@@ -1,0 +1,75 @@
+{
+  "id": "seeed-reterminal-e1002",
+  "name": "Seeed Studio reTerminal E1002",
+  "sku": "100017057",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-reterminal-e1002"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-reterminal-e1002.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-reterminal-e1002",
+    "flashMb": 32,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1002/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-product",
+      "title": "Seeed Studio 精确商品入口",
+      "url": "https://www.seeedstudio.com/reTerminal-E1002-p-6533.html",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "launch-announcement",
+      "title": "官方发布公告（不是网页更新日期）",
+      "url": "https://www.seeedstudio.com/blog/2025/09/04/meet-reterminal-e-the-latest-epaper-display-hmi-for-your-smart-space/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交电子纸板配置",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/reTerminal_ePaper_Board_Configs.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "board-pins",
+      "title": "Seeed_GFX2 固定提交 GPIO 与供电定义",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/reTerminal_ePaper_Boards.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "factory-board-pins",
+      "title": "官方 SenseCraft HMI 精确板型 GPIO",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/examples/official/SenseCraft_HMI/src/boards/reterminal_e1001/config.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "panel-config",
+      "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-reterminal-e1002/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-cad"
+  },
+  "defaultFirmwareId": "seeed-reterminal-e1002-factory"
+}

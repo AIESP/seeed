@@ -1,0 +1,87 @@
+{
+  "id": "seeed-xiao-epaper-75",
+  "name": "Seeed Studio XIAO 7.5\" ePaper Panel",
+  "sku": "114993635",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-xiao-epaper-75"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-xiao-epaper-75.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-xiao-epaper-75",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-product",
+      "title": "Seeed Studio 精确商品入口",
+      "url": "https://www.seeedstudio.com/XIAO-7-5-ePaper-Panel-p-6416.html",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "launch-announcement",
+      "title": "官方发布公告（不是网页更新日期）",
+      "url": "https://www.seeedstudio.com/blog/2025/09/04/meet-reterminal-e-the-latest-epaper-display-hmi-for-your-smart-space/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "module-spec",
+      "title": "XIAO ESP32-C3 官方内存规格",
+      "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "chip-pinmap",
+      "title": "Espressif XIAO ESP32-C3 数字引脚映射",
+      "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/XIAO_ESP32C3/pins_arduino.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "arduino-board-selection",
+      "title": "官方控制器和 Driver / EE04 板型选择",
+      "url": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel_arduino/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 XIAO 电子纸不同板型的 GPIO 配置",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/XIAO_ePaper_Board_Configs.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "panel-config",
+      "title": "Seeed_GFX2 UC8179 屏幕配置",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "commercial-sku-spec",
+      "title": "Official exact commercial SKU datasheet",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993635.pdf",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-xiao-epaper-75/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-cad"
+  },
+  "defaultFirmwareId": "seeed-xiao-epaper-75-trmnl"
+}

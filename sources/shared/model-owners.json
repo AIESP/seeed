@@ -1,0 +1,339 @@
+{
+  "seeed-epaper-panel-sources": [],
+  "seeed-reterminal-d1001": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-reterminal-d1001"
+    }
+  ],
+  "seeed-reterminal-e1001": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-reterminal-e1001"
+    }
+  ],
+  "seeed-reterminal-e1002": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-reterminal-e1002"
+    }
+  ],
+  "seeed-reterminal-e1003": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-reterminal-e1003"
+    }
+  ],
+  "seeed-reterminal-e1004": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-reterminal-e1004"
+    }
+  ],
+  "seeed-reterminal-sticky": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-reterminal-sticky"
+    }
+  ],
+  "seeed-sensecap-indicator": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-indicator"
+    }
+  ],
+  "seeed-sensecap-indicator-d1l": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-indicator-d1l"
+    }
+  ],
+  "seeed-sensecap-indicator-d1pro": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-indicator-d1pro"
+    }
+  ],
+  "seeed-sensecap-indicator-d1s": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-indicator-d1s"
+    }
+  ],
+  "seeed-sensecap-indicator-meshtastic": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-indicator-meshtastic"
+    }
+  ],
+  "seeed-sensecap-watcher": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-watcher"
+    }
+  ],
+  "seeed-sensecap-watcher-w1-a": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-watcher-w1-a"
+    }
+  ],
+  "seeed-sensecap-watcher-xiaozhi": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-sensecap-watcher-xiaozhi"
+    }
+  ],
+  "seeed-trmnl-75-diy": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-trmnl-75-diy"
+    }
+  ],
+  "seeed-xiao-epaper-75": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-75"
+    }
+  ],
+  "seeed-xiao-epaper-ee02": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee02"
+    }
+  ],
+  "seeed-xiao-epaper-ee02-p133-sp6": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee02-p133-sp6"
+    }
+  ],
+  "seeed-xiao-epaper-ee03": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee03"
+    }
+  ],
+  "seeed-xiao-epaper-ee03-p103-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee03-p103-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p0154-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p0154-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p0213-flex": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p0213-flex"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p0213-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p0213-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p0213-quad": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p0213-quad"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p029-flex": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p029-flex"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p029-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p029-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p029-quad": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p029-quad"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p042-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p042-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p0426-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p0426-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p0583-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p0583-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p073-sp6": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p073-sp6"
+    }
+  ],
+  "seeed-xiao-epaper-ee04-p075-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee04-p075-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p0154-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p0154-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p0213-flex": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p0213-flex"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p0213-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p0213-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p0213-quad": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p0213-quad"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p029-flex": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p029-flex"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p029-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p029-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p029-quad": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p029-quad"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p042-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p042-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p0426-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p0426-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p0583-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p0583-mono"
+    }
+  ],
+  "seeed-xiao-epaper-ee05-p075-mono": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-epaper-ee05-p075-mono"
+    }
+  ],
+  "seeed-xiao-ips-096": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-ips-096"
+    }
+  ],
+  "seeed-xiao-ips-114": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-ips-114"
+    }
+  ],
+  "seeed-xiao-ips-147": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-ips-147"
+    }
+  ]
+}

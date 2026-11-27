@@ -1,0 +1,57 @@
+{
+  "id": "seeed-xiao-epaper-ee04-p029-flex",
+  "name": "Seeed Studio XIAO EE04 DIY Kit · 2.9\" Flexible Monochrome eInk",
+  "sku": "E25102101",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-xiao-epaper-ee04-p029-flex"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-xiao-epaper-ee04-p029-flex.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-xiao-epaper-ee04-p029-flex",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-product",
+      "title": "Official configurable kit and selections",
+      "url": "https://www.seeedstudio.com/XIAO-ePaper-EE04-DIY-Bundle-Kit.html",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-wiki",
+      "title": "Official board guide",
+      "url": "https://wiki.seeedstudio.com/epaper_ee04/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-hub",
+      "title": "Pinned official board/panel pairing",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/web/js/firmwares.js",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "panel-spec",
+      "title": "Official exact panel SKU PDF",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/104990852.pdf",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-xiao-epaper-ee04-p029-flex/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-pcb-with-dimensioned-screen-debug"
+  },
+  "defaultFirmwareId": "seeed-xiao-epaper-ee04-p029-flex-hello-reference"
+}

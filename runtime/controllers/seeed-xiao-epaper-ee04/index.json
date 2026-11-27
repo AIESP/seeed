@@ -1,0 +1,51 @@
+{
+  "id": "seeed-xiao-epaper-ee04",
+  "name": "Seeed Studio XIAO ePaper Display Board EE04 · ESP32-S3 Plus · 裸板",
+  "sku": "100075670",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-xiao-epaper-ee04"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-xiao-epaper-ee04.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-xiao-epaper-ee04",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Official board guide",
+      "url": "https://wiki.seeedstudio.com/epaper_ee04/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-product",
+      "title": "Official exact bare-board SKU",
+      "url": "https://www.seeedstudio.com/XIAO-ePaper-Display-Board-EE04-p-6560.html",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-spec",
+      "title": "Official exact product PDF",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/100075670.pdf",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-xiao-epaper-ee04/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-pcb-and-photo-derived"
+  },
+  "defaultFirmwareId": "seeed-xiao-epaper-ee04-factory"
+}

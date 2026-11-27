@@ -1,0 +1,57 @@
+{
+  "id": "seeed-xiao-epaper-ee05-p029-mono",
+  "name": "Seeed Studio XIAO EE05 DIY Kit · 2.9\" Monochrome eInk",
+  "sku": "E26042001",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-xiao-epaper-ee05-p029-mono"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-xiao-epaper-ee05-p029-mono.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-xiao-epaper-ee05-p029-mono",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-product",
+      "title": "Official configurable kit and selections",
+      "url": "https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-ESP32-S3-EE05.html",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-wiki",
+      "title": "Official board guide",
+      "url": "https://wiki.seeedstudio.com/epaper_ee05/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-hub",
+      "title": "Pinned official board/panel pairing",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/web/js/firmwares.js",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "panel-spec",
+      "title": "Official exact panel SKU PDF",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/104990853.pdf",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-xiao-epaper-ee05-p029-mono/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-pcb-with-dimensioned-screen-debug"
+  },
+  "defaultFirmwareId": "seeed-xiao-epaper-ee05-p029-mono-factory"
+}

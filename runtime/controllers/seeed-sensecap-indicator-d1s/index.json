@@ -1,0 +1,58 @@
+{
+  "id": "seeed-sensecap-indicator-d1s",
+  "name": "Seeed Studio SenseCAP Indicator D1S · Air Quality Sensors",
+  "sku": "114993069",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-sensecap-indicator-d1s"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-sensecap-indicator-d1s.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-sensecap-indicator-gx",
+    "flashMb": 8,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true,
+    "psramMbBasis": "simulation"
+  },
+  "sources": [
+    {
+      "id": "official-product",
+      "title": "Exact independent commercial SKU",
+      "url": "https://www.seeedstudio.com/SenseCAP-Indicator-D1S-p-5645.html",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-spec",
+      "title": "Official exact product SKU PDF",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993069.pdf",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/Sensor/SenseCAP/SenseCAP_Indicator/Get_started_with_SenseCAP_Indicator/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交 SenseCAP 板级定义",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.h",
+      "checkedAt": "2026-11-22"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-sensecap-indicator-d1s/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-family-exterior-cad-with-UNKNOWN-board"
+  },
+  "defaultFirmwareId": "seeed-sensecap-indicator-d1s-factory"
+}

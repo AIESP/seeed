@@ -1,0 +1,1189 @@
+{
+  "schemaVersion": 1,
+  "id": "seeed-sources",
+  "files": [
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/100064541-mechanical.pdf",
+      "sha256": "70d9093133e9f77e89fb9939fa3d5635e7a5286aa5ec170ae32389baf4993a49",
+      "bytes": 276642,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/70/70d9093133e9f77e89fb9939fa3d5635e7a5286aa5ec170ae32389baf4993a49.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/100071485-mechanical.pdf",
+      "sha256": "39c607fb3263fdda600f4082466ff63f1433cab0140cc4ef1e8e6b3c3fe5286b",
+      "bytes": 142159,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/39/39c607fb3263fdda600f4082466ff63f1433cab0140cc4ef1e8e6b3c3fe5286b.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/100088646-mechanical.pdf",
+      "sha256": "920e174277868fcbfced6ed8322ef83c4a99755082bf1bb19ed920604c86fdcb",
+      "bytes": 638304,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/92/920e174277868fcbfced6ed8322ef83c4a99755082bf1bb19ed920604c86fdcb.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990843-mechanical.pdf",
+      "sha256": "29c5ca8b32cb44e6cde84a76197b4ec26fca408483baa7898d9cd0219de08dbe",
+      "bytes": 408060,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/29/29c5ca8b32cb44e6cde84a76197b4ec26fca408483baa7898d9cd0219de08dbe.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990845-mechanical.pdf",
+      "sha256": "242ca53fbec696aa766cefcc64b684bf1c986f08a71a6da43c36e3562536a5e6",
+      "bytes": 526196,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/24/242ca53fbec696aa766cefcc64b684bf1c986f08a71a6da43c36e3562536a5e6.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990846-mechanical.pdf",
+      "sha256": "aa0f9faa8d3a1f51d57e35e76ee2300662a0af296fcee48c901ab6fa96fa5baf",
+      "bytes": 404644,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/aa/aa0f9faa8d3a1f51d57e35e76ee2300662a0af296fcee48c901ab6fa96fa5baf.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990847-mechanical.pdf",
+      "sha256": "b6dfad83481cd63aa616f09c3972dc8515a58d1629e6e8eb91b3aef97e518107",
+      "bytes": 656029,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/b6/b6dfad83481cd63aa616f09c3972dc8515a58d1629e6e8eb91b3aef97e518107.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990852-mechanical.pdf",
+      "sha256": "71e91b577079b69928e910cfc8c5740feb87e97b563e432e0cfb2304aaba3ad9",
+      "bytes": 160188,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/71/71e91b577079b69928e910cfc8c5740feb87e97b563e432e0cfb2304aaba3ad9.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990853-mechanical.pdf",
+      "sha256": "c5649e3fc7cf076fb610a4bbdf28d56f9cdae3ef2f4e6eca260ac84c96f069bf",
+      "bytes": 385574,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/c5/c5649e3fc7cf076fb610a4bbdf28d56f9cdae3ef2f4e6eca260ac84c96f069bf.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990855-mechanical.pdf",
+      "sha256": "8ae6e8c74aa4b8da3906111aa2ef02512ad281039bd08c8ae235c03fbd034cb4",
+      "bytes": 436042,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/8a/8ae6e8c74aa4b8da3906111aa2ef02512ad281039bd08c8ae235c03fbd034cb4.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990857-mechanical.pdf",
+      "sha256": "ac362ab200b6604eaeb548fcf9d7aca0af82077f559c93d966d424d6d55d72d6",
+      "bytes": 375792,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/ac/ac362ab200b6604eaeb548fcf9d7aca0af82077f559c93d966d424d6d55d72d6.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990858-mechanical.pdf",
+      "sha256": "dda4dd35980acb63438c74a282246b1b31b4d71f57683bab6cf09418c46d1364",
+      "bytes": 457484,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/dd/dda4dd35980acb63438c74a282246b1b31b4d71f57683bab6cf09418c46d1364.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/104990861-mechanical.pdf",
+      "sha256": "e227857003ad9e6fe0b3e447c78c5beced15d73663e8aee4140891e428f24197",
+      "bytes": 261084,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/e2/e227857003ad9e6fe0b3e447c78c5beced15d73663e8aee4140891e428f24197.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/114993631-mechanical.pdf",
+      "sha256": "4bfd23be764548e3edf9c15b5b272307960d98b20838bd56849eaf2549175bef",
+      "bytes": 501660,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/4b/4bfd23be764548e3edf9c15b5b272307960d98b20838bd56849eaf2549175bef.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/official-firmwares.js",
+      "sha256": "c05d4972906a33a178943adb4c98e32ef2fe36982ad245a4fe371a176370a676",
+      "bytes": 115584,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/c0/c05d4972906a33a178943adb4c98e32ef2fe36982ad245a4fe371a176370a676.js"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/model-plan.json",
+      "sha256": "06001cb19e18dac633f1b7c8781b05b12e5d39827e6bf00ddd8d7768addecfa1",
+      "bytes": 9515,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-reterminal-d1001/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/source.stp",
+      "sha256": "af75efae0454027c1deb021e5cfdc5095602a8269e8a1da9763b9e10c5fe18df",
+      "bytes": 5180014,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/af/af75efae0454027c1deb021e5cfdc5095602a8269e8a1da9763b9e10c5fe18df.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1001/model-plan.json",
+      "sha256": "1a0ed323a7da153a771d1c6a1843dfa3b3d5531d7fed1c3d28189bc1f7a5aa3b",
+      "bytes": 12826,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-reterminal-e1001/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1001/source.stp",
+      "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
+      "bytes": 2489776,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d0/d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1002/model-plan.json",
+      "sha256": "a66699c68b0aa45d2de2b4b6bce6d5e426a927b4780b044353445cebb18a3d33",
+      "bytes": 12826,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-reterminal-e1002/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1002/source.stp",
+      "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
+      "bytes": 2489776,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d0/d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1003/model-plan.json",
+      "sha256": "48774664c2e6e767a6207a687b74067f5ac46121f874209442124dcfbcd3e33c",
+      "bytes": 13609,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-reterminal-e1003/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1003/source.stp",
+      "sha256": "fbcb819feac7228d764971a64a2fb27522eee235b8a9fb43e875cbf94e969240",
+      "bytes": 12622315,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/fb/fbcb819feac7228d764971a64a2fb27522eee235b8a9fb43e875cbf94e969240.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1004/model-plan.json",
+      "sha256": "b327f130576fce3974dc6bf0abbaef41dc2b344365f2155dacc48acfcf2da7ef",
+      "bytes": 13443,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-reterminal-e1004/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/model-plan.json",
+      "sha256": "6e4e8db29c086c4c077dfbcadf218edaa2a5b6f74e8e1e69bee26bb87c3f649a",
+      "bytes": 47411,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-reterminal-sticky/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/reference-overview.png",
+      "sha256": "196a5bc8dc03da5646ad00dd36d14d4f9ecfba7a98804183d9dc44b1d169af2e",
+      "bytes": 1084329,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/19/196a5bc8dc03da5646ad00dd36d14d4f9ecfba7a98804183d9dc44b1d169af2e.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/source.stp",
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "bytes": 27407586,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/19/19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/specs-mobile-2.png",
+      "sha256": "7200c599c83cadaeeef89a78e715d877fa4eb596ecbd4c1324f47ee2af2df94e",
+      "bytes": 555853,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/72/7200c599c83cadaeeef89a78e715d877fa4eb596ecbd4c1324f47ee2af2df94e.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/sticky-hardware.html",
+      "sha256": "4438c1c9298e39684f337c227ac8260acb84d378917d6f83ade9e5f16d868153",
+      "bytes": 55073,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/44/4438c1c9298e39684f337c227ac8260acb84d378917d6f83ade9e5f16d868153.html"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-d1l/model-plan.json",
+      "sha256": "a483d771354d2bae8b6a6e3c7838a0c1f737e7234ed6d1af245c841e643a6d2c",
+      "bytes": 13242,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-indicator-d1l/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-d1l/sku-specification.pdf",
+      "sha256": "df8f37e5806d8c78c9aa91c87025570175be29d83077c3db6f028dd663fd15f3",
+      "bytes": 721000,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/df/df8f37e5806d8c78c9aa91c87025570175be29d83077c3db6f028dd663fd15f3.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/model-plan.json",
+      "sha256": "13595e6a17b54db4187df0df06073204f4fd4dd9e521119eb973ab571dfee1f0",
+      "bytes": 13472,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-indicator-d1pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/sku-specification.pdf",
+      "sha256": "dd099880cc88628451f562bcd417ba0e595839b5af1b0a79c2163fbda9533b6a",
+      "bytes": 722178,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/dd/dd099880cc88628451f562bcd417ba0e595839b5af1b0a79c2163fbda9533b6a.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-d1s/model-plan.json",
+      "sha256": "89fdbdafbd01a08da7a0e95ea7d25e202f21c12a9a6b86475e7abedcfe563aae",
+      "bytes": 13468,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-indicator-d1s/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-d1s/sku-specification.pdf",
+      "sha256": "bcb3c34b166fa4a5204c689a169cb1dbdb3a2c4e7f6d4a96c9160a52a1cac35a",
+      "bytes": 719895,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/bc/bcb3c34b166fa4a5204c689a169cb1dbdb3a2c4e7f6d4a96c9160a52a1cac35a.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/model-plan.json",
+      "sha256": "3936358aa86b3e8d1d40227340273b74b14f82e90387c9739620e3b68fe5cf70",
+      "bytes": 13424,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-indicator-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/sku-specification.pdf",
+      "sha256": "6f6d6a5cf3a03b0f2cba3385ae3564504efe21d14dd1a20cdec970771610d08b",
+      "bytes": 1900577,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/6f/6f6d6a5cf3a03b0f2cba3385ae3564504efe21d14dd1a20cdec970771610d08b.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator/model-plan.json",
+      "sha256": "c9b521b6a798f027797839f99e99a01c549880a1b4c6375fc947af6356a5a6e8",
+      "bytes": 9081,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-indicator/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator/source.stp",
+      "sha256": "541b98caac9b29c13bc67503b27b3ef198089ec69a329db2aed611c547aaf3d3",
+      "bytes": 16735586,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/54/541b98caac9b29c13bc67503b27b3ef198089ec69a329db2aed611c547aaf3d3.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model-plan.json",
+      "sha256": "a5e026155d783d6591258b406c896cc4a4d4ced1e02d2eb298769271e0524607",
+      "bytes": 22180,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-watcher-w1-a/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/sku-specification.pdf",
+      "sha256": "01080e5e875489802d5658f24bd4763da6545394c5f15c932bb31602422769f8",
+      "bytes": 349421,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/01/01080e5e875489802d5658f24bd4763da6545394c5f15c932bb31602422769f8.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/model-plan.json",
+      "sha256": "7429e96de8d99bd70cf8dc2d02694eedd3600b1d1778ea0288ef383018ae6257",
+      "bytes": 21403,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-watcher-xiaozhi/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/sku-specification.pdf",
+      "sha256": "54386e351939837a696c8299538d4f0d34d2d3f73d599195a9cf2eefaff99bc7",
+      "bytes": 334139,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/54/54386e351939837a696c8299538d4f0d34d2d3f73d599195a9cf2eefaff99bc7.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/model-plan.json",
+      "sha256": "b66d68d8c9ba77672eb6246b314545251c7c585557984672d85fde318e816550",
+      "bytes": 20327,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-sensecap-watcher/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/source.stp",
+      "sha256": "c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e",
+      "bytes": 49950481,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/c1/c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-trmnl-75-diy/model-plan.json",
+      "sha256": "6b3a5df9300d3d57f2ed1d31b926ea82979b58587a67873eea1dd1670b5f6d21",
+      "bytes": 6986,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-trmnl-75-diy/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/back_board.stp",
+      "sha256": "60f68de1a3a282f5cfa060e6994f7303490739c3af17a56e8fe834f56d0f93a8",
+      "bytes": 523826,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/60/60f68de1a3a282f5cfa060e6994f7303490739c3af17a56e8fe834f56d0f93a8.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/bracket.stp",
+      "sha256": "bc861f2be85de59b6372ee58deabfaf17d5546b8733d39503c2de5a32ee73108",
+      "bytes": 616492,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/bc/bc861f2be85de59b6372ee58deabfaf17d5546b8733d39503c2de5a32ee73108.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/button.step",
+      "sha256": "c71ea9f48dad934cafdb202d269889f4d62af14cfee5a4c27eb32c9786192244",
+      "bytes": 45259,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/c7/c71ea9f48dad934cafdb202d269889f4d62af14cfee5a4c27eb32c9786192244.step"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/front_board.step",
+      "sha256": "164e5d286705c56a1f61d7235e62acd8d4144099678712ad5cd7fd6139bdaaba",
+      "bytes": 700427,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/16/164e5d286705c56a1f61d7235e62acd8d4144099678712ad5cd7fd6139bdaaba.step"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/model-plan.json",
+      "sha256": "efe2e986fcdf6632c3c9a0cd5617910cb3cf8befb44946606b0b689495af0324",
+      "bytes": 10238,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-75/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/press_board.stp",
+      "sha256": "5698fefc6fe248af399edbe11e91985d964184fc73a5210ba3e59c278bcfb659",
+      "bytes": 235275,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/56/5698fefc6fe248af399edbe11e91985d964184fc73a5210ba3e59c278bcfb659.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-75/source.zip",
+      "sha256": "593e7150927d226df19089b947ded2b81bb0ed3c69011c16fad912ac38f953d8",
+      "bytes": 386170,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/59/593e7150927d226df19089b947ded2b81bb0ed3c69011c16fad912ac38f953d8.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/model-plan.json",
+      "sha256": "402f70dd359a196be9303bb2002b59187b81fc156cb048d748a9b728937e1434",
+      "bytes": 475404,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee02/model-plan.json",
+      "sha256": "2f18c1f6d5a65dc4422db10e069aa8ecd5e4494ec6a23d7b46cafd35a0fa6c41",
+      "bytes": 404078,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee02/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee02/source.kicad_pcb",
+      "sha256": "f28734de89b5e0452bfd2d56cd1eb2868c11a84d9a2fde0dee7e740f5eca45dd",
+      "bytes": 2669961,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/f2/f28734de89b5e0452bfd2d56cd1eb2868c11a84d9a2fde0dee7e740f5eca45dd.kicad_pcb"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/model-plan.json",
+      "sha256": "7df3e70658bdefee0a72ccaa548e47b7a671c00c0b1ec5fc6f5e633efaa0805f",
+      "bytes": 753637,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee03-p103-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03/model-plan.json",
+      "sha256": "b1401aefb376d2ab7a5174bd8017fccc43466a85fe0a9cb7f6d787fc4de34232",
+      "bytes": 645727,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee03/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03/source.kicad_pcb",
+      "sha256": "1ea915b12750cae80c7247e47ec8a8c84c1bdc213dc722ee7d53dacb6be38cc3",
+      "bytes": 5490515,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/1e/1ea915b12750cae80c7247e47ec8a8c84c1bdc213dc722ee7d53dacb6be38cc3.kicad_pcb"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/model-plan.json",
+      "sha256": "88ff916d16b6fd6c4f3ba8b21d1deebdfefe5812d10513e7d14daa308220d8ed",
+      "bytes": 406054,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p0154-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/model-plan.json",
+      "sha256": "e25d7a58eba841217352ab3380dc4deed2375b16c78d7369b620252772f8175a",
+      "bytes": 406085,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p0213-flex/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/model-plan.json",
+      "sha256": "fd75d3e6258d1fef9549516643f9769c3a0554658de7b8758d2f2cc673524a98",
+      "bytes": 406085,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p0213-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/model-plan.json",
+      "sha256": "ce61a9daea985125f41c5ad672c4e438ca27adc2c2d5f29aaebb724911085296",
+      "bytes": 406092,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p0213-quad/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/model-plan.json",
+      "sha256": "ff3473cab7a21e0615015e9d80fcaca0d3af080296a841011dce83e00302318b",
+      "bytes": 406228,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p029-flex/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json",
+      "sha256": "675ef458651ddc96b89f1b25fa6c8ce38f776f5fe6ef30e382ac7a9b229c9b79",
+      "bytes": 406215,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p029-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/model-plan.json",
+      "sha256": "f297af335437312d5e5864812847a574ab1ca0590b1cd23098fd538e7e0269bb",
+      "bytes": 406221,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p029-quad/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/model-plan.json",
+      "sha256": "c2dff04427b6c0c0c0664ede4935724faf71858d5b29fce82f7a92ba546264d2",
+      "bytes": 405985,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p042-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/model-plan.json",
+      "sha256": "5181eeb6e43af777c9273dae6fbf93a7b97997e8c406c39aace1898aad45bef0",
+      "bytes": 406569,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p0426-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/model-plan.json",
+      "sha256": "d97899f54e007041341ffadcf1f0ad58e9a1c75936d9ce639c934a792c432ed1",
+      "bytes": 406053,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p0583-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/model-plan.json",
+      "sha256": "943041d0566c3303be2d4f024221d291918b934d648337cc9c953205e9cf6e6a",
+      "bytes": 406209,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p073-sp6/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/model-plan.json",
+      "sha256": "1b153a08cbd366fb061c4a987b4f2280f68c9fc8c6d7d8d0f3850d121f0eaa85",
+      "bytes": 406102,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04-p075-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04/model-plan.json",
+      "sha256": "fad0274813bd505fc9fff0e5ec46778b187972c6058d32560e7c121bded2f76c",
+      "bytes": 346199,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee04/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04/source.kicad_pcb",
+      "sha256": "3c1286b5a55b7bd63a3c5f6d82555cb3aab8bd277d1460d128e459cee68d36a2",
+      "bytes": 2227081,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/3c/3c1286b5a55b7bd63a3c5f6d82555cb3aab8bd277d1460d128e459cee68d36a2.kicad_pcb"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/model-plan.json",
+      "sha256": "db18426a61e89aa60adbd522fb403ca7cc8d1325136e5465e9ace37135dd436d",
+      "bytes": 215254,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p0154-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/model-plan.json",
+      "sha256": "42969e1e3a36587286ce9965f6d45e25ffe9da7ac1deec3f2be7a08dc568e74a",
+      "bytes": 215272,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p0213-flex/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/model-plan.json",
+      "sha256": "5e6b3303e79cdcfe21d2e1fb70b37ad3419e362569ade2378c50873f78a5be37",
+      "bytes": 215272,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p0213-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/model-plan.json",
+      "sha256": "aa3d6a4df52b63ac64579d70e62bb0dbe9dfba07a661d87be1251f9c154249e6",
+      "bytes": 215279,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p0213-quad/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/model-plan.json",
+      "sha256": "7b4c4c2aa429f45ba555dd8da2a1a2f0767312ffaa3c4cb2bf097fc7c5708152",
+      "bytes": 215343,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p029-flex/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/model-plan.json",
+      "sha256": "cdc53df112a6e99cb98d4ac185963a0c769804b3f46cb18bc5d62c85281193f1",
+      "bytes": 215330,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p029-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/model-plan.json",
+      "sha256": "90c969e82293310b40c29faabedca8e2e309f87ceb7fbc721fb156647033fee4",
+      "bytes": 215336,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p029-quad/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/model-plan.json",
+      "sha256": "398a33fa172dfc4aec44cd1b758d63e85926a3873f83eda8e8b024dc2c40cc26",
+      "bytes": 215277,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p042-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/model-plan.json",
+      "sha256": "65131ecf55367c22986be946555056377c6a338b15907e7cc2ea7e9527bde9a6",
+      "bytes": 215736,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p0426-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/model-plan.json",
+      "sha256": "ec9784a7ff4c33092ab554e6bc29ccfb50323f3dd535742025242007a1958a26",
+      "bytes": 215260,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p0583-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/model-plan.json",
+      "sha256": "ffbfc17252ed912f6942f0decc6be8f629368cef8c8e4091810147b3c2e8e544",
+      "bytes": 215373,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05-p075-mono/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05/model-plan.json",
+      "sha256": "479e972ddf4f5ffb4d1aa5f29528d2a9c5ea78c5e9f73ab2fc3ff2db3bdf48e1",
+      "bytes": 180619,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-epaper-ee05/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sha256": "d0ce11e9614c2b99285e122155a4e05be5ca145291c3e11b423de0a11c07f86c",
+      "bytes": 1339439,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d0/d0ce11e9614c2b99285e122155a4e05be5ca145291c3e11b423de0a11c07f86c.kicad_pcb"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
+      "sha256": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
+      "bytes": 31336,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-ips-096/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-096/source.stp",
+      "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+      "bytes": 25389959,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/63/63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-114/model-plan.json",
+      "sha256": "6346f38ce89c26f521cd70c9402f16dbe1b656b9df850b053354de749ed10083",
+      "bytes": 32575,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-ips-114/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-114/source.stp",
+      "sha256": "b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b",
+      "bytes": 27038524,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/b7/b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-147/model-plan.json",
+      "sha256": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
+      "bytes": 32634,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "models/seeed-xiao-ips-147/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-147/source.stp",
+      "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+      "bytes": 28638956,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+      }
+    }
+  ],
+  "dependencies": [],
+  "metadataFiles": [
+    {
+      "path": "README.md",
+      "sha256": "ed768f9ffd97847c93d8806b1a81ac721d16e999632c2e2a84b63bca63d7d0d3",
+      "bytes": 690
+    },
+    {
+      "path": "accessories/README.md",
+      "sha256": "5a8ae527a20df23b16c0fad43d0fc9024d6f73365c67dc981d3a8d44dcb54450",
+      "bytes": 195
+    },
+    {
+      "path": "controllers/README.md",
+      "sha256": "bb80aae4f7c63386dc01a1074aea620e602f1d050af8c64718f2e5cc0baaaee1",
+      "bytes": 196
+    },
+    {
+      "path": "controllers/seeed-reterminal-d1001/index.json",
+      "sha256": "4381da6c128d8c612f571ae8de224a1c9f6c0ee61dfed8507193b47591659216",
+      "bytes": 1592
+    },
+    {
+      "path": "controllers/seeed-reterminal-e1001/index.json",
+      "sha256": "ea0c82aa302e69c50e324bf3c115c784d5a445ea5367da73aaf5718d8e80a18d",
+      "bytes": 2698
+    },
+    {
+      "path": "controllers/seeed-reterminal-e1002/index.json",
+      "sha256": "4819e0fde5f4960dbe5f95769385db9608f609ede018450cf26a75692f39d06c",
+      "bytes": 2698
+    },
+    {
+      "path": "controllers/seeed-reterminal-e1003/index.json",
+      "sha256": "01151a00ef6f71eb02227402e27ae4b12c2d7f64422b85971fc6ed724d10fd2f",
+      "bytes": 2916
+    },
+    {
+      "path": "controllers/seeed-reterminal-e1004/index.json",
+      "sha256": "4c10aca684b7b8826bf5e64b0515e759e191c611fbe8e1493e86772f2ff383d6",
+      "bytes": 2907
+    },
+    {
+      "path": "controllers/seeed-reterminal-sticky/index.json",
+      "sha256": "31a7356e03c15b5d01912cda8116eb8cba9832125d51dcc98f8bb19dc795146e",
+      "bytes": 2378
+    },
+    {
+      "path": "controllers/seeed-sensecap-indicator/index.json",
+      "sha256": "8e748cce16eee045396ed283635c557263752cf21e9ce8b5e515fc0d7b2224a3",
+      "bytes": 2333
+    },
+    {
+      "path": "controllers/seeed-sensecap-indicator-d1l/index.json",
+      "sha256": "ceaad31ab15a89aa56800559be35f399c4a3b0b5e83996e3b73a079052363330",
+      "bytes": 2165
+    },
+    {
+      "path": "controllers/seeed-sensecap-indicator-d1pro/index.json",
+      "sha256": "a4b7f3217980f65b4ea66607b13816be73410b80e9c8535fd80ec19567cefa7a",
+      "bytes": 2184
+    },
+    {
+      "path": "controllers/seeed-sensecap-indicator-d1s/index.json",
+      "sha256": "6b13de5c888c5dc75c7577ca0c2725e9f87f08429fc12bdd792c2e6d9bc7d065",
+      "bytes": 1856
+    },
+    {
+      "path": "controllers/seeed-sensecap-indicator-meshtastic/index.json",
+      "sha256": "8b6c49bf5a8434f1decfaf9b71f8717f8b85839eec1563d618caecc468c40e97",
+      "bytes": 2215
+    },
+    {
+      "path": "controllers/seeed-sensecap-watcher/index.json",
+      "sha256": "da9a898652420552fab54fb451cfcdd35d1bc0ba5cbc36d63a9e3fb99106ebc9",
+      "bytes": 2339
+    },
+    {
+      "path": "controllers/seeed-sensecap-watcher-w1-a/index.json",
+      "sha256": "f66963ee444db6ee6d134f281fa2b90214827ed178567200420cae9591430726",
+      "bytes": 1757
+    },
+    {
+      "path": "controllers/seeed-sensecap-watcher-xiaozhi/index.json",
+      "sha256": "133fb6a8c893e4834e399de50694e9a90409c7172707c61963a51a2d0aa05150",
+      "bytes": 1770
+    },
+    {
+      "path": "controllers/seeed-trmnl-75-diy/index.json",
+      "sha256": "b4b959d595a6c614b0430b8135f9e3ab4d76916a07d2242b8f1721693627edd9",
+      "bytes": 2906
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-75/index.json",
+      "sha256": "6896aac897053a78fcc7ecddb6fd9988d5203eebebbc7796318161561f6f5b90",
+      "bytes": 2932
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee02/index.json",
+      "sha256": "293748fb4c8e9c2de2e15d41e37deb4cba58fed8577270ba3d7d017dd3081217",
+      "bytes": 1449
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee02-p133-sp6/index.json",
+      "sha256": "22069a9f16aa19639c3e254cef01849b1296122c0cf471b9c70585e5909e30ca",
+      "bytes": 1796
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee03/index.json",
+      "sha256": "6ddc2ecac494910e017ab721cf9a33cf061f881749eea864990c77a660d9ccfe",
+      "bytes": 1449
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee03-p103-mono/index.json",
+      "sha256": "2d30a61f4e9edb148610cb42912ab113ca0f2b5b690281da51865f7f9aa0325b",
+      "bytes": 1810
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04/index.json",
+      "sha256": "da931edaed851a748cc4f882a028ac861310436f3ad169a575511d3b9cf39688",
+      "bytes": 1426
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p0154-mono/index.json",
+      "sha256": "483acef50ce248b8b973f6d3bc90fa63172e5db361a5281c956c257e9b938210",
+      "bytes": 1774
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p0213-flex/index.json",
+      "sha256": "3ced0cd158d5b0c7ab961ee11650d1ccdf99a61becf73e77107aeb5e28fe56b6",
+      "bytes": 1791
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p0213-mono/index.json",
+      "sha256": "663e50702ed31c5ad2b6defd2a35a79ca3d221a270f5a5002a30c51ffd92a9de",
+      "bytes": 1774
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p0213-quad/index.json",
+      "sha256": "0a61359498efc5fa9c6a83020791acb14f65b7ed07878b8a4c82809aea2df0c1",
+      "bytes": 1779
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p029-flex/index.json",
+      "sha256": "8b036659b2012095d327050c01094e8f887c93f9f1a78da3170605c4e4627ed5",
+      "bytes": 1784
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p029-mono/index.json",
+      "sha256": "a2749921f4e678bb5afc7d02e7b8457236a53f320500df7ca2ca950208842ad1",
+      "bytes": 1767
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p029-quad/index.json",
+      "sha256": "e4393e14b837b83bf66350138f156f636829db4332810e83808fdb9607ddbdae",
+      "bytes": 1772
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p042-mono/index.json",
+      "sha256": "357f0f60318ac66759647719e9f82b2bf412fbb99ee3a5f259cfb47db6921dc6",
+      "bytes": 1775
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p0426-mono/index.json",
+      "sha256": "13b1387bd58d2dd087f0575127ee2bd765bf3ce226841a6314d4a67e3eafab6a",
+      "bytes": 1776
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p0583-mono/index.json",
+      "sha256": "a7d42a9c248e20ff5d048c9a1e82e82690d5d9acd75fad4a7a31bcbba1043bc0",
+      "bytes": 1782
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p073-sp6/index.json",
+      "sha256": "e9deedee738dc9e281ff342e9b7f8fd798729b32b4d6ba3f5860b0574adf9335",
+      "bytes": 1761
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee04-p075-mono/index.json",
+      "sha256": "1885fc7a71bc4d0975d41f0544823a19007aefb48b5d2302ae5630fbe5a8d906",
+      "bytes": 1767
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05/index.json",
+      "sha256": "09d717e4661f2a6deb57d56dc4c214db9c1fb43c9167692207e915f29dd8b7be",
+      "bytes": 1426
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p0154-mono/index.json",
+      "sha256": "e00693f696ab5272713c606f512cb99976a5ded94cf009c66a37625e8c8fb681",
+      "bytes": 1776
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p0213-flex/index.json",
+      "sha256": "75a81a3cfd7565ee2e69ecc5154845661cecc7f5690ef2e9e8fb064c57272ba2",
+      "bytes": 1793
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p0213-mono/index.json",
+      "sha256": "d9ae77058081f34be4623ae40b78a72630e2139119d632a4f2f43c694674703d",
+      "bytes": 1776
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p0213-quad/index.json",
+      "sha256": "5860061077bfb08b8d78abf92f6ad5585265a57177255d6c7606b12e8a6cae50",
+      "bytes": 1781
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p029-flex/index.json",
+      "sha256": "eaec3995f62bfefc8f49c42b22d0b0be52139f35c7d67b060af97a0c65090ce3",
+      "bytes": 1786
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p029-mono/index.json",
+      "sha256": "0fa512eacb2a2907dada23fbd8cba931f3f1c73d7a614cbec19dd9cbe3c72ab6",
+      "bytes": 1769
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p029-quad/index.json",
+      "sha256": "61580c14cf81ee9b4712e878cc96398fa9aec19f376e16242aa31798ce9edb72",
+      "bytes": 1774
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p042-mono/index.json",
+      "sha256": "639abe59d2563d15c9408818cfd07a288abcdff34edcae0c066838722d702090",
+      "bytes": 1777
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p0426-mono/index.json",
+      "sha256": "8eac8176187ce0d7a379ef38e60f230c5361acd84253f46841b2d5a2dd6b4acf",
+      "bytes": 1778
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p0583-mono/index.json",
+      "sha256": "21934863f68bc2d0130ac9fc30eccfda80ef13f6540e662f53a3cad7c843ba4d",
+      "bytes": 1784
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05-p075-mono/index.json",
+      "sha256": "6d8d4477cc0dd2cb3fbbb44eb791fd2d36009b5fc3f05b64b6be2b44c5a4cda4",
+      "bytes": 1769
+    },
+    {
+      "path": "controllers/seeed-xiao-ips-096/index.json",
+      "sha256": "f4c536b747f0687361c6a43ec539fc3575b25366a1b081ca6682a66f5a46057a",
+      "bytes": 2349
+    },
+    {
+      "path": "controllers/seeed-xiao-ips-114/index.json",
+      "sha256": "c730db3a6ce72cf5e3dde73d733ba49c16988ff3df6fbaf715b6fb48d6f81e03",
+      "bytes": 2349
+    },
+    {
+      "path": "controllers/seeed-xiao-ips-147/index.json",
+      "sha256": "d905876a550314db0c39ec80e7fc2e514d08c8edb1271fa2172b9a846e1cf420",
+      "bytes": 2366
+    },
+    {
+      "path": "shared/model-owners.json",
+      "sha256": "43ed2bcc2864ca779b07a1aa14d321ec8f8ebf11de3671dafd6d3cf4166dfd87",
+      "bytes": 7197
+    }
+  ]
+}
