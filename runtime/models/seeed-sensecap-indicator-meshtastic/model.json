@@ -173,6 +173,151 @@
           9.157819747924805
         ]
       ]
+    },
+    {
+      "name": "external-usb-bottom",
+      "role": "component",
+      "color": "#aeb7bb",
+      "sourceFile": "source.stp",
+      "sourceComponents": [
+        61
+      ],
+      "byteOffset": 4263120,
+      "vertexCount": 24210,
+      "boundsMm": [
+        [
+          -4.474096788830289,
+          -47.80350228757669,
+          0.19778840865274816
+        ],
+        [
+          4.465903888158158,
+          -39.9035014458501,
+          4.397793235284734
+        ]
+      ],
+      "basis": "official-family-CAD-external-connector-only",
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "notes": "Only the exterior connector geometry is restored from the official common family assembly, at unchanged source coordinates. Variant PCB devices and electrical routing remain UNKNOWN."
+    },
+    {
+      "name": "external-usb-rear",
+      "role": "component",
+      "color": "#aeb7bb",
+      "sourceFile": "source.stp",
+      "sourceComponents": [
+        62
+      ],
+      "byteOffset": 4844160,
+      "vertexCount": 48822,
+      "boundsMm": [
+        [
+          -4.469995716052987,
+          -24.279998144245237,
+          -3.0421948750660643
+        ],
+        [
+          4.470008702721397,
+          -19.67999649446266,
+          4.757807800262438
+        ]
+      ],
+      "basis": "official-family-CAD-external-connector-only",
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "notes": "Only the exterior connector geometry is restored from the official common family assembly, at unchanged source coordinates. Variant PCB devices and electrical routing remain UNKNOWN."
+    },
+    {
+      "name": "external-grove-adc",
+      "role": "component",
+      "color": "#dddcd1",
+      "sourceFile": "source.stp",
+      "sourceComponents": [
+        59
+      ],
+      "byteOffset": 6015888,
+      "vertexCount": 1404,
+      "boundsMm": [
+        [
+          12.013006257040894,
+          -26.13203560779457,
+          -4.792195614181045
+        ],
+        [
+          23.913006739279442,
+          -19.43202920258583,
+          3.5078079713159402
+        ]
+      ],
+      "basis": "official-family-CAD-external-connector-only",
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "notes": "Only the exterior connector geometry is restored from the official common family assembly, at unchanged source coordinates. Variant PCB devices and electrical routing remain UNKNOWN."
+    },
+    {
+      "name": "external-grove-i2c",
+      "role": "component",
+      "color": "#dddcd1",
+      "sourceFile": "source.stp",
+      "sourceComponents": [
+        60
+      ],
+      "byteOffset": 6049584,
+      "vertexCount": 1404,
+      "boundsMm": [
+        [
+          -23.91299374295895,
+          -26.132038939505176,
+          -4.792195614182193
+        ],
+        [
+          -12.01299326072042,
+          -19.432032534296436,
+          3.507807971314792
+        ]
+      ],
+      "basis": "official-family-CAD-external-connector-only",
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "notes": "Only the exterior connector geometry is restored from the official common family assembly, at unchanged source coordinates. Variant PCB devices and electrical routing remain UNKNOWN."
+    },
+    {
+      "name": "external-micro-sd",
+      "role": "component",
+      "color": "#aeb7bb",
+      "sourceFile": "source.stp",
+      "sourceComponents": [
+        42
+      ],
+      "byteOffset": 6083280,
+      "vertexCount": 21762,
+      "boundsMm": [
+        [
+          18.872953684149977,
+          -45.079396908932125,
+          2.145168493034511
+        ],
+        [
+          34.8729537954357,
+          -30.079395552941264,
+          4.585171916453696
+        ]
+      ],
+      "basis": "official-family-CAD-external-connector-only",
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "notes": "Only the exterior connector geometry is restored from the official common family assembly, at unchanged source coordinates. Variant PCB devices and electrical routing remain UNKNOWN."
     }
   ],
   "derivedParts": [
@@ -253,7 +398,12 @@
       {
         "id": "pcba",
         "parts": [
-          "pcb-variant-unknown"
+          "pcb-variant-unknown",
+          "external-usb-bottom",
+          "external-usb-rear",
+          "external-grove-adc",
+          "external-grove-i2c",
+          "external-micro-sd"
         ],
         "offsetMm": [
           0,
@@ -264,7 +414,7 @@
           "source-stp",
           "exact-sku-specification"
         ],
-        "notes": "The independent UNKNOWN layer depicts the documented family PCB envelope for this SKU."
+        "notes": "The independent UNKNOWN layer depicts the documented family PCB envelope for this SKU. Source-positioned external connector bodies move with the UNKNOWN board; internal variant circuitry remains absent."
       },
       {
         "id": "rear-housing",
@@ -562,12 +712,13 @@
     "This exact 114993532 SKU uses common Indicator family exterior CAD. The D1S/D1L/D1Pro/Meshtastic internal sensor/LoRa implementation is not inferred from the ordinary Indicator model.",
     "SKU-specific populated internal CAD is unavailable in the consulted sources. A blank UNKNOWN board uses the common source PCB envelope; generic component solids are explicitly omitted.",
     "The common physical button and touchscreen do not imply the same firmware navigation, provisioning or RF capabilities.",
-    "Meshtastic is a separate commercial edition. Do not use this common housing as evidence that ordinary Indicator firmware or peripheral BOM is interchangeable."
+    "Meshtastic is a separate commercial edition. Do not use this common housing as evidence that ordinary Indicator firmware or peripheral BOM is interchangeable.",
+    "Five external connector bodies are restored from the retained official family CAD and annotated rear photograph; this does not establish SKU-specific populated internal hardware, pin1, or electrical behavior."
   ],
   "artifacts": {
     "sku-specification.pdf": "6f6d6a5cf3a03b0f2cba3385ae3564504efe21d14dd1a20cdec970771610d08b",
     "sku-reference.png": "9a163ccb41a5b0560cb7bc1d06cafa4f9f56a835ac80d464dccc88c30c76f07a",
-    "geometry.bin": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
+    "geometry.bin": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "3936358aa86b3e8d1d40227340273b74b14f82e90387c9739620e3b68fe5cf70",
     "source-manifest.json": "0b23a4609fe3c2a431a0bfb1d5ece6fdd7e91908d703f10175d6f51c9f4ee748"
@@ -576,5 +727,142 @@
     "seeed-sensecap-indicator/source.stp": "541b98caac9b29c13bc67503b27b3ef198089ec69a329db2aed611c547aaf3d3",
     "seeed-sensecap-indicator/reference-1.png": "41f29a789a8a038e0c0832d3d40a11c2e743d95bd72e547a1b073e4c4ad2b25d",
     "seeed-sensecap-indicator/reference-2.png": "4dd95df8cb40b0ca177e7a8beb7e6e194ae6c35bb38b3d1e2d030b714b6468ee"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-bottom",
+      "type": "USB-C",
+      "parentPart": "external-usb-bottom",
+      "positionMm": [
+        -0.004096450336064539,
+        -47.817146805897906,
+        2.2977908219687766
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "usb-rear",
+      "type": "USB-C",
+      "parentPart": "external-usb-rear",
+      "positionMm": [
+        6.507742126959926e-06,
+        -21.979997319353895,
+        -3.0593044211598137
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "grove-adc",
+      "type": "Grove",
+      "parentPart": "external-grove-adc",
+      "positionMm": [
+        17.963006498160166,
+        -22.782032405190193,
+        -4.792195714181041
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "grove-i2c",
+      "type": "Grove",
+      "parentPart": "external-grove-i2c",
+      "positionMm": [
+        -17.962993501839687,
+        -22.78203573690081,
+        -4.7921957141821885
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "external-micro-sd",
+      "positionMm": [
+        26.872953739792838,
+        -45.080699867141895,
+        3.3610069932792586
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    }
+  ]
 }

@@ -5240,5 +5240,142 @@
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "fad0274813bd505fc9fff0e5ec46778b187972c6058d32560e7c121bded2f76c",
     "source-manifest.json": "1a126736f98a2766a087e2742e9cb3f23990cf17a183dea6fdf42fedcbc3c987"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "j3",
+      "type": "JST-PH-2",
+      "parentPart": "component-j3",
+      "positionMm": [
+        37.065208435058594,
+        -7.642881393432617,
+        1.7999999821186066
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-front-jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    },
+    {
+      "id": "j5",
+      "type": "ePaper-FPC",
+      "parentPart": "component-j5",
+      "positionMm": [
+        -7.0766401290893555,
+        3.577118396759033,
+        1.7999999821186066
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-front-jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    },
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "xiao-usb-mouth-estimate",
+      "positionMm": [
+        25.618359565734863,
+        21.61711883544922,
+        3.5999999046325684
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-front-jpg"
+      ],
+      "allowConnections": false,
+      "basis": "photo-estimated-USB-mouth-on-source-module-footprint",
+      "notes": "Existing open USB frame and its declared estimate retained. Module footprint XY source-backed; insertion depth/contacts remain unknown."
+    },
+    {
+      "id": "j1",
+      "type": "ePaper-FPC",
+      "parentPart": "component-j1",
+      "positionMm": [
+        -15.006640315055847,
+        -19.86288070678711,
+        1.7999999821186066
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-front-jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    },
+    {
+      "id": "j2",
+      "type": "ePaper-FPC",
+      "parentPart": "component-j2",
+      "positionMm": [
+        9.913360357284546,
+        -20.5728816986084,
+        1.7999999821186066
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-front-jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    }
+  ]
 }

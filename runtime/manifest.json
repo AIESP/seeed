@@ -204,13 +204,26 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/model.json",
-      "sha256": "b0897e844a96d1b8c52a0fe804a34f4ba51870419b9cafd5e74210673110acf3",
-      "bytes": 15393,
+      "sha256": "a2e64cbcbe50023d13ff97ffa044ea973c2bec267dfcc2e53b04f6be453794b5",
+      "bytes": 17487,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-d1001/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b0897e844a96d1b8c52a0fe804a34f4ba51870419b9cafd5e74210673110acf3",
+        "bytes": 15393,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "a2e64cbcbe50023d13ff97ffa044ea973c2bec267dfcc2e53b04f6be453794b5",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/reference-1.jpg",
@@ -294,13 +307,26 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1001/model.json",
-      "sha256": "c7d4d7979320915815b4f56e267bd4acaff5d3c24143bbd129ff6172189a309a",
-      "bytes": 18306,
+      "sha256": "4f3a564a898e225f5cc3ce4c3a01626d26a681491e7548a9cc9a7810bae1d787",
+      "bytes": 20403,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-e1001/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "c7d4d7979320915815b4f56e267bd4acaff5d3c24143bbd129ff6172189a309a",
+        "bytes": 18306,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "4f3a564a898e225f5cc3ce4c3a01626d26a681491e7548a9cc9a7810bae1d787",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1001/reference-1.jpg",
@@ -384,13 +410,26 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1002/model.json",
-      "sha256": "319175605229fa10f695eb2dabb99a3811d92aaead5ebcdd660e97b248aff268",
-      "bytes": 18278,
+      "sha256": "5d3897d8c0d52df212add1491fd356e9d586daa29abc6647f6e326fa9979d041",
+      "bytes": 20375,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-e1002/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "319175605229fa10f695eb2dabb99a3811d92aaead5ebcdd660e97b248aff268",
+        "bytes": 18278,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "5d3897d8c0d52df212add1491fd356e9d586daa29abc6647f6e326fa9979d041",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1002/reference-1.jpg",
@@ -474,13 +513,26 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1003/model.json",
-      "sha256": "3318fa3e625ef37350219d6e068519813f6c98bd46df7c673f0c446780746062",
-      "bytes": 17684,
+      "sha256": "a84164899ac177a959501527796ac6b859e1aee7704f29c244a4ca63e0e743ea",
+      "bytes": 19796,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-e1003/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "3318fa3e625ef37350219d6e068519813f6c98bd46df7c673f0c446780746062",
+        "bytes": 17684,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "a84164899ac177a959501527796ac6b859e1aee7704f29c244a4ca63e0e743ea",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1003/reference-1.jpg",
@@ -564,13 +616,26 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1004/model.json",
-      "sha256": "bd150400c035750a4ea29e693955bbb57b41c76e428f79e137f45c4e187f6b80",
-      "bytes": 14465,
+      "sha256": "9a6718e79c9ea69351c4550be74c10e7a5e490bc0e7f780b7688b907d30d13d5",
+      "bytes": 15171,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-e1004/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "bd150400c035750a4ea29e693955bbb57b41c76e428f79e137f45c4e187f6b80",
+        "bytes": 14465,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "9a6718e79c9ea69351c4550be74c10e7a5e490bc0e7f780b7688b907d30d13d5",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1004/reference-front.jpeg",
@@ -644,23 +709,49 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-sticky/geometry.bin",
-      "sha256": "809a22acd09792b3b9cef6e5380821df04e97f0d87cdbb33027e5250151e4e97",
-      "bytes": 8917992,
+      "sha256": "3283f703697438ba47eec4a29fdce9c640846de8eb38ebeb4558da6d7ff6633d",
+      "bytes": 9878112,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/80/809a22acd09792b3b9cef6e5380821df04e97f0d87cdbb33027e5250151e4e97.bin"
-      }
+        "path": "objects/32/3283f703697438ba47eec4a29fdce9c640846de8eb38ebeb4558da6d7ff6633d.bin"
+      },
+      "migrationSource": {
+        "sha256": "809a22acd09792b3b9cef6e5380821df04e97f0d87cdbb33027e5250151e4e97",
+        "bytes": 8917992,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "3283f703697438ba47eec4a29fdce9c640846de8eb38ebeb4558da6d7ff6633d",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-sticky/model.json",
-      "sha256": "4ae00782dcd7e78dad014f272a12234b95306a79534f5faa2bfa48aa5a9cf9fb",
-      "bytes": 52013,
+      "sha256": "1b0e1501e4b2c01f6c2509d6ae5bd543d58626e091e007a01db9c2403bedc124",
+      "bytes": 54338,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-sticky/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "4ae00782dcd7e78dad014f272a12234b95306a79534f5faa2bfa48aa5a9cf9fb",
+        "bytes": 52013,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "1b0e1501e4b2c01f6c2509d6ae5bd543d58626e091e007a01db9c2403bedc124",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-sticky/reference-overview.png.receipt.json",
@@ -764,23 +855,49 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1l/geometry.bin",
-      "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
-      "bytes": 4263120,
+      "sha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+      "bytes": 6605568,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/d3/d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827.bin"
-      }
+        "path": "objects/44/4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2.bin"
+      },
+      "migrationSource": {
+        "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
+        "bytes": 4263120,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1l/model.json",
-      "sha256": "7f8219a360e360f754ca531e49c97b7f307bf4f1a664dde082be1c5fe6bdf964",
-      "bytes": 17042,
+      "sha256": "ebeca09ff15bc5bebee8b099153ee7803fee5ad318ec0f0cfd734ee90662fddf",
+      "bytes": 25208,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-indicator-d1l/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "7f8219a360e360f754ca531e49c97b7f307bf4f1a664dde082be1c5fe6bdf964",
+        "bytes": 17042,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "ebeca09ff15bc5bebee8b099153ee7803fee5ad318ec0f0cfd734ee90662fddf",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1l/sku-reference.png",
@@ -824,23 +941,49 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/geometry.bin",
-      "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
-      "bytes": 4263120,
+      "sha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+      "bytes": 6605568,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/d3/d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827.bin"
-      }
+        "path": "objects/44/4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2.bin"
+      },
+      "migrationSource": {
+        "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
+        "bytes": 4263120,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/model.json",
-      "sha256": "a027b86be6baa4b480a9774ef51962b45e06b091504c37dd82f8fd2d2cd6846f",
-      "bytes": 17274,
+      "sha256": "d4eea68bfced24c5a1477f01b9406a9435c0aa44c66aa8b47e071c7d70b484c9",
+      "bytes": 25440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-indicator-d1pro/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "a027b86be6baa4b480a9774ef51962b45e06b091504c37dd82f8fd2d2cd6846f",
+        "bytes": 17274,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "d4eea68bfced24c5a1477f01b9406a9435c0aa44c66aa8b47e071c7d70b484c9",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/sku-reference.png",
@@ -884,23 +1027,49 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1s/geometry.bin",
-      "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
-      "bytes": 4263120,
+      "sha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+      "bytes": 6605568,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/d3/d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827.bin"
-      }
+        "path": "objects/44/4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2.bin"
+      },
+      "migrationSource": {
+        "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
+        "bytes": 4263120,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1s/model.json",
-      "sha256": "dbe3e0c184b27d2f31e957486839f25670f33b4eb140b7da9ac9ce18612c94ee",
-      "bytes": 17270,
+      "sha256": "c7b0e5dedc8de81fd9c4e3ffb66871153caf546a6bab9708cbf8eec5f69d79b9",
+      "bytes": 25436,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-indicator-d1s/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "dbe3e0c184b27d2f31e957486839f25670f33b4eb140b7da9ac9ce18612c94ee",
+        "bytes": 17270,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "c7b0e5dedc8de81fd9c4e3ffb66871153caf546a6bab9708cbf8eec5f69d79b9",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1s/sku-reference.png",
@@ -944,23 +1113,49 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/geometry.bin",
-      "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
-      "bytes": 4263120,
+      "sha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+      "bytes": 6605568,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/d3/d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827.bin"
-      }
+        "path": "objects/44/4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2.bin"
+      },
+      "migrationSource": {
+        "sha256": "d398ffa80bdc9bd490628bfa170fb23491c1a0d2b56ff300d09fbee2698a7827",
+        "bytes": 4263120,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "4416e02d8c95698f580df1494c31365039c31da3b183429785402d2702e6f1a2",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/model.json",
-      "sha256": "a555bbd4364cde87adb9eb92f7be223c1c277096f5427a402e164344d3f2e395",
-      "bytes": 17224,
+      "sha256": "ab9c2a43eea04733ee26dbedbbad06a541f233913aeaeb6a4caf62699e62228c",
+      "bytes": 25390,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-indicator-meshtastic/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "a555bbd4364cde87adb9eb92f7be223c1c277096f5427a402e164344d3f2e395",
+        "bytes": 17224,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "ab9c2a43eea04733ee26dbedbbad06a541f233913aeaeb6a4caf62699e62228c",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/sku-reference.png",
@@ -1014,13 +1209,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator/model.json",
-      "sha256": "ced52f07d28d86c909382d24a6c1ff79999272c97d71c54c7b87d591f87a8111",
-      "bytes": 13710,
+      "sha256": "3afe4d34f6d8a326645be39b32b7b41b2643c07a20b847c844c75dbea422a4da",
+      "bytes": 17222,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-indicator/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ced52f07d28d86c909382d24a6c1ff79999272c97d71c54c7b87d591f87a8111",
+        "bytes": 13710,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "3afe4d34f6d8a326645be39b32b7b41b2643c07a20b847c844c75dbea422a4da",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator/reference-1.png",
@@ -1114,13 +1322,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model.json",
-      "sha256": "41c3be2d6ff11f4de3147054b709a3f236b4997aa67adcf44859a1faebf9ed79",
-      "bytes": 29471,
+      "sha256": "07ffb61519c9c6e29cbbd1d22b7ecdf630e70418dadb0945a8e4abc71f753186",
+      "bytes": 33034,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-watcher-w1-a/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "41c3be2d6ff11f4de3147054b709a3f236b4997aa67adcf44859a1faebf9ed79",
+        "bytes": 29471,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "07ffb61519c9c6e29cbbd1d22b7ecdf630e70418dadb0945a8e4abc71f753186",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/sku-reference.jpeg",
@@ -1174,13 +1395,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/model.json",
-      "sha256": "f7c02d1bb6c10ed6f31b81230b4be595d9b7cf23cb4b1f7d95df627980937de2",
-      "bytes": 28524,
+      "sha256": "295380b42ae99eeb562790523331daedda985e68d1ab7891d298af2196a704a4",
+      "bytes": 32087,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-watcher-xiaozhi/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "f7c02d1bb6c10ed6f31b81230b4be595d9b7cf23cb4b1f7d95df627980937de2",
+        "bytes": 28524,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "295380b42ae99eeb562790523331daedda985e68d1ab7891d298af2196a704a4",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/sku-reference.jpeg",
@@ -1274,13 +1508,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/model.json",
-      "sha256": "12cac88bcabfcf791cb3827ca07df88a4393676eb46e33734f41a11246697420",
-      "bytes": 27043,
+      "sha256": "baf41e20ca2f8580f3663bbf1723d87a86d119680375d05c6011182b1adb2f97",
+      "bytes": 30606,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-sensecap-watcher/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "12cac88bcabfcf791cb3827ca07df88a4393676eb46e33734f41a11246697420",
+        "bytes": 27043,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "baf41e20ca2f8580f3663bbf1723d87a86d119680375d05c6011182b1adb2f97",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/reference-1.jpg",
@@ -1584,23 +1831,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/geometry.bin",
-      "sha256": "78034171421c89b72ae4ab834dce05e0e738df83338494816350f41edf72d91d",
-      "bytes": 1020672,
+      "sha256": "10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd",
+      "bytes": 1024128,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/78/78034171421c89b72ae4ab834dce05e0e738df83338494816350f41edf72d91d.bin"
-      }
+        "path": "objects/10/10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd.bin"
+      },
+      "migrationSource": {
+        "sha256": "78034171421c89b72ae4ab834dce05e0e738df83338494816350f41edf72d91d",
+        "bytes": 1020672,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/model.json",
-      "sha256": "e45add135a75ef4e40da0ae2d916dc926b20e1813264879e398fb3db39308797",
-      "bytes": 192929,
+      "sha256": "35559514ee49243aef1660f4ffe94402e2fbf39d8295802a2d264b4b92c0cbf5",
+      "bytes": 195191,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee02-p133-sp6/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e45add135a75ef4e40da0ae2d916dc926b20e1813264879e398fb3db39308797",
+        "bytes": 192929,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "35559514ee49243aef1660f4ffe94402e2fbf39d8295802a2d264b4b92c0cbf5",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/source-manifest.json",
@@ -1664,13 +1937,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/model.json",
-      "sha256": "186891a729d6e5052d23dd535aedce0dfd8d3ad3b0fd7b4b28e20408b2847c45",
-      "bytes": 184306,
+      "sha256": "c5f6886f92427e30c8550e04df31e375fa66ae15ebbcada755b62ac60d670b46",
+      "bytes": 186390,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee02/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "186891a729d6e5052d23dd535aedce0dfd8d3ad3b0fd7b4b28e20408b2847c45",
+        "bytes": 184306,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "c5f6886f92427e30c8550e04df31e375fa66ae15ebbcada755b62ac60d670b46",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/source-manifest.json",
@@ -1704,23 +1990,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/geometry.bin",
-      "sha256": "d247c8f127c744478fa9eba82123e1a93554101ff62b3235a04ce944d18b79a1",
-      "bytes": 1462752,
+      "sha256": "f308086b7513a9f03b4caf2e2f91347eb71b621aa358e70f072df9c3c3248a9d",
+      "bytes": 1466208,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/d2/d247c8f127c744478fa9eba82123e1a93554101ff62b3235a04ce944d18b79a1.bin"
-      }
+        "path": "objects/f3/f308086b7513a9f03b4caf2e2f91347eb71b621aa358e70f072df9c3c3248a9d.bin"
+      },
+      "migrationSource": {
+        "sha256": "d247c8f127c744478fa9eba82123e1a93554101ff62b3235a04ce944d18b79a1",
+        "bytes": 1462752,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "f308086b7513a9f03b4caf2e2f91347eb71b621aa358e70f072df9c3c3248a9d",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/model.json",
-      "sha256": "05eb13752ec6fd8eb67ad6fd5e37cae6e2f5c21fcb91daa4b8933770532d0065",
-      "bytes": 292075,
+      "sha256": "70a6a4928f99c64a4c1fa4c5aec9491fef3ea6b47c8153bd8a0359cf713ed810",
+      "bytes": 294340,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee03-p103-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "05eb13752ec6fd8eb67ad6fd5e37cae6e2f5c21fcb91daa4b8933770532d0065",
+        "bytes": 292075,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "70a6a4928f99c64a4c1fa4c5aec9491fef3ea6b47c8153bd8a0359cf713ed810",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/source-manifest.json",
@@ -1784,13 +2096,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/model.json",
-      "sha256": "a951dbaf6a70d1a3c52ed72dcdd3c73cb3cbfaff195eb83a4ee121bcd0bd8c00",
-      "bytes": 283607,
+      "sha256": "781f4f5821663e8f1cd12fa81922613370fdb437adfa637a6b5145ccd6fe3600",
+      "bytes": 285689,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee03/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "a951dbaf6a70d1a3c52ed72dcdd3c73cb3cbfaff195eb83a4ee121bcd0bd8c00",
+        "bytes": 283607,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "781f4f5821663e8f1cd12fa81922613370fdb437adfa637a6b5145ccd6fe3600",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/source-manifest.json",
@@ -1824,23 +2149,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/geometry.bin",
-      "sha256": "59ee4bb9919158cd8e204769ef281e85c38a104e83f5a1367fbb9372c57ab0d8",
-      "bytes": 1005984,
+      "sha256": "bc6d18854d1f5119a9c64caeb94eaadb2d38534e8e004851b8c61e35d5d81515",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/59/59ee4bb9919158cd8e204769ef281e85c38a104e83f5a1367fbb9372c57ab0d8.bin"
-      }
+        "path": "objects/bc/bc6d18854d1f5119a9c64caeb94eaadb2d38534e8e004851b8c61e35d5d81515.bin"
+      },
+      "migrationSource": {
+        "sha256": "59ee4bb9919158cd8e204769ef281e85c38a104e83f5a1367fbb9372c57ab0d8",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "bc6d18854d1f5119a9c64caeb94eaadb2d38534e8e004851b8c61e35d5d81515",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/model.json",
-      "sha256": "b34083638616fb67057f5957760ae8a00b6a491c01dd22b1c65121ed89179eeb",
-      "bytes": 162084,
+      "sha256": "39a12db74c0d21af280431a9102cbc13091eff5afa7966c629e995c9291267f4",
+      "bytes": 165706,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0154-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b34083638616fb67057f5957760ae8a00b6a491c01dd22b1c65121ed89179eeb",
+        "bytes": 162084,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "39a12db74c0d21af280431a9102cbc13091eff5afa7966c629e995c9291267f4",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/source-manifest.json",
@@ -1874,23 +2225,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/geometry.bin",
-      "sha256": "10553f6a1f47116d66eb863bac9965253505c8580aba1a6a54d4a4eb2a68561d",
-      "bytes": 1005984,
+      "sha256": "358ff34f52c667637283a646e98b3b1c0a1131859643db234b809bdce8666166",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/10/10553f6a1f47116d66eb863bac9965253505c8580aba1a6a54d4a4eb2a68561d.bin"
-      }
+        "path": "objects/35/358ff34f52c667637283a646e98b3b1c0a1131859643db234b809bdce8666166.bin"
+      },
+      "migrationSource": {
+        "sha256": "10553f6a1f47116d66eb863bac9965253505c8580aba1a6a54d4a4eb2a68561d",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "358ff34f52c667637283a646e98b3b1c0a1131859643db234b809bdce8666166",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/model.json",
-      "sha256": "f990444026c8049060fce8d06468ac0688f72732fbe36826f635ab3ccce24c9e",
-      "bytes": 162161,
+      "sha256": "e8c3c18272aac46fbb30eee2ac26d8210a773c5edb29692f454024c04e3ea1b0",
+      "bytes": 165802,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0213-flex/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "f990444026c8049060fce8d06468ac0688f72732fbe36826f635ab3ccce24c9e",
+        "bytes": 162161,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "e8c3c18272aac46fbb30eee2ac26d8210a773c5edb29692f454024c04e3ea1b0",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/source-manifest.json",
@@ -1924,23 +2301,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/geometry.bin",
-      "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
-      "bytes": 1005984,
+      "sha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/f7/f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27.bin"
-      }
+        "path": "objects/77/778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522.bin"
+      },
+      "migrationSource": {
+        "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/model.json",
-      "sha256": "81d2b5fe741166d22502fd817c17b7214994c68f5bdd9b9403e9fe87be6149f7",
-      "bytes": 162109,
+      "sha256": "b497b3bbc0fc448c44bbbd9a00d1157b67c21068276482c6529aeda14d61e6f7",
+      "bytes": 165721,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0213-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "81d2b5fe741166d22502fd817c17b7214994c68f5bdd9b9403e9fe87be6149f7",
+        "bytes": 162109,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "b497b3bbc0fc448c44bbbd9a00d1157b67c21068276482c6529aeda14d61e6f7",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/source-manifest.json",
@@ -1974,23 +2377,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/geometry.bin",
-      "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
-      "bytes": 1005984,
+      "sha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/f7/f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27.bin"
-      }
+        "path": "objects/77/778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522.bin"
+      },
+      "migrationSource": {
+        "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/model.json",
-      "sha256": "f59faed3209007e0d15fd869951052ab8afcfdf3955caf8519bafbe0a694e90c",
-      "bytes": 162116,
+      "sha256": "b9387250a09630532832f0f491f0c658a5d1cbf1cef1d7cd991cff4675f313b4",
+      "bytes": 165728,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0213-quad/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "f59faed3209007e0d15fd869951052ab8afcfdf3955caf8519bafbe0a694e90c",
+        "bytes": 162116,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "b9387250a09630532832f0f491f0c658a5d1cbf1cef1d7cd991cff4675f313b4",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/source-manifest.json",
@@ -2024,23 +2453,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/geometry.bin",
-      "sha256": "789149d0996bac1ea7e4067f8bacaa73d312a33c319078c9b71e74fe67bad31a",
-      "bytes": 1005984,
+      "sha256": "9aa3ad016150f0344f30b86f5649d7041a85f83c277ef382bc274cae79cc5ccd",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/78/789149d0996bac1ea7e4067f8bacaa73d312a33c319078c9b71e74fe67bad31a.bin"
-      }
+        "path": "objects/9a/9aa3ad016150f0344f30b86f5649d7041a85f83c277ef382bc274cae79cc5ccd.bin"
+      },
+      "migrationSource": {
+        "sha256": "789149d0996bac1ea7e4067f8bacaa73d312a33c319078c9b71e74fe67bad31a",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "9aa3ad016150f0344f30b86f5649d7041a85f83c277ef382bc274cae79cc5ccd",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/model.json",
-      "sha256": "f78fc7c4d1aa174a92f813bfdbd66a86e1183336ab934160cc0a58ae21d22696",
-      "bytes": 162083,
+      "sha256": "81c89b92d2c233dda4aab6c042ef517a9c9304252a3c76fc1fb234317f416886",
+      "bytes": 165724,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p029-flex/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "f78fc7c4d1aa174a92f813bfdbd66a86e1183336ab934160cc0a58ae21d22696",
+        "bytes": 162083,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "81c89b92d2c233dda4aab6c042ef517a9c9304252a3c76fc1fb234317f416886",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/source-manifest.json",
@@ -2074,23 +2529,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
-      "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
-      "bytes": 1005984,
+      "sha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/5b/5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e.bin"
-      }
+        "path": "objects/51/51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716.bin"
+      },
+      "migrationSource": {
+        "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
-      "sha256": "ba8282cc0eee7737252fdad43d2c4e903f8e033eafa64b963b4d51e2011aa41d",
-      "bytes": 162062,
+      "sha256": "5cdf218b384a13b7303c142d9ec6abf6fbb328ae3f2f429daa1b37480526e483",
+      "bytes": 165712,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p029-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ba8282cc0eee7737252fdad43d2c4e903f8e033eafa64b963b4d51e2011aa41d",
+        "bytes": 162062,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "5cdf218b384a13b7303c142d9ec6abf6fbb328ae3f2f429daa1b37480526e483",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json",
@@ -2124,23 +2605,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/geometry.bin",
-      "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
-      "bytes": 1005984,
+      "sha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/5b/5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e.bin"
-      }
+        "path": "objects/51/51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716.bin"
+      },
+      "migrationSource": {
+        "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/model.json",
-      "sha256": "6b1cffe87369a79cf84f1707a45316371349dd656fa0b64010b89063c6404dce",
-      "bytes": 162068,
+      "sha256": "57cacf5f2f8a701574fe42f6060ac6374ef2e1c8cfbb14f6fa673551f5060a93",
+      "bytes": 165718,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p029-quad/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6b1cffe87369a79cf84f1707a45316371349dd656fa0b64010b89063c6404dce",
+        "bytes": 162068,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "57cacf5f2f8a701574fe42f6060ac6374ef2e1c8cfbb14f6fa673551f5060a93",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/source-manifest.json",
@@ -2174,23 +2681,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/geometry.bin",
-      "sha256": "2a7a0a0f881cba537fb6ab09b0495af2a2f3eac2a34db232843169c7d61c0337",
-      "bytes": 1005984,
+      "sha256": "e51aa45588f2ffa3dca2dd8c6fd9961d2309e1bdaa6bf4c2dd229acb7c0ee6af",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/2a/2a7a0a0f881cba537fb6ab09b0495af2a2f3eac2a34db232843169c7d61c0337.bin"
-      }
+        "path": "objects/e5/e51aa45588f2ffa3dca2dd8c6fd9961d2309e1bdaa6bf4c2dd229acb7c0ee6af.bin"
+      },
+      "migrationSource": {
+        "sha256": "2a7a0a0f881cba537fb6ab09b0495af2a2f3eac2a34db232843169c7d61c0337",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "e51aa45588f2ffa3dca2dd8c6fd9961d2309e1bdaa6bf4c2dd229acb7c0ee6af",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/model.json",
-      "sha256": "2d3ca7952302a561f1f576124213f698eadd41056d6446dc94934786b8ae0755",
-      "bytes": 161776,
+      "sha256": "833e523dc2050fac73326d9f3003013f16d6880231bd807ed3e570b2454116f5",
+      "bytes": 165409,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p042-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "2d3ca7952302a561f1f576124213f698eadd41056d6446dc94934786b8ae0755",
+        "bytes": 161776,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "833e523dc2050fac73326d9f3003013f16d6880231bd807ed3e570b2454116f5",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/source-manifest.json",
@@ -2224,23 +2757,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/geometry.bin",
-      "sha256": "486f86f0e799054a2f06ed3983324dafbc672f76e65f57fc91f377a71eb5281f",
-      "bytes": 1005984,
+      "sha256": "6afd97f25d58ff24601418fe46ba1f3dba8b8717b9e7d471c076eeefce732ca8",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/48/486f86f0e799054a2f06ed3983324dafbc672f76e65f57fc91f377a71eb5281f.bin"
-      }
+        "path": "objects/6a/6afd97f25d58ff24601418fe46ba1f3dba8b8717b9e7d471c076eeefce732ca8.bin"
+      },
+      "migrationSource": {
+        "sha256": "486f86f0e799054a2f06ed3983324dafbc672f76e65f57fc91f377a71eb5281f",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "6afd97f25d58ff24601418fe46ba1f3dba8b8717b9e7d471c076eeefce732ca8",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/model.json",
-      "sha256": "ef5c999078eab133cc710e52724c86421650a2485f404a8630c80c0a32de96de",
-      "bytes": 162150,
+      "sha256": "30e3c3082caf7df348b5cb8528ec6723982eb3882a7f05da078c836a5c0be24f",
+      "bytes": 165798,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0426-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ef5c999078eab133cc710e52724c86421650a2485f404a8630c80c0a32de96de",
+        "bytes": 162150,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "30e3c3082caf7df348b5cb8528ec6723982eb3882a7f05da078c836a5c0be24f",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/source-manifest.json",
@@ -2274,23 +2833,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/geometry.bin",
-      "sha256": "0d839ab5222172d615a4a9f14a40e19d8527712aabd51e66a3e1783b61860ab0",
-      "bytes": 1005984,
+      "sha256": "67ec9234481dbf371bf73b6da19cb34040c011eb944872cb3ed613eaa8f75614",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/0d/0d839ab5222172d615a4a9f14a40e19d8527712aabd51e66a3e1783b61860ab0.bin"
-      }
+        "path": "objects/67/67ec9234481dbf371bf73b6da19cb34040c011eb944872cb3ed613eaa8f75614.bin"
+      },
+      "migrationSource": {
+        "sha256": "0d839ab5222172d615a4a9f14a40e19d8527712aabd51e66a3e1783b61860ab0",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "67ec9234481dbf371bf73b6da19cb34040c011eb944872cb3ed613eaa8f75614",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/model.json",
-      "sha256": "ec2adeed74947964920c232b8c27e76f54522013b33cd25ef31b635edc39b16e",
-      "bytes": 161915,
+      "sha256": "a300af151689e24765029c15b30cb62861a132d46b129f4278863db5d7133c27",
+      "bytes": 165559,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0583-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ec2adeed74947964920c232b8c27e76f54522013b33cd25ef31b635edc39b16e",
+        "bytes": 161915,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "a300af151689e24765029c15b30cb62861a132d46b129f4278863db5d7133c27",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/source-manifest.json",
@@ -2324,23 +2909,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/geometry.bin",
-      "sha256": "04ea56731bb158c7135b4ff3a1dd52875112729ba8ee2a52d478c69635a300ed",
-      "bytes": 1005984,
+      "sha256": "072f94e1a18ba10e595b1d07461dfa53378f3aa4c83b27f3d405e2c6bff9eb2c",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/04/04ea56731bb158c7135b4ff3a1dd52875112729ba8ee2a52d478c69635a300ed.bin"
-      }
+        "path": "objects/07/072f94e1a18ba10e595b1d07461dfa53378f3aa4c83b27f3d405e2c6bff9eb2c.bin"
+      },
+      "migrationSource": {
+        "sha256": "04ea56731bb158c7135b4ff3a1dd52875112729ba8ee2a52d478c69635a300ed",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "072f94e1a18ba10e595b1d07461dfa53378f3aa4c83b27f3d405e2c6bff9eb2c",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/model.json",
-      "sha256": "3ce28e3a723dfe452391e311a2b28cebccc4882d085facdd4e5f8f23e1f2cb54",
-      "bytes": 162169,
+      "sha256": "b1ec6136549a8f22e6fad2536e442f41d3e0a6844633b70d862b9157c278d5fa",
+      "bytes": 165818,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p073-sp6/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "3ce28e3a723dfe452391e311a2b28cebccc4882d085facdd4e5f8f23e1f2cb54",
+        "bytes": 162169,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "b1ec6136549a8f22e6fad2536e442f41d3e0a6844633b70d862b9157c278d5fa",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/source-manifest.json",
@@ -2374,23 +2985,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/geometry.bin",
-      "sha256": "c7effee12b0ea53b01975dd9d64294217737b86d919f7eeb3e6d7f19a8ba684f",
-      "bytes": 1005984,
+      "sha256": "b1b9a1f1e82524757a00da16da806bd54721bf4637966b8a8f67f4aa05ce7adb",
+      "bytes": 1009440,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/c7/c7effee12b0ea53b01975dd9d64294217737b86d919f7eeb3e6d7f19a8ba684f.bin"
-      }
+        "path": "objects/b1/b1b9a1f1e82524757a00da16da806bd54721bf4637966b8a8f67f4aa05ce7adb.bin"
+      },
+      "migrationSource": {
+        "sha256": "c7effee12b0ea53b01975dd9d64294217737b86d919f7eeb3e6d7f19a8ba684f",
+        "bytes": 1005984,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "b1b9a1f1e82524757a00da16da806bd54721bf4637966b8a8f67f4aa05ce7adb",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/model.json",
-      "sha256": "4616a0c0c0c3a341c6cb4bd74b2f4ad5843b7fca06a905c7bade578714463644",
-      "bytes": 162056,
+      "sha256": "6780c9ef5a80e675a70c311c53fc09b644007f1c17cae4a8e1fd762eb20cab4e",
+      "bytes": 165690,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p075-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "4616a0c0c0c3a341c6cb4bd74b2f4ad5843b7fca06a905c7bade578714463644",
+        "bytes": 162056,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "6780c9ef5a80e675a70c311c53fc09b644007f1c17cae4a8e1fd762eb20cab4e",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/source-manifest.json",
@@ -2454,13 +3091,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/model.json",
-      "sha256": "ba3385ec3b927f1f370eb956d150e5951f7d5e006f39891a942202bd38982e6e",
-      "bytes": 153415,
+      "sha256": "fe66afd1137cd9612839deb56e7d624994c832ce6a7e77a1ec77c928bc5741d5",
+      "bytes": 156887,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ba3385ec3b927f1f370eb956d150e5951f7d5e006f39891a942202bd38982e6e",
+        "bytes": 153415,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "fe66afd1137cd9612839deb56e7d624994c832ce6a7e77a1ec77c928bc5741d5",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/source-manifest.json",
@@ -2494,23 +3144,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/geometry.bin",
-      "sha256": "8c148d6f916296b0aa282729bfb85579a9771c8d86886a4cfbdee786940f80b1",
-      "bytes": 602208,
+      "sha256": "991387ef2d2c76c98cefb4c4b1fcfd84e57500527338dec333d534689d377a80",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/8c/8c148d6f916296b0aa282729bfb85579a9771c8d86886a4cfbdee786940f80b1.bin"
-      }
+        "path": "objects/99/991387ef2d2c76c98cefb4c4b1fcfd84e57500527338dec333d534689d377a80.bin"
+      },
+      "migrationSource": {
+        "sha256": "8c148d6f916296b0aa282729bfb85579a9771c8d86886a4cfbdee786940f80b1",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "991387ef2d2c76c98cefb4c4b1fcfd84e57500527338dec333d534689d377a80",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/model.json",
-      "sha256": "04d620dda87c5ddffc33d959e278a98df3678687a0f6714974d17548bc3f4513",
-      "bytes": 93555,
+      "sha256": "d410c239373636aae1a5b5e5f1af51ff2aebecf36459d815324af2da9ff76735",
+      "bytes": 95812,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p0154-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "04d620dda87c5ddffc33d959e278a98df3678687a0f6714974d17548bc3f4513",
+        "bytes": 93555,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "d410c239373636aae1a5b5e5f1af51ff2aebecf36459d815324af2da9ff76735",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/source-manifest.json",
@@ -2544,23 +3220,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/geometry.bin",
-      "sha256": "37bde941117a35f2a00eda3eb9f40a62f958087ea2e8a8f2eae803d4c9be98bd",
-      "bytes": 602208,
+      "sha256": "c26ba8696035e4b943ce0eab40b8230a591b2e2423323e0d7c18d8675138ea8f",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/37/37bde941117a35f2a00eda3eb9f40a62f958087ea2e8a8f2eae803d4c9be98bd.bin"
-      }
+        "path": "objects/c2/c26ba8696035e4b943ce0eab40b8230a591b2e2423323e0d7c18d8675138ea8f.bin"
+      },
+      "migrationSource": {
+        "sha256": "37bde941117a35f2a00eda3eb9f40a62f958087ea2e8a8f2eae803d4c9be98bd",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "c26ba8696035e4b943ce0eab40b8230a591b2e2423323e0d7c18d8675138ea8f",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/model.json",
-      "sha256": "87bff68e2d326982145ea0b80ab3c4723ef1c9eb50df7e3512e077d6af42cf96",
-      "bytes": 93628,
+      "sha256": "168be202e5c54c85e568c2ec482cb069387201f5729ee82c70d9a2bb11a44c5b",
+      "bytes": 95917,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p0213-flex/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "87bff68e2d326982145ea0b80ab3c4723ef1c9eb50df7e3512e077d6af42cf96",
+        "bytes": 93628,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "168be202e5c54c85e568c2ec482cb069387201f5729ee82c70d9a2bb11a44c5b",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/source-manifest.json",
@@ -2594,23 +3296,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/geometry.bin",
-      "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
-      "bytes": 602208,
+      "sha256": "fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/bb/bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e.bin"
-      }
+        "path": "objects/fe/fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220.bin"
+      },
+      "migrationSource": {
+        "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/model.json",
-      "sha256": "2c089f33de2d07526a11b6624111cf69b579bdf19ce745c922cac6c1055e13e2",
-      "bytes": 93576,
+      "sha256": "0b7ee694502a921e77d05cc804a6835545dfe6be8e2010b3153c26ce6dbbbcbc",
+      "bytes": 95835,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p0213-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "2c089f33de2d07526a11b6624111cf69b579bdf19ce745c922cac6c1055e13e2",
+        "bytes": 93576,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "0b7ee694502a921e77d05cc804a6835545dfe6be8e2010b3153c26ce6dbbbcbc",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/source-manifest.json",
@@ -2644,23 +3372,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/geometry.bin",
-      "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
-      "bytes": 602208,
+      "sha256": "fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/bb/bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e.bin"
-      }
+        "path": "objects/fe/fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220.bin"
+      },
+      "migrationSource": {
+        "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/model.json",
-      "sha256": "24f365506677554b809f785bdcf130205839239e28a1c508d6124396e4e31ecd",
-      "bytes": 93583,
+      "sha256": "c3298c6b3f18d02c155c995356f2a93cf1cd4f544199502eb9545566567e6a6b",
+      "bytes": 95842,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p0213-quad/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "24f365506677554b809f785bdcf130205839239e28a1c508d6124396e4e31ecd",
+        "bytes": 93583,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "c3298c6b3f18d02c155c995356f2a93cf1cd4f544199502eb9545566567e6a6b",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/source-manifest.json",
@@ -2694,23 +3448,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/geometry.bin",
-      "sha256": "6719e8176e4860c1185628f37894414927e2cb42c4bbdbd04eaa51d0af629133",
-      "bytes": 602208,
+      "sha256": "85adc03a59d4fb334cf22dd9badef76a10f5434601513e58b5109282c68711ea",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/67/6719e8176e4860c1185628f37894414927e2cb42c4bbdbd04eaa51d0af629133.bin"
-      }
+        "path": "objects/85/85adc03a59d4fb334cf22dd9badef76a10f5434601513e58b5109282c68711ea.bin"
+      },
+      "migrationSource": {
+        "sha256": "6719e8176e4860c1185628f37894414927e2cb42c4bbdbd04eaa51d0af629133",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "85adc03a59d4fb334cf22dd9badef76a10f5434601513e58b5109282c68711ea",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/model.json",
-      "sha256": "10942ba43caae557cc4ef1dc472b1c79c42420e8c8c37d68cccb22dd031fd461",
-      "bytes": 93555,
+      "sha256": "3907ac8a08a926e8e6dafe70f6423efa5f720cf2139bbc2fffc6bb6b73eaed49",
+      "bytes": 95830,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p029-flex/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "10942ba43caae557cc4ef1dc472b1c79c42420e8c8c37d68cccb22dd031fd461",
+        "bytes": 93555,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "3907ac8a08a926e8e6dafe70f6423efa5f720cf2139bbc2fffc6bb6b73eaed49",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/source-manifest.json",
@@ -2744,23 +3524,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/geometry.bin",
-      "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
-      "bytes": 602208,
+      "sha256": "09cc44661004d4d1bc5fb83b9392bc7121272fbaf102d53c302c78921e32ad4a",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6c/6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1.bin"
-      }
+        "path": "objects/09/09cc44661004d4d1bc5fb83b9392bc7121272fbaf102d53c302c78921e32ad4a.bin"
+      },
+      "migrationSource": {
+        "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "09cc44661004d4d1bc5fb83b9392bc7121272fbaf102d53c302c78921e32ad4a",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/model.json",
-      "sha256": "c129a2f600aa02fb46e6d7fcd7ee0abe0655cfa425f66dca01e7064adfa17533",
-      "bytes": 93534,
+      "sha256": "86b12cc4fa7fd9b877b24574fffdecb381734feac9eb84bcb24cc6d249c6ea3a",
+      "bytes": 95818,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p029-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "c129a2f600aa02fb46e6d7fcd7ee0abe0655cfa425f66dca01e7064adfa17533",
+        "bytes": 93534,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "86b12cc4fa7fd9b877b24574fffdecb381734feac9eb84bcb24cc6d249c6ea3a",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/source-manifest.json",
@@ -2794,23 +3600,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/geometry.bin",
-      "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
-      "bytes": 602208,
+      "sha256": "09cc44661004d4d1bc5fb83b9392bc7121272fbaf102d53c302c78921e32ad4a",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6c/6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1.bin"
-      }
+        "path": "objects/09/09cc44661004d4d1bc5fb83b9392bc7121272fbaf102d53c302c78921e32ad4a.bin"
+      },
+      "migrationSource": {
+        "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "09cc44661004d4d1bc5fb83b9392bc7121272fbaf102d53c302c78921e32ad4a",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/model.json",
-      "sha256": "3175a979eafd4e1be4a1c7289689b09e33439cb8d7396bddc94e599631b3610b",
-      "bytes": 93540,
+      "sha256": "bd3d4b3455c70d53095dfeba5e804787acf4958da9a6d95fb40732d4a89e4a50",
+      "bytes": 95824,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p029-quad/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "3175a979eafd4e1be4a1c7289689b09e33439cb8d7396bddc94e599631b3610b",
+        "bytes": 93540,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "bd3d4b3455c70d53095dfeba5e804787acf4958da9a6d95fb40732d4a89e4a50",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/source-manifest.json",
@@ -2844,23 +3676,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/geometry.bin",
-      "sha256": "375a021acf8d5f4f43e9c45d4a0829235324d89f47ef94eb73c68658469a1881",
-      "bytes": 602208,
+      "sha256": "32656ec9aaa9532e7b4ba0c92d2ce235e37b01ee9a6a8622618a8c2261c47483",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/37/375a021acf8d5f4f43e9c45d4a0829235324d89f47ef94eb73c68658469a1881.bin"
-      }
+        "path": "objects/32/32656ec9aaa9532e7b4ba0c92d2ce235e37b01ee9a6a8622618a8c2261c47483.bin"
+      },
+      "migrationSource": {
+        "sha256": "375a021acf8d5f4f43e9c45d4a0829235324d89f47ef94eb73c68658469a1881",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "32656ec9aaa9532e7b4ba0c92d2ce235e37b01ee9a6a8622618a8c2261c47483",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/model.json",
-      "sha256": "0c549007cbfd463aa5aae7816910acc4fdd44f5c28c6ee7a347abf7e2713b92a",
-      "bytes": 93417,
+      "sha256": "4e05f823a212e925784bea5d1453a2fa0c389f0c33ada4c64a17f1ab944f1131",
+      "bytes": 95672,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p042-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0c549007cbfd463aa5aae7816910acc4fdd44f5c28c6ee7a347abf7e2713b92a",
+        "bytes": 93417,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "4e05f823a212e925784bea5d1453a2fa0c389f0c33ada4c64a17f1ab944f1131",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/source-manifest.json",
@@ -2894,23 +3752,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/geometry.bin",
-      "sha256": "59bb675e70fe65e10d18fee2b77f45cc8f18f1352464566717665d93ee7d1b5c",
-      "bytes": 602208,
+      "sha256": "a2e12e7bcfa18c1a8c15b3de59ce0997dd3344b43a03926625e31d230737d052",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/59/59bb675e70fe65e10d18fee2b77f45cc8f18f1352464566717665d93ee7d1b5c.bin"
-      }
+        "path": "objects/a2/a2e12e7bcfa18c1a8c15b3de59ce0997dd3344b43a03926625e31d230737d052.bin"
+      },
+      "migrationSource": {
+        "sha256": "59bb675e70fe65e10d18fee2b77f45cc8f18f1352464566717665d93ee7d1b5c",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "a2e12e7bcfa18c1a8c15b3de59ce0997dd3344b43a03926625e31d230737d052",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/model.json",
-      "sha256": "2e236b59e7528d7ad2e45f397cb2b9b3d6ee3d68231611ad6cbd4b6dc30e3d27",
-      "bytes": 93841,
+      "sha256": "b1bd7eac02ce5039ab4a94aca2c14e25c5f0ba1df81aa3b01a4031cf3ac9db4f",
+      "bytes": 96113,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p0426-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "2e236b59e7528d7ad2e45f397cb2b9b3d6ee3d68231611ad6cbd4b6dc30e3d27",
+        "bytes": 93841,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "b1bd7eac02ce5039ab4a94aca2c14e25c5f0ba1df81aa3b01a4031cf3ac9db4f",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/source-manifest.json",
@@ -2944,23 +3828,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/geometry.bin",
-      "sha256": "5aa85ab840cc4b5e365a434c23609264cd333b78ca8261ca927b7d9e5bd65586",
-      "bytes": 602208,
+      "sha256": "aee3af96bd9d6e405b0c6b3e2a26116a13d7e2bb57eafb83b03626f4b77ce8b3",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/5a/5aa85ab840cc4b5e365a434c23609264cd333b78ca8261ca927b7d9e5bd65586.bin"
-      }
+        "path": "objects/ae/aee3af96bd9d6e405b0c6b3e2a26116a13d7e2bb57eafb83b03626f4b77ce8b3.bin"
+      },
+      "migrationSource": {
+        "sha256": "5aa85ab840cc4b5e365a434c23609264cd333b78ca8261ca927b7d9e5bd65586",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "aee3af96bd9d6e405b0c6b3e2a26116a13d7e2bb57eafb83b03626f4b77ce8b3",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/model.json",
-      "sha256": "fb03fe56e82511b74fdf3768e9ccf3f782df96b3de99fdc2e12dd264f3470fab",
-      "bytes": 93448,
+      "sha256": "40b95bfa33c9c6813a286f68b3017428dec5d34b66ea3abf07fc24a81535d632",
+      "bytes": 95730,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p0583-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "fb03fe56e82511b74fdf3768e9ccf3f782df96b3de99fdc2e12dd264f3470fab",
+        "bytes": 93448,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "40b95bfa33c9c6813a286f68b3017428dec5d34b66ea3abf07fc24a81535d632",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/source-manifest.json",
@@ -2994,23 +3904,49 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/geometry.bin",
-      "sha256": "80ba87ba1d2e484c18ff3f13a777c3d5de0c1fffbab4a89c89e8939b9e4b9d57",
-      "bytes": 602208,
+      "sha256": "ac2d4efcfae27c4d2e7feacc7f4dc57c64f26fbbda832771ae6e07b5e05d06ce",
+      "bytes": 605664,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/80/80ba87ba1d2e484c18ff3f13a777c3d5de0c1fffbab4a89c89e8939b9e4b9d57.bin"
-      }
+        "path": "objects/ac/ac2d4efcfae27c4d2e7feacc7f4dc57c64f26fbbda832771ae6e07b5e05d06ce.bin"
+      },
+      "migrationSource": {
+        "sha256": "80ba87ba1d2e484c18ff3f13a777c3d5de0c1fffbab4a89c89e8939b9e4b9d57",
+        "bytes": 602208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "ac2d4efcfae27c4d2e7feacc7f4dc57c64f26fbbda832771ae6e07b5e05d06ce",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/model.json",
-      "sha256": "773da908d160c19b330423e8fb1a2c69677770c601c2d9a0ffe59bce74ba2f3b",
-      "bytes": 93578,
+      "sha256": "430ed824b131e1db2b09a7b2a15aa72febbab6f958a28b9962130d06aa1573f5",
+      "bytes": 95830,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05-p075-mono/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "773da908d160c19b330423e8fb1a2c69677770c601c2d9a0ffe59bce74ba2f3b",
+        "bytes": 93578,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "430ed824b131e1db2b09a7b2a15aa72febbab6f958a28b9962130d06aa1573f5",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/source-manifest.json",
@@ -3084,13 +4020,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/model.json",
-      "sha256": "faf3535471fa49f79b2d0d5d5f25e44f25ad470adfbd94d384b0780c3c07f338",
-      "bytes": 84719,
+      "sha256": "9b7f785da945e2929a79666e5fe4f8b7fa9c586ca876bd32c2ea7f77934cef50",
+      "bytes": 86794,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee05/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "faf3535471fa49f79b2d0d5d5f25e44f25ad470adfbd94d384b0780c3c07f338",
+        "bytes": 84719,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "9b7f785da945e2929a79666e5fe4f8b7fa9c586ca876bd32c2ea7f77934cef50",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/source-manifest.json",
@@ -3134,13 +4083,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/model.json",
-      "sha256": "67afb6b3661e6a4198536250eff43f727c1aab0d4ab88f443621fc97002db27f",
-      "bytes": 35725,
+      "sha256": "74191d7e0470fe5f59018b1d2b9f80aaf2f37ba0b01bf7459d5410e84189af4f",
+      "bytes": 37199,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-ips-096/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "67afb6b3661e6a4198536250eff43f727c1aab0d4ab88f443621fc97002db27f",
+        "bytes": 35725,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "74191d7e0470fe5f59018b1d2b9f80aaf2f37ba0b01bf7459d5410e84189af4f",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/reference-1.jpg",
@@ -3224,13 +4186,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/model.json",
-      "sha256": "deb98fdf57de64a77eeee8b47ee4237a2f45440c22237e6257b417f0408f8a4b",
-      "bytes": 37600,
+      "sha256": "e2556aef40b29c7da9064ddea1da9360f58ba345e3e16c44ca596d2ea2b8a839",
+      "bytes": 39806,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-ips-114/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "deb98fdf57de64a77eeee8b47ee4237a2f45440c22237e6257b417f0408f8a4b",
+        "bytes": 37600,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "e2556aef40b29c7da9064ddea1da9360f58ba345e3e16c44ca596d2ea2b8a839",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/reference-1.jpg",
@@ -3314,13 +4289,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-147/model.json",
-      "sha256": "acf9cb3e0279049fc091af5304bc566996dfe67017a493bbce1d42b6a6564045",
-      "bytes": 37617,
+      "sha256": "28472fe1e76c112f7cfe2b6bfc017fa88e16e15357387143cc93e6b8fadb96ee",
+      "bytes": 39817,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-ips-147/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "acf9cb3e0279049fc091af5304bc566996dfe67017a493bbce1d42b6a6564045",
+        "bytes": 37617,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
+          "payloadSha256": "28472fe1e76c112f7cfe2b6bfc017fa88e16e15357387143cc93e6b8fadb96ee",
+          "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-147/reference-1.jpg",
@@ -3901,11 +4889,6 @@
       "bytes": 2378
     },
     {
-      "path": "controllers/seeed-sensecap-indicator/index.json",
-      "sha256": "8e748cce16eee045396ed283635c557263752cf21e9ce8b5e515fc0d7b2224a3",
-      "bytes": 2333
-    },
-    {
       "path": "controllers/seeed-sensecap-indicator-d1l/index.json",
       "sha256": "ceaad31ab15a89aa56800559be35f399c4a3b0b5e83996e3b73a079052363330",
       "bytes": 2165
@@ -3926,9 +4909,9 @@
       "bytes": 2215
     },
     {
-      "path": "controllers/seeed-sensecap-watcher/index.json",
-      "sha256": "da9a898652420552fab54fb451cfcdd35d1bc0ba5cbc36d63a9e3fb99106ebc9",
-      "bytes": 2339
+      "path": "controllers/seeed-sensecap-indicator/index.json",
+      "sha256": "8e748cce16eee045396ed283635c557263752cf21e9ce8b5e515fc0d7b2224a3",
+      "bytes": 2333
     },
     {
       "path": "controllers/seeed-sensecap-watcher-w1-a/index.json",
@@ -3941,6 +4924,11 @@
       "bytes": 1770
     },
     {
+      "path": "controllers/seeed-sensecap-watcher/index.json",
+      "sha256": "da9a898652420552fab54fb451cfcdd35d1bc0ba5cbc36d63a9e3fb99106ebc9",
+      "bytes": 2339
+    },
+    {
       "path": "controllers/seeed-trmnl-75-diy/index.json",
       "sha256": "b4b959d595a6c614b0430b8135f9e3ab4d76916a07d2242b8f1721693627edd9",
       "bytes": 2906
@@ -3951,18 +4939,13 @@
       "bytes": 2932
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee02/index.json",
-      "sha256": "293748fb4c8e9c2de2e15d41e37deb4cba58fed8577270ba3d7d017dd3081217",
-      "bytes": 1449
-    },
-    {
       "path": "controllers/seeed-xiao-epaper-ee02-p133-sp6/index.json",
       "sha256": "22069a9f16aa19639c3e254cef01849b1296122c0cf471b9c70585e5909e30ca",
       "bytes": 1796
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee03/index.json",
-      "sha256": "6ddc2ecac494910e017ab721cf9a33cf061f881749eea864990c77a660d9ccfe",
+      "path": "controllers/seeed-xiao-epaper-ee02/index.json",
+      "sha256": "293748fb4c8e9c2de2e15d41e37deb4cba58fed8577270ba3d7d017dd3081217",
       "bytes": 1449
     },
     {
@@ -3971,9 +4954,9 @@
       "bytes": 1810
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee04/index.json",
-      "sha256": "da931edaed851a748cc4f882a028ac861310436f3ad169a575511d3b9cf39688",
-      "bytes": 1426
+      "path": "controllers/seeed-xiao-epaper-ee03/index.json",
+      "sha256": "6ddc2ecac494910e017ab721cf9a33cf061f881749eea864990c77a660d9ccfe",
+      "bytes": 1449
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee04-p0154-mono/index.json",
@@ -4036,8 +5019,8 @@
       "bytes": 1767
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee05/index.json",
-      "sha256": "09d717e4661f2a6deb57d56dc4c214db9c1fb43c9167692207e915f29dd8b7be",
+      "path": "controllers/seeed-xiao-epaper-ee04/index.json",
+      "sha256": "da931edaed851a748cc4f882a028ac861310436f3ad169a575511d3b9cf39688",
       "bytes": 1426
     },
     {
@@ -4094,6 +5077,11 @@
       "path": "controllers/seeed-xiao-epaper-ee05-p075-mono/index.json",
       "sha256": "6d8d4477cc0dd2cb3fbbb44eb791fd2d36009b5fc3f05b64b6be2b44c5a4cda4",
       "bytes": 1769
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05/index.json",
+      "sha256": "09d717e4661f2a6deb57d56dc4c214db9c1fb43c9167692207e915f29dd8b7be",
+      "bytes": 1426
     },
     {
       "path": "controllers/seeed-xiao-ips-096/index.json",

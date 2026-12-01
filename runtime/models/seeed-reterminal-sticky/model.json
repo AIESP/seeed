@@ -274,6 +274,38 @@
           3.6703591346740723
         ]
       ]
+    },
+    {
+      "name": "usb-c-native-open-assembly",
+      "role": "component",
+      "color": "#aeb7bb",
+      "sourceFile": "source.stp",
+      "sourceAssemblyPath": [
+        "0-RETERMINAL_ASM_ASM",
+        "0-RETERMINAL_ASM_1_ASM",
+        "PCBA-0304_ASM_1_ASM",
+        "TYPE-C-31-M-14_1_1"
+      ],
+      "sourceComponents": [],
+      "byteOffset": 8917992,
+      "vertexCount": 40005,
+      "boundsMm": [
+        [
+          43.113250732421875,
+          9.899999618530273,
+          -1.8753572702407837
+        ],
+        [
+          51.673248291015625,
+          21.34000015258789,
+          1.287336826324463
+        ]
+      ],
+      "basis": "manufacturer-XCAF-named-open-assembly",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "notes": "Complete TYPE-C-31-M-14_1_1 assembly recovered through XCAF reference placements, including open shell faces. Native rigid transform retained; no guessed solid connector added."
     }
   ],
   "derivedParts": [],
@@ -299,10 +331,10 @@
       "positionMm": [
         0,
         0,
-        3.820882
+        3.6903591346740723
       ],
       "basis": "official-diagonal-and-cad-aperture-estimate",
-      "notes": "Landscape 800×480 pane; active size estimated from 3.97-inch specification and visible CAD cover. Plane sits in front of the maximum source glass Z; exact glass-stack alignment remains unverified."
+      "notes": "Estimated active XY extent retained; actual framebuffer pane seated 0.02mm ahead of retained CAD glass front. Previous 0.150523mm gap is corrected; no optical-layer or XY manufacturing-tolerance claim."
     },
     "inspectionGroups": [
       {
@@ -330,7 +362,8 @@
         "parts": [
           "pcb-main",
           "pcb-native-detail",
-          "pcba-hardware"
+          "pcba-hardware",
+          "usb-c-native-open-assembly"
         ],
         "offsetMm": [
           0,
@@ -3074,9 +3107,63 @@
     "specs-mobile-1.png": "34605bc0439b4082a9fa822966ba8e263afe68cba620929db7b82ec241e2bb1c",
     "specs-mobile-2.png": "7200c599c83cadaeeef89a78e715d877fa4eb596ecbd4c1324f47ee2af2df94e",
     "sticky-hardware.html": "4438c1c9298e39684f337c227ac8260acb84d378917d6f83ade9e5f16d868153",
-    "geometry.bin": "809a22acd09792b3b9cef6e5380821df04e97f0d87cdbb33027e5250151e4e97",
+    "geometry.bin": "3283f703697438ba47eec4a29fdce9c640846de8eb38ebeb4558da6d7ff6633d",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "6e4e8db29c086c4c077dfbcadf218edaa2a5b6f74e8e1e69bee26bb87c3f649a",
     "source-manifest.json": "1bf63a9ac90b7be4dd05f8b49f7c28b563dd4110240e6180d52fd412d1088558"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "usb-c-native-open-assembly",
+      "positionMm": [
+        51.673248291015625,
+        15.619999885559082,
+        -0.2940102219581604
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-native-connector-assembly-extremum",
+      "notes": "Native CAD connector body mouth extremum. Mechanical lip inset, pin1 and mating remain draft; position is attached to the original board group."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "pcba-hardware",
+      "positionMm": [
+        26.282567977905273,
+        -29.9720401763916,
+        0.29719823598861694
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-native-connector-assembly-extremum",
+      "notes": "Native CAD connector body mouth extremum. Mechanical lip inset, pin1 and mating remain draft; position is attached to the original board group."
+    }
+  ]
 }

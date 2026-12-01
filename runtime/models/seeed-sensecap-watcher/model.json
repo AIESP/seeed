@@ -948,5 +948,142 @@
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "b66d68d8c9ba77672eb6246b314545251c7c585557984672d85fde318e816550",
     "source-manifest.json": "7561e94f95d092ad5bd7efec9501586e37617c80c089402fbd8b4393909bc8bf"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-bottom",
+      "type": "USB-C",
+      "parentPart": "board-ports-and-encoder",
+      "positionMm": [
+        -4.440892098500626e-16,
+        -32.52509744466476,
+        0.4199999999999995
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "usb-rear-power",
+      "type": "USB-C",
+      "parentPart": "board-ports-and-encoder",
+      "positionMm": [
+        24.0000000000015,
+        -2.525000000000057,
+        -8.402597193376918
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "board-ports-and-encoder",
+      "positionMm": [
+        -29.54819526415296,
+        -7.8278740738786885,
+        3.7221612887954985
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "grove",
+      "type": "Grove",
+      "parentPart": "board-ports-and-encoder",
+      "positionMm": [
+        -0.3000000000000007,
+        12.025000000000002,
+        -6.100000100000001
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    },
+    {
+      "id": "expansion-2x4",
+      "type": "2.54mm-female-header",
+      "parentPart": "board-ports-and-encoder",
+      "positionMm": [
+        -12.600000000005508,
+        12.875,
+        -7.400000100000178
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-stp",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+      "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier."
+    }
+  ]
 }

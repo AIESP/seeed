@@ -2474,15 +2474,15 @@
       "name": "panel-debug-rim",
       "role": "glass",
       "color": "#d7d8cf",
-      "basis": "manufacturer-active-dimensions-debug-registration",
+      "basis": "manufacturer-drawing-AA-to-glass-edge-registration",
       "sourceIds": [
         "114993631-mechanical"
       ],
-      "notes": "Centered debug window; glass-to-active-edge registration is not calibrated. No mounting/fit claim.",
+      "notes": "Exact AA/OD margins read from retained mechanical drawing; frame remains a simplified panel edge, not an invented enclosure.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 599904,
-      "vertexCount": 96,
+      "byteOffset": 602208,
+      "vertexCount": 144,
       "boundsMm": [
         [
           -72.66500091552734,
@@ -2492,7 +2492,7 @@
         [
           32.665000915527344,
           31.184999465942383,
-          0.49300000071525574
+          0.49299999952316287
         ]
       ]
     }
@@ -2546,15 +2546,15 @@
         55.68
       ],
       "positionMm": [
-        -20.0,
-        0,
-        0.513
+        -16.475,
+        0.005,
+        0.5129999995231629
       ],
-      "basis": "manufacturer-datasheet-active-area",
+      "basis": "manufacturer-drawing-AA-OD-and-edge-margins",
       "sourceIds": [
         "114993631-mechanical"
       ],
-      "notes": "Actual framebuffer target. Window is centered for debugging; panel edge registration is not calibrated. No static photograph covers the running display."
+      "notes": "Real framebuffer target follows source drawing active-window registration. Four panel-edge strips seat on glass front; 0.02mm render offset above strips. External board/display remain separate kit components, no fixed mounting or FPC route is claimed."
     },
     "inspectionGroups": [
       {
@@ -2604,7 +2604,7 @@
       ]
     ],
     "scale": 1,
-    "note": "Explicit separated debug layout of EE05 and exact panel SKU 114993631. Board parts translate rigidly by 58.665 mm on X; source PCB dimensions are preserved. The external panel glass is at X=-20.0 mm. This is not a manufacturer assembled pose."
+    "note": "Explicit separated component inspection layout of EE05 and exact panel SKU 114993631. Board parts translate rigidly by 58.665 mm on X; source PCB dimensions are preserved. The external panel glass is at X=-20.0 mm. This is not a manufacturer assembled pose."
   },
   "referencePhotos": [
     {
@@ -3061,13 +3061,13 @@
     "No calibrated photograph overlay is claimed. Official front and annotated photographs support component-order/orientation review; source/measured nominal differences are retained.",
     "This exact kit choice uses board EE05 and panel SKU 114993631. Bare-board product identity remains separate; same-source geometry does not establish cross-firmware compatibility.",
     "Board and panel are placed side by side for debugging. No case, battery, antenna, wire/FPC routing or mechanical mounting pose is invented.",
-    "Panel active and glass XY dimensions come from the retained datasheet; the active-window offset is deliberately centered and not a calibrated reproduction of the unequal border margins.",
     "The display is a simple dimensioned glass/debug surface. Flexible-panel bending, adhesives, laminations and connector mating are not simulated. The FPC tail is omitted rather than converted to a solid extension.",
     "Official reference photographs may use a different rotation from the native framebuffer. The model uses the catalog/runtime native orientation.",
-    "Drawing TFT OD 105.33 x 62.37 mm; tabulated 129.33 mm total length includes the separately dimensioned 24 mm FPC. Flex omitted, not turned into solid glass."
+    "Drawing TFT OD 105.33 x 62.37 mm; tabulated 129.33 mm total length includes the separately dimensioned 24 mm FPC. Flex omitted, not turned into solid glass.",
+    "Active-window edge registration now follows the retained exact-SKU drawing. Panel layers/adhesive/FPC mating and board-to-panel mounting remain incomplete; separated placement is a viewer convention."
   ],
   "artifacts": {
-    "geometry.bin": "59bb675e70fe65e10d18fee2b77f45cc8f18f1352464566717665d93ee7d1b5c",
+    "geometry.bin": "a2e12e7bcfa18c1a8c15b3de59ce0997dd3344b43a03926625e31d230737d052",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "65131ecf55367c22986be946555056377c6a338b15907e7cc2ea7e9527bde9a6",
     "source-manifest.json": "dd92ea73b1018324b9b86b9d6f82af11da9a02a838ba44289950ebe87ab2dff6"
@@ -3082,5 +3082,88 @@
     "seeed-epaper-panel-sources/official-firmwares.js": "c05d4972906a33a178943adb4c98e32ef2fe36982ad245a4fe371a176370a676",
     "seeed-epaper-panel-sources/mechanical-dimensions.json": "fa1dfb85f47551135f2fbf7a740ce6aeef6f5aefcde8104e191f3a097b46f66a",
     "seeed-epaper-panel-sources/kit-configurations.json": "fe36ed74986d7ee0a2b1ed98e515f8b30e63f8e29a2137944b26c1362ed80503"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "xiao-usb-mouth-estimate",
+      "positionMm": [
+        58.53800010681152,
+        27.099000930786133,
+        3.5999999046325684
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-front-webp"
+      ],
+      "allowConnections": false,
+      "basis": "photo-estimated-USB-mouth-on-source-module-footprint",
+      "notes": "Existing open USB frame and its declared estimate retained. Module footprint XY source-backed; insertion depth/contacts remain unknown."
+    },
+    {
+      "id": "j1",
+      "type": "ePaper-FPC",
+      "parentPart": "component-j1",
+      "positionMm": [
+        58.665000915527344,
+        -24.585399627685547,
+        1.7999999821186066
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-front-webp"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    },
+    {
+      "id": "j3",
+      "type": "JST-PH-2",
+      "parentPart": "component-j3",
+      "positionMm": [
+        49.74380111694336,
+        -4.4392001032829285,
+        1.7999999821186066
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-front-webp"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    }
+  ]
 }

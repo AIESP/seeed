@@ -2284,5 +2284,88 @@
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
     "source-manifest.json": "18b105c627a025606c8d75cb619a0290697a8f518cfba1aa17042a0bd7dcae2c"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "components-cbcbcb",
+      "positionMm": [
+        -1.0524914273446484e-13,
+        26.403987582065824,
+        -2.055000000000001
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+      "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "components-cbcbcb",
+      "positionMm": [
+        0.6499226308880006,
+        -17.624648335425345,
+        -0.5247661622229375
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+      "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified."
+    },
+    {
+      "id": "battery",
+      "type": "JST-PH-2",
+      "parentPart": "components-fff2d9",
+      "positionMm": [
+        -9.810000100179492,
+        -7.200000000000021,
+        -2.4600000183258848
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "reference-2-png"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+      "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified."
+    }
+  ]
 }

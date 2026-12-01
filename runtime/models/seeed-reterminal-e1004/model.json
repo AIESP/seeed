@@ -508,5 +508,35 @@
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "b327f130576fce3974dc6bf0abbaef41dc2b344365f2155dacc48acfcf2da7ef",
     "source-manifest.json": "6a44ddf0285d68411ab7b7928107641162f0489cdb18217618158f50a24da352"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "rear-usb-c-visual",
+      "positionMm": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-rtc-teardown"
+      ],
+      "allowConnections": false,
+      "basis": "existing-photo-estimated-mouth-parent-local",
+      "notes": "Origin of existing upright rear USB visual. Parent carries its 180-degree Y rotation, so local +Z points outward toward model -Z. No duplicate socket geometry."
+    }
+  ]
 }

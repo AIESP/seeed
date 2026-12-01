@@ -971,11 +971,6 @@
       "bytes": 2378
     },
     {
-      "path": "controllers/seeed-sensecap-indicator/index.json",
-      "sha256": "8e748cce16eee045396ed283635c557263752cf21e9ce8b5e515fc0d7b2224a3",
-      "bytes": 2333
-    },
-    {
       "path": "controllers/seeed-sensecap-indicator-d1l/index.json",
       "sha256": "ceaad31ab15a89aa56800559be35f399c4a3b0b5e83996e3b73a079052363330",
       "bytes": 2165
@@ -996,9 +991,9 @@
       "bytes": 2215
     },
     {
-      "path": "controllers/seeed-sensecap-watcher/index.json",
-      "sha256": "da9a898652420552fab54fb451cfcdd35d1bc0ba5cbc36d63a9e3fb99106ebc9",
-      "bytes": 2339
+      "path": "controllers/seeed-sensecap-indicator/index.json",
+      "sha256": "8e748cce16eee045396ed283635c557263752cf21e9ce8b5e515fc0d7b2224a3",
+      "bytes": 2333
     },
     {
       "path": "controllers/seeed-sensecap-watcher-w1-a/index.json",
@@ -1011,6 +1006,11 @@
       "bytes": 1770
     },
     {
+      "path": "controllers/seeed-sensecap-watcher/index.json",
+      "sha256": "da9a898652420552fab54fb451cfcdd35d1bc0ba5cbc36d63a9e3fb99106ebc9",
+      "bytes": 2339
+    },
+    {
       "path": "controllers/seeed-trmnl-75-diy/index.json",
       "sha256": "b4b959d595a6c614b0430b8135f9e3ab4d76916a07d2242b8f1721693627edd9",
       "bytes": 2906
@@ -1021,18 +1021,13 @@
       "bytes": 2932
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee02/index.json",
-      "sha256": "293748fb4c8e9c2de2e15d41e37deb4cba58fed8577270ba3d7d017dd3081217",
-      "bytes": 1449
-    },
-    {
       "path": "controllers/seeed-xiao-epaper-ee02-p133-sp6/index.json",
       "sha256": "22069a9f16aa19639c3e254cef01849b1296122c0cf471b9c70585e5909e30ca",
       "bytes": 1796
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee03/index.json",
-      "sha256": "6ddc2ecac494910e017ab721cf9a33cf061f881749eea864990c77a660d9ccfe",
+      "path": "controllers/seeed-xiao-epaper-ee02/index.json",
+      "sha256": "293748fb4c8e9c2de2e15d41e37deb4cba58fed8577270ba3d7d017dd3081217",
       "bytes": 1449
     },
     {
@@ -1041,9 +1036,9 @@
       "bytes": 1810
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee04/index.json",
-      "sha256": "da931edaed851a748cc4f882a028ac861310436f3ad169a575511d3b9cf39688",
-      "bytes": 1426
+      "path": "controllers/seeed-xiao-epaper-ee03/index.json",
+      "sha256": "6ddc2ecac494910e017ab721cf9a33cf061f881749eea864990c77a660d9ccfe",
+      "bytes": 1449
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee04-p0154-mono/index.json",
@@ -1106,8 +1101,8 @@
       "bytes": 1767
     },
     {
-      "path": "controllers/seeed-xiao-epaper-ee05/index.json",
-      "sha256": "09d717e4661f2a6deb57d56dc4c214db9c1fb43c9167692207e915f29dd8b7be",
+      "path": "controllers/seeed-xiao-epaper-ee04/index.json",
+      "sha256": "da931edaed851a748cc4f882a028ac861310436f3ad169a575511d3b9cf39688",
       "bytes": 1426
     },
     {
@@ -1164,6 +1159,11 @@
       "path": "controllers/seeed-xiao-epaper-ee05-p075-mono/index.json",
       "sha256": "6d8d4477cc0dd2cb3fbbb44eb791fd2d36009b5fc3f05b64b6be2b44c5a4cda4",
       "bytes": 1769
+    },
+    {
+      "path": "controllers/seeed-xiao-epaper-ee05/index.json",
+      "sha256": "09d717e4661f2a6deb57d56dc4c214db9c1fb43c9167692207e915f29dd8b7be",
+      "bytes": 1426
     },
     {
       "path": "controllers/seeed-xiao-ips-096/index.json",
