@@ -1646,23 +1646,49 @@
     },
     {
       "path": "web/platform/assets/seeed-trmnl-75-diy/geometry.bin",
-      "sha256": "fba7ec00abbf519b553beb8e11878c5a0c4a42a0474e8caced0ead118835d007",
-      "bytes": 4032,
+      "sha256": "0671e72ac7ef3a25283deacb7708f709e59b6e26a15a02d48c11557d9ece0c87",
+      "bytes": 13248,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/fb/fba7ec00abbf519b553beb8e11878c5a0c4a42a0474e8caced0ead118835d007.bin"
-      }
+        "path": "objects/06/0671e72ac7ef3a25283deacb7708f709e59b6e26a15a02d48c11557d9ece0c87.bin"
+      },
+      "migrationSource": {
+        "sha256": "fba7ec00abbf519b553beb8e11878c5a0c4a42a0474e8caced0ead118835d007",
+        "bytes": 4032,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "same-SKU-photo-reconstruction",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/trmnl-photo-change-plan.json",
+          "sha256": "0671e72ac7ef3a25283deacb7708f709e59b6e26a15a02d48c11557d9ece0c87",
+          "scope": "Board(A) photo exterior with2.5mm review bound and estimated Z; old cross-revision transfer withdrawn; no mating/firmware certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-trmnl-75-diy/model.json",
-      "sha256": "516066acaf5c1c7c56a6d279c861e70093becbf887ba3760bf3dc8eb615364aa",
-      "bytes": 8320,
+      "sha256": "0f5793e938833312acf7ba0c0953d5e79dcde3dd9991eab034d945bd23fa549d",
+      "bytes": 44278,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-trmnl-75-diy/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "516066acaf5c1c7c56a6d279c861e70093becbf887ba3760bf3dc8eb615364aa",
+        "bytes": 8320,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "same-SKU-photo-reconstruction",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/trmnl-photo-change-plan.json",
+          "sha256": "0f5793e938833312acf7ba0c0953d5e79dcde3dd9991eab034d945bd23fa549d",
+          "scope": "Board(A) photo exterior with2.5mm review bound and estimated Z; old cross-revision transfer withdrawn; no mating/firmware certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-trmnl-75-diy/reference-1.jpg",
@@ -1746,13 +1772,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/model.json",
-      "sha256": "cf3408ea45692f3f39d5739385608a807eca189b334556e392308fadc5db8498",
-      "bytes": 12709,
+      "sha256": "d5bc9f538fa6f7645cde0af55fb332ff9330ad90a6fef89e07ba48f5ecc03171",
+      "bytes": 25271,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-75/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "cf3408ea45692f3f39d5739385608a807eca189b334556e392308fadc5db8498",
+        "bytes": 12709,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round02-source-bound-visual-repair",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/round02-adoption.json",
+          "sha256": "d5bc9f538fa6f7645cde0af55fb332ff9330ad90a6fef89e07ba48f5ecc03171",
+          "scope": "Explicit estimated service-port reconstruction or rebound export receipt; no mating/firmware certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/reference-1.jpg",

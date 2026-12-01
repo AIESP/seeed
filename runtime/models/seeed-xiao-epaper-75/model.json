@@ -122,6 +122,359 @@
         "official-specification",
         "archive-back_board-stp"
       ]
+    },
+    {
+      "id": "xiao-c3-source-outline-unknown",
+      "kind": "pcb-placeholder",
+      "color": "#4c6256",
+      "geometry": {
+        "shape": "polygon",
+        "sizeMm": [
+          20.955000000000013,
+          17.78,
+          1.6
+        ],
+        "centerMm": [
+          -73.45350000002001,
+          -45.00000306765,
+          -3.9000000000000004
+        ],
+        "outlineMm": [
+          [
+            8.572500000000005,
+            8.89
+          ],
+          [
+            8.996402263398423,
+            8.842237409989423
+          ],
+          [
+            9.39904826605401,
+            8.701345286489612
+          ],
+          [
+            9.760247694460602,
+            8.474388535460776
+          ],
+          [
+            10.061888535461023,
+            8.172747694460469
+          ],
+          [
+            10.288845286489973,
+            7.811548266053947
+          ],
+          [
+            10.429737409989897,
+            7.408902263398389
+          ],
+          [
+            10.477500000000006,
+            6.984999999999999
+          ],
+          [
+            10.477500000000006,
+            -6.984999999999999
+          ],
+          [
+            10.429737409989556,
+            -7.408902263398346
+          ],
+          [
+            10.288845286489774,
+            -7.81154826605389
+          ],
+          [
+            10.061888535460938,
+            -8.172747694460384
+          ],
+          [
+            9.760247694460546,
+            -8.474388535460633
+          ],
+          [
+            9.399048266053953,
+            -8.701345286489342
+          ],
+          [
+            8.996402263398366,
+            -8.842237409988954
+          ],
+          [
+            8.572500000000005,
+            -8.89
+          ],
+          [
+            -8.572500000000005,
+            -8.89
+          ],
+          [
+            -8.996402263398735,
+            -8.84223740999002
+          ],
+          [
+            -9.399048266054749,
+            -8.70134528649055
+          ],
+          [
+            -9.760247694461711,
+            -8.474388535461813
+          ],
+          [
+            -10.061888535462359,
+            -8.172747694461378
+          ],
+          [
+            -10.288845286491394,
+            -7.8115482660545865
+          ],
+          [
+            -10.429737409991176,
+            -7.408902263398701
+          ],
+          [
+            -10.477500000000006,
+            -6.984999999999999
+          ],
+          [
+            -10.477500000000006,
+            6.984999999999999
+          ],
+          [
+            -10.429737409989272,
+            7.408902263398332
+          ],
+          [
+            -10.288845286489376,
+            7.8115482660538476
+          ],
+          [
+            -10.061888535460511,
+            8.172747694460355
+          ],
+          [
+            -9.760247694460233,
+            8.474388535460733
+          ],
+          [
+            -9.399048266053782,
+            8.701345286489712
+          ],
+          [
+            -8.996402263398338,
+            8.842237409989735
+          ],
+          [
+            -8.572500000000005,
+            8.89
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              6.032499999999985,
+              6.222999999999999
+            ],
+            [
+              5.998470326904098,
+              6.096000088324743
+            ],
+            [
+              5.905499911674255,
+              6.003029673092129
+            ],
+            [
+              5.778499999999994,
+              5.968999999999994
+            ],
+            [
+              5.0164999999999935,
+              5.968999999999994
+            ],
+            [
+              4.889500088331843,
+              6.0030296731032
+            ],
+            [
+              4.796529673104672,
+              6.096000088331465
+            ],
+            [
+              4.762500000000003,
+              6.222999999999999
+            ],
+            [
+              4.796529673097368,
+              6.349999911671745
+            ],
+            [
+              4.889500088327495,
+              6.442970326899797
+            ],
+            [
+              5.0164999999999935,
+              6.47699999999999
+            ],
+            [
+              5.778499999999994,
+              6.47699999999999
+            ],
+            [
+              5.905499911674028,
+              6.4429703269040886
+            ],
+            [
+              5.998470326904609,
+              6.349999911673876
+            ]
+          ],
+          [
+            [
+              4.762500000000003,
+              -6.222999999999999
+            ],
+            [
+              4.796529673101745,
+              -6.096000088329944
+            ],
+            [
+              4.889500088330166,
+              -6.003029673100855
+            ],
+            [
+              5.0164999999999935,
+              -5.969000000000008
+            ],
+            [
+              5.778499999999994,
+              -5.969000000000008
+            ],
+            [
+              5.905499911671697,
+              -6.0030296730991495
+            ],
+            [
+              5.998470326901227,
+              -6.09600008832841
+            ],
+            [
+              6.032499999999985,
+              -6.222999999999999
+            ],
+            [
+              5.998470326897731,
+              -6.349999911669229
+            ],
+            [
+              5.90549991166931,
+              -6.442970326897395
+            ],
+            [
+              5.778499999999994,
+              -6.477000000000004
+            ],
+            [
+              5.0164999999999935,
+              -6.477000000000004
+            ],
+            [
+              4.889500088329456,
+              -6.442970326899911
+            ],
+            [
+              4.796529673101034,
+              -6.349999911670778
+            ]
+          ]
+        ],
+        "labelSide": "back",
+        "labelSizeMm": [
+          8,
+          2
+        ]
+      },
+      "basis": "official-C3-V1.3-outline-on-case-registration-estimate",
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "notes": "Official C3 V1.3 PCB Edge.Cuts and 1.6mm thickness preserved. Kit revision unspecified. Component layout, copper, Z seating and underside adapter are UNKNOWN; no exact-version or pin map claim."
+    },
+    {
+      "id": "xiao-c3-usb-visual",
+      "kind": "connector-visual",
+      "connectorType": "USB-C",
+      "housingVariant": "recessed",
+      "allowConnections": false,
+      "geometry": {
+        "centerMm": [
+          -85.43900000002,
+          -45.00000306765,
+          -6.300000000000001
+        ],
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          1.5707963267948966
+        ],
+        "depthMm": 7.35
+      },
+      "basis": "source-footprint-XY-with-estimated-standard-USB-shell-and-Z",
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "notes": "Outward root-X, mouth under the folded rear stand. Native footprint envelope9x7.35mm gives XY/depth; generic sleeve width8.9mm and height3.2mm are visual estimates. No contacts/pin1/mating dimensions certified. Access requires lifting the real stand; no parts are hidden by this model."
+    },
+    {
+      "id": "xiao-c3-boot-preview",
+      "kind": "box",
+      "color": "#353b39",
+      "geometry": {
+        "sizeMm": [
+          2.6,
+          3,
+          1.4
+        ],
+        "centerMm": [
+          -64.50000000002001,
+          -49.445003067650006,
+          -5.4
+        ]
+      },
+      "basis": "source-footprint-XY-with-height-estimate",
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "notes": "Noninteractive package envelope beneath the source molded flex button.3x2.6mm source silk envelope preserved at90deg;1.4mm height is an explicit estimate. No GPIO/reset binding."
+    },
+    {
+      "id": "xiao-c3-rst-preview",
+      "kind": "box",
+      "color": "#353b39",
+      "geometry": {
+        "sizeMm": [
+          2.6,
+          3,
+          1.4
+        ],
+        "centerMm": [
+          -64.50000000002001,
+          -40.555003067650006,
+          -5.4
+        ]
+      },
+      "basis": "source-footprint-XY-with-height-estimate",
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "notes": "Noninteractive package envelope beneath the source molded flex button.3x2.6mm source silk envelope preserved at90deg;1.4mm height is an explicit estimate. No GPIO/reset binding."
     }
   ],
   "dimensions": {
@@ -188,6 +541,27 @@
           "official-specification"
         ],
         "notes": "The rear cover retains the stand on its hinge. The estimated board occupies its own layer between the separated covers."
+      },
+      {
+        "id": "pcba",
+        "parts": [
+          "pcb-unknown",
+          "xiao-c3-source-outline-unknown",
+          "xiao-c3-usb-visual",
+          "xiao-c3-boot-preview",
+          "xiao-c3-rst-preview"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          14
+        ],
+        "sourceIds": [
+          "xiao75-usb-guide",
+          "xiao-esp32c3-v13-kicad",
+          "archive-back_board-stp"
+        ],
+        "notes": "Unknown adapter, C3 outline and connector/button previews move together. This disassembly offset is a viewer convention, not a real hinged deployed pose."
       }
     ]
   },
@@ -370,6 +744,36 @@
         "url": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
         "kind": "manufacturer-specification",
         "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+      },
+      {
+        "id": "xiao75-device-demo",
+        "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+        "mediaType": "image/gif",
+        "bytes": 543600,
+        "sha256": "62566aaba7a74a0a5765854df9ad535aee09db08599c7f59a2fad14ab81bb754",
+        "fetchedAt": "2026-12-01T10:49:34.477633Z",
+        "kind": "official-reference-photo"
+      },
+      {
+        "id": "xiao75-usb-guide",
+        "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 159800,
+        "sha256": "be707e9ccba3de0ec48a4efc061036642e755ac05d488ff71d795c5412e56b52",
+        "fetchedAt": "2026-12-01T10:49:35.608862Z",
+        "kind": "official-reference-photo"
+      },
+      {
+        "id": "xiao-esp32c3-v13-kicad",
+        "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+        "bytes": 339671,
+        "sha256": "477bc61cec652eaeefa887cb1f97abb1514e8a61ea9659240b88be7213c3b6ff",
+        "fetchedAt": "2026-12-01T10:52:32.715710Z",
+        "mediaType": "application/zip",
+        "kind": "official-pcb-mechanical-reference"
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -389,7 +793,12 @@
     "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
     "Archive contains enclosure parts, not an electronic board assembly. UNKNOWN placeholder does not assert a real PCB layout.",
     "Source bracket is shown in its native folded position; no hinge animation or invented deployed pose.",
-    "Published178×131×19mm and CAD178.2×130.5×20.25mm differ; no automatic fit scaling is applied."
+    "Published178×131×19mm and CAD178.2×130.5×20.25mm differ; no automatic fit scaling is applied.",
+    "Official C3 V1.3 is a mechanical reference; exact kit revision is unspecified. Two source button centers differ from case flex-window centers by0.445mm; the board is not scaled to force agreement.",
+    "USB shell height3.2mm, button height1.4mm and board frontZ=-4.7mm are explicit estimates constrained by the cover and folded stand. They do not certify manufacturing clearance, mating depth, electrical pins or cable insertion.",
+    "Official 205.jpg shows the USB under the lifted rear stand. Native folded stand remains in the assembled preview. No fixed camera, hidden shell or invented deployed stand pose is used to make it appear accessible.",
+    "The actual framebuffer remains seated in its source CAD aperture. Its active dimensions remain aperture-derived rather than independently panel-certified.",
+    "Published source GIF/JPEG required tolerant Pillow decoding of truncated trailers for visual review; raw bytes/hashes remain unchanged. No metric photo overlay is claimed."
   ],
   "artifacts": {
     "source.zip": "593e7150927d226df19089b947ded2b81bb0ed3c69011c16fad912ac38f953d8",
@@ -404,5 +813,35 @@
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "efe2e986fcdf6632c3c9a0cd5617910cb3cf8befb44946606b0b689495af0324",
     "source-manifest.json": "0e6dc4ad7e25ed1c8187ce448fcddc9f017b06bbf39f1897ef72989536058e50"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "xiao-c3-usb-visual",
+      "positionMm": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "allowConnections": false,
+      "basis": "official-case-and-C3-footprint-registered-estimate",
+      "notes": "Root outward-X. Hidden by native folded stand; actual official photo demonstrates lifted stand access. Kit revision, vertical seating, exact lip and mechanical insertion remain unverified."
+    }
+  ]
 }

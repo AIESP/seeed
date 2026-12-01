@@ -79,47 +79,1210 @@
           0.10000000149011612
         ]
       ]
+    },
+    {
+      "name": "photo-usb-shell",
+      "role": "component",
+      "color": "#aeb6ba",
+      "byteOffset": 4032,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          157.4679412841797,
+          14.134614944458008,
+          2.0
+        ],
+        [
+          166.13973999023438,
+          21.461538314819336,
+          5.199999809265137
+        ]
+      ],
+      "basis": "same-SKU-photo-exterior-envelope-with-Z-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Open external preview frame. XY envelope and mouth edge measured in same-SKU photo; height, wall, cavity depth and exact lip/contact geometry are estimates. No pins or insertion certificate."
+    },
+    {
+      "name": "photo-j1-shell",
+      "role": "component",
+      "color": "#deddd2",
+      "byteOffset": 6336,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          108.74615478515625,
+          -20.076923370361328,
+          0.800000011920929
+        ],
+        [
+          137.27178955078125,
+          -13.788461685180664,
+          2.799999952316284
+        ]
+      ],
+      "basis": "same-SKU-photo-exterior-envelope-with-Z-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Open external preview frame. XY envelope and mouth edge measured in same-SKU photo; height, wall, cavity depth and exact lip/contact geometry are estimates. No pins or insertion certificate."
+    },
+    {
+      "name": "photo-j2-shell",
+      "role": "component",
+      "color": "#deddd2",
+      "byteOffset": 8640,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          139.4397430419922,
+          -20.076923370361328,
+          0.800000011920929
+        ],
+        [
+          154.50128173828125,
+          -14.480769157409668,
+          2.799999952316284
+        ]
+      ],
+      "basis": "same-SKU-photo-exterior-envelope-with-Z-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Open external preview frame. XY envelope and mouth edge measured in same-SKU photo; height, wall, cavity depth and exact lip/contact geometry are estimates. No pins or insertion certificate."
+    },
+    {
+      "name": "photo-j3-shell",
+      "role": "component",
+      "color": "#e4e2d7",
+      "byteOffset": 10944,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          165.56922912597656,
+          -13.038461685180664,
+          0.800000011920929
+        ],
+        [
+          172.64358520507812,
+          -2.423076868057251,
+          3.200000047683716
+        ]
+      ],
+      "basis": "same-SKU-photo-exterior-envelope-with-Z-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Open external preview frame. XY envelope and mouth edge measured in same-SKU photo; height, wall, cavity depth and exact lip/contact geometry are estimates. No pins or insertion certificate."
     }
   ],
   "derivedParts": [
     {
       "id": "pcb-unknown",
       "kind": "pcb-placeholder",
-      "color": "#7f9180",
+      "color": "#26332d",
       "geometry": {
+        "shape": "polygon",
         "sizeMm": [
-          33,
-          77,
+          77.13333333333333,
+          40.5,
           1.6
         ],
         "centerMm": [
-          111,
+          137.5,
           0,
           0
         ],
-        "labelSide": "both"
+        "outlineMm": [
+          [
+            36.05641025641026,
+            20.25
+          ],
+          [
+            36.38406446713702,
+            20.228283109641215
+          ],
+          [
+            36.706112423475304,
+            20.163504020579946
+          ],
+          [
+            37.017043795603655,
+            20.05677112099019
+          ],
+          [
+            37.311538461538476,
+            19.90991064037588
+          ],
+          [
+            37.584557535896266,
+            19.72543540227775
+          ],
+          [
+            37.83142958661955,
+            19.506501829165853
+          ],
+          [
+            38.04793056447468,
+            19.256855935175984
+          ],
+          [
+            38.23035607770504,
+            18.980769230769234
+          ],
+          [
+            38.37558477520139,
+            18.682965636003694
+          ],
+          [
+            38.48113175368459,
+            18.368540652952554
+          ],
+          [
+            38.54519107508966,
+            18.0428741802509
+          ],
+          [
+            38.56666666666666,
+            17.711538461538463
+          ],
+          [
+            38.56666666666666,
+            -3.807692307692308
+          ],
+          [
+            37.636411291096266,
+            -3.9315388236801145
+          ],
+          [
+            36.76955128205128,
+            -4.294638436245018
+          ],
+          [
+            36.025161716594255,
+            -4.8722465068412015
+          ],
+          [
+            35.45397151344912,
+            -5.625
+          ],
+          [
+            35.09490634102386,
+            -6.501600009146606
+          ],
+          [
+            34.9724358974359,
+            -7.4423076923076925
+          ],
+          [
+            35.09490634102386,
+            -8.38301537546878
+          ],
+          [
+            35.45397151344912,
+            -9.259615384615385
+          ],
+          [
+            36.025161716594255,
+            -10.012368877774184
+          ],
+          [
+            36.76955128205128,
+            -10.589976948370367
+          ],
+          [
+            37.636411291096266,
+            -10.953076560935271
+          ],
+          [
+            38.56666666666666,
+            -11.076923076923078
+          ],
+          [
+            38.56666666666666,
+            -17.711538461538463
+          ],
+          [
+            38.54519107508966,
+            -18.0428741802509
+          ],
+          [
+            38.48113175368459,
+            -18.368540652952554
+          ],
+          [
+            38.37558477520139,
+            -18.682965636003694
+          ],
+          [
+            38.23035607770504,
+            -18.980769230769234
+          ],
+          [
+            38.04793056447468,
+            -19.25685593517599
+          ],
+          [
+            37.83142958661955,
+            -19.506501829165853
+          ],
+          [
+            37.584557535896266,
+            -19.72543540227775
+          ],
+          [
+            37.311538461538476,
+            -19.909910640375887
+          ],
+          [
+            37.017043795603655,
+            -20.05677112099019
+          ],
+          [
+            36.706112423475304,
+            -20.163504020579946
+          ],
+          [
+            36.38406446713702,
+            -20.228283109641207
+          ],
+          [
+            36.05641025641026,
+            -20.25
+          ],
+          [
+            -36.05641025641026,
+            -20.25
+          ],
+          [
+            -36.38406446713701,
+            -20.228283109641207
+          ],
+          [
+            -36.706112423475304,
+            -20.163504020579946
+          ],
+          [
+            -37.017043795603655,
+            -20.05677112099019
+          ],
+          [
+            -37.311538461538476,
+            -19.909910640375887
+          ],
+          [
+            -37.584557535896266,
+            -19.72543540227775
+          ],
+          [
+            -37.83142958661958,
+            -19.506501829165853
+          ],
+          [
+            -38.04793056447467,
+            -19.25685593517599
+          ],
+          [
+            -38.23035607770504,
+            -18.980769230769234
+          ],
+          [
+            -38.37558477520142,
+            -18.682965636003694
+          ],
+          [
+            -38.48113175368462,
+            -18.368540652952554
+          ],
+          [
+            -38.54519107508963,
+            -18.0428741802509
+          ],
+          [
+            -38.56666666666666,
+            -17.711538461538463
+          ],
+          [
+            -38.56666666666666,
+            17.711538461538463
+          ],
+          [
+            -38.54519107508963,
+            18.0428741802509
+          ],
+          [
+            -38.48113175368462,
+            18.368540652952554
+          ],
+          [
+            -38.37558477520142,
+            18.682965636003694
+          ],
+          [
+            -38.23035607770504,
+            18.980769230769234
+          ],
+          [
+            -38.04793056447467,
+            19.256855935175984
+          ],
+          [
+            -37.83142958661958,
+            19.506501829165853
+          ],
+          [
+            -37.584557535896266,
+            19.72543540227775
+          ],
+          [
+            -37.311538461538476,
+            19.90991064037588
+          ],
+          [
+            -37.017043795603655,
+            20.05677112099019
+          ],
+          [
+            -36.706112423475304,
+            20.163504020579946
+          ],
+          [
+            -36.38406446713701,
+            20.228283109641215
+          ],
+          [
+            -36.05641025641026,
+            20.25
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              -34.630128205128216,
+              17.711538461538463
+            ],
+            [
+              -34.6575338148095,
+              17.43015818939982
+            ],
+            [
+              -34.73869746164257,
+              17.159591203319586
+            ],
+            [
+              -34.870500072196705,
+              16.910235240837114
+            ],
+            [
+              -35.04787654606406,
+              16.69167291175017
+            ],
+            [
+              -35.264010404827815,
+              16.51230344379441
+            ],
+            [
+              -35.51059574550493,
+              16.3790199050318
+            ],
+            [
+              -35.778156431739816,
+              16.296944307110728
+            ],
+            [
+              -36.05641025641026,
+              16.26923076923077
+            ],
+            [
+              -36.3346640810807,
+              16.296944307110728
+            ],
+            [
+              -36.60222476731559,
+              16.3790199050318
+            ],
+            [
+              -36.848810107992705,
+              16.51230344379441
+            ],
+            [
+              -37.06494396675646,
+              16.69167291175017
+            ],
+            [
+              -37.242320440623814,
+              16.910235240837114
+            ],
+            [
+              -37.374123051177946,
+              17.159591203319586
+            ],
+            [
+              -37.45528669801102,
+              17.430158189399812
+            ],
+            [
+              -37.482692307692304,
+              17.711538461538463
+            ],
+            [
+              -37.45528669801102,
+              17.992918733677108
+            ],
+            [
+              -37.374123051177946,
+              18.26348571975734
+            ],
+            [
+              -37.242320440623814,
+              18.512841682239813
+            ],
+            [
+              -37.06494396675646,
+              18.731404011326756
+            ],
+            [
+              -36.848810107992705,
+              18.91077347928252
+            ],
+            [
+              -36.60222476731559,
+              19.044057018045127
+            ],
+            [
+              -36.3346640810807,
+              19.126132615966196
+            ],
+            [
+              -36.05641025641026,
+              19.153846153846157
+            ],
+            [
+              -35.778156431739816,
+              19.126132615966196
+            ],
+            [
+              -35.51059574550493,
+              19.044057018045127
+            ],
+            [
+              -35.264010404827815,
+              18.91077347928252
+            ],
+            [
+              -35.04787654606406,
+              18.731404011326756
+            ],
+            [
+              -34.870500072196705,
+              18.512841682239813
+            ],
+            [
+              -34.73869746164257,
+              18.26348571975734
+            ],
+            [
+              -34.6575338148095,
+              17.99291873367711
+            ]
+          ],
+          [
+            [
+              37.482692307692304,
+              17.711538461538463
+            ],
+            [
+              37.45528669801104,
+              17.43015818939982
+            ],
+            [
+              37.374123051177975,
+              17.159591203319586
+            ],
+            [
+              37.24232044062384,
+              16.910235240837114
+            ],
+            [
+              37.06494396675646,
+              16.69167291175017
+            ],
+            [
+              36.848810107992705,
+              16.51230344379441
+            ],
+            [
+              36.60222476731559,
+              16.3790199050318
+            ],
+            [
+              36.33466408108069,
+              16.296944307110728
+            ],
+            [
+              36.05641025641026,
+              16.26923076923077
+            ],
+            [
+              35.77815643173983,
+              16.296944307110728
+            ],
+            [
+              35.51059574550493,
+              16.3790199050318
+            ],
+            [
+              35.264010404827815,
+              16.51230344379441
+            ],
+            [
+              35.04787654606406,
+              16.69167291175017
+            ],
+            [
+              34.87050007219668,
+              16.910235240837114
+            ],
+            [
+              34.738697461642545,
+              17.159591203319586
+            ],
+            [
+              34.65753381480948,
+              17.430158189399812
+            ],
+            [
+              34.630128205128216,
+              17.711538461538463
+            ],
+            [
+              34.65753381480948,
+              17.992918733677108
+            ],
+            [
+              34.738697461642545,
+              18.26348571975734
+            ],
+            [
+              34.87050007219668,
+              18.512841682239813
+            ],
+            [
+              35.04787654606406,
+              18.731404011326756
+            ],
+            [
+              35.264010404827815,
+              18.91077347928252
+            ],
+            [
+              35.51059574550493,
+              19.044057018045127
+            ],
+            [
+              35.77815643173983,
+              19.126132615966196
+            ],
+            [
+              36.05641025641026,
+              19.153846153846157
+            ],
+            [
+              36.33466408108069,
+              19.126132615966196
+            ],
+            [
+              36.60222476731559,
+              19.044057018045127
+            ],
+            [
+              36.848810107992705,
+              18.91077347928252
+            ],
+            [
+              37.06494396675646,
+              18.731404011326756
+            ],
+            [
+              37.24232044062384,
+              18.512841682239813
+            ],
+            [
+              37.374123051177975,
+              18.26348571975734
+            ],
+            [
+              37.45528669801104,
+              17.99291873367711
+            ]
+          ],
+          [
+            [
+              -34.630128205128216,
+              -17.711538461538463
+            ],
+            [
+              -34.6575338148095,
+              -17.99291873367711
+            ],
+            [
+              -34.73869746164257,
+              -18.263485719757348
+            ],
+            [
+              -34.870500072196705,
+              -18.512841682239806
+            ],
+            [
+              -35.04787654606406,
+              -18.731404011326756
+            ],
+            [
+              -35.264010404827815,
+              -18.91077347928252
+            ],
+            [
+              -35.51059574550493,
+              -19.04405701804512
+            ],
+            [
+              -35.778156431739816,
+              -19.126132615966203
+            ],
+            [
+              -36.05641025641026,
+              -19.153846153846157
+            ],
+            [
+              -36.3346640810807,
+              -19.126132615966203
+            ],
+            [
+              -36.60222476731559,
+              -19.04405701804512
+            ],
+            [
+              -36.848810107992705,
+              -18.91077347928252
+            ],
+            [
+              -37.06494396675646,
+              -18.731404011326756
+            ],
+            [
+              -37.242320440623814,
+              -18.512841682239806
+            ],
+            [
+              -37.374123051177946,
+              -18.263485719757348
+            ],
+            [
+              -37.45528669801102,
+              -17.99291873367711
+            ],
+            [
+              -37.482692307692304,
+              -17.711538461538463
+            ],
+            [
+              -37.45528669801102,
+              -17.430158189399812
+            ],
+            [
+              -37.374123051177946,
+              -17.15959120331958
+            ],
+            [
+              -37.242320440623814,
+              -16.910235240837117
+            ],
+            [
+              -37.06494396675646,
+              -16.69167291175017
+            ],
+            [
+              -36.848810107992705,
+              -16.51230344379441
+            ],
+            [
+              -36.60222476731559,
+              -16.379019905031804
+            ],
+            [
+              -36.3346640810807,
+              -16.29694430711072
+            ],
+            [
+              -36.05641025641026,
+              -16.26923076923077
+            ],
+            [
+              -35.778156431739816,
+              -16.29694430711072
+            ],
+            [
+              -35.51059574550493,
+              -16.379019905031804
+            ],
+            [
+              -35.264010404827815,
+              -16.51230344379441
+            ],
+            [
+              -35.04787654606406,
+              -16.69167291175017
+            ],
+            [
+              -34.870500072196705,
+              -16.910235240837117
+            ],
+            [
+              -34.73869746164257,
+              -17.15959120331958
+            ],
+            [
+              -34.6575338148095,
+              -17.430158189399812
+            ]
+          ],
+          [
+            [
+              37.482692307692304,
+              -17.711538461538463
+            ],
+            [
+              37.45528669801104,
+              -17.99291873367711
+            ],
+            [
+              37.374123051177975,
+              -18.263485719757348
+            ],
+            [
+              37.24232044062384,
+              -18.512841682239806
+            ],
+            [
+              37.06494396675646,
+              -18.731404011326756
+            ],
+            [
+              36.848810107992705,
+              -18.91077347928252
+            ],
+            [
+              36.60222476731559,
+              -19.04405701804512
+            ],
+            [
+              36.33466408108069,
+              -19.126132615966203
+            ],
+            [
+              36.05641025641026,
+              -19.153846153846157
+            ],
+            [
+              35.77815643173983,
+              -19.126132615966203
+            ],
+            [
+              35.51059574550493,
+              -19.04405701804512
+            ],
+            [
+              35.264010404827815,
+              -18.91077347928252
+            ],
+            [
+              35.04787654606406,
+              -18.731404011326756
+            ],
+            [
+              34.87050007219668,
+              -18.512841682239806
+            ],
+            [
+              34.738697461642545,
+              -18.263485719757348
+            ],
+            [
+              34.65753381480948,
+              -17.99291873367711
+            ],
+            [
+              34.630128205128216,
+              -17.711538461538463
+            ],
+            [
+              34.65753381480948,
+              -17.430158189399812
+            ],
+            [
+              34.738697461642545,
+              -17.15959120331958
+            ],
+            [
+              34.87050007219668,
+              -16.910235240837117
+            ],
+            [
+              35.04787654606406,
+              -16.69167291175017
+            ],
+            [
+              35.264010404827815,
+              -16.51230344379441
+            ],
+            [
+              35.51059574550493,
+              -16.379019905031804
+            ],
+            [
+              35.77815643173983,
+              -16.29694430711072
+            ],
+            [
+              36.05641025641026,
+              -16.26923076923077
+            ],
+            [
+              36.33466408108069,
+              -16.29694430711072
+            ],
+            [
+              36.60222476731559,
+              -16.379019905031804
+            ],
+            [
+              36.848810107992705,
+              -16.51230344379441
+            ],
+            [
+              37.06494396675646,
+              -16.69167291175017
+            ],
+            [
+              37.24232044062384,
+              -16.910235240837117
+            ],
+            [
+              37.374123051177975,
+              -17.15959120331958
+            ],
+            [
+              37.45528669801104,
+              -17.430158189399812
+            ]
+          ]
+        ],
+        "labelSide": "both",
+        "labelSizeMm": [
+          32,
+          5
+        ]
       },
-      "basis": "estimated-UNKNOWN",
-      "notes": "Official product photo shows a separate controller board. This debug board silhouette is estimated from that photo and marked UNKNOWN; circuitry, holes and connectors are not reconstructed.",
+      "basis": "same-SKU-photograph-XY-with-independent-module-scale",
       "sourceIds": [
         "reference-1-jpg",
-        "reference-2-png"
-      ]
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Photo silk says XIAO ePaper Display Board(A), not V1.1. Front silhouette,4 visible mounting holes and battery-side concavity are traced from the retained kit photograph. XY scale from the independently documented17.8x21mm S3 Plus module. Internal copper/devices, PCB revision and1.6mm thickness remain UNKNOWN/estimated. No EE04 PCB/CAD geometry is transferred."
+    },
+    {
+      "id": "photo-xiao-module-unknown",
+      "kind": "pcb-placeholder",
+      "color": "#414a43",
+      "geometry": {
+        "sizeMm": [
+          17.8,
+          21,
+          1
+        ],
+        "centerMm": [
+          161.91794871794872,
+          9.75,
+          1.5
+        ],
+        "labelSide": "back",
+        "labelSizeMm": [
+          13,
+          3
+        ]
+      },
+      "basis": "identified-module-envelope-with-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "The same-SKU photo explicitly identifies XIAO ESP32-S3 Plus; independent manufacturer envelope17.8x21mm sets image scale. Internal module devices and assembly height are UNKNOWN."
+    },
+    {
+      "id": "photo-key-0-body",
+      "kind": "box",
+      "color": "#414b44",
+      "geometry": {
+        "sizeMm": [
+          5.3,
+          4.8,
+          2
+        ],
+        "centerMm": [
+          118.1025641025641,
+          17.134615384615387,
+          1.8
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Noninteractive visible switch body; no GPIO/reset binding."
+    },
+    {
+      "id": "photo-key-0-actuator",
+      "kind": "box",
+      "color": "#272e29",
+      "geometry": {
+        "sizeMm": [
+          1.9,
+          3.1,
+          1.4
+        ],
+        "centerMm": [
+          118.1025641025641,
+          20.25,
+          2.7
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Photo exterior actuator only. Runtime binding is not established by this model."
+    },
+    {
+      "id": "photo-key-1-body",
+      "kind": "box",
+      "color": "#414b44",
+      "geometry": {
+        "sizeMm": [
+          5.3,
+          4.8,
+          2
+        ],
+        "centerMm": [
+          127.0025641025641,
+          17.134615384615387,
+          1.8
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Noninteractive visible switch body; no GPIO/reset binding."
+    },
+    {
+      "id": "photo-key-1-actuator",
+      "kind": "box",
+      "color": "#272e29",
+      "geometry": {
+        "sizeMm": [
+          1.9,
+          3.1,
+          1.4
+        ],
+        "centerMm": [
+          127.0025641025641,
+          20.25,
+          2.7
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Photo exterior actuator only. Runtime binding is not established by this model."
+    },
+    {
+      "id": "photo-key-2-body",
+      "kind": "box",
+      "color": "#414b44",
+      "geometry": {
+        "sizeMm": [
+          5.3,
+          4.8,
+          2
+        ],
+        "centerMm": [
+          136.13076923076923,
+          17.134615384615387,
+          1.8
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Noninteractive visible switch body; no GPIO/reset binding."
+    },
+    {
+      "id": "photo-key-2-actuator",
+      "kind": "box",
+      "color": "#272e29",
+      "geometry": {
+        "sizeMm": [
+          1.9,
+          3.1,
+          1.4
+        ],
+        "centerMm": [
+          136.13076923076923,
+          20.25,
+          2.7
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Photo exterior actuator only. Runtime binding is not established by this model."
+    },
+    {
+      "id": "photo-key-3-body",
+      "kind": "box",
+      "color": "#414b44",
+      "geometry": {
+        "sizeMm": [
+          5.3,
+          4.8,
+          2
+        ],
+        "centerMm": [
+          145.25897435897437,
+          17.134615384615387,
+          1.8
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Noninteractive visible switch body; no GPIO/reset binding."
+    },
+    {
+      "id": "photo-key-3-actuator",
+      "kind": "box",
+      "color": "#272e29",
+      "geometry": {
+        "sizeMm": [
+          1.9,
+          3.1,
+          1.4
+        ],
+        "centerMm": [
+          145.25897435897437,
+          20.25,
+          2.7
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Photo exterior actuator only. Runtime binding is not established by this model."
+    },
+    {
+      "id": "photo-power-switch",
+      "kind": "box",
+      "color": "#c0c6be",
+      "geometry": {
+        "sizeMm": [
+          8.3,
+          3.5,
+          2.2
+        ],
+        "centerMm": [
+          108.63205128205128,
+          17.01923076923077,
+          1.9
+        ]
+      },
+      "basis": "same-SKU-photo-envelope-height-estimate",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Visible power slider envelope, not electrical switch state/control support."
+    },
+    {
+      "id": "photo-panel-select-preview",
+      "kind": "box",
+      "color": "#373f37",
+      "geometry": {
+        "sizeMm": [
+          4,
+          6,
+          2.9
+        ],
+        "centerMm": [
+          131.90897435897435,
+          6.750000000000001,
+          2.25
+        ]
+      },
+      "basis": "same-SKU-photo-visible-jumper-envelope",
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "notes": "Externally visible selection-jumper envelope; no guessed pins or electrical behavior."
     }
   ],
   "dimensions": {
-    "width": 212.5,
+    "width": 261.06666666666666,
     "height": 127,
-    "depth": 1.8,
+    "depth": 6,
     "unit": "mm",
-    "basis": "estimated-debug-layout",
-    "scope": "Combined visual debug layout, not a physical product envelope."
+    "basis": "same-SKU-photo-reconstructed-separated-kit-preview",
+    "scope": "Viewer layout only; no enclosure is included in this SKU."
   },
   "presentation": {
     "bodySizeMm": [
-      212.5,
+      261.06666666666666,
       127,
-      1.8
+      6
     ],
     "screen": {
       "sizeMm": [
@@ -153,6 +1316,38 @@
           "reference-2-png"
         ],
         "notes": "The bare display and its modeled panel-side flex travel together. The separate UNKNOWN driver board occupies its independent preview position."
+      },
+      {
+        "id": "driver-board",
+        "parts": [
+          "pcb-unknown",
+          "photo-usb-shell",
+          "photo-j1-shell",
+          "photo-j2-shell",
+          "photo-j3-shell",
+          "photo-xiao-module-unknown",
+          "photo-key-0-body",
+          "photo-key-0-actuator",
+          "photo-key-1-body",
+          "photo-key-1-actuator",
+          "photo-key-2-body",
+          "photo-key-2-actuator",
+          "photo-key-3-body",
+          "photo-key-3-actuator",
+          "photo-power-switch",
+          "photo-panel-select-preview"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -35
+        ],
+        "sourceIds": [
+          "reference-1-jpg",
+          "reference-2-png",
+          "xiao-s3-plus-official-dimensions"
+        ],
+        "notes": "Separate kit components. All photo-reconstructed board exterior pieces and its observation anchors stay rigid; side-by-side placement is a viewer convention, not a fixed physical assembly."
       }
     ]
   },
@@ -184,7 +1379,7 @@
       ]
     ],
     "scale": 1,
-    "note": "Explicit side-by-side debugging layout of an estimated bare display and UNKNOWN board. There are no manufacturer CAD coordinates."
+    "note": "No board CAD source exists in this reconstruction. Board(A) is independently traced from kit photographs and module-scale calibration; original nominal-diagonal bare panel remains a separate supplied component."
   },
   "referencePhotos": [
     {
@@ -228,7 +1423,7 @@
   },
   "omittedComponents": [],
   "provenance": {
-    "kind": "screen-debug",
+    "kind": "manufacturer-photo-reconstruction",
     "sources": [
       {
         "id": "reference-1-jpg",
@@ -260,9 +1455,33 @@
         "url": "https://wiki.seeedstudio.com/trmnl_7inch5_diy_kit_main_page/",
         "kind": "manufacturer-specification",
         "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+      },
+      {
+        "id": "xiao-s3-plus-official-dimensions",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/TOP.dxf",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/TOP.dxf",
+        "sha256": "e997a3c0c3d75e2925ce9bd7263cacc9be20d0c2caada9553bb7668730786dbb",
+        "bytes": 3484053,
+        "mediaType": "image/vnd.dxf",
+        "fetchedAt": "2026-12-01T12:13:32.226868Z",
+        "docUrl": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+        "declaredEnvelopeMm": [
+          17.8,
+          21.0
+        ],
+        "scope": "Independent module size only. Not a transfer of parent-board geometry or circuit layout."
+      },
+      {
+        "id": "trmnl-original-schematic",
+        "url": "https://files.seeedstudio.com/wiki/XIAO_Gadget/TRMNL_Kit_Pic/XIAO_ePaper_driver_board_sch.pdf",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO_Gadget/TRMNL_Kit_Pic/XIAO_ePaper_driver_board_sch.pdf",
+        "mediaType": "application/pdf",
+        "bytes": 841866,
+        "sha256": "288a9b9372360e898ac9b702808892cbb0af97878e0d12d0db9a55a6eeeb43e8",
+        "fetchedAt": "2026-12-01T11:24:09.286372Z"
       }
     ],
-    "generator": "tools/build-seeed-models.py",
+    "generator": "tools/seeed-trmnl-photo-rebuild-20261201.py",
     "tessellation": {
       "deflectionMm": 0.12,
       "angleRadians": 0.35,
@@ -275,19 +1494,197 @@
   },
   "limitations": [
     "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
-    "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
-    "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
     "This is the bare TRMNL DIY screen-and-controller kit. No enclosure is included or borrowed from the XIAO7.5-inch cased product.",
-    "No official mechanical CAD was found in consulted resources. Active screen size derives from nominal diagonal; panel outline, flex and board silhouette are approximate.",
     "The screen and UNKNOWN controller board are placed side by side for debugging inspection, not claimed to be a physical assembled device.",
-    "No battery or wiring model is invented; photos and official documentation remain the authority for the actual kit."
+    "No battery or wiring model is invented; photos and official documentation remain the authority for the actual kit.",
+    "Two same-SKU top views have an independent module-scale registration and holdout measurements; no calibrated side-view/three-view thickness overlay or manufacturing tolerance pass is asserted. Colors are approximate from those photographs.",
+    "Photo silk is Board(A). Prior V1.1 identity was a reading error and is withdrawn; no exact PCB revision equivalence is asserted.",
+    "Board XY/outline/holes/visible sockets are independently reconstructed from same-SKU photographs. Two-photo silhouette differences are below2.5mm; this is a review uncertainty, not a manufacturing tolerance.",
+    "PCB1.6mm, module1mm, actuator heights, socket heights/walls/depth/contact lip and all Z seating are explicit estimates. Internal circuitry is UNKNOWN; no different-revision board geometry or pin map is imported.",
+    "J3 is represented as the PH-3A-WT three-contact battery family supported by the original kit schematic and visibly wider photo housing. The prior two-contact EE04 transfer is superseded, without electrical pin-order or insertion claims.",
+    "The actual framebuffer remains seated0.02mm above its own rim; panel outline/flex and nominal-diagonal active size remain estimates. No cased product or optional user enclosure is silently substituted."
   ],
   "artifacts": {
     "reference-1.jpg": "8e2f8cb11d2b0d42b8c67bf4d333905e3da00ea5490f950861d84cd53b5dd541",
     "reference-2.png": "40e8a9047403c53f552d722f0d4d935ea7f26b8b91c9066ba30386be4182600e",
-    "geometry.bin": "fba7ec00abbf519b553beb8e11878c5a0c4a42a0474e8caced0ead118835d007",
+    "geometry.bin": "0671e72ac7ef3a25283deacb7708f709e59b6e26a15a02d48c11557d9ece0c87",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
     "model-plan.json": "6b3a5df9300d3d57f2ed1d31b926ea82979b58587a67873eea1dd1670b5f6d21",
     "source-manifest.json": "1dbf803903199a067e826ddf5e74f08e34ca3573ccb432ee5e6cbfd097c34320"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "photo-usb-shell",
+      "positionMm": [
+        161.80384615384617,
+        21.461538461538463,
+        3.6
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-photo-mouth-XY-with-explicit-Z-estimate",
+      "notes": "Observation anchor on a reconstructed external frame. Photo-supported outward direction; XY review bound2.5mm, Z/package depth estimates. No pin1, electrical or mechanical insertion claim."
+    },
+    {
+      "id": "j1",
+      "type": "ePaper-FPC",
+      "parentPart": "photo-j1-shell",
+      "positionMm": [
+        123.00897435897436,
+        -20.076923076923077,
+        1.8
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions",
+        "trmnl-original-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-photo-mouth-XY-with-explicit-Z-estimate",
+      "notes": "Observation anchor on a reconstructed external frame. Photo-supported outward direction; XY review bound2.5mm, Z/package depth estimates. No pin1, electrical or mechanical insertion claim."
+    },
+    {
+      "id": "j2",
+      "type": "ePaper-FPC",
+      "parentPart": "photo-j2-shell",
+      "positionMm": [
+        146.97051282051282,
+        -20.076923076923077,
+        1.8
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions",
+        "trmnl-original-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-photo-mouth-XY-with-explicit-Z-estimate",
+      "notes": "Observation anchor on a reconstructed external frame. Photo-supported outward direction; XY review bound2.5mm, Z/package depth estimates. No pin1, electrical or mechanical insertion claim."
+    },
+    {
+      "id": "j3",
+      "type": "JST-PH-3",
+      "parentPart": "photo-j3-shell",
+      "positionMm": [
+        172.64358974358976,
+        -7.730769230769232,
+        2
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions",
+        "trmnl-original-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-photo-mouth-XY-with-explicit-Z-estimate",
+      "notes": "Observation anchor on a reconstructed external frame. Photo-supported outward direction; XY review bound2.5mm, Z/package depth estimates. No pin1, electrical or mechanical insertion claim."
+    },
+    {
+      "id": "nfc-pads",
+      "type": "NFC-solder-pads",
+      "parentPart": "pcb-unknown",
+      "positionMm": [
+        36.28461538461539,
+        1.3846153846153848,
+        0.835
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions",
+        "trmnl-original-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-visible-front-pad-or-jumper-observation",
+      "notes": "Observed unpopulated NFC pad pair / selection jumper on Board(A); no inferred mated header, pin order or circuit behavior. Position relative to the source-scaled UNKNOWN board."
+    },
+    {
+      "id": "panel-select",
+      "type": "jumper-header",
+      "parentPart": "pcb-unknown",
+      "positionMm": [
+        -5.591025641025652,
+        6.750000000000001,
+        3.735
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "reference-1-jpg",
+        "reference-2-png",
+        "xiao-s3-plus-official-dimensions",
+        "trmnl-original-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-visible-front-pad-or-jumper-observation",
+      "notes": "Observed unpopulated NFC pad pair / selection jumper on Board(A); no inferred mated header, pin order or circuit behavior. Position relative to the source-scaled UNKNOWN board."
+    }
+  ]
 }
