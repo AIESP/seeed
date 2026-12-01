@@ -732,8 +732,8 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-sticky/model.json",
-      "sha256": "1b0e1501e4b2c01f6c2509d6ae5bd543d58626e091e007a01db9c2403bedc124",
-      "bytes": 54338,
+      "sha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+      "bytes": 54387,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -750,6 +750,11 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "1b0e1501e4b2c01f6c2509d6ae5bd543d58626e091e007a01db9c2403bedc124",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "source-CAD-single-anchor-correction",
+          "receipt": "docs/platform/evidence/ports-seeed-20261201/sticky-tf-corrective-plan.json",
+          "sha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9"
         }
       ]
     },

@@ -3144,9 +3144,9 @@
       "type": "microSD",
       "parentPart": "pcba-hardware",
       "positionMm": [
-        26.282567977905273,
-        -29.9720401763916,
-        0.29719823598861694
+        35.82287199999999,
+        -29.97204124338119,
+        -0.16022092583800052
       ],
       "normal": [
         0,
@@ -3162,8 +3162,8 @@
         "official-cad"
       ],
       "allowConnections": false,
-      "basis": "manufacturer-native-connector-assembly-extremum",
-      "notes": "Native CAD connector body mouth extremum. Mechanical lip inset, pin1 and mating remain draft; position is attached to the original board group."
+      "basis": "manufacturer-XCAF-named-TF-body-extremum-on-original-carrier",
+      "notes": "Named ST-TF-003J_1_1 body extremum, not the merged PCBA bounding center. Root outward-Y retained from native case slot. Exact lip inset/contact plane/pin1/insertion remain draft."
     }
   ]
 }
