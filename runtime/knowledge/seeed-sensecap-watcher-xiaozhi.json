@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-spec"
   ],
-  "updatedAt": "2026-11-22T09:54:21Z",
+  "updatedAt": "2026-12-01T18:21:24Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -270,6 +270,80 @@
         "xiaozhi-guide",
         "xiaozhi-image"
       ]
+    },
+    {
+      "id": "round04-derived-model-mechanical-review",
+      "label": "派生模型产物绑定与本轮机械检查范围",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-sensecap-watcher-xiaozhi/model.json",
+        "geometryUrl": "./assets/seeed-sensecap-watcher-xiaozhi/geometry.bin",
+        "modelSha256": "4989133fb86e8633dd0b5804ed9a8bcf24ca863f22adc56d4e8819def82d17aa",
+        "geometrySha256": "3bdbeebd19fc6597b8935b2b507f36825a912a9137076c9fa2fa3f3c13a1eeea",
+        "mechanicalReview": {
+          "scope": "visible-touch-front-plane-only-not-full-optical-stack",
+          "basis": "frozen-source-comparison-and-actual-artifact-hashes",
+          "frozenCommits": [
+            "ca71becf",
+            "12028bc2"
+          ],
+          "sourceIds": [
+            "round04-watcher-native-cad"
+          ],
+          "factsUsed": {
+            "nativeTouchFrontMm": 9.1,
+            "framebufferFrontMm": 9.12,
+            "renderOffsetMm": 0.02,
+            "nativeInternalLCDFrontMm": 8,
+            "nominalDiameterMm": 36.83,
+            "exactAAMeasured": false,
+            "assembledStrictTargetHits": 562,
+            "assembledRays": 612,
+            "behindTargetSupportsNotOccluders": 50,
+            "assembledTrueFrontOccluders": 0,
+            "expandedTrueFrontOccluderRays": 404
+          },
+          "primarySourceCheck": {
+            "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+            "sha256": "c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e",
+            "sourceComponent": 28,
+            "frontFace": 28
+          },
+          "evidence": [
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-source-registration.json",
+              "sha256": "30011001d6115051c14f35fb99aebfdc784b98e38958c3dc38b74d54bf8065fe"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-negative-unbounded-ray.json",
+              "sha256": "24388d4d2dddc46d049e34d7830f5f7b396ef1b58be908b537b3c69997bb5463"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-node-checks.json.gz",
+              "sha256": "55059d6f70e5294db85a0b2ba063329401537159f75646d5d05fecefd0a80e55"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-browser-checks.json.gz",
+              "sha256": "1a8465758eb9f010e92070bd89b55f189603875ae1bc0591e5b66cf43859ea12"
+            }
+          ],
+          "limits": [
+            "562/612严格目标命中之外50个后方支撑命中保守未确认，不改epsilon判clear",
+            "Chrome法向66/68与Node68/68边界差异保留",
+            "展开404条真实前壳遮挡保留",
+            "精确AA、光学折射、支撑和商业SKU隐藏版次差异仍未知"
+          ],
+          "status": "partial-subtask-source-checked-whole-assembly-unverified"
+        }
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "round04-watcher-native-cad",
+        "round04-native-cad-fetched"
+      ],
+      "method": "按已冻结证据逐项比较原厂CAD/机械图与实际framebuffer承载面；复用原数值、Node与真实WebGL验收结果，并对当前已采用model.json及geometry.bin实际字节计算SHA-256。此条是派生模型检查事实，原始下载信息另存sources，原始asset条目恢复不变。",
+      "uncertainty": "仅限mechanicalReview.scope与limits所列的显示面子任务；绘制偏移不是制造公差，未知后层/支撑/精确AA及商业SKU隐藏版次差异继续保持未知，不新增固件或电气认证。",
+      "notes": "原unknown/collectionNotes中提到的mechanicalReview现由本事实value.mechanicalReview承载；不再附于原厂raw asset。"
     }
   ],
   "sources": [
@@ -620,6 +694,33 @@
       "bytes": 13628728,
       "mediaType": "application/octet-stream",
       "archiveName": "scope-153b5ebd6402590b.bin"
+    },
+    {
+      "id": "round04-watcher-native-cad",
+      "title": "Watcher原生触控前层CAD（固定源提交，三款共享几何范围）",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "kind": "manufacturer-cad",
+      "status": "linked",
+      "notes": "原始CAD下载散列/提交收据在model.json provenance；这里链接固定来源，不复制原CAD，不证明三个商业SKU隐藏内部版次完全相同。"
+    },
+    {
+      "id": "round04-native-cad-fetched",
+      "title": "本轮测量使用的原厂CAD实际下载收据",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/main/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/main/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:53:50.457126Z",
+      "sha256": "c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e",
+      "bytes": 49950481,
+      "archiveName": "source.stp",
+      "mediaType": "text/plain; charset=utf-8",
+      "notes": "保留原始取得URL、时间与文件散列；archiveName是现有原文文件名。派生模型JSON与geometry散列仅位于独立事实值，不冒充原厂原文散列。",
+      "revision": {
+        "commit": "0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273",
+        "gitBlobSha1": "708241d7ad4e29663ec0363e1305f2d633a72fea",
+        "note": "本地CAD原文已核Git blob；固定定位 https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp"
+      }
     }
   ],
   "revisions": [],
@@ -675,11 +776,23 @@
         "uiflow2-xiao-board"
       ],
       "notes": "The base XIAO ESP32-S3 board does not establish compatibility with this exact peripheral set or selected panel."
+    },
+    {
+      "id": "mechanical-assembly-completion",
+      "label": "完整装配、层叠与机械配合精校",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "round04-watcher-native-cad"
+      ],
+      "notes": "本轮仅将可见图像贴合原生触控前面9.10+0.02mm，内部LCD前面8.0mm未移；精确AA/折射未知。严格射线的50个后方支撑不是前挡，展开仍保留404条真实前壳遮挡；共享几何不认证SKU内部完全相同。 具体未完成范围见资产mechanicalReview.limits。"
     }
   ],
   "collectionNotes": [
     "Fetched sources identify actual original HTTP bodies with final URL, UTC, bytes and SHA-256. Linked/failed sources do not invent body receipts.",
     "A pinned firmware image and a source-based model do not establish complete runtime or physical-hardware validation.",
-    "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates."
+    "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates.",
+    "本轮仅将可见图像贴合原生触控前面9.10+0.02mm，内部LCD前面8.0mm未移；精确AA/折射未知。严格射线的50个后方支撑不是前挡，展开仍保留404条真实前壳遮挡；共享几何不认证SKU内部完全相同。",
+    "修正知识元数据归属：原厂assets恢复材料仓库基线原条目；实际派生模型哈希与机械限定完整移入fact round04-derived-model-mechanical-review，不改变旧事实、来源、未知项或运行结论。"
   ]
 }

@@ -312,18 +312,19 @@
     "screen": {
       "sizeMm": [
         10.8,
-        21.6
+        21.7
       ],
       "positionMm": [
         0.0,
         8.399999999999999,
-        5.359999999999999
+        5.360000000000001
       ],
-      "basis": "cad-aperture-and-pixel-aspect-fit",
+      "basis": "independent-manufacturer-LCD-AA-and-native-CAD-registration",
       "sourceIds": [
-        "official-cad"
+        "official-cad",
+        "ips096-official-datasheet"
       ],
-      "notes": "Live framebuffer is inset inside the native CAD aperture to preserve the pixel aspect ratio. Native CAD dimensions and assembly positions are unchanged; frontward0.02mm anti-z-fighting offset."
+      "notes": "0096A001 datasheetp4/p10 specifies10.80x21.70mm AA and80x160 pixels with0.135x0.1356mm pixel pitch. Physical pixels are not square. Runtime framebuffer fills the actual AA without changing framebuffer resolution or source CAD. Native front plane plus0.02mm render offset. Native2mm rear layer1177 is outside the datasheet1.5mm module thickness and remains an unresolved CAD layering issue; no whole stack certification."
     },
     "inspectionGroups": [
       {
@@ -2133,6 +2134,18 @@
         "url": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
         "kind": "manufacturer-specification",
         "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+      },
+      {
+        "id": "ips096-official-datasheet",
+        "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+        "bytes": 874315,
+        "sha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef",
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-01T16:45:13.437691Z",
+        "sourceTreeSha": "ba7f69f223fb90b1766175afee4d26a045663a97",
+        "status": "fetched",
+        "notes": "Independent original LCD table/drawing. Raw PDF retained in task output; numeric/source receipt public, no duplicate raw CAD or bitmap."
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -2151,7 +2164,8 @@
     "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
     "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
     "STEP explicitly identifies the XIAO ESP32S3 Plus_V1.1_250724 and matching display PCB.",
-    "The web mesh intentionally omits small copper artwork and minor electronic packages. Exact omitted native component indices are preserved; this is a lightweight visual model, not a full board-level manufacturing export."
+    "The web mesh intentionally omits small copper artwork and minor electronic packages. Exact omitted native component indices are preserved; this is a lightweight visual model, not a full board-level manufacturing export.",
+    "LCD0096A001 physical AA10.80x21.70mm and pixel pitch0.135x0.1356mm are independently specified; a80x160 framebuffer must not force the physical pane to a square-pixel aspect. Heights/assembly remain native CAD, render offset0.02mm is not a manufacturing tolerance."
   ],
   "artifacts": {
     "source.stp": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
@@ -2159,8 +2173,8 @@
     "reference-2.png": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
     "geometry.bin": "044331242e316200e38c8b3ffefc3cb93c4083d4f368de4260b9fc253c4b3f39",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
-    "source-manifest.json": "b7806ae2ad19ef229659cb2b4444a5bf89473663892ecd877b55d31d0ecc2a9d"
+    "model-plan.json": "6e0b4ffa09d89dbc0f443bd9596cffd5b124548eb0dce9491ec6a98727cd9ed3",
+    "source-manifest.json": "d393bf9e732547a9345588d7d4d30a735422ef6fc100abda6de9f61bfe4dd885"
   },
   "connectorAnchors": [
     {

@@ -477,10 +477,14 @@
       "positionMm": [
         0,
         -2.525,
-        9.62
+        9.12
       ],
-      "basis": "official-diagonal-and-cad-position",
-      "notes": "Circular 412×412 framebuffer. Diameter uses the nominal 1.45-inch specification; center follows native LCD assembly. Live pane is ahead of front protective film. Exact visible circle diameter remains uncalibrated."
+      "basis": "native-touch-module-front-surface-CAD-registration",
+      "notes": "Visible framebuffer is registered to native touch-module front component28 face28 atZ9.10mm plus0.02mm render offset. FormerZ9.62 followed the removed unverified protective-film claim and floated0.52mm above the retained physical front. This is a visible optical front-surface representation; internal LCD emission plane remains nativeZ8.00mm. Diameter36.83mm remains a nominal1.45-inch estimate, not calibrated AA or optical refraction.",
+      "sourceIds": [
+        "source-stp",
+        "reference-1-jpg"
+      ]
     },
     "inspectionGroups": [
       {
@@ -928,14 +932,15 @@
     "The target is separate SKU 100051523. Shared Watcher CAD preserves original component coordinates; the clear/transparent enclosure follows the exact SKU photo.",
     "Source CAD does not establish a specific internal hardware revision or transfer firmware verification.",
     "XiaoZhi firmware/product identity is distinct from the AI Vision Watcher release. Shared housing and controls do not make the firmware images interchangeable.",
-    "Source open face 92 had been called a protective film without independent physical-layer evidence. It substantially overlaps the real front shell and is now omitted to avoid duplicate-depth rendering; original source CAD and selected solid positions are preserved. Lens, LCD and screen bezel remain separate."
+    "Source open face 92 had been called a protective film without independent physical-layer evidence. It substantially overlaps the real front shell and is now omitted to avoid duplicate-depth rendering; original source CAD and selected solid positions are preserved. Lens, LCD and screen bezel remain separate.",
+    "Visible framebuffer depth: front surface registration uses native touch component28 face28; not an internal LCD layer relocation. Exact visible AA diameter and optical/refraction behavior remain uncalibrated."
   ],
   "artifacts": {
     "sku-specification.pdf": "54386e351939837a696c8299538d4f0d34d2d3f73d599195a9cf2eefaff99bc7",
     "sku-reference.jpeg": "1df8d0a7f6a178666325e6dad895e3793e8bc92595ff6cd3a934886b6143a35d",
     "geometry.bin": "3bdbeebd19fc6597b8935b2b507f36825a912a9137076c9fa2fa3f3c13a1eeea",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "7429e96de8d99bd70cf8dc2d02694eedd3600b1d1778ea0288ef383018ae6257",
+    "model-plan.json": "74078d599b3d1b8d6a12b8132f7fa72c9714d2b028f8eb92f9e2a8106f4853b3",
     "source-manifest.json": "93ead6ae6c2b3914d67c48e3a574dd4cf045f2e2bd8438e40b9a3452c7c658e8"
   },
   "sharedArtifacts": {

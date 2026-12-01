@@ -411,10 +411,14 @@
       "positionMm": [
         0,
         -2.525,
-        9.62
+        9.12
       ],
-      "basis": "official-diagonal-and-cad-position",
-      "notes": "Circular 412×412 framebuffer. Diameter uses the nominal 1.45-inch specification; center follows native LCD assembly. Live pane is ahead of front protective film. Exact visible circle diameter remains uncalibrated."
+      "basis": "native-touch-module-front-surface-CAD-registration",
+      "notes": "Visible framebuffer is registered to native touch-module front component28 face28 atZ9.10mm plus0.02mm render offset. FormerZ9.62 followed the removed unverified protective-film claim and floated0.52mm above the retained physical front. This is a visible optical front-surface representation; internal LCD emission plane remains nativeZ8.00mm. Diameter36.83mm remains a nominal1.45-inch estimate, not calibrated AA or optical refraction.",
+      "sourceIds": [
+        "source-stp",
+        "reference-1-jpg"
+      ]
     },
     "inspectionGroups": [
       {
@@ -628,7 +632,8 @@
     "Manufacturer body specification 69×65×20mm uses height/width ordering; model front is65mm wide and68.953mm high. Deployed stand remains in native coordinates.",
     "No encoder GPIO identity or connector mating certification is inferred from CAD geometry.",
     "Source open face 92 had been called a protective film without independent physical-layer evidence. It substantially overlaps the real front shell and is now omitted to avoid duplicate-depth rendering; original source CAD and selected solid positions are preserved. Lens, LCD and screen bezel remain separate.",
-    "The material-only W1-B correction makes shell/stand/door white and opaque. The separately documented removal of overlapping open face 92 changes only preview surface selection, not source solids or their positions."
+    "The material-only W1-B correction makes shell/stand/door white and opaque. The separately documented removal of overlapping open face 92 changes only preview surface selection, not source solids or their positions.",
+    "Visible framebuffer depth: front surface registration uses native touch component28 face28; not an internal LCD layer relocation. Exact visible AA diameter and optical/refraction behavior remain uncalibrated."
   ],
   "reviewViews": {
     "front": {

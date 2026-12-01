@@ -1327,8 +1327,8 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model.json",
-      "sha256": "07ffb61519c9c6e29cbbd1d22b7ecdf630e70418dadb0945a8e4abc71f753186",
-      "bytes": 33034,
+      "sha256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+      "bytes": 33567,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -1345,6 +1345,12 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "07ffb61519c9c6e29cbbd1d22b7ecdf630e70418dadb0945a8e4abc71f753186",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -1400,8 +1406,8 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/model.json",
-      "sha256": "295380b42ae99eeb562790523331daedda985e68d1ab7891d298af2196a704a4",
-      "bytes": 32087,
+      "sha256": "4989133fb86e8633dd0b5804ed9a8bcf24ca863f22adc56d4e8819def82d17aa",
+      "bytes": 32620,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -1418,6 +1424,12 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "295380b42ae99eeb562790523331daedda985e68d1ab7891d298af2196a704a4",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -1513,8 +1525,8 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/model.json",
-      "sha256": "baf41e20ca2f8580f3663bbf1723d87a86d119680375d05c6011182b1adb2f97",
-      "bytes": 30606,
+      "sha256": "a0e3c96cdc0bda57b64ccbe8b22b80bbb45d2086e8091589518718e3378a234b",
+      "bytes": 31139,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -1531,6 +1543,12 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "baf41e20ca2f8580f3663bbf1723d87a86d119680375d05c6011182b1adb2f97",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -4127,8 +4145,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/model.json",
-      "sha256": "74191d7e0470fe5f59018b1d2b9f80aaf2f37ba0b01bf7459d5410e84189af4f",
-      "bytes": 37199,
+      "sha256": "8fe82d80aba4c05d9e703c0789c848117d991af10e5f716c75147240937ed4ac",
+      "bytes": 38658,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4145,6 +4163,12 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "74191d7e0470fe5f59018b1d2b9f80aaf2f37ba0b01bf7459d5410e84189af4f",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -4190,13 +4214,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/source-manifest.json",
-      "sha256": "b7806ae2ad19ef229659cb2b4444a5bf89473663892ecd877b55d31d0ecc2a9d",
-      "bytes": 2146,
+      "sha256": "d393bf9e732547a9345588d7d4d30a735422ef6fc100abda6de9f61bfe4dd885",
+      "bytes": 2995,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-ips-096/source-manifest.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b7806ae2ad19ef229659cb2b4444a5bf89473663892ecd877b55d31d0ecc2a9d",
+        "bytes": 2146,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/SOURCE-RIGHTS.txt",
@@ -4230,8 +4267,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/model.json",
-      "sha256": "e2556aef40b29c7da9064ddea1da9360f58ba345e3e16c44ca596d2ea2b8a839",
-      "bytes": 39806,
+      "sha256": "d03168a2c237e79048b793899277c774f0d9e468cf45c80a8beaf1f79ec5912c",
+      "bytes": 41141,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4248,6 +4285,12 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "e2556aef40b29c7da9064ddea1da9360f58ba345e3e16c44ca596d2ea2b8a839",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -4293,13 +4336,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/source-manifest.json",
-      "sha256": "2f399521e43f5f72d91bf761e48a94a062833fef5144197e28b9226c8eba81fd",
-      "bytes": 2146,
+      "sha256": "edeab36296211f5805212d1c17b16d6447dede59123af4996a480cd810ca43b4",
+      "bytes": 3125,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-ips-114/source-manifest.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "2f399521e43f5f72d91bf761e48a94a062833fef5144197e28b9226c8eba81fd",
+        "bytes": 2146,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-147/SOURCE-RIGHTS.txt",
@@ -4516,33 +4572,87 @@
     },
     {
       "path": "web/platform/knowledge/seeed-sensecap-watcher-w1-a.json",
-      "sha256": "e8340dcbd0f41e03882b87302dd312bc3152c45f263f1696eb30b3a7fdfdc66c",
-      "bytes": 29139,
+      "sha256": "979d071580aee56dbfae6dfe0bb8d925b506105afcc9f6d7d7ca1879494924d3",
+      "bytes": 36085,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-sensecap-watcher-w1-a.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e8340dcbd0f41e03882b87302dd312bc3152c45f263f1696eb30b3a7fdfdc66c",
+        "bytes": 29139,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "seeed-derived-artifact-fact-separation",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-sensecap-watcher-xiaozhi.json",
-      "sha256": "0270f5f79e667fc676f776564a3d0dfa93a8c29cf263b52b39b86120419779a2",
-      "bytes": 26571,
+      "sha256": "f00edadcfe746922b7c61f7061009f2f3e196d0724a66f5e61c5788be57e081b",
+      "bytes": 33523,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-sensecap-watcher-xiaozhi.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0270f5f79e667fc676f776564a3d0dfa93a8c29cf263b52b39b86120419779a2",
+        "bytes": 26571,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "seeed-derived-artifact-fact-separation",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-sensecap-watcher.json",
-      "sha256": "0ab839b553675963620905320d8c19a2a3a1e6a4596f67350fb6a228eddf9178",
-      "bytes": 32126,
+      "sha256": "e16ea61a07b6270a649f31fd1f6a6ff2e421314fdc4c33d5b14617ad44b551e2",
+      "bytes": 39062,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-sensecap-watcher.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0ab839b553675963620905320d8c19a2a3a1e6a4596f67350fb6a228eddf9178",
+        "bytes": 32126,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "seeed-derived-artifact-fact-separation",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-trmnl-75-diy.json",
@@ -4856,23 +4966,59 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-ips-096.json",
-      "sha256": "d3993b996bc5b96bf995c89c0d31a35ecc17c7812b9ce8f9671d437229f8e6c5",
-      "bytes": 14929,
+      "sha256": "90d5b296d1f41699a4e4abd98e950357d95103c04965ff0fcaeaa631dae5cd9a",
+      "bytes": 22298,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-ips-096.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "d3993b996bc5b96bf995c89c0d31a35ecc17c7812b9ce8f9671d437229f8e6c5",
+        "bytes": 14929,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "seeed-derived-artifact-fact-separation",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-ips-114.json",
-      "sha256": "fb67117d0893bf4fbb5af228d364b56e13a21d2ba99937ea181290578942cae1",
-      "bytes": 14844,
+      "sha256": "e6822cc85832df2978a2822363890129863e56cd51c944564b52928b9ad68757",
+      "bytes": 22246,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-ips-114.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "fb67117d0893bf4fbb5af228d364b56e13a21d2ba99937ea181290578942cae1",
+        "bytes": 14844,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "seeed-derived-artifact-fact-separation",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-ips-147.json",

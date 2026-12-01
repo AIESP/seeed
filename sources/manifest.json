@@ -394,13 +394,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model-plan.json",
-      "sha256": "a5e026155d783d6591258b406c896cc4a4d4ced1e02d2eb298769271e0524607",
-      "bytes": 22180,
+      "sha256": "4a09e846d30c0e23f1b830b8213061405834af543b068da8dd8209570a2c6dc8",
+      "bytes": 22713,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
         "path": "models/seeed-sensecap-watcher-w1-a/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "a5e026155d783d6591258b406c896cc4a4d4ced1e02d2eb298769271e0524607",
+        "bytes": 22180,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/sku-specification.pdf",
@@ -414,13 +427,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/model-plan.json",
-      "sha256": "7429e96de8d99bd70cf8dc2d02694eedd3600b1d1778ea0288ef383018ae6257",
-      "bytes": 21403,
+      "sha256": "74078d599b3d1b8d6a12b8132f7fa72c9714d2b028f8eb92f9e2a8106f4853b3",
+      "bytes": 21936,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
         "path": "models/seeed-sensecap-watcher-xiaozhi/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "7429e96de8d99bd70cf8dc2d02694eedd3600b1d1778ea0288ef383018ae6257",
+        "bytes": 21403,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/sku-specification.pdf",
@@ -434,13 +460,26 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/model-plan.json",
-      "sha256": "b66d68d8c9ba77672eb6246b314545251c7c585557984672d85fde318e816550",
-      "bytes": 20327,
+      "sha256": "46f48068ab2763aeb44412049f991dd3c4c14a0508708b974e8cd8d775babdb3",
+      "bytes": 20860,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
         "path": "models/seeed-sensecap-watcher/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b66d68d8c9ba77672eb6246b314545251c7c585557984672d85fde318e816550",
+        "bytes": 20327,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/source.stp",
@@ -864,13 +903,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
-      "sha256": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
-      "bytes": 31336,
+      "sha256": "6e0b4ffa09d89dbc0f443bd9596cffd5b124548eb0dce9491ec6a98727cd9ed3",
+      "bytes": 32771,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
         "path": "models/seeed-xiao-ips-096/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
+        "bytes": 31336,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/source.stp",
@@ -884,13 +936,26 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/model-plan.json",
-      "sha256": "6346f38ce89c26f521cd70c9402f16dbe1b656b9df850b053354de749ed10083",
-      "bytes": 32575,
+      "sha256": "b7547c05afa4ee22d6f2803bbe2b23f70dfccf3d8dc76542849f74e4879ef3df",
+      "bytes": 33880,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
         "path": "models/seeed-xiao-ips-114/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6346f38ce89c26f521cd70c9402f16dbe1b656b9df850b053354de749ed10083",
+        "bytes": 32575,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/source.stp",

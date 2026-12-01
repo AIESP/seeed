@@ -42,5 +42,17 @@
     "url": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
     "kind": "manufacturer-specification",
     "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+  },
+  {
+    "id": "ips096-official-datasheet",
+    "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+    "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+    "bytes": 874315,
+    "sha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef",
+    "mediaType": "application/octet-stream",
+    "fetchedAt": "2026-12-01T16:45:13.437691Z",
+    "sourceTreeSha": "ba7f69f223fb90b1766175afee4d26a045663a97",
+    "status": "fetched",
+    "notes": "Independent original LCD table/drawing. Raw PDF retained in task output; numeric/source receipt public, no duplicate raw CAD or bitmap."
   }
 ]

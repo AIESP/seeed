@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-wiki"
   ],
-  "updatedAt": "2026-11-22T07:15:01Z",
+  "updatedAt": "2026-12-01T18:21:24Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -147,6 +147,81 @@
         "launch-announcement"
       ],
       "notes": "用于本批优先级排序；公告日不等于每个地区的首发销售日，也不是 Wiki 最后更新日期。"
+    },
+    {
+      "id": "round04-derived-model-mechanical-review",
+      "label": "派生模型产物绑定与本轮机械检查范围",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-xiao-ips-114/model.json",
+        "geometryUrl": "./assets/seeed-xiao-ips-114/geometry.bin",
+        "modelSha256": "d03168a2c237e79048b793899277c774f0d9e468cf45c80a8beaf1f79ec5912c",
+        "geometrySha256": "893df1d86cc79dd87d0bacf537113be0819465b78701d5f8a6bca877350d70dc",
+        "mechanicalReview": {
+          "scope": "physical-AA-and-visible-screen-plane-only",
+          "basis": "frozen-source-comparison-and-actual-artifact-hashes",
+          "frozenCommits": [
+            "97f99d1f"
+          ],
+          "sourceIds": [
+            "official-model",
+            "round04-lcd-datasheet"
+          ],
+          "factsUsed": {
+            "activeAreaMm": [
+              14.86,
+              24.91
+            ],
+            "pixelPitchMm": [
+              0.1101,
+              0.1038
+            ],
+            "pixelCount": [
+              135,
+              240
+            ],
+            "framebufferFrontMm": 5.410000000000002,
+            "nativeFrontMm": 5.390000000000002,
+            "renderOffsetMm": 0.019999999999999574,
+            "sourcePdfSha256": "de5886f747d464d84a2f5e2002eeed8e86dbe4e247146912e147a98b83f2c08b"
+          },
+          "primarySourceCheck": {
+            "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+            "sha256": "de5886f747d464d84a2f5e2002eeed8e86dbe4e247146912e147a98b83f2c08b",
+            "receiptPath": "docs/platform/evidence/seeed-screen-mechanics-20261202/ips114-lcd-source-receipt.json"
+          },
+          "evidence": [
+            {
+              "path": "docs/platform/evidence/seeed-screen-mechanics-20261202/ips114-source-registration.json",
+              "sha256": "59974df2eed3ab0bd9df57c154bbb31e698364ac3619d84076b05f6ffc587177"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-screen-mechanics-20261202/ips114-node-checks.json",
+              "sha256": "8c9da7cb64e42124abff07ed266c17934ec3811042b716777d2ca201507dc08b"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-screen-mechanics-20261202/ips114-browser-checks.json",
+              "sha256": "2de431cc6e279607ba658eb362f44b6a08d749cff0a6fef25b0ff90ab9552775"
+            }
+          ],
+          "limits": [
+            "原生约2mm后层身份/支撑接触仍未核实",
+            "完整封装/支撑/实体接口与整板同视角叠合仍待核",
+            "绘制偏移不是制造装配公差；未新增电气/固件测试"
+          ],
+          "status": "partial-subtask-source-checked-whole-assembly-unverified"
+        }
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "official-model",
+        "round04-lcd-datasheet",
+        "round04-lcd-datasheet-fetched",
+        "round04-native-cad-fetched"
+      ],
+      "method": "按已冻结证据逐项比较原厂CAD/机械图与实际framebuffer承载面；复用原数值、Node与真实WebGL验收结果，并对当前已采用model.json及geometry.bin实际字节计算SHA-256。此条是派生模型检查事实，原始下载信息另存sources，原始asset条目恢复不变。",
+      "uncertainty": "仅限mechanicalReview.scope与limits所列的显示面子任务；绘制偏移不是制造公差，未知后层/支撑/精确AA及商业SKU隐藏版次差异继续保持未知，不新增固件或电气认证。",
+      "notes": "原unknown/collectionNotes中提到的mechanicalReview现由本事实value.mechanicalReview承载；不再附于原厂raw asset。"
     }
   ],
   "revisions": [],
@@ -316,6 +391,43 @@
       "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
       "kind": "upstream-source-code",
       "status": "linked"
+    },
+    {
+      "id": "round04-lcd-datasheet",
+      "title": "0114B001原厂LCD机械资料（表格p4/绘图p10）",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+      "kind": "manufacturer-display-datasheet",
+      "status": "linked",
+      "notes": "原始PDF已实际读取，原文SHA/UTC/字节收据在下列冻结模型证据；知识记录只链接，不重复归档原文或虚构新的下载记录。仅采用机械AA/节距/外形，不覆盖旧GPIO/控制器/固件核查。"
+    },
+    {
+      "id": "round04-lcd-datasheet-fetched",
+      "title": "本轮实际读取的原厂LCD机械PDF",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+      "kind": "manufacturer-display-datasheet",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T16:30:21.915720Z",
+      "sha256": "de5886f747d464d84a2f5e2002eeed8e86dbe4e247146912e147a98b83f2c08b",
+      "bytes": 2371696,
+      "archiveName": "ips114-datasheet.pdf",
+      "mediaType": "application/octet-stream",
+      "discoveredFrom": "round04-lcd-datasheet",
+      "notes": "继承冻结模型证据中的实际下载收据；archiveName为已核散列的任务原文文件名。原文只保留于本地任务输出，不重复装入此知识补丁。"
+    },
+    {
+      "id": "round04-native-cad-fetched",
+      "title": "本轮测量使用的原厂CAD实际下载收据",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:12.952547Z",
+      "sha256": "b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b",
+      "bytes": 27038524,
+      "archiveName": "source.stp",
+      "mediaType": "application/octet-stream",
+      "notes": "保留原始取得URL、时间与文件散列；archiveName是现有原文文件名。派生模型JSON与geometry散列仅位于独立事实值，不冒充原厂原文散列。"
     }
   ],
   "assets": [
@@ -378,6 +490,17 @@
         "official-wiki"
       ],
       "notes": "产品目录中的 partial / unavailable 描述当前板级实现。来源、模型与镜像校验不等于完整执行验证。"
+    },
+    {
+      "id": "mechanical-assembly-completion",
+      "label": "完整装配、层叠与机械配合精校",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-model",
+        "round04-lcd-datasheet"
+      ],
+      "notes": "本轮按原厂非正方像素尺寸恢复真实AA14.86×24.91mm，仅修显示面；原CAD另有约2mm后层，身份、支撑和完整层叠仍待核，不据此证明针序、插合或固件支持。 具体未完成范围见资产mechanicalReview.limits。"
     }
   ],
   "collectionNotes": [
@@ -385,6 +508,8 @@
     "所有 fetched 记录来自实际 HTTP 原文，含最终 URL、UTC、字节数和 SHA-256；linked / failed 不伪造下载收据。",
     "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
     "模型加载器 type 为 manufacturer-cad；实际模型依据为 manufacturer-cad，细节与误差见模型 provenance。",
-    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。"
+    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。",
+    "本轮按原厂非正方像素尺寸恢复真实AA14.86×24.91mm，仅修显示面；原CAD另有约2mm后层，身份、支撑和完整层叠仍待核，不据此证明针序、插合或固件支持。",
+    "修正知识元数据归属：原厂assets恢复材料仓库基线原条目；实际派生模型哈希与机械限定完整移入fact round04-derived-model-mechanical-review，不改变旧事实、来源、未知项或运行结论。"
   ]
 }

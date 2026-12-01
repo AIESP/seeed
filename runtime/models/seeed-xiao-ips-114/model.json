@@ -358,19 +358,20 @@
     ],
     "screen": {
       "sizeMm": [
-        14.011875,
+        14.86,
         24.91
       ],
       "positionMm": [
         0.0,
-        8.649999999999999,
-        5.41
+        8.649999999999997,
+        5.410000000000002
       ],
-      "basis": "cad-aperture-and-pixel-aspect-fit",
+      "basis": "independent-manufacturer-LCD-AA-and-native-CAD-registration",
       "sourceIds": [
-        "official-cad"
+        "official-cad",
+        "ips114-official-datasheet"
       ],
-      "notes": "Live framebuffer is inset inside the native CAD aperture to preserve the pixel aspect ratio. Native CAD dimensions and assembly positions are unchanged; frontward0.02mm anti-z-fighting offset."
+      "notes": "0114B001 datasheetp4/p10 specifies14.86x24.91mm AA and135x240 pixels with0.1101x0.1038mm pixel pitch. Physical pixels are not square. Runtime framebuffer fills the actual AA without changing framebuffer resolution or source CAD. Native front plane plus0.02mm render offset; no manufactured-layer relocation."
     },
     "inspectionGroups": [
       {
@@ -2230,6 +2231,21 @@
         "url": "https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3/",
         "kind": "manufacturer-specification",
         "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+      },
+      {
+        "id": "ips114-official-datasheet",
+        "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+        "bytes": 2371696,
+        "sha256": "de5886f747d464d84a2f5e2002eeed8e86dbe4e247146912e147a98b83f2c08b",
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-01T16:30:21.915720Z",
+        "kind": "manufacturer-LCD-datasheet",
+        "manufacturer": "Hongxian Display Technology Limited",
+        "lcdModel": "0114B001",
+        "sourceTreeSha": "ba7f69f223fb90b1766175afee4d26a045663a97",
+        "status": "fetched",
+        "notes": "Independent original LCD table/drawing. Raw PDF retained in task output; numeric/source receipt public, no duplicate raw CAD or bitmap."
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -2248,8 +2264,8 @@
     "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
     "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
     "STEP identifies XIAO ESP32S3 Plus_V1.1_250724 and the matching ESP32-S3 display PCB. Actual native CAD is retained, not a substituted RP2350 board.",
-    "The 1.14-inch active aperture in CAD has a slightly different physical aspect ratio from the 135×240 pixel grid; the physical CAD aperture is not stretched.",
-    "The web mesh intentionally omits small copper artwork and minor electronic packages. Exact omitted native component indices are preserved; this is a lightweight visual model, not a full board-level manufacturing export."
+    "The web mesh intentionally omits small copper artwork and minor electronic packages. Exact omitted native component indices are preserved; this is a lightweight visual model, not a full board-level manufacturing export.",
+    "LCD0114B001 physical AA14.86x24.91mm and pixel pitch0.1101x0.1038mm are independently specified; a135x240 framebuffer must not force the physical pane to a square-pixel aspect. Heights/assembly remain native CAD, render offset0.02mm is not a manufacturing tolerance."
   ],
   "artifacts": {
     "source.stp": "b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b",
@@ -2257,8 +2273,8 @@
     "reference-2.png": "164ba2042647310a1c5ce78c6aa1c297cac830c447c79b06ee357f11a231548f",
     "geometry.bin": "893df1d86cc79dd87d0bacf537113be0819465b78701d5f8a6bca877350d70dc",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "6346f38ce89c26f521cd70c9402f16dbe1b656b9df850b053354de749ed10083",
-    "source-manifest.json": "2f399521e43f5f72d91bf761e48a94a062833fef5144197e28b9226c8eba81fd"
+    "model-plan.json": "b7547c05afa4ee22d6f2803bbe2b23f70dfccf3d8dc76542849f74e4879ef3df",
+    "source-manifest.json": "edeab36296211f5805212d1c17b16d6447dede59123af4996a480cd810ca43b4"
   },
   "connectorAnchors": [
     {

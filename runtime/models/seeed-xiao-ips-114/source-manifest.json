@@ -42,5 +42,20 @@
     "url": "https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3/",
     "kind": "manufacturer-specification",
     "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+  },
+  {
+    "id": "ips114-official-datasheet",
+    "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+    "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+    "bytes": 2371696,
+    "sha256": "de5886f747d464d84a2f5e2002eeed8e86dbe4e247146912e147a98b83f2c08b",
+    "mediaType": "application/octet-stream",
+    "fetchedAt": "2026-12-01T16:30:21.915720Z",
+    "kind": "manufacturer-LCD-datasheet",
+    "manufacturer": "Hongxian Display Technology Limited",
+    "lcdModel": "0114B001",
+    "sourceTreeSha": "ba7f69f223fb90b1766175afee4d26a045663a97",
+    "status": "fetched",
+    "notes": "Independent original LCD table/drawing. Raw PDF retained in task output; numeric/source receipt public, no duplicate raw CAD or bitmap."
   }
 ]
