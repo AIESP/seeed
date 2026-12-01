@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-wiki"
   ],
-  "updatedAt": "2026-11-22T09:17:02Z",
+  "updatedAt": "2026-12-01T20:01:20Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -161,6 +161,115 @@
       "sourceIds": [
         "commercial-sku-spec"
       ]
+    },
+    {
+      "id": "round05-derived-model-mechanical-review",
+      "label": "后续派生模型绑定及已验证机械子任务",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-reterminal-e1004/model.json",
+        "geometryUrl": "./assets/seeed-reterminal-e1004/geometry.bin",
+        "modelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+        "geometrySha256": "a7cbcc88e84ea5019b951a7dcd5b5030a243b8be1a802f62b1c9386f02864259",
+        "modelPlanSha256": "c4e867dfa8f99670047180e5af3ecb2d93c7219342f016c8c3331b49b65c931a",
+        "sourceManifestSha256": "ab82f3f4b1383fb66d1129ee04122c43da338bc73868707c58a08cc7fe6cb90b",
+        "frozenModelEvidence": {
+          "planPath": "docs/platform/evidence/seeed-e1004-internal-tf-20261202/tf-change-plan.json",
+          "planSha256": "1cf31333155b8e957b20a92db1bf08b1e8870037b727bd7b2d38fc571db131e5"
+        },
+        "mechanicalReview": {
+          "scope": "Estimated E1004 case/service openings and observed8hole expansion socket; exactsame-part nativeTF only",
+          "labelCrosswalk": {
+            "stableModelAnchorId": "expansion-j3",
+            "stableCarrierId": "rear-expansion-j3",
+            "currentWikiLabel": "J2",
+            "V1_0SchematicLabel": "J3",
+            "samePhysicalEntity": true,
+            "schematicV1_0J2": "60PFPC version-scoped, not allJ2/connectors"
+          },
+          "TFsourcePart": "ST-TF-003J_1_1",
+          "TFsourceComponent": 323,
+          "TFNativeToEstimatedBoardMatrixRows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              70.9720406216906
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              -85.23287199999999
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              -17.74406491150284
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "TFbodyBoundsMm": [
+            [
+              41.0,
+              -54.525001525878906,
+              -15.6850004196167
+            ],
+            [
+              55.99958038330078,
+              -38.474998474121094,
+              -13.234999656677246
+            ]
+          ],
+          "TFobservedMouthMm": [
+            40.999999378309404,
+            -46.49999999999999,
+            -14.459999985664838
+          ],
+          "TFnormal": [
+            -1,
+            0,
+            0
+          ],
+          "serviceVisibility": {
+            "closedCoverClear": 0,
+            "actualRemovableCoverOffClear": 6,
+            "viewports": 6,
+            "requiresRealCoverAndFastenersRemoval": true
+          },
+          "positionReviewBoundMm": 5,
+          "nativeConnectorNotScaled": true,
+          "otherStickyPCBOrAssemblyTransferred": false,
+          "limitations": [
+            "FullE1004CADmissing, case/UNKNOWNboard/support/depth/aperture locations photoestimates",
+            "Bodyextremum is observationcentre, no preciselycalibratedlip/pin1/mating claim",
+            "Keep closedcover occlusion; notdefaultclosedvisible",
+            "NoTFguestbus/electric/firmware support added"
+          ],
+          "sourceIds": [
+            "round05-e1004-tf-video",
+            "round05-tf-same-part-cad",
+            "round05-e1004-schematic",
+            "round05-e1004-current-wiki"
+          ]
+        },
+        "wholeProductMechanicalComplete": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "round05-e1004-tf-video",
+        "round05-tf-same-part-cad",
+        "round05-e1004-schematic",
+        "round05-e1004-current-wiki"
+      ],
+      "method": "读取冻结厂家CAD/PCB/同SKU照片或视频及既有数字/实际WebGL报告；本条绑定精确after资产SHA，仅记录已通过的机械子任务。保持原raw assets/facts/sources/unknown/runtime不变，不把派生模型当厂家原文。",
+      "uncertainty": "E1004外壳、母座及UNKNOWN板/TF摆位仍为同SKU照片视频约束估算（±5mm）；只有同料号TF原生CAD几何未缩放。标签J2/J3为同一实体，不新增第二口。拆真实盖后才可观察TF，闭盖遮挡保留。"
     }
   ],
   "revisions": [],
@@ -414,6 +523,62 @@
       "bytes": 1052195,
       "mediaType": "application/pdf",
       "archiveName": "scope-49ba9a043164795c.pdf"
+    },
+    {
+      "id": "round05-e1004-tf-video",
+      "title": "E1004实际拆盖换TF官方视频",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:28:47.748996Z",
+      "sha256": "d4eb5e6faa8d932fd91a33ee7d04adf574ff57ec149cda9dc9f1ad0530ecbb26",
+      "bytes": 15069537,
+      "mediaType": "video/mp4",
+      "archiveName": "round05-e1004-tf-video-d4eb5e6faa8d.mp4",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-tf-same-part-cad",
+      "title": "仅转用同料号ST-TF-003J厂家原生零件",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.828161Z",
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "bytes": 27407586,
+      "mediaType": "application/octet-stream",
+      "archiveName": "round05-tf-same-part-cad-19d0d37e4771.stp",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-e1004-schematic",
+      "title": "E1004V1.0厂家原理图实体料号及标签",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:10:44.497863Z",
+      "sha256": "a3e2666b18fb10cc61fd0e05d2bc1d0870ec56bfc928ff192db78f1aa9e5d104",
+      "bytes": 2420878,
+      "mediaType": "application/pdf",
+      "archiveName": "round05-e1004-schematic-a3e2666b18fb.pdf",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-e1004-current-wiki",
+      "title": "E1004Wiki扩展母座J2命名的实际收据",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:29:28.526253Z",
+      "sha256": "e2b7ad994649bbba72dfd68b33ec8dec08ab30f8a748c0443c8570ea5c09023b",
+      "bytes": 96529,
+      "mediaType": "text/html; charset=utf-8",
+      "archiveName": "round05-e1004-current-wiki-e2b7ad994649.html",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
     }
   ],
   "assets": [],
@@ -476,6 +641,7 @@
     "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
     "模型加载器 type 为 manufacturer-cad；实际模型依据为 photo-dimension，细节与误差见模型 provenance。",
     "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。",
-    "未定位官方 3D CAD；当前外观模型依据官方照片与公布尺寸重建，内部结构不作制造精度承诺。"
+    "未定位官方 3D CAD；当前外观模型依据官方照片与公布尺寸重建，内部结构不作制造精度承诺。",
+    "补入独立fact round05-derived-model-mechanical-review，仅记录冻结模型SHA和明确子任务范围；原raw资产、旧事实/来源/未知与运行状态完整保留，非整机机械或固件完成。"
   ]
 }

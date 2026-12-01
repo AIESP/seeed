@@ -80,6 +80,32 @@
       "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/examples/official/SenseCraft_HMI/src/APP/app_input.cpp",
       "kind": "manufacturer-firmware-source",
       "notes": "Pinned official factory input implementation consulted by parallel product research: key0 GPIO3 primary/refresh, key1 GPIO4 next, key2 GPIO5 previous. This entry is a reference, not a separate local raw-download receipt."
+    },
+    {
+      "url": "https://v4.cecdn.yun300.cn/100001_1909185148/GDEY075T7.pdf",
+      "resolvedUrl": "https://v4.cecdn.yun300.cn/100001_1909185148/GDEY075T7.pdf",
+      "fetchedAt": "2026-12-01T18:25:45.909070Z",
+      "bytes": 4622202,
+      "sha256": "904cde40e07ceb381891f16452d54eea66a1b0dbbda26fbb9da13fd4d25fdf1e",
+      "mediaType": "application/pdf",
+      "file": "gdey075t7-en.pdf",
+      "id": "e1001-panel-datasheet",
+      "status": "fetched",
+      "kind": "manufacturer-display-datasheet",
+      "notes": "Original manufacturer PDFp6table/p7drawing; current HTML97.72mm contradicts PDF97.92 and is retained as a negative result."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "fetchedAt": "2026-12-01T18:25:48.761271Z",
+      "bytes": 39285,
+      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+      "mediaType": "text/plain; charset=utf-8",
+      "file": "seeed-gxepd2-readme.md",
+      "id": "e1001-official-panel-attribution",
+      "status": "fetched",
+      "kind": "official-panel-attribution",
+      "notes": "Fixed official Seeed driver README attributes E1001 toGDEY075T7; identity is supported by independent native CAD OD/VA, not claimed as production-lot certification."
     }
   ],
   "parts": [
@@ -283,16 +309,21 @@
     ],
     "screen": {
       "sizeMm": [
-        160,
-        96
+        163.2,
+        97.92
       ],
       "positionMm": [
-        0,
-        5,
-        8.21
+        0.0,
+        5.1499999999999915,
+        7.22
       ],
-      "basis": "cad-measurement-with-display-fit",
-      "notes": "Active framebuffer is fitted within the native 7.5/7.3-inch cover aperture; no CAD scaling. 160×96 mm pane preserves the 800×480 pixel aspect."
+      "basis": "manufacturer-panel-drawing-and-native-LCD-OD-VA-registration",
+      "sourceIds": [
+        "official-cad",
+        "e1001-panel-datasheet",
+        "e1001-official-panel-attribution"
+      ],
+      "notes": "E1001 official panel attribution GDEY075T7 is independently constrained by native LCD OD170.2x111.2 andVA164.2x98.8 matching the manufacturer drawing170.2x111.2 and164.22x98.83. Drawingp6/p7 AA163.2x97.92, top offset3.49 and left3.50 register center[0,5.15]. Visible reflective surface uses native LCD front7.2+0.02mm render offset behind the original tapered7.5 cover. Full physical AA is allowed to remain occluded at the cover edges; no enlarged plane painted above the cover. Production lot/internal panel marking not certified."
     },
     "inspectionGroups": [
       {
@@ -468,7 +499,8 @@
     "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
     "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
     "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
-    "Body depth excludes the deployed manufacturer stand (retained in native assembly coordinates). Official specification is rounded 176×120×17 mm; exported body is 175×120.4×17 mm."
+    "Body depth excludes the deployed manufacturer stand (retained in native assembly coordinates). Official specification is rounded 176×120×17 mm; exported body is 175×120.4×17 mm.",
+    "This repair registers only the E1001 source-constrained AA and visible reflective plane. The original cover and all native triangles remain unchanged; real edge/oblique occlusion is preserved. Source native LCD thickness1.20mm is within manufacturer1.25+/-0.10; no hidden support, optical refraction, production lot, complete mechanical stack or firmware certification. E1002 is a different panel and not changed by this patch."
   ],
   "reviewViews": {
     "front": {

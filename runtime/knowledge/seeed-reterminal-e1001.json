@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-wiki"
   ],
-  "updatedAt": "2026-11-22T07:15:01Z",
+  "updatedAt": "2026-12-01T20:01:20Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -151,6 +151,77 @@
         "launch-announcement"
       ],
       "notes": "用于本批优先级排序；公告日不等于每个地区的首发销售日，也不是 Wiki 最后更新日期。"
+    },
+    {
+      "id": "round05-derived-model-mechanical-review",
+      "label": "后续派生模型绑定及已验证机械子任务",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-reterminal-e1001/model.json",
+        "geometryUrl": "./assets/seeed-reterminal-e1001/geometry.bin",
+        "modelSha256": "7ad57090b5ce43c7a33e4df3d8edec1ca7f3bb5687d51e85bb91e820b80f0f06",
+        "geometrySha256": "0c6bd70b5bc8a7914cfa64780a42fe9bf60cc695db0ed43e665be54a3fae62bc",
+        "modelPlanSha256": "f0d6df656bf0736a463293c89144e8b254898a0b4d79e035e4a36c8a602341b9",
+        "sourceManifestSha256": "01384c4a2bad08e7473a1b3db53f1e00292b2819bd61f8b7d9c92cf1fe15730b",
+        "frozenModelEvidence": {
+          "planPath": "docs/platform/evidence/seeed-e1001-aa-depth-20261202/e1001-change-plan.json",
+          "planSha256": "642abb012351eeb94abe00b5e6e2117fd2863570363de07d0b8829c43b81116a"
+        },
+        "mechanicalReview": {
+          "scope": "E1001 true AA and native reflective-front registration only",
+          "AAmm": [
+            163.2,
+            97.92
+          ],
+          "centerMm": [
+            0,
+            5.15,
+            7.22
+          ],
+          "nativePanelFrontMm": 7.2,
+          "renderOffsetMm": 0.02,
+          "nativeCoverFrontMm": 8.2,
+          "paneBelowCoverMm": 0.98,
+          "AAOriginDrawingMarginsMm": {
+            "left": 3.5,
+            "right": 3.5,
+            "top": 3.49,
+            "bottom": 9.79
+          },
+          "sourceIdentity": "OfficialSeeed fixedGxEPD2 compatiblepanel GDEY075T7, independentnativeOD/VA matches; installedproductionlot not asserted",
+          "validation": {
+            "normalInteriorSourceDepthBefore": 0,
+            "normalInteriorSourceDepthAfter": 72,
+            "normalRays": 72,
+            "finiteRaysPerModel": 1296,
+            "trueCoverOccludersAfter": 672,
+            "NodeUnconfirmedExtremeAngle": 18,
+            "WebGLUnconfirmedExtremeAngle": 8,
+            "actualGPUcentreEyesFramebuffer": 9,
+            "actualPaneGPUmaxResidualMm": 0.002663858411892761
+          },
+          "negativeResults": [
+            "GoodDisplay HTML97.72 conflicts with originalPDF97.92; PDFmechanical retained",
+            "NativeLCD1.20 vs datasheet1.25±0.10 retained; nofulloptical/support stack",
+            "Truecoveredge/oblique clipping remains; not globallyclear",
+            "E1002 independent.91mm not generalized fromE1001CAD"
+          ],
+          "sourceIds": [
+            "round05-e1001-native-cad",
+            "round05-gdey075t7-en",
+            "round05-seeed-gxepd2-readme"
+          ]
+        },
+        "wholeProductMechanicalComplete": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "round05-e1001-native-cad",
+        "round05-gdey075t7-en",
+        "round05-seeed-gxepd2-readme"
+      ],
+      "method": "读取冻结厂家CAD/PCB/同SKU照片或视频及既有数字/实际WebGL报告；本条绑定精确after资产SHA，仅记录已通过的机械子任务。保持原raw assets/facts/sources/unknown/runtime不变，不把派生模型当厂家原文。",
+      "uncertainty": "仅修真实AA/反射前表面与原壳开口深度；CAD与PDF厚度差、极斜视三角边界、真实盖板裁边保留。未认证整层叠、支撑或固件。"
     }
   ],
   "revisions": [],
@@ -398,6 +469,48 @@
       "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
       "kind": "upstream-source-code",
       "status": "linked"
+    },
+    {
+      "id": "round05-e1001-native-cad",
+      "title": "E1001/E1002厂家原生装配CAD实际收据",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.426809Z",
+      "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
+      "bytes": 2489776,
+      "mediaType": "application/octet-stream",
+      "archiveName": "round05-e1001-native-cad-d007d0db5ecd.stp",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-gdey075t7-en",
+      "title": "原厂屏幕机械PDF",
+      "url": "https://v4.cecdn.yun300.cn/100001_1909185148/GDEY075T7.pdf",
+      "resolvedUrl": "https://v4.cecdn.yun300.cn/100001_1909185148/GDEY075T7.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T18:25:45.909070Z",
+      "sha256": "904cde40e07ceb381891f16452d54eea66a1b0dbbda26fbb9da13fd4d25fdf1e",
+      "bytes": 4622202,
+      "mediaType": "application/pdf",
+      "archiveName": "round05-gdey075t7-en-904cde40e07c.pdf",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-seeed-gxepd2-readme",
+      "title": "E1001兼容屏幕的固定官方来源",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T18:25:48.761271Z",
+      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+      "bytes": 39285,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "round05-seeed-gxepd2-readme-6bc9c8a5f22e.md",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
     }
   ],
   "assets": [
@@ -467,6 +580,7 @@
     "所有 fetched 记录来自实际 HTTP 原文，含最终 URL、UTC、字节数和 SHA-256；linked / failed 不伪造下载收据。",
     "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
     "模型加载器 type 为 manufacturer-cad；实际模型依据为 manufacturer-cad，细节与误差见模型 provenance。",
-    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。"
+    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。",
+    "补入独立fact round05-derived-model-mechanical-review，仅记录冻结模型SHA和明确子任务范围；原raw资产、旧事实/来源/未知与运行状态完整保留，非整机机械或固件完成。"
   ]
 }

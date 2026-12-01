@@ -69,7 +69,7 @@
       "sourceFile": null,
       "sourceComponents": [],
       "byteOffset": 334080,
-      "vertexCount": 8352,
+      "vertexCount": 7848,
       "boundsMm": [
         [
           8.290249824523926,
@@ -94,7 +94,7 @@
       "footprintReference": "K1",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 534528,
+      "byteOffset": 522432,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -121,7 +121,7 @@
       "notes": "Side actuator inferred from retained footprint graphics and official front/annotated photographs. Height is approximate. Reset has no GPIO button binding; use the platform whole-device reset.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 535392,
+      "byteOffset": 523296,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -154,7 +154,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 536256,
+      "byteOffset": 524160,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -187,7 +187,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 537120,
+      "byteOffset": 525024,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -220,7 +220,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 537984,
+      "byteOffset": 525888,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -253,7 +253,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 538848,
+      "byteOffset": 526752,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -286,7 +286,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 539712,
+      "byteOffset": 527616,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -319,7 +319,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 540576,
+      "byteOffset": 528480,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -352,7 +352,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 541440,
+      "byteOffset": 529344,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -385,7 +385,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 542304,
+      "byteOffset": 530208,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -418,7 +418,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 543168,
+      "byteOffset": 531072,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -444,7 +444,7 @@
       "footprintReference": "K2",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 544032,
+      "byteOffset": 531936,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -473,7 +473,7 @@
       "physicalNet": "BOTTON1",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 544896,
+      "byteOffset": 532800,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -506,7 +506,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 545760,
+      "byteOffset": 533664,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -539,7 +539,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 546624,
+      "byteOffset": 534528,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -572,7 +572,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 547488,
+      "byteOffset": 535392,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -605,7 +605,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 548352,
+      "byteOffset": 536256,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -638,7 +638,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 549216,
+      "byteOffset": 537120,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -671,7 +671,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 550080,
+      "byteOffset": 537984,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -704,7 +704,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 550944,
+      "byteOffset": 538848,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -737,7 +737,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 551808,
+      "byteOffset": 539712,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -768,7 +768,7 @@
       "notes": "Approximate open Type-C shell only; hidden depth, mating plane and contact geometry are not mechanically verified.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 552672,
+      "byteOffset": 540576,
       "vertexCount": 96,
       "boundsMm": [
         [
@@ -801,7 +801,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 554976,
+      "byteOffset": 542880,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -834,7 +834,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 555840,
+      "byteOffset": 543744,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -867,7 +867,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 556704,
+      "byteOffset": 544608,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -900,7 +900,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 557568,
+      "byteOffset": 545472,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -933,7 +933,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 558432,
+      "byteOffset": 546336,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -966,7 +966,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 559296,
+      "byteOffset": 547200,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -999,7 +999,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 560160,
+      "byteOffset": 548064,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1032,7 +1032,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 561024,
+      "byteOffset": 548928,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1065,7 +1065,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 561888,
+      "byteOffset": 549792,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1098,7 +1098,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 562752,
+      "byteOffset": 550656,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1131,7 +1131,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 563616,
+      "byteOffset": 551520,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1164,7 +1164,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 564480,
+      "byteOffset": 552384,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1197,7 +1197,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 565344,
+      "byteOffset": 553248,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1230,7 +1230,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 566208,
+      "byteOffset": 554112,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1263,7 +1263,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 567072,
+      "byteOffset": 554976,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1296,7 +1296,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 567936,
+      "byteOffset": 555840,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1329,7 +1329,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 568800,
+      "byteOffset": 556704,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1362,7 +1362,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 569664,
+      "byteOffset": 557568,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1395,7 +1395,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 570528,
+      "byteOffset": 558432,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1428,7 +1428,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 571392,
+      "byteOffset": 559296,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1461,7 +1461,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 572256,
+      "byteOffset": 560160,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1494,7 +1494,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 573120,
+      "byteOffset": 561024,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1527,7 +1527,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 573984,
+      "byteOffset": 561888,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1560,7 +1560,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 574848,
+      "byteOffset": 562752,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1593,7 +1593,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 575712,
+      "byteOffset": 563616,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1626,7 +1626,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 576576,
+      "byteOffset": 564480,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1659,7 +1659,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 577440,
+      "byteOffset": 565344,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1692,7 +1692,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 578304,
+      "byteOffset": 566208,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1725,7 +1725,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 579168,
+      "byteOffset": 567072,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1758,7 +1758,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 580032,
+      "byteOffset": 567936,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1791,7 +1791,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 580896,
+      "byteOffset": 568800,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1824,7 +1824,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 581760,
+      "byteOffset": 569664,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1857,7 +1857,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 582624,
+      "byteOffset": 570528,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1890,7 +1890,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 583488,
+      "byteOffset": 571392,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1923,7 +1923,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 584352,
+      "byteOffset": 572256,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1949,7 +1949,7 @@
       "footprintReference": "K4",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 585216,
+      "byteOffset": 573120,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -1978,7 +1978,7 @@
       "physicalNet": "BOTTON3",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 586080,
+      "byteOffset": 573984,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2011,7 +2011,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 586944,
+      "byteOffset": 574848,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2044,7 +2044,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 587808,
+      "byteOffset": 575712,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2070,7 +2070,7 @@
       "footprintReference": "K3",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 588672,
+      "byteOffset": 576576,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2099,7 +2099,7 @@
       "physicalNet": "BOTTON2",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 589536,
+      "byteOffset": 577440,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2132,7 +2132,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 590400,
+      "byteOffset": 578304,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2165,7 +2165,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 591264,
+      "byteOffset": 579168,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2198,7 +2198,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 592128,
+      "byteOffset": 580032,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2231,7 +2231,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 592992,
+      "byteOffset": 580896,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2264,7 +2264,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 593856,
+      "byteOffset": 581760,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2297,7 +2297,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 594720,
+      "byteOffset": 582624,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2330,7 +2330,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 595584,
+      "byteOffset": 583488,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2363,7 +2363,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 596448,
+      "byteOffset": 584352,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2396,7 +2396,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 597312,
+      "byteOffset": 585216,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2429,7 +2429,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 598176,
+      "byteOffset": 586080,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2455,7 +2455,7 @@
       "notes": "manufacturer drawing; simplified rectangular panel, not a complete display-module CAD.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 599040,
+      "byteOffset": 586944,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2481,7 +2481,7 @@
       "notes": "Exact AA/OD margins read from retained mechanical drawing; frame remains a simplified panel edge, not an invented enclosure.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 602208,
+      "byteOffset": 587808,
       "vertexCount": 144,
       "boundsMm": [
         [
@@ -2492,9 +2492,849 @@
         [
           -5.400000095367432,
           29.600000381469727,
-          0.53
+          0.5299999713897705
         ]
       ]
+    },
+    {
+      "name": "io-j2-pads-1-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "1",
+      "sourceSide": "front",
+      "byteOffset": 591264,
+      "vertexCount": 660,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          22.265676498413086,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          23.916677474975586,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-1-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "1",
+      "sourceSide": "back",
+      "byteOffset": 607104,
+      "vertexCount": 660,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          22.265676498413086,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          23.916677474975586,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-2-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "2",
+      "sourceSide": "front",
+      "byteOffset": 622944,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          19.725677490234375,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          21.376676559448242,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-2-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "2",
+      "sourceSide": "back",
+      "byteOffset": 656064,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          19.725677490234375,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          21.376676559448242,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-3-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "3",
+      "sourceSide": "front",
+      "byteOffset": 689184,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          17.18567657470703,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          18.83667755126953,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-3-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "3",
+      "sourceSide": "back",
+      "byteOffset": 722304,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          17.18567657470703,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          18.83667755126953,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-4-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "4",
+      "sourceSide": "front",
+      "byteOffset": 755424,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          14.645676612854004,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          16.296676635742188,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-4-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "4",
+      "sourceSide": "back",
+      "byteOffset": 788544,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          14.645676612854004,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          16.296676635742188,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-5-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "5",
+      "sourceSide": "front",
+      "byteOffset": 821664,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          12.105676651000977,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          13.75667667388916,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-5-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "5",
+      "sourceSide": "back",
+      "byteOffset": 854784,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          12.105676651000977,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          13.75667667388916,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-6-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "6",
+      "sourceSide": "front",
+      "byteOffset": 887904,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          9.56567668914795,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          11.216676712036133,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-6-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "6",
+      "sourceSide": "back",
+      "byteOffset": 921024,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          9.56567668914795,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          11.216676712036133,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-7-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "7",
+      "sourceSide": "front",
+      "byteOffset": 954144,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          7.02567720413208,
+          0.800000011920929
+        ],
+        [
+          10.304512023925781,
+          8.676676750183105,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j2-pads-7-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J2",
+      "sourcePadId": "7",
+      "sourceSide": "back",
+      "byteOffset": 987264,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          8.653512001037598,
+          7.02567720413208,
+          -0.8349999785423279
+        ],
+        [
+          10.304512023925781,
+          8.676676750183105,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-1-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "1",
+      "sourceSide": "front",
+      "byteOffset": 1020384,
+      "vertexCount": 660,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          7.065677165985107,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          8.716676712036133,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-1-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "1",
+      "sourceSide": "back",
+      "byteOffset": 1036224,
+      "vertexCount": 660,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          7.065677165985107,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          8.716676712036133,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-2-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "2",
+      "sourceSide": "front",
+      "byteOffset": 1052064,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          9.605676651000977,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          11.25667667388916,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-2-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "2",
+      "sourceSide": "back",
+      "byteOffset": 1085184,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          9.605676651000977,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          11.25667667388916,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-3-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "3",
+      "sourceSide": "front",
+      "byteOffset": 1118304,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          12.145676612854004,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          13.796676635742188,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-3-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "3",
+      "sourceSide": "back",
+      "byteOffset": 1151424,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          12.145676612854004,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          13.796676635742188,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-4-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "4",
+      "sourceSide": "front",
+      "byteOffset": 1184544,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          14.685676574707031,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          16.33667755126953,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-4-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "4",
+      "sourceSide": "back",
+      "byteOffset": 1217664,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          14.685676574707031,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          16.33667755126953,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-5-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "5",
+      "sourceSide": "front",
+      "byteOffset": 1250784,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          17.225677490234375,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          18.876676559448242,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-5-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "5",
+      "sourceSide": "back",
+      "byteOffset": 1283904,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          17.225677490234375,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          18.876676559448242,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-6-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "6",
+      "sourceSide": "front",
+      "byteOffset": 1317024,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          19.765676498413086,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          21.416677474975586,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-6-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "6",
+      "sourceSide": "back",
+      "byteOffset": 1350144,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          19.765676498413086,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          21.416677474975586,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-7-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "7",
+      "sourceSide": "front",
+      "byteOffset": 1383264,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          22.30567741394043,
+          0.800000011920929
+        ],
+        [
+          32.60451126098633,
+          23.956676483154297,
+          0.8349999785423279
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
+    },
+    {
+      "name": "io-j4-pads-7-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "sourceFile": "../seeed-xiao-epaper-ee05/source.kicad_pcb",
+      "sourceComponents": [],
+      "sourceFootprint": "J4",
+      "sourcePadId": "7",
+      "sourceSide": "back",
+      "byteOffset": 1416384,
+      "vertexCount": 1380,
+      "boundsMm": [
+        [
+          30.95351219177246,
+          22.30567741394043,
+          -0.8349999785423279
+        ],
+        [
+          32.60451126098633,
+          23.956676483154297,
+          -0.800000011920929
+        ]
+      ],
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png"
+      ],
+      "notes": "Source DNP footprint: bare copper annulus around actual0.889mm drilled hole, not populated pin/header. Copper visual thickness0.035mm retained from previous preview, not a newly measured stack thickness."
     }
   ],
   "derivedParts": [
@@ -3029,6 +3869,19 @@
           "official-hub-config"
         ],
         "notes": "Repository-curated facts, not a raw HTTP body or a manufacturer assembly CAD."
+      },
+      {
+        "id": "ee05-extension-io-wiki",
+        "url": "https://wiki.seeedstudio.com/epaper_ee05/",
+        "resolvedUrl": "https://wiki.seeedstudio.com/epaper_ee05/",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T18:52:24.253589Z",
+        "bytes": 92664,
+        "sha256": "dab0559b377695880f08d64a9a678edac39b5edc8a1b9120efff7889958998b2",
+        "mediaType": "text/html; charset=utf-8",
+        "file": "ee05-current-wiki.html",
+        "kind": "official-product-documentation",
+        "notes": "Official Extension IO Port section. Source pad geometry and DNP state are in manufacturer PCB, photo confirms unpopulated rows. Mechanical observation only."
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -3063,13 +3916,14 @@
     "Board and panel are placed side by side for debugging. No case, battery, antenna, wire/FPC routing or mechanical mounting pose is invented.",
     "The display is a simple dimensioned glass/debug surface. Flexible-panel bending, adhesives, laminations and connector mating are not simulated. The FPC tail is omitted rather than converted to a solid extension.",
     "Official reference photographs may use a different rotation from the native framebuffer. The model uses the catalog/runtime native orientation.",
-    "Active-window edge registration now follows the retained exact-SKU drawing. Panel layers/adhesive/FPC mating and board-to-panel mounting remain incomplete; separated placement is a viewer convention."
+    "Active-window edge registration now follows the retained exact-SKU drawing. Panel layers/adhesive/FPC mating and board-to-panel mounting remain incomplete; separated placement is a viewer convention.",
+    "J2/J4 DNP rows retain no pin bodies. Previous simplified copper boxes capped14actualPCBdrills; only those caps replaced by source annuli on both*.Cu surfaces. Pad visual thickness.035mm retained estimate, actual plating thickness/finish, solderability, pin functions and mating unverified."
   ],
   "artifacts": {
-    "geometry.bin": "fe1606663772bc749197b48b3e3a1d1518ff42b701468b03181406299edc5220",
+    "geometry.bin": "a84c3a176ba3a168b47157f40abaaf3a3f047da783f2d07a58a3434993d567d6",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "5e6b3303e79cdcfe21d2e1fb70b37ad3419e362569ade2378c50873f78a5be37",
-    "source-manifest.json": "fe3815724c2f75cf3d97876667c3b239ce70bb9d6f7897f2138e27000291ef4a"
+    "model-plan.json": "078d8fd625e140ec746c3648e24c144c114f2c26ce0b67a2b66ffb76a27182c9",
+    "source-manifest.json": "21e12b9d63d9cc119d972d8875a353edb5b841eea15a3edd23d6ef59a7b71f98"
   },
   "sharedArtifacts": {
     "seeed-xiao-epaper-ee05/source.kicad_pcb": "d0ce11e9614c2b99285e122155a4e05be5ca145291c3e11b423de0a11c07f86c",
@@ -3163,6 +4017,346 @@
       "allowConnections": false,
       "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
       "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+    },
+    {
+      "id": "io-j2-pads",
+      "type": "2.54mm-solder-pad-row",
+      "parentPart": "io-j2-pads-4-front",
+      "positionMm": [
+        9.479011999999992,
+        15.471177000000012,
+        0.8350000000000001
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0.0,
+        -1.0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.11401199999999,
+          23.091177000000016,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          23.091177000000016,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          23.726177000000018,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          22.456177000000014,
+          0.8350000000000001
+        ],
+        [
+          10.11401199999999,
+          20.55117700000001,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          20.55117700000001,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          21.18617700000001,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          19.91617700000001,
+          0.8350000000000001
+        ],
+        [
+          10.11401199999999,
+          18.011177000000018,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          18.011177000000018,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          18.64617700000002,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          17.376177000000016,
+          0.8350000000000001
+        ],
+        [
+          10.11401199999999,
+          15.471177000000012,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          15.471177000000012,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          16.106177000000013,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          14.836177000000012,
+          0.8350000000000001
+        ],
+        [
+          10.11401199999999,
+          12.931177000000005,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          12.931177000000005,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          13.566177000000005,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          12.296177000000005,
+          0.8350000000000001
+        ],
+        [
+          10.11401199999999,
+          10.391177000000013,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          10.391177000000013,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          11.026177000000013,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          9.756177000000013,
+          0.8350000000000001
+        ],
+        [
+          10.11401199999999,
+          7.851177000000007,
+          0.8350000000000001
+        ],
+        [
+          8.84401199999999,
+          7.851177000000007,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          8.486177000000007,
+          0.8350000000000001
+        ],
+        [
+          9.47901199999999,
+          7.216177000000007,
+          0.8350000000000001
+        ]
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png",
+        "ee05-extension-io-wiki"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-PCB-seven-exposed-plated-holes-and-same-SKU-unpopulated-photo",
+      "notes": "J2:7bare plated holes at2.54mm pitch. Source marks headerDNP and photos show unpopulated holes; no male pins, connector mating or electrical routing added.28sample points are actual source annulus mids, not invented9point lip grid."
+    },
+    {
+      "id": "io-j4-pads",
+      "type": "2.54mm-solder-pad-row",
+      "parentPart": "io-j4-pads-4-front",
+      "positionMm": [
+        31.779011999999998,
+        15.51117700000002,
+        0.8350000000000001
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          32.414012,
+          7.891177000000027,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          7.891177000000027,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          8.526177000000027,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          7.256177000000028,
+          0.8350000000000001
+        ],
+        [
+          32.414012,
+          10.43117700000002,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          10.43117700000002,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          11.06617700000002,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          9.79617700000002,
+          0.8350000000000001
+        ],
+        [
+          32.414012,
+          12.971177000000012,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          12.971177000000012,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          13.606177000000011,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          12.336177000000012,
+          0.8350000000000001
+        ],
+        [
+          32.414012,
+          15.511177000000018,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          15.511177000000018,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          16.14617700000002,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          14.876177000000018,
+          0.8350000000000001
+        ],
+        [
+          32.414012,
+          18.051177000000024,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          18.051177000000024,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          18.686177000000026,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          17.416177000000022,
+          0.8350000000000001
+        ],
+        [
+          32.414012,
+          20.591177000000016,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          20.591177000000016,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          21.226177000000018,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          19.956177000000014,
+          0.8350000000000001
+        ],
+        [
+          32.414012,
+          23.131177000000022,
+          0.8350000000000001
+        ],
+        [
+          31.144012,
+          23.131177000000022,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          23.766177000000024,
+          0.8350000000000001
+        ],
+        [
+          31.779012,
+          22.49617700000002,
+          0.8350000000000001
+        ]
+      ],
+      "sourceIds": [
+        "pcb-layout",
+        "ee05-pin-png",
+        "ee05-extension-io-wiki"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-PCB-seven-exposed-plated-holes-and-same-SKU-unpopulated-photo",
+      "notes": "J4:7bare plated holes at2.54mm pitch. Source marks headerDNP and photos show unpopulated holes; no male pins, connector mating or electrical routing added.28sample points are actual source annulus mids, not invented9point lip grid."
     }
   ]
 }

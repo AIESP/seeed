@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-spec"
   ],
-  "updatedAt": "2026-11-22T09:17:02Z",
+  "updatedAt": "2026-12-01T20:01:20Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -158,6 +158,82 @@
         "official-hub"
       ],
       "notes": "No screen resolution, framebuffer, panel BUSY or panel image is claimed for this SKU."
+    },
+    {
+      "id": "round05-derived-model-mechanical-review",
+      "label": "后续派生模型绑定及已验证机械子任务",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-xiao-epaper-ee05/model.json",
+        "geometryUrl": "./assets/seeed-xiao-epaper-ee05/geometry.bin",
+        "modelSha256": "032cafd84d0b39cf297cd4ae4aa71e37b003896d172433d7b5721475ddfb3b75",
+        "geometrySha256": "0c02e7fb12889c946d745f53199fe9c11a8b236476b76c26d75e1f4df01622cd",
+        "modelPlanSha256": "e00a0238b97361cf8ba3413c89d7d773247b874168aa3bcf9454bad440b4f32f",
+        "sourceManifestSha256": "5550b012d8a2b59c18153a4cffe25b25398dec41d41e3fe2413547964714c685",
+        "frozenModelEvidence": {
+          "planPath": "docs/platform/evidence/seeed-ee05-io-pad-holes-20261202/ee05-io-change-plan.json",
+          "planSha256": "d499f4d205dbc47ae20a487889a1acdf94ef92ca6f4b1deeb5f459faa04b0602"
+        },
+        "mechanicalReview": {
+          "scope": "EE05sourceJ2/J4 DNP barepad holes and observationanchors only",
+          "boardRevision": "V1.11",
+          "rows": [
+            "J2",
+            "J4"
+          ],
+          "anchorIds": [
+            "io-j2-pads",
+            "io-j4-pads"
+          ],
+          "holesPerRow": 7,
+          "pitchMm": 2.54,
+          "padOuterSizeMm": [
+            1.651,
+            1.651
+          ],
+          "drillDiameterMm": 0.889,
+          "sourceRawPCB": {
+            "archiveSourceId": "pcb-source",
+            "archiveMember": "XIAO ePaper Display Board EE05_V1.11.kicad_pcb",
+            "originalExtractedSha256": "77845e518285c850fe31eaa77d55bd2182edbd184ce0ec1d7b6e7affb7048988",
+            "retainedSanitizedSha256": "d0ce11e9614c2b99285e122155a4e05be5ca145291c3e11b423de0a11c07f86c",
+            "geometryOrElectricalValuesChangedBySanitization": false
+          },
+          "copperRenderThicknessMm": 0.035,
+          "copperThicknessBasis": "Existingpreviewestimate,notmeasuredplating",
+          "populatedHeaderBodyAdded": false,
+          "validation": {
+            "eightRigidInspectionStates": 8,
+            "holeRaysBeforeClear": 0,
+            "holeRaysAfterClear": 224,
+            "sourceAnnulusHits": 896,
+            "actualFocusSamplesPerRow": 28,
+            "finiteClear": 12,
+            "finiteViewports": 12,
+            "separateCarrierMotionRestoreChecks": 2
+          },
+          "familyCountCorrection": "OnebareEE05 plus11panelkits=12targets; older3031text saying other12kits was corrected in frozenb597errata, not rewritten",
+          "limitations": [
+            "Allothernativeparts/AA/panelpose/inspection exactunchanged",
+            "Originalkits panel-plan/rim disagreement remains; unusedlegacyrimbytes kept for strictnegative rebuild",
+            "No maleheader/mating/electrical/firmware certification; module/USB/packageheight UNKNOWN remains"
+          ],
+          "sourceIds": [
+            "pcb-source",
+            "round05-ee05-bare-pad-photo",
+            "round05-ee05-extension-wiki"
+          ]
+        },
+        "wholeProductMechanicalComplete": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "pcb-source",
+        "round05-ee05-bare-pad-photo",
+        "round05-ee05-extension-wiki"
+      ],
+      "method": "读取冻结厂家CAD/PCB/同SKU照片或视频及既有数字/实际WebGL报告；本条绑定精确after资产SHA，仅记录已通过的机械子任务。保持原raw assets/facts/sources/unknown/runtime不变，不把派生模型当厂家原文。",
+      "uncertainty": "仅PCB导孔/铜环和观察锚点已修；0.035mm铜厚及其他简化封装仍是预览估算。套件原屏面/摆放未改变，历史panel-plan/rim差异没有由本次IO修复关闭。"
     }
   ],
   "sources": [
@@ -358,6 +434,34 @@
       "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
       "kind": "upstream-source-code",
       "status": "linked"
+    },
+    {
+      "id": "round05-ee05-bare-pad-photo",
+      "title": "EE05同SKU未焊接IO排的官方照片",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE05/EE05_Pin.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE05/EE05_Pin.png",
+      "kind": "official-reference-photo",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T08:57:05.767245Z",
+      "sha256": "69f9075ab4d852ca72a6a7b477c76e534a4ccef975b7e02f169c65cc0ca8830b",
+      "bytes": 457399,
+      "mediaType": "image/png",
+      "archiveName": "round05-ee05-bare-pad-photo-69f9075ab4d8.png",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-ee05-extension-wiki",
+      "title": "EE05 ExtensionIO官方说明实际收据",
+      "url": "https://wiki.seeedstudio.com/epaper_ee05/",
+      "resolvedUrl": "https://wiki.seeedstudio.com/epaper_ee05/",
+      "kind": "official-product-documentation",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T18:52:24.253589Z",
+      "sha256": "dab0559b377695880f08d64a9a678edac39b5edc8a1b9120efff7889958998b2",
+      "bytes": 92664,
+      "mediaType": "text/html; charset=utf-8",
+      "archiveName": "round05-ee05-extension-wiki-dab0559b3776.html",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
     }
   ],
   "revisions": [],
@@ -439,6 +543,7 @@
   "collectionNotes": [
     "Fetched sources identify actual original HTTP bodies with final URL, UTC, bytes and SHA-256. Linked/failed sources do not invent body receipts.",
     "A pinned firmware image and a source-based model do not establish complete runtime or physical-hardware validation.",
-    "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates."
+    "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates.",
+    "补入独立fact round05-derived-model-mechanical-review，仅记录冻结模型SHA和明确子任务范围；原raw资产、旧事实/来源/未知与运行状态完整保留，非整机机械或固件完成。"
   ]
 }

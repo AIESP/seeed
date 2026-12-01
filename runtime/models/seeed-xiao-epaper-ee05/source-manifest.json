@@ -114,5 +114,18 @@
     "url": "https://wiki.seeedstudio.com/epaper_ee05/",
     "kind": "manufacturer-specification",
     "notes": "Official source page links the retained PCB archive and identifies this board revision; raw-page HTTP receipts are separately preserved in the product research evidence."
+  },
+  {
+    "id": "ee05-extension-io-wiki",
+    "url": "https://wiki.seeedstudio.com/epaper_ee05/",
+    "resolvedUrl": "https://wiki.seeedstudio.com/epaper_ee05/",
+    "status": "fetched",
+    "fetchedAt": "2026-12-01T18:52:24.253589Z",
+    "bytes": 92664,
+    "sha256": "dab0559b377695880f08d64a9a678edac39b5edc8a1b9120efff7889958998b2",
+    "mediaType": "text/html; charset=utf-8",
+    "file": "ee05-current-wiki.html",
+    "kind": "official-product-documentation",
+    "notes": "Official Extension IO Port section. Source pad geometry and DNP state are in manufacturer PCB, photo confirms unpopulated rows. Mechanical observation only."
   }
 ]

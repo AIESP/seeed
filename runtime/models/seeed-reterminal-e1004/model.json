@@ -20,13 +20,13 @@
       "boundsMm": [
         [
           -155.5,
-          -188.0,
-          -20.0
+          -188,
+          -20
         ],
         [
           155.5,
-          188.0,
-          20.0
+          188,
+          20
         ]
       ]
     },
@@ -45,12 +45,12 @@
       "boundsMm": [
         [
           -147.5,
-          -180.0,
+          -180,
           16.5
         ],
         [
           147.5,
-          180.0,
+          180,
           18.5
         ]
       ]
@@ -66,16 +66,16 @@
       "sourceFile": null,
       "sourceComponents": [],
       "byteOffset": 4608,
-      "vertexCount": 36,
+      "vertexCount": 96,
       "boundsMm": [
         [
           -147.5,
-          -180.0,
+          -180,
           -17.5
         ],
         [
           147.5,
-          180.0,
+          180,
           -15.5
         ]
       ]
@@ -90,18 +90,18 @@
       ],
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 5472,
-      "vertexCount": 36,
+      "byteOffset": 6912,
+      "vertexCount": 156,
       "boundsMm": [
         [
           29.5,
-          -90.0,
-          -20.0
+          -90,
+          -20
         ],
         [
           124.5,
-          90.0,
-          -17.0
+          90,
+          -17
         ]
       ]
     },
@@ -115,7 +115,7 @@
       ],
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 6336,
+      "byteOffset": 10656,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -129,6 +129,35 @@
           16.5
         ]
       ]
+    },
+    {
+      "name": "tf-socket-native-ST-TF-003J",
+      "color": "#a8afaf",
+      "role": "component",
+      "sourceFile": "../seeed-reterminal-sticky/source.stp",
+      "sourceComponents": [
+        323
+      ],
+      "byteOffset": 11520,
+      "vertexCount": 205032,
+      "boundsMm": [
+        [
+          41.0,
+          -54.525001525878906,
+          -15.6850004196167
+        ],
+        [
+          55.99958038330078,
+          -38.474998474121094,
+          -13.234999656677246
+        ]
+      ],
+      "sourceIds": [
+        "tf-native-cad",
+        "official-e1004-schematic",
+        "official-e1004-sd-replacement-video"
+      ],
+      "notes": "Exact same-part connector only; E1004 board coordinates are estimated from its own card-replacement video. No other Sticky PCB or assembly is transferred."
     }
   ],
   "derivedParts": [
@@ -264,6 +293,37 @@
         "official-e1004-schematic"
       ],
       "housingVariant": "recessed"
+    },
+    {
+      "id": "rear-expansion-j3",
+      "kind": "connector-visual",
+      "connectorType": "2.54mm-female-header",
+      "allowConnections": false,
+      "geometry": {
+        "centerMm": [
+          45,
+          -21.5,
+          -20.2
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ],
+        "rows": 4,
+        "cols": 2,
+        "pitchMm": 2.54,
+        "widthMm": 5.48,
+        "heightMm": 10.3,
+        "depthMm": 6.5
+      },
+      "basis": "same-SKU-photo-explicit-position-and-depth-estimate-with-schematic-part-identity",
+      "notes": "Single J3 ST-FH-254-0148-2*4P female header identified on official schematic and same-SKU rear photograph. Adjacent white8-square graphic is a pin map, not a second connector. Pitch2.54 follows connector part family; housing/depth and coordinates are visual estimates, position review bound±5mm. No pin1 or mating certification. Source-label crosswalk: current Wiki calls this same eight-hole headerJ2; V1.0 schematicp6 calls itJ3. Keep one physical carrier and stable expansion-j3 ID. The V1.0 schematic J2=60P FPC fact is version-scoped.",
+      "sourceIds": [
+        "reference-overview-png",
+        "official-rtc-teardown",
+        "official-e1004-schematic"
+      ]
     }
   ],
   "dimensions": {
@@ -318,7 +378,9 @@
         "id": "pcba",
         "parts": [
           "pcb-unknown",
-          "rear-usb-c-visual"
+          "rear-usb-c-visual",
+          "rear-expansion-j3",
+          "tf-socket-native-ST-TF-003J"
         ],
         "offsetMm": [
           0,
@@ -329,17 +391,12 @@
           "official-rtc-teardown",
           "official-e1004-schematic"
         ],
-        "notes": "The estimated PCB and its upright USB-C receptacle retain their common seating geometry. The manufacturer video shows the access cover opening over the board."
+        "notes": "The estimated PCB and its upright USB-C receptacle retain their common seating geometry. The manufacturer video shows the access cover opening over the board. The restored TF socket is rigid with this same board carrier; cover removal is required for physical card access."
       },
       {
         "id": "rear-housing",
         "parts": [
-          "rear-panel",
-          "electronics-cover",
-          "rear-fastener-34-84",
-          "rear-fastener-120-84",
-          "rear-fastener-34--84",
-          "rear-fastener-120--84"
+          "rear-panel"
         ],
         "offsetMm": [
           0,
@@ -353,34 +410,54 @@
           "official-rtc-teardown"
         ],
         "notes": "The modeled rear panel travels with its electronics access cover and visible fastener heads."
+      },
+      {
+        "id": "access-cover",
+        "parts": [
+          "electronics-cover",
+          "rear-fastener-34-84",
+          "rear-fastener-120-84",
+          "rear-fastener-34--84",
+          "rear-fastener-120--84"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -65
+        ],
+        "sourceIds": [
+          "official-rtc-teardown",
+          "reference-overview-png"
+        ],
+        "notes": "Same-SKU video shows the screwed electronics access cover removable above the board. Declared inspection viewing offset only; fixed rear panel is a separate carrier, not falsely filled across the board opening."
       }
     ]
   },
   "sourceTransform": {
     "matrixRows": [
       [
-        1.0,
-        0.0,
-        0.0,
-        0.0
+        1,
+        0,
+        0,
+        0
       ],
       [
-        0.0,
-        1.0,
-        0.0,
-        0.0
+        0,
+        1,
+        0,
+        0
       ],
       [
-        0.0,
-        0.0,
-        1.0,
-        0.0
+        0,
+        0,
+        1,
+        0
       ],
       [
-        0.0,
-        0.0,
-        0.0,
-        1.0
+        0,
+        0,
+        0,
+        1
       ]
     ],
     "scale": 1,
@@ -475,10 +552,49 @@
       },
       {
         "id": "official-e1004-schematic",
-        "status": "linked",
+        "status": "fetched",
         "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
         "kind": "manufacturer-schematic",
-        "notes": "USB1 is listed as the U263-16XN-4BQC65 surface-mount receptacle."
+        "notes": "Page6 J3 ST-FH-254-0148-2*4P identifies the single exposed2x4 header. Page7 ST-TF-003J identifies a separate internal TF socket; its direction is not inferred from this schematic.",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+        "bytes": 2420878,
+        "sha256": "a3e2666b18fb10cc61fd0e05d2bc1d0870ec56bfc928ff192db78f1aa9e5d104",
+        "mediaType": "application/pdf",
+        "fetchedAt": "2026-12-01T17:10:44.497863+00:00"
+      },
+      {
+        "id": "tf-native-cad",
+        "file": "source.stp",
+        "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T06:52:19.828161Z",
+        "mediaType": "application/octet-stream",
+        "bytes": 27407586,
+        "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+        "kind": "manufacturer-cad",
+        "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+        "sharedAssetProductId": "seeed-reterminal-sticky",
+        "notes": "Transfer only named ST-TF-003J_1_1 native component323, matching E1004 schematic ST-TF-003J. Whole PCB/housing/other SKU geometry not used."
+      },
+      {
+        "id": "official-e1004-sd-replacement-video",
+        "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+        "bytes": 15069537,
+        "sha256": "d4eb5e6faa8d932fd91a33ee7d04adf574ff57ec149cda9dc9f1ad0530ecbb26",
+        "mediaType": "video/mp4",
+        "fetchedAt": "2026-12-01T17:28:47.748996+00:00"
+      },
+      {
+        "id": "official-e1004-current-wiki",
+        "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+        "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+        "bytes": 96529,
+        "sha256": "e2b7ad994649bbba72dfd68b33ec8dec08ab30f8a748c0443c8570ea5c09023b",
+        "mediaType": "text/html; charset=utf-8",
+        "fetchedAt": "2026-12-01T17:29:28.526253+00:00",
+        "notes": "Wiki calls expansion headerJ2 while V1.0 schematic calls same partJ3. Dedicated replacement video explicitly shows internalTF access after cover removal. Original raw HTML held task-output only."
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -496,18 +612,20 @@
     "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
     "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
     "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
-    "No official CAD model was found in the consulted official resources. This is a dimensioned photo reconstruction, not manufacturer CAD.",
+    "No official full E1004 assembly CAD model was found in the consulted official resources. This is a dimensioned photo reconstruction, not manufacturer CAD.",
     "Outer311×376×40mm envelope follows published dimensions. Frame width, bevel, mat, rear electronics cover, fasteners and port placement are estimates from two official views.",
     "Internal PCB and mechanical attachments are unknown; no hidden circuitry, mounting holes or threads are invented.",
-    "The official photos show different perspective and apparent proportions; no orthographic camera calibration, side-view measurement or manufacturing-fit claim is made."
+    "The official photos show different perspective and apparent proportions; no orthographic camera calibration, side-view measurement or manufacturing-fit claim is made.",
+    "Restored J3 and rear service/USB apertures follow same-SKU photograph and manufacturer video. Existing enclosure dimensions/board placement are still photo estimates; J3 coordinate review bound±5mm and stock housing/depth are explicit estimates. Exact AA, microSD XY/seating/lip calibration, hidden support shape, pin1/mating and optical details remain unresolved.",
+    "Internal TF restored from same-part ST-TF-003J native CAD with same-SKU replacement-video registration; requires real access-cover removal. Exact E1004 board shape/supports, seating Z and XY remain estimated. No whole Sticky PCB transfer, calibrated lip/contact/pin1, mating, electrical or firmware certification."
   ],
   "artifacts": {
     "reference-front.jpeg": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
     "reference-overview.png": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
-    "geometry.bin": "dfba35513afa9f4d777a833cb359b57f318e7d9096bd729d1afc932df0d9b5c9",
+    "geometry.bin": "a7cbcc88e84ea5019b951a7dcd5b5030a243b8be1a802f62b1c9386f02864259",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "b327f130576fce3974dc6bf0abbaef41dc2b344365f2155dacc48acfcf2da7ef",
-    "source-manifest.json": "6a44ddf0285d68411ab7b7928107641162f0489cdb18217618158f50a24da352"
+    "model-plan.json": "c4e867dfa8f99670047180e5af3ecb2d93c7219342f016c8c3331b49b65c931a",
+    "source-manifest.json": "ab82f3f4b1383fb66d1129ee04122c43da338bc73868707c58a08cc7fe6cb90b"
   },
   "connectorAnchors": [
     {
@@ -537,6 +655,62 @@
       "allowConnections": false,
       "basis": "existing-photo-estimated-mouth-parent-local",
       "notes": "Origin of existing upright rear USB visual. Parent carries its 180-degree Y rotation, so local +Z points outward toward model -Z. No duplicate socket geometry."
+    },
+    {
+      "id": "expansion-j3",
+      "type": "8-pin-header",
+      "parentPart": "rear-expansion-j3",
+      "positionMm": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "reference-overview-png",
+        "official-rtc-teardown",
+        "official-e1004-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "same-SKU-physical-J3-observation-photo-estimate",
+      "notes": "Origin of actual restored single J3 visual, with local+Z along outward model−Z. Actual helper supplies40 bore observation samples. Coordinates/housing depth are estimated; no duplicate socket, pin1 or connection certification. Wiki J2 and V1.0 SCH J3 identify this same physical header; stable ID retained, no second connector."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "tf-socket-native-ST-TF-003J",
+      "positionMm": [
+        40.999999378309404,
+        -46.49999999999999,
+        -14.459999985664838
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        0,
+        -1
+      ],
+      "sourceIds": [
+        "tf-native-cad",
+        "official-e1004-schematic",
+        "official-e1004-sd-replacement-video"
+      ],
+      "allowConnections": false,
+      "basis": "same-part-CAD-body-mouth-extremum-registered-to-same-SKU-removal-video",
+      "notes": "Dedicated E1004 replacement video shows the card removed/inserted from photograph+X, outward model−X. Requires removing the actual electronics cover. The carrier is the restored exact ST-TF-003J native body; root coordinates use existingUNKNOWN board/photo registration (±5mm). Body extremum is not a calibrated contact/lip plane, pin1 or mating proof. Native CAD has no runtime bore focus samples; use actual center fallback, do not invent9 points."
     }
   ]
 }
