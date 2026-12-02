@@ -1657,6 +1657,27 @@
       }
     },
     {
+      "path": "web/platform/assets/seeed-xiao-ips-147/alps-skta-datasheet.pdf",
+      "addedAfterImport": true,
+      "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+      "bytes": 174603,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/84/84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9.pdf"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-xiao-ips-147/ips147-kicad.zip",
       "addedAfterImport": true,
       "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
@@ -1726,12 +1747,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-147/model-plan.json",
-      "sha256": "1b04f18f2fbad79056962f746dd5e41614f9a1728ec9be88876c7e97e3071ba2",
-      "bytes": 65037,
+      "sha256": "0e1b588e12526612f2384063f10b1d28e2c4890529a9052ac897dfcf518a96cc",
+      "bytes": 72848,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/1b/1b04f18f2fbad79056962f746dd5e41614f9a1728ec9be88876c7e97e3071ba2.json"
+        "path": "objects/0e/0e1b588e12526612f2384063f10b1d28e2c4890529a9052ac897dfcf518a96cc.json"
       },
       "migrationSource": {
         "sha256": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
@@ -1755,6 +1776,14 @@
           "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
           "sourceArtifactSha256": "1b04f18f2fbad79056962f746dd5e41614f9a1728ec9be88876c7e97e3071ba2",
           "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "0e1b588e12526612f2384063f10b1d28e2c4890529a9052ac897dfcf518a96cc",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
         }
       ]
@@ -2090,8 +2119,8 @@
     },
     {
       "path": "controllers/seeed-xiao-ips-147/index.json",
-      "sha256": "c825779b44c371b49db18fc0b36839f34d84cea187e4ceeb010fb981f81417c0",
-      "bytes": 5453
+      "sha256": "9a533b2e93029c6a31c1109b8beae92ca5652614a88dcba3afaab3c13324f1a9",
+      "bytes": 6861
     },
     {
       "path": "shared/model-owners.json",
@@ -2112,6 +2141,11 @@
       "path": "shared/source-archives-round09-nine-role.json",
       "sha256": "7f12e50f8af450f9f8831cc05dd478e0fa6debe2bc7445661c4c132abb4ec03c",
       "bytes": 14605
+    },
+    {
+      "path": "shared/source-archives-next10-seven-role.json",
+      "sha256": "3eabbfe05693d47d62b2fc5ebc8782a1da6ca7bdf60ed69095f07e60f4cc39da",
+      "bytes": 16561
     }
   ]
 }
