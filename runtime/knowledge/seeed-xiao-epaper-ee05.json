@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-spec"
   ],
-  "updatedAt": "2026-12-01T20:01:20Z",
+  "updatedAt": "2026-12-01T23:15:06Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -234,6 +234,177 @@
       ],
       "method": "读取冻结厂家CAD/PCB/同SKU照片或视频及既有数字/实际WebGL报告；本条绑定精确after资产SHA，仅记录已通过的机械子任务。保持原raw assets/facts/sources/unknown/runtime不变，不把派生模型当厂家原文。",
       "uncertainty": "仅PCB导孔/铜环和观察锚点已修；0.035mm铜厚及其他简化封装仍是预览估算。套件原屏面/摆放未改变，历史panel-plan/rim差异没有由本次IO修复关闭。"
+    },
+    {
+      "id": "phase6-derived-model-mechanical-review",
+      "label": "第六批派生模型绑定与机械子任务范围",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-xiao-epaper-ee05/model.json",
+        "geometryUrl": "./assets/seeed-xiao-epaper-ee05/geometry.bin",
+        "modelSha256": "96336c8bf5162cbaff72c2555cc2605d32cf8e9a0024061abb667a75b3645038",
+        "geometrySha256": "8b4bef41f3cf45a713665a1dc3b2789087db1c7e2aad958ae7f7265a37fd2159",
+        "modelPlanSha256": "aa271123a8c88949a163d900dc60b3d7eb25ecbe8b3ee29fcfc1d0640d342f91",
+        "sourceManifestSha256": "2cab71431068c1be0a458cddd9b44c6d661dda37d0f3f1106cbf4858499208a7",
+        "unchangedRenderAssets": [
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee05/unknown-module.svg",
+            "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a"
+          }
+        ],
+        "frozenModelEvidence": {
+          "commit": "8cc856174123881a3a15d34629bbfece60ec7fd2",
+          "planPath": "docs/platform/evidence/seeed-ee-plus-usb-feature-corrective-20261202/products/seeed-xiao-epaper-ee05/change-plan.json",
+          "planSha256": "af6e64f2661ab4a69f33b4d5a3cbe89848d8438c64615a9cba5f011f16df4866",
+          "aggregatePlanPath": "docs/platform/evidence/seeed-ee-plus-usb-feature-corrective-20261202/aggregate-change-plan.json",
+          "aggregatePlanSha256": "32c9c8c9a3692e70e25c162b07cf8d477b675715a705b59929cb609f441e504a",
+          "HOLDpredecessorNotStandaloneAdoptable": true
+        },
+        "mechanicalReview": {
+          "scope": "SourcePlusPCB modulebody + actual sameMPNnativeUSB feature datum; family-specific existing FPC/IO subtasks only",
+          "family": "ee05",
+          "modulePCB": {
+            "sourceRevision": "XIAOESP32S3PlusV1.1",
+            "dimensionsMm": [
+              17.78,
+              21.135,
+              1.6
+            ],
+            "internalEdgeCutSlots": 2,
+            "sourceDrills": 43,
+            "includesUSBMountOvalDrills": 4,
+            "edgeCastellations": 23,
+            "hostModuleBottomMm": 1.0,
+            "hostPCBGapMm": 0.2,
+            "hostMountHeightBasis": "priorpreviewestimate retained, not manufacturerstackmeasurement"
+          },
+          "USB": {
+            "sameMPN": "UBF31-0171",
+            "nativeReference": "OnlyBeagleJ14; no otherboardcomponents transferred",
+            "canonicalDatumTranslationMm": [
+              -0.04999999179732195,
+              0,
+              0.004799973788081946
+            ],
+            "canonicalMouthMm": [
+              -7.35,
+              0,
+              1.605
+            ],
+            "innerOpeningMm": [
+              8.64,
+              2.91
+            ],
+            "actualFocusSamples": 5,
+            "finiteViewportClear": 6,
+            "finiteViewportCount": 6,
+            "rootRigidProbePoses": 2,
+            "inspectionProbeProgress": [
+              0,
+              0.5,
+              1,
+              0
+            ],
+            "actualShortEntryProbeMm": 0.1,
+            "actualFrontWallHits": 32,
+            "mountLegResidual": {
+              "frontBendLateralExcessMm": 0.03354040164495847,
+              "depthBelowSeatMm": 0.0008388724081342261,
+              "sampledPointsDeeperThanMm": 0.01,
+              "deeperSamplesInsideOwnOvalDrills": true,
+              "zeroIntersectionClaimed": false
+            },
+            "sourceProtrusionConflictMm": {
+              "PlusOwnPCBFeatureFit": 1.5084,
+              "factoryOrdinaryS3CAD": 1.5269811501539259,
+              "seriesTable": 1.8,
+              "seriesTableTolerance": 0.1,
+              "priorUncalibratedLibraryOrigin": 1.4584
+            },
+            "sourcePartNormalsAndAllOtherGeometryPreservedByFinalCorrective": true,
+            "matingElectricalFirmwareSupportAdded": false
+          },
+          "AAAndOtherPresentationUnchangedByTheseRepairs": true,
+          "externalPanelInspectionGroups": [],
+          "screenStackFourEdgeAndCarrierDepthComplete": false,
+          "laterUFLCandidatesExcluded": [
+            "c284ffd9dc5836270ba8032a2d2dbe5a35e9d372",
+            "322de72d74ed9bece05439eaf23b0172f93d6d0c"
+          ],
+          "sourcePCBIdentity": {
+            "archiveSourceId": "official-pcb-archive",
+            "archiveMember": "XIAO ePaper Display Board EE05_V1.11.kicad_pcb",
+            "sha256": "77845e518285c850fe31eaa77d55bd2182edbd184ce0ec1d7b6e7affb7048988",
+            "retained": {
+              "sha256": "d0ce11e9614c2b99285e122155a4e05be5ca145291c3e11b423de0a11c07f86c",
+              "bytes": 1339439,
+              "transformation": "Normalize only unrelated personal output/model paths; all geometric and electrical values preserved. Original extracted member identity remains above.",
+              "changes": [
+                {
+                  "field": "outputdirectory",
+                  "originalValueSha256": "ddc52d27a94953673ea62f3e08a7eb6fb4f7710deb418a9366ab4d08deeec6ca",
+                  "originalBytes": 95
+                }
+              ]
+            }
+          },
+          "remaining": [
+            "VisibleRFshield/UFL/B2B/keys/other modulecomponents not reconstructed in this8ccsnapshot",
+            "Hostmountheight estimate and installedmodulehardware revision unresolved",
+            "Fullscreen AA/glass/aperture/fouredge/carrier/support stack remains outside these localrepairs"
+          ],
+          "nativeFPC24": {
+            "anchorId": "j1",
+            "partMPN": "FPC0.5K-DH-24WB",
+            "nativeReference": "FPC0_5K-DH-24PWB_1_1 only; sharedsamepart, no StickyPCB transfer",
+            "nativeUnscaled": true,
+            "sourceOpenLatchHeightMm": 3.19984,
+            "sourceBodyBottomMm": 0.75,
+            "hostPCBFrontMm": 0.8,
+            "sourceContactResidualMm": -0.05,
+            "actualSourceOpeningProbeClear": 56,
+            "finiteClear": 6,
+            "fullOpenLatchNotFlattenedToClosePartBox": true
+          },
+          "carriedRound05IO": {
+            "originalFactId": "round05-derived-model-mechanical-review",
+            "factPreservedExact": true,
+            "DNP7HolesPerJ2J4Row": true,
+            "holeRaysClear": 224,
+            "annulusHits": 896,
+            "finiteClear": 12,
+            "copperRenderMmEstimate": 0.035,
+            "malePinsOrMatingAdded": false,
+            "familyCount": "onebare plus11kits=12; historical3031miscount corrected byb597 retained"
+          },
+          "sourceIds": [
+            "pcb-source",
+            "phase6-xiao-plus-pcb",
+            "phase6-usb-cad",
+            "phase6-usb-bom",
+            "phase6-usb-seat-reference",
+            "phase6-usb-schematic",
+            "phase6-series-dimensions",
+            "phase6-fpc24-cad",
+            "phase6-ee05-fpc-connect"
+          ]
+        },
+        "wholeProductMechanicalComplete": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "pcb-source",
+        "phase6-xiao-plus-pcb",
+        "phase6-usb-cad",
+        "phase6-usb-bom",
+        "phase6-usb-seat-reference",
+        "phase6-usb-schematic",
+        "phase6-series-dimensions",
+        "phase6-fpc24-cad",
+        "phase6-ee05-fpc-connect"
+      ],
+      "method": "读取固定8cc完整after资产、厂家PCB/CAD及同SKU图示/视频与已冻Node/实际WebGL报告；实际定位柱/板面配准只平移USB实体。来源差异、图像估算和仍未修实体逐项保留，非全层叠验收。",
+      "uncertainty": "PlusPCB/原生同料号实体与特征配准有明确来源；USB前伸量三来源差异、前腿极浅残差、模块底高估算、EE04跳帽/隐藏腿照片估计及FPC源接触残差均保留。原AA/玻璃/面板摆放未改变，不宣称整机、品牌48项、制造插合或固件完成。"
     }
   ],
   "sources": [
@@ -462,6 +633,124 @@
       "mediaType": "text/html; charset=utf-8",
       "archiveName": "round05-ee05-extension-wiki-dab0559b3776.html",
       "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "phase6-xiao-plus-pcb",
+      "title": "Plus V1.1 官方PCB及尺寸原文",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T20:46:11.787943Z",
+      "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+      "bytes": 678481,
+      "mediaType": "application/zip",
+      "archiveName": "phase6-xiao-plus-pcb-8a90aa5990a8.zip",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。",
+      "httpStatus": 200
+    },
+    {
+      "id": "phase6-usb-cad",
+      "title": "UBF31-0171 同料号J14原生CAD",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T20:58:59.229650Z",
+      "sha256": "5be29efb1f8671d68d44afd1f867d0e852adef74427831f6a33bf78479834cb2",
+      "bytes": 57448168,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "phase6-usb-cad-5be29efb1f86.stp",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE"
+    },
+    {
+      "id": "phase6-usb-bom",
+      "title": "UBF31-0171 元件身份原始BOM",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T20:58:54.989161Z",
+      "sha256": "d56ede54e1ff1dbf78933c9b378c161acb69c399ea848b4c65520947e3ebe63c",
+      "bytes": 15287,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "phase6-usb-bom-d56ede54e1ff.csv",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE"
+    },
+    {
+      "id": "phase6-usb-seat-reference",
+      "title": "厂家USB定位柱与板面基准原CAD归档",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T22:06:42.039344Z",
+      "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+      "bytes": 4382912,
+      "mediaType": "application/zip",
+      "archiveName": "phase6-usb-seat-reference-0d552ed2cc73.zip",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "phase6-usb-schematic",
+      "title": "厂家UBF31-0171型号旁证原理图",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T22:20:04.709246Z",
+      "sha256": "15993097cd695d177af352f4664ca91290a99c833f51d122d1165ef222f9923c",
+      "bytes": 666348,
+      "mediaType": "application/pdf",
+      "archiveName": "phase6-usb-schematic-15993097cd69.pdf",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "phase6-series-dimensions",
+      "title": "厂家系列机械尺寸原文（版本差异保留）",
+      "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T22:01:36.465273Z",
+      "sha256": "6953aacbceab787d0a135b19246d2610b50a26b9fd0b922d46e84c618ac68026",
+      "bytes": 29714002,
+      "mediaType": "application/pdf",
+      "archiveName": "phase6-series-dimensions-6953aacbceab.pdf",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "phase6-fpc24-cad",
+      "title": "同料号24针FPC原生CAD实际收据",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.828161Z",
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "bytes": 27407586,
+      "mediaType": "application/octet-stream",
+      "archiveName": "phase6-fpc24-cad-19d0d37e4771.stp",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。",
+      "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained."
+    },
+    {
+      "id": "phase6-ee05-fpc-connect",
+      "title": "EE05 FPC插接演示实际原文",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE05/Connect.gif",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE05/Connect.gif",
+      "kind": "official-same-SKU-assembly-motion",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T20:08:09.106376Z",
+      "sha256": "d54566e6639d4427d62fd562c41917eb672edaa1c82c68191145b21e49eb96e4",
+      "bytes": 4470356,
+      "mediaType": "image/gif",
+      "archiveName": "phase6-ee05-fpc-connect-d54566e6639d.gif",
+      "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。"
     }
   ],
   "revisions": [],
@@ -544,6 +833,7 @@
     "Fetched sources identify actual original HTTP bodies with final URL, UTC, bytes and SHA-256. Linked/failed sources do not invent body receipts.",
     "A pinned firmware image and a source-based model do not establish complete runtime or physical-hardware validation.",
     "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates.",
-    "补入独立fact round05-derived-model-mechanical-review，仅记录冻结模型SHA和明确子任务范围；原raw资产、旧事实/来源/未知与运行状态完整保留，非整机机械或固件完成。"
+    "补入独立fact round05-derived-model-mechanical-review，仅记录冻结模型SHA和明确子任务范围；原raw资产、旧事实/来源/未知与运行状态完整保留，非整机机械或固件完成。",
+    "追加phase6独立派生fact，绑定8cc最终after及明确机械子任务；原raw资产、事实、来源、未知和运行状态完整保留。第五批IO事实不覆盖；HOLD中间包及后续UFL不混入此模型版本。"
   ]
 }

@@ -1969,12 +1969,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/geometry.bin",
-      "sha256": "10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd",
-      "bytes": 1024128,
+      "sha256": "7d6a613640d61da898e255cfa52b255208b52288f38369db8586169e3b7224ee",
+      "bytes": 3293424,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/10/10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd.bin"
+        "path": "objects/7d/7d6a613640d61da898e255cfa52b255208b52288f38369db8586169e3b7224ee.bin"
       },
       "migrationSource": {
         "sha256": "78034171421c89b72ae4ab834dce05e0e738df83338494816350f41edf72d91d",
@@ -1987,13 +1987,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/model.json",
-      "sha256": "35559514ee49243aef1660f4ffe94402e2fbf39d8295802a2d264b4b92c0cbf5",
-      "bytes": 195191,
+      "sha256": "4c1b1385c14266c13a1cccd5ff434b6d58c1d93976e8bc7ba6ab988f3f24b362",
+      "bytes": 207702,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2010,17 +2016,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "35559514ee49243aef1660f4ffe94402e2fbf39d8295802a2d264b4b92c0cbf5",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/source-manifest.json",
-      "sha256": "30ae0fe1b7826b5069a494d316eb7c60f380289b6ede5e59ca6393848ee7ec05",
-      "bytes": 7821,
+      "sha256": "251db2e8a75bca8fafd271c8720879dac24dd77c1a60bfa93abac7ea138dfe5d",
+      "bytes": 12646,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee02-p133-sp6/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "30ae0fe1b7826b5069a494d316eb7c60f380289b6ede5e59ca6393848ee7ec05",
+        "bytes": 7821,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2065,18 +2109,31 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/geometry.bin",
-      "sha256": "ea82d15bc35681a1b55e7e895b1ed8ad64fd895d0c5d9c98dac0d3c46f6422ad",
-      "bytes": 1017504,
+      "sha256": "5d66276604260a02fb9017b1a3fb397a53f912fd82257ab2d9f4504389b03da3",
+      "bytes": 3289104,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/ea/ea82d15bc35681a1b55e7e895b1ed8ad64fd895d0c5d9c98dac0d3c46f6422ad.bin"
-      }
+        "path": "objects/5d/5d66276604260a02fb9017b1a3fb397a53f912fd82257ab2d9f4504389b03da3.bin"
+      },
+      "migrationSource": {
+        "sha256": "ea82d15bc35681a1b55e7e895b1ed8ad64fd895d0c5d9c98dac0d3c46f6422ad",
+        "bytes": 1017504,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/model.json",
-      "sha256": "c5f6886f92427e30c8550e04df31e375fa66ae15ebbcada755b62ac60d670b46",
-      "bytes": 186390,
+      "sha256": "acb5985cc2f386a7381d432d81682b59c21a49260321e73e4b0f8d8c89fe232c",
+      "bytes": 198912,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2093,17 +2150,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "c5f6886f92427e30c8550e04df31e375fa66ae15ebbcada755b62ac60d670b46",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/source-manifest.json",
-      "sha256": "18a7b8b176e2a0f8fed91d077f9acff8894323de0c5e842f741de19a69b60428",
-      "bytes": 4021,
+      "sha256": "84bc802143f85cec018314f1dfe048466cc2268b917d399ed4ffe9346848c1ee",
+      "bytes": 8846,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee02/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "18a7b8b176e2a0f8fed91d077f9acff8894323de0c5e842f741de19a69b60428",
+        "bytes": 4021,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee02/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2128,12 +2223,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/geometry.bin",
-      "sha256": "f308086b7513a9f03b4caf2e2f91347eb71b621aa358e70f072df9c3c3248a9d",
-      "bytes": 1466208,
+      "sha256": "ad4366a675db7fbc91facfa74a0ceca17b25fe64c9432e29b053753a3ed0affa",
+      "bytes": 3735504,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/f3/f308086b7513a9f03b4caf2e2f91347eb71b621aa358e70f072df9c3c3248a9d.bin"
+        "path": "objects/ad/ad4366a675db7fbc91facfa74a0ceca17b25fe64c9432e29b053753a3ed0affa.bin"
       },
       "migrationSource": {
         "sha256": "d247c8f127c744478fa9eba82123e1a93554101ff62b3235a04ce944d18b79a1",
@@ -2146,13 +2241,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "f308086b7513a9f03b4caf2e2f91347eb71b621aa358e70f072df9c3c3248a9d",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/model.json",
-      "sha256": "70a6a4928f99c64a4c1fa4c5aec9491fef3ea6b47c8153bd8a0359cf713ed810",
-      "bytes": 294340,
+      "sha256": "ca7e89a2290de03b143d9d06d9977b11a363b6cb39fec3fec336c2638c4c3c63",
+      "bytes": 306751,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2169,17 +2270,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "70a6a4928f99c64a4c1fa4c5aec9491fef3ea6b47c8153bd8a0359cf713ed810",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/source-manifest.json",
-      "sha256": "9fb2cf5d1d2228fac54a8e62884e745f92888875fb5721af6e41836705a37411",
-      "bytes": 8034,
+      "sha256": "ac48ab74b11f9cd890b80c5b4e295d098cc81187d5651a53ac9b0f933be8f0a5",
+      "bytes": 12859,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee03-p103-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "9fb2cf5d1d2228fac54a8e62884e745f92888875fb5721af6e41836705a37411",
+        "bytes": 8034,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2224,18 +2363,31 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/geometry.bin",
-      "sha256": "fe1201d7235299306be289730c848467f6c0ba89cb675bc41a1bb252eed567f3",
-      "bytes": 1459584,
+      "sha256": "dcdb85effe9e2ebf251fd1893c3001dc834146afb9b549328093219812f18f90",
+      "bytes": 3731184,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/fe/fe1201d7235299306be289730c848467f6c0ba89cb675bc41a1bb252eed567f3.bin"
-      }
+        "path": "objects/dc/dcdb85effe9e2ebf251fd1893c3001dc834146afb9b549328093219812f18f90.bin"
+      },
+      "migrationSource": {
+        "sha256": "fe1201d7235299306be289730c848467f6c0ba89cb675bc41a1bb252eed567f3",
+        "bytes": 1459584,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/model.json",
-      "sha256": "781f4f5821663e8f1cd12fa81922613370fdb437adfa637a6b5145ccd6fe3600",
-      "bytes": 285689,
+      "sha256": "f37e5dd0ae426ca4cd700eaa36009c34fbe6b1943caf54f648da49936b8f28a8",
+      "bytes": 298152,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2252,17 +2404,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "781f4f5821663e8f1cd12fa81922613370fdb437adfa637a6b5145ccd6fe3600",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/source-manifest.json",
-      "sha256": "2fceae668d146a8aa45599d87a8a7fb31ab67c0fb6f7fd8e1d276ae7f9de15f5",
-      "bytes": 4232,
+      "sha256": "66d911870b834643c0b1a92981c08592deb4c3b731a9c330fad4e43010141814",
+      "bytes": 9057,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee03/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "2fceae668d146a8aa45599d87a8a7fb31ab67c0fb6f7fd8e1d276ae7f9de15f5",
+        "bytes": 4232,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2287,12 +2477,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/geometry.bin",
-      "sha256": "bc6d18854d1f5119a9c64caeb94eaadb2d38534e8e004851b8c61e35d5d81515",
-      "bytes": 1009440,
+      "sha256": "5fd0a935bc7df1be7fb1266dfefe1d7718381bdf67e0536ff3b82ed6e0b3e4a7",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/bc/bc6d18854d1f5119a9c64caeb94eaadb2d38534e8e004851b8c61e35d5d81515.bin"
+        "path": "objects/5f/5fd0a935bc7df1be7fb1266dfefe1d7718381bdf67e0536ff3b82ed6e0b3e4a7.bin"
       },
       "migrationSource": {
         "sha256": "59ee4bb9919158cd8e204769ef281e85c38a104e83f5a1367fbb9372c57ab0d8",
@@ -2305,13 +2495,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "bc6d18854d1f5119a9c64caeb94eaadb2d38534e8e004851b8c61e35d5d81515",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/model.json",
-      "sha256": "39a12db74c0d21af280431a9102cbc13091eff5afa7966c629e995c9291267f4",
-      "bytes": 165706,
+      "sha256": "7059f6ecc83be7e565e831f0aa7a322b9afcf212d55b7a37ce9cc0830e529591",
+      "bytes": 196237,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2328,17 +2524,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "39a12db74c0d21af280431a9102cbc13091eff5afa7966c629e995c9291267f4",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/source-manifest.json",
-      "sha256": "9fc49043080d8ca890f5e685bebc0725af9e4219670abfecb58999d2c755e7f0",
-      "bytes": 7787,
+      "sha256": "d7e53f1c1597a97794a2d9056a722517eca9dedfa2128b41b428e1e184d41cc9",
+      "bytes": 17377,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0154-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "9fc49043080d8ca890f5e685bebc0725af9e4219670abfecb58999d2c755e7f0",
+        "bytes": 7787,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2363,12 +2597,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/geometry.bin",
-      "sha256": "358ff34f52c667637283a646e98b3b1c0a1131859643db234b809bdce8666166",
-      "bytes": 1009440,
+      "sha256": "9a557713d0d5b78b3cb540db9902f3845b875ccee4fe75d1a4f1c75a71dbdb36",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/35/358ff34f52c667637283a646e98b3b1c0a1131859643db234b809bdce8666166.bin"
+        "path": "objects/9a/9a557713d0d5b78b3cb540db9902f3845b875ccee4fe75d1a4f1c75a71dbdb36.bin"
       },
       "migrationSource": {
         "sha256": "10553f6a1f47116d66eb863bac9965253505c8580aba1a6a54d4a4eb2a68561d",
@@ -2381,13 +2615,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "358ff34f52c667637283a646e98b3b1c0a1131859643db234b809bdce8666166",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/model.json",
-      "sha256": "e8c3c18272aac46fbb30eee2ac26d8210a773c5edb29692f454024c04e3ea1b0",
-      "bytes": 165802,
+      "sha256": "b2746396a27d81c41db3c22ea9a551a10f4b42d37f9ea2657e922e3e4a2a1ab2",
+      "bytes": 196420,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2404,17 +2644,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "e8c3c18272aac46fbb30eee2ac26d8210a773c5edb29692f454024c04e3ea1b0",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/source-manifest.json",
-      "sha256": "f7650e52bdf185ba9ace4e9018d743d4d4278081be77d8f0bb7f69177e907262",
-      "bytes": 7793,
+      "sha256": "44c0a998626027850c57e01f69e576f4b00db6a14f891bfb004521876b1241c4",
+      "bytes": 17383,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0213-flex/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "f7650e52bdf185ba9ace4e9018d743d4d4278081be77d8f0bb7f69177e907262",
+        "bytes": 7793,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2439,12 +2717,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/geometry.bin",
-      "sha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
-      "bytes": 1009440,
+      "sha256": "2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/77/778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522.bin"
+        "path": "objects/2c/2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64.bin"
       },
       "migrationSource": {
         "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
@@ -2457,13 +2735,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/model.json",
-      "sha256": "b497b3bbc0fc448c44bbbd9a00d1157b67c21068276482c6529aeda14d61e6f7",
-      "bytes": 165721,
+      "sha256": "9b3ee62f4cb9c41cdeaf8c449b1b193d80a2d124b2ac132a2d04d6e08ec2c00a",
+      "bytes": 196353,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2480,17 +2764,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "b497b3bbc0fc448c44bbbd9a00d1157b67c21068276482c6529aeda14d61e6f7",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/source-manifest.json",
-      "sha256": "2c56b4e0cd9f6c456a3be4da93a7f34a17acd91967344c3714ea1f798964458d",
-      "bytes": 7787,
+      "sha256": "95afbc7e1e67d277db8eae3101eb4fdd918bba3d633774979ffc4be5b3f1ddba",
+      "bytes": 17377,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0213-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "2c56b4e0cd9f6c456a3be4da93a7f34a17acd91967344c3714ea1f798964458d",
+        "bytes": 7787,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2515,12 +2837,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/geometry.bin",
-      "sha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
-      "bytes": 1009440,
+      "sha256": "2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/77/778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522.bin"
+        "path": "objects/2c/2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64.bin"
       },
       "migrationSource": {
         "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
@@ -2533,13 +2855,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "778a3209cee847e504652cb01af9e7f597174b791896a7d81ee4794139d0c522",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/model.json",
-      "sha256": "b9387250a09630532832f0f491f0c658a5d1cbf1cef1d7cd991cff4675f313b4",
-      "bytes": 165728,
+      "sha256": "79675b3fa7a28b3131f72306f26f9f8d0e2cb3cf002e91496e331dcaadf26ad4",
+      "bytes": 196360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2556,17 +2884,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "b9387250a09630532832f0f491f0c658a5d1cbf1cef1d7cd991cff4675f313b4",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/source-manifest.json",
-      "sha256": "5c11cf09c09d99e1a22fa7f4dd75aec44a50b5e751362d4129f4986a58b82011",
-      "bytes": 7794,
+      "sha256": "41b5d4cb9f7d5b501aac0eae1388dda3804a2557eabd7039701dd8616ee51592",
+      "bytes": 17384,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0213-quad/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "5c11cf09c09d99e1a22fa7f4dd75aec44a50b5e751362d4129f4986a58b82011",
+        "bytes": 7794,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2591,12 +2957,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/geometry.bin",
-      "sha256": "9aa3ad016150f0344f30b86f5649d7041a85f83c277ef382bc274cae79cc5ccd",
-      "bytes": 1009440,
+      "sha256": "6c31e2b50f03528752c6de610c986335dd75fac79e2c2cb8a31d86e27605b7de",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/9a/9aa3ad016150f0344f30b86f5649d7041a85f83c277ef382bc274cae79cc5ccd.bin"
+        "path": "objects/6c/6c31e2b50f03528752c6de610c986335dd75fac79e2c2cb8a31d86e27605b7de.bin"
       },
       "migrationSource": {
         "sha256": "789149d0996bac1ea7e4067f8bacaa73d312a33c319078c9b71e74fe67bad31a",
@@ -2609,13 +2975,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "9aa3ad016150f0344f30b86f5649d7041a85f83c277ef382bc274cae79cc5ccd",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/model.json",
-      "sha256": "81c89b92d2c233dda4aab6c042ef517a9c9304252a3c76fc1fb234317f416886",
-      "bytes": 165724,
+      "sha256": "cf8b81e9926952fae7a1e14257e6cc30d914647c2f9ec3182d6f73745bde6f7e",
+      "bytes": 196338,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2632,17 +3004,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "81c89b92d2c233dda4aab6c042ef517a9c9304252a3c76fc1fb234317f416886",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/source-manifest.json",
-      "sha256": "0c97f16ced6efa5e5c28cb3d1d1b365c90cf9bdafb389e5ac409e1eb98cce8ff",
-      "bytes": 7787,
+      "sha256": "51566767245d57fd98a23bdc0bb5af4182c8167b7e7be2dd180787b9a6e4ef1d",
+      "bytes": 17377,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p029-flex/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "0c97f16ced6efa5e5c28cb3d1d1b365c90cf9bdafb389e5ac409e1eb98cce8ff",
+        "bytes": 7787,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2667,12 +3077,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
-      "sha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
-      "bytes": 1009440,
+      "sha256": "930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/51/51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716.bin"
+        "path": "objects/93/930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237.bin"
       },
       "migrationSource": {
         "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
@@ -2685,13 +3095,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
-      "sha256": "5cdf218b384a13b7303c142d9ec6abf6fbb328ae3f2f429daa1b37480526e483",
-      "bytes": 165712,
+      "sha256": "ddc003b1cf0e6855ef2a86fc03757fc26950e78b03f68600f004befcff940491",
+      "bytes": 196326,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2708,17 +3124,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "5cdf218b384a13b7303c142d9ec6abf6fbb328ae3f2f429daa1b37480526e483",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json",
-      "sha256": "490cb213cdacd8359664e3decaccbc3c2e95c10dd5459ef49e734cf1b6dadc37",
-      "bytes": 7782,
+      "sha256": "8c38754fe0b4e1ea2f6c4c3584f3f526bcdf5c49c74bd3d9ac6ce968c2e878df",
+      "bytes": 17372,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "490cb213cdacd8359664e3decaccbc3c2e95c10dd5459ef49e734cf1b6dadc37",
+        "bytes": 7782,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2743,12 +3197,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/geometry.bin",
-      "sha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
-      "bytes": 1009440,
+      "sha256": "930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/51/51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716.bin"
+        "path": "objects/93/930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237.bin"
       },
       "migrationSource": {
         "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
@@ -2761,13 +3215,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "51308b497f6e77ebadd8c17d0b5ca399295e264b76e6c0dc59ccb9246b2d8716",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/model.json",
-      "sha256": "57cacf5f2f8a701574fe42f6060ac6374ef2e1c8cfbb14f6fa673551f5060a93",
-      "bytes": 165718,
+      "sha256": "8ee562d355c859b0e03c0f045a3f61c4d04b7735446b791a0f06c1d70da7a6dc",
+      "bytes": 196332,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2784,17 +3244,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "57cacf5f2f8a701574fe42f6060ac6374ef2e1c8cfbb14f6fa673551f5060a93",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/source-manifest.json",
-      "sha256": "30e41d2eba82cd532fda7b4df07359ce72f57aa9b9de30f66b17ec727eadadfd",
-      "bytes": 7788,
+      "sha256": "fe009860e2aec053d2962eef4ca00c1cdf3569c519f5bf0774d46cf4dadd2965",
+      "bytes": 17378,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p029-quad/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "30e41d2eba82cd532fda7b4df07359ce72f57aa9b9de30f66b17ec727eadadfd",
+        "bytes": 7788,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2819,12 +3317,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/geometry.bin",
-      "sha256": "e51aa45588f2ffa3dca2dd8c6fd9961d2309e1bdaa6bf4c2dd229acb7c0ee6af",
-      "bytes": 1009440,
+      "sha256": "6e7be04778a3031c6d2bdd4ea43b1fdf06dd487bbaa4f4f086e94de4cc7399a0",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/e5/e51aa45588f2ffa3dca2dd8c6fd9961d2309e1bdaa6bf4c2dd229acb7c0ee6af.bin"
+        "path": "objects/6e/6e7be04778a3031c6d2bdd4ea43b1fdf06dd487bbaa4f4f086e94de4cc7399a0.bin"
       },
       "migrationSource": {
         "sha256": "2a7a0a0f881cba537fb6ab09b0495af2a2f3eac2a34db232843169c7d61c0337",
@@ -2837,13 +3335,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "e51aa45588f2ffa3dca2dd8c6fd9961d2309e1bdaa6bf4c2dd229acb7c0ee6af",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/model.json",
-      "sha256": "833e523dc2050fac73326d9f3003013f16d6880231bd807ed3e570b2454116f5",
-      "bytes": 165409,
+      "sha256": "b43c7ed59cb9232e9e61e7a3a2db519726c10573645e564ab6bb10a21ac83119",
+      "bytes": 195932,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2860,17 +3364,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "833e523dc2050fac73326d9f3003013f16d6880231bd807ed3e570b2454116f5",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/source-manifest.json",
-      "sha256": "7b4c34aeee8fce5c8a101bb967ac3249c4e3568998730b08edcc69663f8355de",
-      "bytes": 7781,
+      "sha256": "b2882ffa55259788fcaeb1eebfecfd3cbcbe9ae239855bedefaac654ed0b2d43",
+      "bytes": 17371,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p042-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "7b4c34aeee8fce5c8a101bb967ac3249c4e3568998730b08edcc69663f8355de",
+        "bytes": 7781,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2895,12 +3437,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/geometry.bin",
-      "sha256": "6afd97f25d58ff24601418fe46ba1f3dba8b8717b9e7d471c076eeefce732ca8",
-      "bytes": 1009440,
+      "sha256": "9d4f37c2185245b4f90711d68df682ce049c79f4f5fd2545d2ef637f3cc1cc19",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6a/6afd97f25d58ff24601418fe46ba1f3dba8b8717b9e7d471c076eeefce732ca8.bin"
+        "path": "objects/9d/9d4f37c2185245b4f90711d68df682ce049c79f4f5fd2545d2ef637f3cc1cc19.bin"
       },
       "migrationSource": {
         "sha256": "486f86f0e799054a2f06ed3983324dafbc672f76e65f57fc91f377a71eb5281f",
@@ -2913,13 +3455,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "6afd97f25d58ff24601418fe46ba1f3dba8b8717b9e7d471c076eeefce732ca8",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/model.json",
-      "sha256": "30e3c3082caf7df348b5cb8528ec6723982eb3882a7f05da078c836a5c0be24f",
-      "bytes": 165798,
+      "sha256": "2805dc22b2152aeddbfadd8caf58549c5326f10fb97017ccbb098d6e497fd2c9",
+      "bytes": 196348,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2936,17 +3484,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "30e3c3082caf7df348b5cb8528ec6723982eb3882a7f05da078c836a5c0be24f",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/source-manifest.json",
-      "sha256": "18493ccef5e8627d4128ea56501be6240e9272933bf07b12677af964b9dbba7b",
-      "bytes": 7855,
+      "sha256": "64b0c26e121d197435175ef26458c3aceb9719c883cc9acd9c1dbd214238e805",
+      "bytes": 17445,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0426-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "18493ccef5e8627d4128ea56501be6240e9272933bf07b12677af964b9dbba7b",
+        "bytes": 7855,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -2971,12 +3557,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/geometry.bin",
-      "sha256": "67ec9234481dbf371bf73b6da19cb34040c011eb944872cb3ed613eaa8f75614",
-      "bytes": 1009440,
+      "sha256": "67cc6f8dd99f14f769cc60e95339d8af671d3d1f1af673ba3de2bc6f3040a55c",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/67/67ec9234481dbf371bf73b6da19cb34040c011eb944872cb3ed613eaa8f75614.bin"
+        "path": "objects/67/67cc6f8dd99f14f769cc60e95339d8af671d3d1f1af673ba3de2bc6f3040a55c.bin"
       },
       "migrationSource": {
         "sha256": "0d839ab5222172d615a4a9f14a40e19d8527712aabd51e66a3e1783b61860ab0",
@@ -2989,13 +3575,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "67ec9234481dbf371bf73b6da19cb34040c011eb944872cb3ed613eaa8f75614",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/model.json",
-      "sha256": "a300af151689e24765029c15b30cb62861a132d46b129f4278863db5d7133c27",
-      "bytes": 165559,
+      "sha256": "53a6ed949a345d6795386d147ef843c6dc4fdd412693cec62b806e4fc4c7a65a",
+      "bytes": 196105,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3012,17 +3604,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "a300af151689e24765029c15b30cb62861a132d46b129f4278863db5d7133c27",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/source-manifest.json",
-      "sha256": "35e578d94dfee801f478856f6f35604465e73447ba95bd1a35709b2360c7d182",
-      "bytes": 7788,
+      "sha256": "08aa9bcb953f2e2c5e5576491bc8c88b5744cc3a2c2d87e423df10ee84e378f3",
+      "bytes": 17378,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p0583-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "35e578d94dfee801f478856f6f35604465e73447ba95bd1a35709b2360c7d182",
+        "bytes": 7788,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -3047,12 +3677,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/geometry.bin",
-      "sha256": "072f94e1a18ba10e595b1d07461dfa53378f3aa4c83b27f3d405e2c6bff9eb2c",
-      "bytes": 1009440,
+      "sha256": "a26cd6ef694cd70a95bd367caf27bc06efcc6dca2e98fa3ed9663106c0723c9a",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/07/072f94e1a18ba10e595b1d07461dfa53378f3aa4c83b27f3d405e2c6bff9eb2c.bin"
+        "path": "objects/a2/a26cd6ef694cd70a95bd367caf27bc06efcc6dca2e98fa3ed9663106c0723c9a.bin"
       },
       "migrationSource": {
         "sha256": "04ea56731bb158c7135b4ff3a1dd52875112729ba8ee2a52d478c69635a300ed",
@@ -3065,13 +3695,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "072f94e1a18ba10e595b1d07461dfa53378f3aa4c83b27f3d405e2c6bff9eb2c",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/model.json",
-      "sha256": "b1ec6136549a8f22e6fad2536e442f41d3e0a6844633b70d862b9157c278d5fa",
-      "bytes": 165818,
+      "sha256": "053c08ecf697bcec878e9af5d1c2a8b4968178422bf7b18afe6c23f526b6a7c1",
+      "bytes": 196317,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3088,17 +3724,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "b1ec6136549a8f22e6fad2536e442f41d3e0a6844633b70d862b9157c278d5fa",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/source-manifest.json",
-      "sha256": "505f7526cd11d7067817a2e56c2dd44074323f6228f3b1341ece9273956c24a5",
-      "bytes": 7864,
+      "sha256": "9f8e7e81b1a595033e15fdb67442c2d175a41dbcc87ba3897a183b04cde1d45d",
+      "bytes": 17454,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p073-sp6/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "505f7526cd11d7067817a2e56c2dd44074323f6228f3b1341ece9273956c24a5",
+        "bytes": 7864,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -3123,12 +3797,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/geometry.bin",
-      "sha256": "b1b9a1f1e82524757a00da16da806bd54721bf4637966b8a8f67f4aa05ce7adb",
-      "bytes": 1009440,
+      "sha256": "1ff18aeec8dc9d2b88bdfc7e5974b83a16856f7d2a4a6630bc493552a098f390",
+      "bytes": 4905360,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/b1/b1b9a1f1e82524757a00da16da806bd54721bf4637966b8a8f67f4aa05ce7adb.bin"
+        "path": "objects/1f/1ff18aeec8dc9d2b88bdfc7e5974b83a16856f7d2a4a6630bc493552a098f390.bin"
       },
       "migrationSource": {
         "sha256": "c7effee12b0ea53b01975dd9d64294217737b86d919f7eeb3e6d7f19a8ba684f",
@@ -3141,13 +3815,19 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "b1b9a1f1e82524757a00da16da806bd54721bf4637966b8a8f67f4aa05ce7adb",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/model.json",
-      "sha256": "6780c9ef5a80e675a70c311c53fc09b644007f1c17cae4a8e1fd762eb20cab4e",
-      "bytes": 165690,
+      "sha256": "620efff68bbe75811b6afbe4f5a8b5c634ad3b1a9689737aa7e10e6b3300981d",
+      "bytes": 196189,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3164,17 +3844,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "6780c9ef5a80e675a70c311c53fc09b644007f1c17cae4a8e1fd762eb20cab4e",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/source-manifest.json",
-      "sha256": "c78c1c782823e0795526166255c190f922d5f3c0570a7960b004b8a6565ba159",
-      "bytes": 7851,
+      "sha256": "4f84b322359f5e0cca4767ccf9e2be10603951b65c0ac5a23077c6da7248479e",
+      "bytes": 17441,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04-p075-mono/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "c78c1c782823e0795526166255c190f922d5f3c0570a7960b004b8a6565ba159",
+        "bytes": 7851,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -3219,18 +3937,31 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/geometry.bin",
-      "sha256": "e722ab20925e10f0eb744f23f326d5dffd5d049ca9f78bb9a4a41daa0762b2d5",
-      "bytes": 1002816,
+      "sha256": "7715134277b54d6a1788b0ce771b855826c51207387a263924eeb5ae9e5ac0fa",
+      "bytes": 4901040,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/e7/e722ab20925e10f0eb744f23f326d5dffd5d049ca9f78bb9a4a41daa0762b2d5.bin"
-      }
+        "path": "objects/77/7715134277b54d6a1788b0ce771b855826c51207387a263924eeb5ae9e5ac0fa.bin"
+      },
+      "migrationSource": {
+        "sha256": "e722ab20925e10f0eb744f23f326d5dffd5d049ca9f78bb9a4a41daa0762b2d5",
+        "bytes": 1002816,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/model.json",
-      "sha256": "fe66afd1137cd9612839deb56e7d624994c832ce6a7e77a1ec77c928bc5741d5",
-      "bytes": 156887,
+      "sha256": "a2ddbae19973b6a85d5796c3c4febe6f5a25302167c4a54640db18f26c3e2fe5",
+      "bytes": 187155,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3247,17 +3978,55 @@
           "receipt": "docs/platform/evidence/ports-seeed-20261201/adoption.json",
           "payloadSha256": "fe66afd1137cd9612839deb56e7d624994c832ce6a7e77a1ec77c928bc5741d5",
           "scope": "Exact source CAD/PCB anchor and screen restoration; physical mating/firmware support not added"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/source-manifest.json",
-      "sha256": "1a126736f98a2766a087e2742e9cb3f23990cf17a183dea6fdf42fedcbc3c987",
-      "bytes": 4055,
+      "sha256": "693e4941208195f048ee84be9a6edb748146e9e65167e47ab636c7bbdb35d22b",
+      "bytes": 13645,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee04/source-manifest.json"
+      },
+      "migrationSource": {
+        "sha256": "1a126736f98a2766a087e2742e9cb3f23990cf17a183dea6fdf42fedcbc3c987",
+        "bytes": 4055,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee04/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
       }
     },
     {
@@ -3282,12 +4051,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/geometry.bin",
-      "sha256": "23e08930f8f92696112a83aabc47e70da34107ea86850cb81a2272ec7c8397bf",
-      "bytes": 1449504,
+      "sha256": "9c214189a2f7a299c654a077d0b403e72018930d65311218492c33b9fe2e62e8",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/23/23e08930f8f92696112a83aabc47e70da34107ea86850cb81a2272ec7c8397bf.bin"
+        "path": "objects/9c/9c214189a2f7a299c654a077d0b403e72018930d65311218492c33b9fe2e62e8.bin"
       },
       "migrationSource": {
         "sha256": "8c148d6f916296b0aa282729bfb85579a9771c8d86886a4cfbdee786940f80b1",
@@ -3311,13 +4080,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/model.json",
-      "sha256": "949f4af4610ca5263b7bc2abd03453a7e3fe176d15d939704295725b837c45d5",
-      "bytes": 130558,
+      "sha256": "b710a4318e7b431767c992dcf298d5e1b1a1a59a545ceafc34e90278e55e8258",
+      "bytes": 148599,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3345,13 +4120,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/source-manifest.json",
-      "sha256": "ac61577d7ff3fff96f874c38ee3f7bbdf495c014fcfd3260efcb8471310be1ff",
-      "bytes": 8673,
+      "sha256": "65565365fe532755fce61e8fa941e31ee43c39227db907ad2c30fafc99895e1b",
+      "bytes": 16020,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3373,8 +4154,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/SOURCE-RIGHTS.txt",
@@ -3398,12 +4204,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/geometry.bin",
-      "sha256": "0b03f1992fd8feb728ade29153b0f289e01b50c35e1340f8abf4eb19de7ba0b1",
-      "bytes": 1449504,
+      "sha256": "e36c2ba5dbdfeac685d453641deac9c0f4904f29b4646073b44b918b1bc04e0c",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/0b/0b03f1992fd8feb728ade29153b0f289e01b50c35e1340f8abf4eb19de7ba0b1.bin"
+        "path": "objects/e3/e36c2ba5dbdfeac685d453641deac9c0f4904f29b4646073b44b918b1bc04e0c.bin"
       },
       "migrationSource": {
         "sha256": "37bde941117a35f2a00eda3eb9f40a62f958087ea2e8a8f2eae803d4c9be98bd",
@@ -3427,13 +4233,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/model.json",
-      "sha256": "bb591784bff58fd824e70f05727e8c3ae6a72967a91701b9f48482f72dae2555",
-      "bytes": 130594,
+      "sha256": "1817f177bfd7ddf76be690bd8285d7281110dc14885531cf5a42561efba22ebf",
+      "bytes": 148634,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3461,13 +4273,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/source-manifest.json",
-      "sha256": "904ae1c46443c7feeb2699830e990a0e267af36d37ecaf6a12b849d7ddaf3a3a",
-      "bytes": 8679,
+      "sha256": "3958c63c659acb3b2a2ad63a87e31c1c0e19756580ce1d6bbde231c3bd2b788e",
+      "bytes": 16026,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3489,8 +4307,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/SOURCE-RIGHTS.txt",
@@ -3514,12 +4357,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/geometry.bin",
-      "sha256": "a84c3a176ba3a168b47157f40abaaf3a3f047da783f2d07a58a3434993d567d6",
-      "bytes": 1449504,
+      "sha256": "840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/a8/a84c3a176ba3a168b47157f40abaaf3a3f047da783f2d07a58a3434993d567d6.bin"
+        "path": "objects/84/840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90.bin"
       },
       "migrationSource": {
         "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
@@ -3543,13 +4386,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/model.json",
-      "sha256": "e6861a72673f2c8a6d04648535d5c81a3ea9f998d3e19441714dc0213cc9623b",
-      "bytes": 130526,
+      "sha256": "0ad6001d619d87fa15183924d42921fc95e575df526f1f21c7e4cbd5af4694c2",
+      "bytes": 148566,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3577,13 +4426,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/source-manifest.json",
-      "sha256": "21e12b9d63d9cc119d972d8875a353edb5b841eea15a3edd23d6ef59a7b71f98",
-      "bytes": 8673,
+      "sha256": "01e39d2112d6bb2579dc7126682c91cb36a6b4f75f430d780430e68a35913b13",
+      "bytes": 16020,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3605,8 +4460,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/SOURCE-RIGHTS.txt",
@@ -3630,12 +4510,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/geometry.bin",
-      "sha256": "a84c3a176ba3a168b47157f40abaaf3a3f047da783f2d07a58a3434993d567d6",
-      "bytes": 1449504,
+      "sha256": "840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/a8/a84c3a176ba3a168b47157f40abaaf3a3f047da783f2d07a58a3434993d567d6.bin"
+        "path": "objects/84/840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90.bin"
       },
       "migrationSource": {
         "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
@@ -3659,13 +4539,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/model.json",
-      "sha256": "e9f538df8a440a598fc941a8afe2d422111d3063ce6459f55fd1648b1c2c75ab",
-      "bytes": 130533,
+      "sha256": "e2227bf6b17a181c3b57cfb1d41b36254ac53d73128cf0505678e73035133b2a",
+      "bytes": 148573,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3693,13 +4579,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/source-manifest.json",
-      "sha256": "1208613390deaad4501246d1acf141786673f3f2bf79ab89c92a13dbde2ba7f4",
-      "bytes": 8680,
+      "sha256": "839831792eba90165ef7903f65837297d2caf4168497f37ec14fc2a60672ffb4",
+      "bytes": 16027,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3721,8 +4613,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/SOURCE-RIGHTS.txt",
@@ -3746,12 +4663,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/geometry.bin",
-      "sha256": "ecf514eef2ebf7d03feeb3f7c36252044b2f083d7ac6ff0d978ea804c64d9368",
-      "bytes": 1449504,
+      "sha256": "cc7b625543c10568c02b45a4839aa8d1beb051d6cbe5871bbb637f254fa15e61",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/ec/ecf514eef2ebf7d03feeb3f7c36252044b2f083d7ac6ff0d978ea804c64d9368.bin"
+        "path": "objects/cc/cc7b625543c10568c02b45a4839aa8d1beb051d6cbe5871bbb637f254fa15e61.bin"
       },
       "migrationSource": {
         "sha256": "6719e8176e4860c1185628f37894414927e2cb42c4bbdbd04eaa51d0af629133",
@@ -3775,13 +4692,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/model.json",
-      "sha256": "091e7441b4d7ddba38e9e5a61a81415f2525483feb911603a726bd7d7fcc7c1f",
-      "bytes": 130597,
+      "sha256": "42bea2687436db86f4814293d489b07b6200aaaabb1d798c82288ffc480f2571",
+      "bytes": 148639,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3809,13 +4732,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/source-manifest.json",
-      "sha256": "74a7233fce78701dbd867c526733d6101622246d791f87340c1810a05620bac4",
-      "bytes": 8673,
+      "sha256": "b2fe138fdf50f27300803e6dc1ab7bd05164c4217fbe7918d89b591fe0f09fec",
+      "bytes": 16020,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3837,8 +4766,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/SOURCE-RIGHTS.txt",
@@ -3862,12 +4816,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/geometry.bin",
-      "sha256": "6b0b7ba54498c657670930b40664cda24eec676db4bfa190744c31f4d63fc06d",
-      "bytes": 1449504,
+      "sha256": "16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6b/6b0b7ba54498c657670930b40664cda24eec676db4bfa190744c31f4d63fc06d.bin"
+        "path": "objects/16/16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277.bin"
       },
       "migrationSource": {
         "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
@@ -3891,13 +4845,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/model.json",
-      "sha256": "b9a2917c91adc1728766c7caa4ec4b884a1d4172915e322af6758624c7e12a5f",
-      "bytes": 130585,
+      "sha256": "2409def82c2a6f9162fcc5c00217d9086c7036f6eacd306fff7d955a342b128a",
+      "bytes": 148627,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3925,13 +4885,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/source-manifest.json",
-      "sha256": "9853cb257fe82d7c57cde924dc8409a85c631672e5f3ecb97b39ac3740f694aa",
-      "bytes": 8668,
+      "sha256": "856f0116fe198e55b1525738fe8a2b2121f84eee9ff4f257f429f93fc9e3b5a2",
+      "bytes": 16015,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3953,8 +4919,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/SOURCE-RIGHTS.txt",
@@ -3978,12 +4969,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/geometry.bin",
-      "sha256": "6b0b7ba54498c657670930b40664cda24eec676db4bfa190744c31f4d63fc06d",
-      "bytes": 1449504,
+      "sha256": "16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6b/6b0b7ba54498c657670930b40664cda24eec676db4bfa190744c31f4d63fc06d.bin"
+        "path": "objects/16/16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277.bin"
       },
       "migrationSource": {
         "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
@@ -4007,13 +4998,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/model.json",
-      "sha256": "cc0b6f6377e91d4d04dc56d176f1fed5d76f745ca6cfe877c07f38e4b8401358",
-      "bytes": 130591,
+      "sha256": "0f382aae10a19025ab3802a89141043568e498da86d065c720c9a47bb9666bd3",
+      "bytes": 148633,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4041,13 +5038,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/source-manifest.json",
-      "sha256": "2064bc2957f0062a346ca5a8ec043feaa9c4d254f1f8322c2e4c3e48c546a2d6",
-      "bytes": 8674,
+      "sha256": "77dd8234f5e47332e1a2541386cb79cc0946a85695221d5c3a00c0c128c0b863",
+      "bytes": 16021,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4069,8 +5072,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/SOURCE-RIGHTS.txt",
@@ -4094,12 +5122,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/geometry.bin",
-      "sha256": "2eba6861b1b01d1810c77a015afc42e92d4302dd4a03c7d73655a5bc9015e377",
-      "bytes": 1449504,
+      "sha256": "8a66d9e04561224a4bb099235daccf5ffcb2cf9bdd1ae3d1922cd6bf3100477c",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/2e/2eba6861b1b01d1810c77a015afc42e92d4302dd4a03c7d73655a5bc9015e377.bin"
+        "path": "objects/8a/8a66d9e04561224a4bb099235daccf5ffcb2cf9bdd1ae3d1922cd6bf3100477c.bin"
       },
       "migrationSource": {
         "sha256": "375a021acf8d5f4f43e9c45d4a0829235324d89f47ef94eb73c68658469a1881",
@@ -4123,13 +5151,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/model.json",
-      "sha256": "205e9f3d2195c3f261f6ea350ef60beb45c1facf01ad3ee7ee49ad7403e27aed",
-      "bytes": 130375,
+      "sha256": "aeff14ac9fc0e1a5b3a835623e9bacad30996a99b1bd21821876ab70aa9f8c17",
+      "bytes": 148457,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4157,13 +5191,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/source-manifest.json",
-      "sha256": "c3b42734c051cb5e416113c5ea2a33dae66e7d26951c2539cd10ab8f311b267c",
-      "bytes": 8667,
+      "sha256": "3af4d8b4043bb219e100f73a18d94464702578281a8f5d1118b58cc945c73466",
+      "bytes": 16014,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4185,8 +5225,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/SOURCE-RIGHTS.txt",
@@ -4210,12 +5275,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/geometry.bin",
-      "sha256": "f71d6ab4f39a4ea0db9da3b8e924fc91428e31de364b240d88a8b83deacf9a1d",
-      "bytes": 1449504,
+      "sha256": "dc861e5f4ecdcb628d804b6cb1758055d65c96e82c09af8ccf20bffc0e19dc9a",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/f7/f71d6ab4f39a4ea0db9da3b8e924fc91428e31de364b240d88a8b83deacf9a1d.bin"
+        "path": "objects/dc/dc861e5f4ecdcb628d804b6cb1758055d65c96e82c09af8ccf20bffc0e19dc9a.bin"
       },
       "migrationSource": {
         "sha256": "59bb675e70fe65e10d18fee2b77f45cc8f18f1352464566717665d93ee7d1b5c",
@@ -4239,13 +5304,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/model.json",
-      "sha256": "7c1cab46f9140ae9ec6dae0f632fe7c9ef7d10d0980f725d67e7968d256f0115",
-      "bytes": 130978,
+      "sha256": "d4bbe8dfdf3b0f3725f8f382a7f7b845d77268306d06d5c99d88be13b6902e1a",
+      "bytes": 148984,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4273,13 +5344,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/source-manifest.json",
-      "sha256": "b2c8d16e12cdacdd04250d0da72c09c0a92e66cbf09dc07d10f9640c720df35c",
-      "bytes": 8741,
+      "sha256": "ccde396a5998601da26c0366998c10769761ad5883fef9eb96395b01486506d6",
+      "bytes": 16088,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4301,8 +5378,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/SOURCE-RIGHTS.txt",
@@ -4326,12 +5428,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/geometry.bin",
-      "sha256": "2946f8178b3f4c9de9f085169e312883fd5aa1ad877a8b9e5029aa1ff84e7eed",
-      "bytes": 1449504,
+      "sha256": "767a50be32e7e14bb3f5399d846f4f900ee387d5f76a981719718a81d6c09d61",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/29/2946f8178b3f4c9de9f085169e312883fd5aa1ad877a8b9e5029aa1ff84e7eed.bin"
+        "path": "objects/76/767a50be32e7e14bb3f5399d846f4f900ee387d5f76a981719718a81d6c09d61.bin"
       },
       "migrationSource": {
         "sha256": "5aa85ab840cc4b5e365a434c23609264cd333b78ca8261ca927b7d9e5bd65586",
@@ -4355,13 +5457,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/model.json",
-      "sha256": "4f13fd680440afb68a90b203016b3e9f133a20c1b3917ea67f6adafde0789961",
-      "bytes": 130483,
+      "sha256": "9b7aa259216369c661e55401883e955e86c22b45dab3c91c3c16fae9af701253",
+      "bytes": 148524,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4389,13 +5497,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/source-manifest.json",
-      "sha256": "cf9cc40fdcc40f98a596899191a6f0721d9a8fd8acfc96ccd94d16184955a895",
-      "bytes": 8674,
+      "sha256": "f21c4ee91ca4b9dda39b8893667d93503304478fee71a7d6c629725c7eab9418",
+      "bytes": 16021,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4417,8 +5531,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/SOURCE-RIGHTS.txt",
@@ -4442,12 +5581,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/geometry.bin",
-      "sha256": "159ae12331a5c8b693e1113c69a8828380f4883c2166a2c087afd58b00650348",
-      "bytes": 1449504,
+      "sha256": "4c3e5d467b36787fa196751da69b66d408d7582890ea4618a5012c7b6a6d3af0",
+      "bytes": 5242032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/15/159ae12331a5c8b693e1113c69a8828380f4883c2166a2c087afd58b00650348.bin"
+        "path": "objects/4c/4c3e5d467b36787fa196751da69b66d408d7582890ea4618a5012c7b6a6d3af0.bin"
       },
       "migrationSource": {
         "sha256": "80ba87ba1d2e484c18ff3f13a777c3d5de0c1fffbab4a89c89e8939b9e4b9d57",
@@ -4471,13 +5610,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/model.json",
-      "sha256": "d55851c07ad722865bb602ca4de5aabdc88a33db61edab98ba8b6ec1a915c7bf",
-      "bytes": 130591,
+      "sha256": "5e2395f3b111241a385ae1d3608ff20ccd008420c18fdab4c968c4b2c6afe1cc",
+      "bytes": 148592,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4505,13 +5650,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/source-manifest.json",
-      "sha256": "abecd90fbccecba0bf90fe9fd5715da4ba99ed1cec8abc442082c8da4563a233",
-      "bytes": 8737,
+      "sha256": "6925759e45bd998e5bec1acb8a6446869717b44ab33fa2ec704dd555f8c10142",
+      "bytes": 16084,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4533,8 +5684,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/SOURCE-RIGHTS.txt",
@@ -4588,12 +5764,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/geometry.bin",
-      "sha256": "0c02e7fb12889c946d745f53199fe9c11a8b236476b76c26d75e1f4df01622cd",
-      "bytes": 1445184,
+      "sha256": "8b4bef41f3cf45a713665a1dc3b2789087db1c7e2aad958ae7f7265a37fd2159",
+      "bytes": 5237712,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/0c/0c02e7fb12889c946d745f53199fe9c11a8b236476b76c26d75e1f4df01622cd.bin"
+        "path": "objects/8b/8b4bef41f3cf45a713665a1dc3b2789087db1c7e2aad958ae7f7265a37fd2159.bin"
       },
       "migrationSource": {
         "sha256": "a354dd44edd6148396e411d1ff71657919712c291d508fc68a00f6a4eb1837ac",
@@ -4611,13 +5787,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/model.json",
-      "sha256": "032cafd84d0b39cf297cd4ae4aa71e37b003896d172433d7b5721475ddfb3b75",
-      "bytes": 120883,
+      "sha256": "96336c8bf5162cbaff72c2555cc2605d32cf8e9a0024061abb667a75b3645038",
+      "bytes": 138982,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4645,13 +5827,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/source-manifest.json",
-      "sha256": "5550b012d8a2b59c18153a4cffe25b25398dec41d41e3fe2413547964714c685",
-      "bytes": 4887,
+      "sha256": "2cab71431068c1be0a458cddd9b44c6d661dda37d0f3f1106cbf4858499208a7",
+      "bytes": 12234,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4673,8 +5861,33 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee05/unknown-module.svg",
+      "addedAfterImport": true,
+      "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+      "bytes": 3144,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-epaper-ee02-p133-sp6/unknown-module.svg"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/SOURCE-RIGHTS.txt",
@@ -5273,178 +6486,399 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee02-p133-sp6.json",
-      "sha256": "c267660e122871f020e4cd41789d13c80c6447ef6ef9bbb5e57f33c9fcd7d526",
-      "bytes": 24259,
+      "sha256": "354dcc5f7695819c013b2e10bd0972d31544eed800f53f41782951d4d9bda73e",
+      "bytes": 37256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee02-p133-sp6.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "c267660e122871f020e4cd41789d13c80c6447ef6ef9bbb5e57f33c9fcd7d526",
+        "bytes": 24259,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee02.json",
-      "sha256": "a96bae879dd98992a136d70889808610137194ca79a498465d34cb4939f6540b",
-      "bytes": 16080,
+      "sha256": "e222ea37c0da237bafd3f0012b54ab9707be45b134085047e8490e272188a3b9",
+      "bytes": 28468,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee02.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "a96bae879dd98992a136d70889808610137194ca79a498465d34cb4939f6540b",
+        "bytes": 16080,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee03-p103-mono.json",
-      "sha256": "38084d8893f91cd8539c11a1641b81e001ad88961973a8c36d8141a8115503a9",
-      "bytes": 24735,
+      "sha256": "3da5b25ef8d6941902302fae68c4199de8654097a381e94b40b6351be0c2aa39",
+      "bytes": 37732,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee03-p103-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "38084d8893f91cd8539c11a1641b81e001ad88961973a8c36d8141a8115503a9",
+        "bytes": 24735,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee03.json",
-      "sha256": "7b301b57436ec634d8745b7919d8116292193c01a0189e444e9136bb46ee555e",
-      "bytes": 16044,
+      "sha256": "98a69709db91123f642cce80b606ce7702fad9691990062744d4d901a429b498",
+      "bytes": 28428,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee03.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "7b301b57436ec634d8745b7919d8116292193c01a0189e444e9136bb46ee555e",
+        "bytes": 16044,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0154-mono.json",
-      "sha256": "80144935ffd56b068b01f5e7879964b81f9129fdd89789d3499545e05ef8b46e",
-      "bytes": 24582,
+      "sha256": "ab5f29670a077a8e3b63eb1734d848a06c82100d713f04dc3652d8c83f8b631f",
+      "bytes": 43388,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p0154-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "80144935ffd56b068b01f5e7879964b81f9129fdd89789d3499545e05ef8b46e",
+        "bytes": 24582,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0213-flex.json",
-      "sha256": "f660a1877070dd3ddd32fead636f3dcd9c6587c2822faaaad36425001d6edd9a",
-      "bytes": 21173,
+      "sha256": "ea53f9501fc08307cb0ccd7045749591978f8eecbd826db9bcf9313cf1d9c3ec",
+      "bytes": 39979,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p0213-flex.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "f660a1877070dd3ddd32fead636f3dcd9c6587c2822faaaad36425001d6edd9a",
+        "bytes": 21173,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0213-mono.json",
-      "sha256": "b1fa5b7d95f951671c4db8580591fe1a8f416c9457c31b77fd37f07f8bc5a1d1",
-      "bytes": 24641,
+      "sha256": "755385723b8879c942b7e66f3243d4e9b9e0fe21304a9097ac804e90bf97c886",
+      "bytes": 43447,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p0213-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b1fa5b7d95f951671c4db8580591fe1a8f416c9457c31b77fd37f07f8bc5a1d1",
+        "bytes": 24641,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0213-quad.json",
-      "sha256": "787b5cfad80a848e4b2230f2055b28278d0779068b8217d88dee21b46c3306b3",
-      "bytes": 25097,
+      "sha256": "4d470f64eae6db82bbb81f59c11fb72cbe850f83ca037ff17c5bdbb6de2840a1",
+      "bytes": 43903,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p0213-quad.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "787b5cfad80a848e4b2230f2055b28278d0779068b8217d88dee21b46c3306b3",
+        "bytes": 25097,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p029-flex.json",
-      "sha256": "724061de83dce8c2289a32c14e0f351aa12c2ee8a83a4e7ca35dc640ee9e9eb8",
-      "bytes": 19390,
+      "sha256": "93c2275c8a0491e35f3967381428dbe15f12404ff235e174470f73c65396faf8",
+      "bytes": 38192,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p029-flex.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "724061de83dce8c2289a32c14e0f351aa12c2ee8a83a4e7ca35dc640ee9e9eb8",
+        "bytes": 19390,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p029-mono.json",
-      "sha256": "e67a7986d52013035fd624a444db9f7659da6354520e00f525e6280f131a01c2",
-      "bytes": 24553,
+      "sha256": "8dce4e50dcd2bd56f8e1885ea7e4350c25f94a5b766b8210f57546f834e9abd4",
+      "bytes": 43355,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p029-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e67a7986d52013035fd624a444db9f7659da6354520e00f525e6280f131a01c2",
+        "bytes": 24553,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p029-quad.json",
-      "sha256": "27b3ac5154aab84406980359bbd7703dc5daef1d1f866910637167a030adfbc2",
-      "bytes": 24583,
+      "sha256": "54595127ca6f5fa0b30b8fdb77b5633630c9431f972d7220226ce5214b5b867a",
+      "bytes": 43385,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p029-quad.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "27b3ac5154aab84406980359bbd7703dc5daef1d1f866910637167a030adfbc2",
+        "bytes": 24583,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p042-mono.json",
-      "sha256": "50df10967602e34b174779cc28931b0ad61e6122f191ceeb5c5555134f4e1e72",
-      "bytes": 18208,
+      "sha256": "74ae0d8ab22625c97fb6f3ddbe5ed3e2ba637cc1921b6fb0c642c8ef918ae699",
+      "bytes": 37012,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p042-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "50df10967602e34b174779cc28931b0ad61e6122f191ceeb5c5555134f4e1e72",
+        "bytes": 18208,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0426-mono.json",
-      "sha256": "51fa1d3888e3e054d26bfb879e4da8e0addd3eeb83632291cdfac8af63c8178d",
-      "bytes": 23831,
+      "sha256": "e4d6d67c6517e4907341b16414333ee0dcdc3c84c0f1ebfd5acfcb10b4a25041",
+      "bytes": 42640,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p0426-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "51fa1d3888e3e054d26bfb879e4da8e0addd3eeb83632291cdfac8af63c8178d",
+        "bytes": 23831,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0583-mono.json",
-      "sha256": "1a307aed77322a2ad1a24f2b9044f401fd376f9241334d80fdbf8b2765345f72",
-      "bytes": 18211,
+      "sha256": "d639720449e77c954ca27cae70d3a29603e70d6e0c543bf8c65a17cf9895928c",
+      "bytes": 37020,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p0583-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1a307aed77322a2ad1a24f2b9044f401fd376f9241334d80fdbf8b2765345f72",
+        "bytes": 18211,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p073-sp6.json",
-      "sha256": "afdfe50861896be99339bec6a5edf2f27a3a55db498176736c54d347437bc4ed",
-      "bytes": 23774,
+      "sha256": "647f668594f6fa2d0b1bdc91171c0d150ff7fbf44ef4f2384b4bd358abc218fd",
+      "bytes": 42575,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p073-sp6.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "afdfe50861896be99339bec6a5edf2f27a3a55db498176736c54d347437bc4ed",
+        "bytes": 23774,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p075-mono.json",
-      "sha256": "7555ed34eef8886e56a59cf382ac0aade632e30fca8e904b16843bc38781b718",
-      "bytes": 24549,
+      "sha256": "f45ddf11b3961b422d99e3a7ec5e51095ba52fee5520091569d389ef9fde61a1",
+      "bytes": 43354,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04-p075-mono.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "7555ed34eef8886e56a59cf382ac0aade632e30fca8e904b16843bc38781b718",
+        "bytes": 24549,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04.json",
-      "sha256": "6fcf106ab269670a9306378616ee6fe45639ccd973faf29281c7fa460f08d8ea",
-      "bytes": 15994,
+      "sha256": "fabbfef298d65a0154e19387d34e12650ede8be7fc44f56000b2f9d239183b53",
+      "bytes": 34187,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-ee04.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6fcf106ab269670a9306378616ee6fe45639ccd973faf29281c7fa460f08d8ea",
+        "bytes": 15994,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0154-mono.json",
-      "sha256": "ac008ec23338ceae6d8e77c93f5a4f48f70a1f1107546ab439e884a5860fda1c",
-      "bytes": 31994,
+      "sha256": "50784945dccc34eaa5a2b9a540d4412e883fef9f89e556541e50df26f9404288",
+      "bytes": 48352,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5465,13 +6899,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0213-flex.json",
-      "sha256": "9c2eba62f454c6b1fdc3ac80b0f6a2fdf545c3f046312255b29f111661e9c47e",
-      "bytes": 28585,
+      "sha256": "68d49e41465d967b540f76df5d7a0ea1b774292b0a0601ef2a568a1f2009677f",
+      "bytes": 44943,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5492,13 +6932,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0213-mono.json",
-      "sha256": "467cf648afd120e48dcc38b032981fee71b58bbc37eae55d83a1e41c745a2f6b",
-      "bytes": 32053,
+      "sha256": "bb67fb41feb4b7ed16f2e497ec576bb5e6d6c6161f97c65abbf0522954a02e36",
+      "bytes": 48411,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5519,13 +6965,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0213-quad.json",
-      "sha256": "58d1dcad7cc5b355c55205648ff7e2508df727d6c8d82521501e52bbb800fa3e",
-      "bytes": 32509,
+      "sha256": "2d8785521b1b13f6bb037832fa29fb1c5277f84dd6fd2f17e5a5ca6863521d34",
+      "bytes": 48867,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5546,13 +6998,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p029-flex.json",
-      "sha256": "3fdebb0b86b8baf58fd1a738d8a75a8dfe34c887b03e77d6b4e4cb9123b54efa",
-      "bytes": 26810,
+      "sha256": "45412a7f9927e8cf2fd0a6aced7be6da24dc11b5072b81723204f6088dcaad99",
+      "bytes": 43164,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5573,13 +7031,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p029-mono.json",
-      "sha256": "d8e4dedee1ff5e7ed82d610b2cd6568d47e54286f74431226f2761a85ebce0b7",
-      "bytes": 31963,
+      "sha256": "29b6b7ede47b91a29d9f0a2740b58e61adfe7c87c08c15d83d3fafb74c73cb7c",
+      "bytes": 48317,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5600,13 +7064,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p029-quad.json",
-      "sha256": "f392363701fecab2931813add193d5246fe102b9d38ae64044a3e7477e67b6dd",
-      "bytes": 31993,
+      "sha256": "8e6aa6caaf888537431727748f0d4157f925c5b6abd45484aa2a2e08cf25c2cd",
+      "bytes": 48347,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5627,13 +7097,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p042-mono.json",
-      "sha256": "1c74b04d2e6f7e27338cce928cdcdf0381f14717ac85700c9122ab7fc50a6fd3",
-      "bytes": 25617,
+      "sha256": "8d0b873c154320e473db6f42d95bba7e44ecaba6e6b03a04f24b13ec621afde8",
+      "bytes": 41974,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5654,13 +7130,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0426-mono.json",
-      "sha256": "4a5a4e4db8421e98dc07e99fca19e5c555c78aaa71327e17cc361c297bc59254",
-      "bytes": 31245,
+      "sha256": "7defddd7fff060f7ac895597d7f6dedb4d66b96e3de781113d8d5255340fa7a4",
+      "bytes": 47608,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5681,13 +7163,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0583-mono.json",
-      "sha256": "0b5d12cd2d6f103f256eba8d553a03e48f3ac06f888475dc7d6d4fedbfe935b3",
-      "bytes": 25613,
+      "sha256": "c8204ed267346a1d9e2ace4ae4a41520d38eeff3fc043e0240f02da27022b63a",
+      "bytes": 41977,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5708,13 +7196,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p075-mono.json",
-      "sha256": "959128eff47f020034f52436fe1bb055184c6651a4b14559208940072fba19f6",
-      "bytes": 31917,
+      "sha256": "1594f4bcce4de9abfb93db9c3f57e150896de64275878457693c49ea55c03403",
+      "bytes": 48277,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5735,13 +7229,19 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05.json",
-      "sha256": "fa9056fd67e8955f0489b733bee4b622736a0b094ee5f331206b7a040740d541",
-      "bytes": 22854,
+      "sha256": "3baba355bab86dbe8533f0d9f6dd13e3520b6c516457e2715e5684adfcdbacc2",
+      "bytes": 38602,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5762,6 +7262,12 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
     },

@@ -3270,27 +3270,37 @@
         "metalness": 0.75,
         "roughness": 0.35
       },
-      "basis": "photo-based-package-estimate",
+      "basis": "same-MPN-nativeUSB-NP-hole-feature-registration-factory-seat-plane-version-conflict-retained",
       "sourceIds": [
         "pcb-layout",
-        "ee02-front-jpg"
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee02-front-jpg",
+        "official-s3-assembly-for-same-MPN-component-only",
+        "official-s3-UBF31-schematic-crosscheck",
+        "xiao-series-mechanical-datasheet-261103"
       ],
-      "notes": "Approximate open Type-C shell only; hidden depth, mating plane and contact geometry are not mechanically verified.",
-      "sourceFile": null,
+      "notes": "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete.",
       "sourceComponents": [],
       "byteOffset": 946944,
-      "vertexCount": 96,
+      "vertexCount": 74694,
       "boundsMm": [
         [
-          131.568359375,
-          14.317118644714355,
-          2.0
+          131.56106567382812,
+          14.231518745422363,
+          1.6100000143051147
         ],
         [
-          140.46835327148438,
-          21.61711883544922,
-          5.199999809265137
+          140.5010528564453,
+          22.13151741027832,
+          5.809999942779541
         ]
+      ],
+      "sourceAssemblyPath": [
+        "BEAGLEPLAYV10_A2_20221219",
+        "COMPONENTS",
+        "J14:USB2_0_TYPE_C"
       ]
     },
     {
@@ -3311,7 +3321,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 949248,
+      "byteOffset": 2739600,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3344,7 +3354,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 950112,
+      "byteOffset": 2740464,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3377,7 +3387,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 950976,
+      "byteOffset": 2741328,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3410,7 +3420,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 951840,
+      "byteOffset": 2742192,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3443,7 +3453,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 952704,
+      "byteOffset": 2743056,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3476,7 +3486,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 953568,
+      "byteOffset": 2743920,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3509,7 +3519,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 954432,
+      "byteOffset": 2744784,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3542,7 +3552,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 955296,
+      "byteOffset": 2745648,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3575,7 +3585,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 956160,
+      "byteOffset": 2746512,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3608,7 +3618,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 957024,
+      "byteOffset": 2747376,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3641,7 +3651,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 957888,
+      "byteOffset": 2748240,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3674,7 +3684,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 958752,
+      "byteOffset": 2749104,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3707,7 +3717,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 959616,
+      "byteOffset": 2749968,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3740,7 +3750,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 960480,
+      "byteOffset": 2750832,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3773,7 +3783,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 961344,
+      "byteOffset": 2751696,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3799,7 +3809,7 @@
       "footprintReference": "SW2",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 962208,
+      "byteOffset": 2752560,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3826,7 +3836,7 @@
       "notes": "Side actuator inferred from retained footprint graphics and official front/annotated photographs. Height is approximate. Reset has no GPIO button binding; use the platform whole-device reset.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 963072,
+      "byteOffset": 2753424,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3859,7 +3869,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 963936,
+      "byteOffset": 2754288,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3892,7 +3902,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 964800,
+      "byteOffset": 2755152,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3925,7 +3935,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 965664,
+      "byteOffset": 2756016,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3958,7 +3968,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 966528,
+      "byteOffset": 2756880,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -3991,7 +4001,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 967392,
+      "byteOffset": 2757744,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4024,7 +4034,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 968256,
+      "byteOffset": 2758608,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4057,7 +4067,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 969120,
+      "byteOffset": 2759472,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4090,7 +4100,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 969984,
+      "byteOffset": 2760336,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4123,7 +4133,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 970848,
+      "byteOffset": 2761200,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4156,7 +4166,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 971712,
+      "byteOffset": 2762064,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4189,7 +4199,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 972576,
+      "byteOffset": 2762928,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4222,7 +4232,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 973440,
+      "byteOffset": 2763792,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4255,7 +4265,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 974304,
+      "byteOffset": 2764656,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4288,7 +4298,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 975168,
+      "byteOffset": 2765520,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4321,7 +4331,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 976032,
+      "byteOffset": 2766384,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4354,7 +4364,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 976896,
+      "byteOffset": 2767248,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4387,7 +4397,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 977760,
+      "byteOffset": 2768112,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4420,7 +4430,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 978624,
+      "byteOffset": 2768976,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4453,7 +4463,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 979488,
+      "byteOffset": 2769840,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4486,7 +4496,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 980352,
+      "byteOffset": 2770704,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4519,7 +4529,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 981216,
+      "byteOffset": 2771568,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4552,7 +4562,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 982080,
+      "byteOffset": 2772432,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4585,7 +4595,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 982944,
+      "byteOffset": 2773296,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4618,7 +4628,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 983808,
+      "byteOffset": 2774160,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4651,7 +4661,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 984672,
+      "byteOffset": 2775024,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4684,7 +4694,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 985536,
+      "byteOffset": 2775888,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4717,7 +4727,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 986400,
+      "byteOffset": 2776752,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4750,7 +4760,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 987264,
+      "byteOffset": 2777616,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4783,7 +4793,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 988128,
+      "byteOffset": 2778480,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4809,7 +4819,7 @@
       "footprintReference": "SW3",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 988992,
+      "byteOffset": 2779344,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4838,7 +4848,7 @@
       "physicalNet": "/XIAO/BUTON1",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 989856,
+      "byteOffset": 2780208,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4871,7 +4881,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 990720,
+      "byteOffset": 2781072,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4904,7 +4914,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 991584,
+      "byteOffset": 2781936,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4937,7 +4947,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 992448,
+      "byteOffset": 2782800,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -4970,7 +4980,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 993312,
+      "byteOffset": 2783664,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5003,7 +5013,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 994176,
+      "byteOffset": 2784528,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5036,7 +5046,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 995040,
+      "byteOffset": 2785392,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5069,7 +5079,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 995904,
+      "byteOffset": 2786256,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5102,7 +5112,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 996768,
+      "byteOffset": 2787120,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5135,7 +5145,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 997632,
+      "byteOffset": 2787984,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5168,7 +5178,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 998496,
+      "byteOffset": 2788848,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5201,7 +5211,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 999360,
+      "byteOffset": 2789712,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5234,7 +5244,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1000224,
+      "byteOffset": 2790576,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5267,7 +5277,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1001088,
+      "byteOffset": 2791440,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5300,7 +5310,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1001952,
+      "byteOffset": 2792304,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5333,7 +5343,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1002816,
+      "byteOffset": 2793168,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5366,7 +5376,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1003680,
+      "byteOffset": 2794032,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5399,7 +5409,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1004544,
+      "byteOffset": 2794896,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5432,7 +5442,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1005408,
+      "byteOffset": 2795760,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5465,7 +5475,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1006272,
+      "byteOffset": 2796624,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5498,7 +5508,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1007136,
+      "byteOffset": 2797488,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5531,7 +5541,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1008000,
+      "byteOffset": 2798352,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5564,7 +5574,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1008864,
+      "byteOffset": 2799216,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5597,7 +5607,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1009728,
+      "byteOffset": 2800080,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5630,7 +5640,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1010592,
+      "byteOffset": 2800944,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5663,7 +5673,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1011456,
+      "byteOffset": 2801808,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5696,7 +5706,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1012320,
+      "byteOffset": 2802672,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5729,7 +5739,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1013184,
+      "byteOffset": 2803536,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5762,7 +5772,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1014048,
+      "byteOffset": 2804400,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5795,7 +5805,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1014912,
+      "byteOffset": 2805264,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5828,7 +5838,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1015776,
+      "byteOffset": 2806128,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5861,7 +5871,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1016640,
+      "byteOffset": 2806992,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5887,7 +5897,7 @@
       "notes": "manufacturer drawing; simplified rectangular panel, not a complete display-module CAD.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1017504,
+      "byteOffset": 2807856,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -5913,7 +5923,7 @@
       "notes": "Exact AA/OD margins read from retained mechanical drawing; frame remains a simplified panel edge, not an invented enclosure.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 1020672,
+      "byteOffset": 2808720,
       "vertexCount": 144,
       "boundsMm": [
         [
@@ -5927,35 +5937,96 @@
           0.455000011920929
         ]
       ]
+    },
+    {
+      "name": "xiao-module-pcb-unknown",
+      "role": "pcb",
+      "color": "#263632",
+      "basis": "officialPlusPCB-all-outline-loops-and-drills-thickness-mountbottom-estimated",
+      "sourceIds": [
+        "pcb-layout",
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee02-front-jpg"
+      ],
+      "notes": "OfficialXIAOESP32S3PlusV1.1 PCB outline,2internalEdge.Cuts slots,43drills(including4ovalUSBmountslotsand23edgecastellations),1.6mmthickness replace the old1.0mmrectangular UNKNOWNboard. Only actualboardgeometry nowknown; internalcomponents/copper/photoappearance remainUNKNOWN. Modulebottom1.0mm retained asprior hostmountingestimate(.2mmabovehostPCB); no calibratedsolder/stackheight claimed. UBF31-0171 matchesSeeedUSB0andBeaglepublicBOMJ14; onlytheexactJ14nativeassembly istransferred, notBeagleboardgeometry. PCBfootprintframe mapsrealUSBsourceorientation; nativeportgeometry/contacts retained, mountingZuncertainty remains.",
+      "byteOffset": 2812176,
+      "vertexCount": 20052,
+      "boundsMm": [
+        [
+          127.14105987548828,
+          -0.511481523513794,
+          1.0
+        ],
+        [
+          144.9210662841797,
+          20.623517990112305,
+          2.5999999046325684
+        ]
+      ]
     }
   ],
   "derivedParts": [
     {
-      "id": "xiao-module-pcb-unknown",
-      "kind": "pcb-placeholder",
-      "color": "#263632",
+      "id": "xiao-module-pcb-unknown-unknown-front",
+      "kind": "label",
+      "texture": "unknown-module.svg",
+      "sourceIds": [
+        "pcb-layout",
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee02-front-jpg"
+      ],
+      "basis": "explicit-internal-unknown-not-product-silkscreen",
+      "notes": "PlatformUNKNOWNannotation,notmanufacturerprinting;7fixed5x7glyphs generatedaslocalSVG; actual14x3.5mmplane continuouslysupportedbyknownPCB.",
       "geometry": {
         "sizeMm": [
-          17.8,
-          20.95,
-          1.0
-        ],
-        "centerMm": [
-          136.01836000000003,
-          10.042118500000015,
-          1.5
-        ],
-        "labelSide": "both",
-        "labelSizeMm": [
           14,
           3.5
+        ],
+        "centerMm": [
+          136.03106689453125,
+          10.056017875671387,
+          2.615
+        ],
+        "rotation": [
+          0,
+          0,
+          0
         ]
-      },
-      "basis": "manufacturer-footprint-envelope-internal-UNKNOWN",
+      }
+    },
+    {
+      "id": "xiao-module-pcb-unknown-unknown-back",
+      "kind": "label",
+      "texture": "unknown-module.svg",
       "sourceIds": [
-        "pcb-layout"
+        "pcb-layout",
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee02-front-jpg"
       ],
-      "notes": "U3 manufacturer F.Fab gives the XIAO carrier envelope and XY. Separate module PCB layout/package CAD is unavailable here; internal devices are UNKNOWN, not reconstructed from the parent schematic."
+      "basis": "explicit-internal-unknown-not-product-silkscreen",
+      "notes": "PlatformUNKNOWNannotation,notmanufacturerprinting;7fixed5x7glyphs generatedaslocalSVG; actual14x3.5mmplane continuouslysupportedbyknownPCB.",
+      "geometry": {
+        "sizeMm": [
+          14,
+          3.5
+        ],
+        "centerMm": [
+          136.03106689453125,
+          10.056017875671387,
+          0.985
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      }
     }
   ],
   "dimensions": {
@@ -6460,6 +6531,85 @@
           "official-hub-config"
         ],
         "notes": "Repository-curated facts, not a raw HTTP body or a manufacturer assembly CAD."
+      },
+      {
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+        "fetchedAt": "2026-12-01T20:46:11.787943Z",
+        "status": "fetched",
+        "httpStatus": 200,
+        "mediaType": "application/zip",
+        "bytes": 678481,
+        "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+        "id": "xiao-plus-native-pcb",
+        "extractedPCBsha256": "8dbb121f13eef95779ef6717b0cf16e4be7b45eefc3934caef13136b9093a930",
+        "extractedPCBpath": "202004052_XIAO ESP32S3 Plus V1.1_SCH&PCB_260115/XIAO ESP32S3 Plus_V1.1_250724.kicad_pcb"
+      },
+      {
+        "id": "ubf31-native-cad",
+        "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+        "fetchedAt": "2026-12-01T20:58:59.229650Z",
+        "status": "fetched",
+        "bytes": 57448168,
+        "sha256": "5be29efb1f8671d68d44afd1f867d0e852adef74427831f6a33bf78479834cb2",
+        "mediaType": "text/plain; charset=utf-8",
+        "sourceRepository": "https://github.com/beagleboard/beagleplay",
+        "sourceCommit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+        "sourcePath": "Design/beagleplayv10_a2_board_3D_20221219.stp",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE",
+        "attribution": "Copyright2023SeeedTechnologyCoLtdandBeagleBoardorgFoundation;J14nativecomponentonly; transformationandmeshderivedbythiscandidate"
+      },
+      {
+        "id": "ubf31-reference-bom",
+        "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+        "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+        "fetchedAt": "2026-12-01T20:58:54.989161Z",
+        "status": "fetched",
+        "bytes": 15287,
+        "sha256": "d56ede54e1ff1dbf78933c9b378c161acb69c399ea848b4c65520947e3ebe63c",
+        "mediaType": "text/plain; charset=utf-8",
+        "sourceRepository": "https://github.com/beagleboard/beagleplay",
+        "sourceCommit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+        "sourcePath": "BeaglePlay_bom.csv",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE",
+        "attribution": "Copyright2023SeeedTechnologyCoLtdandBeagleBoardorgFoundation;J14nativecomponentonly; transformationandmeshderivedbythiscandidate"
+      },
+      {
+        "id": "official-s3-assembly-for-same-MPN-component-only",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "fetchedAt": "2026-12-01T22:06:42.039344Z",
+        "status": "fetched",
+        "bytes": 4382912,
+        "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+        "mediaType": "application/zip",
+        "extractedMember": "XIAO-ESP32S3 v2.step",
+        "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+        "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
+      },
+      {
+        "id": "official-s3-UBF31-schematic-crosscheck",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+        "fetchedAt": "2026-12-01T22:20:04.709246Z",
+        "status": "fetched",
+        "bytes": 666348,
+        "sha256": "15993097cd695d177af352f4664ca91290a99c833f51d122d1165ef222f9923c",
+        "mediaType": "application/pdf",
+        "scope": "USB0 UBF31-0171 and sharedpartidentity only; current SCH revision is not asserted to equal older factoryCAD revision."
+      },
+      {
+        "id": "xiao-series-mechanical-datasheet-261103",
+        "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+        "fetchedAt": "2026-12-01T22:01:36.465273Z",
+        "status": "fetched",
+        "bytes": 29714002,
+        "sha256": "6953aacbceab787d0a135b19246d2610b50a26b9fd0b922d46e84c618ac68026",
+        "mediaType": "application/pdf"
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -6494,13 +6644,16 @@
     "Board and panel are placed side by side for debugging. No case, battery, antenna, wire/FPC routing or mechanical mounting pose is invented.",
     "The display is a simple dimensioned glass/debug surface. Flexible-panel bending, adhesives, laminations and connector mating are not simulated. The FPC tail is omitted rather than converted to a solid extension.",
     "Official reference photographs may use a different rotation from the native framebuffer. The model uses the catalog/runtime native orientation.",
-    "Active-window edge registration now follows the retained exact-SKU drawing. Panel layers/adhesive/FPC mating and board-to-panel mounting remain incomplete; separated placement is a viewer convention."
+    "Active-window edge registration now follows the retained exact-SKU drawing. Panel layers/adhesive/FPC mating and board-to-panel mounting remain incomplete; separated placement is a viewer convention.",
+    "OfficialXIAOESP32S3PlusV1.1 PCB outline,2internalEdge.Cuts slots,43drills(including4ovalUSBmountslotsand23edgecastellations),1.6mmthickness replace the old1.0mmrectangular UNKNOWNboard. Only actualboardgeometry nowknown; internalcomponents/copper/photoappearance remainUNKNOWN. Modulebottom1.0mm retained asprior hostmountingestimate(.2mmabovehostPCB); no calibratedsolder/stackheight claimed. UBF31-0171 matchesSeeedUSB0andBeaglepublicBOMJ14; onlytheexactJ14nativeassembly istransferred, notBeagleboardgeometry. PCBfootprintframe mapsrealUSBsourceorientation; nativeportgeometry/contacts retained, mountingZuncertainty remains.",
+    "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete."
   ],
   "artifacts": {
-    "geometry.bin": "10e97e769cd1a6b815a175699a29b5de4fe05ff289c406ece095f4b3298e83bd",
+    "geometry.bin": "7d6a613640d61da898e255cfa52b255208b52288f38369db8586169e3b7224ee",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "402f70dd359a196be9303bb2002b59187b81fc156cb048d748a9b728937e1434",
-    "source-manifest.json": "30ae0fe1b7826b5069a494d316eb7c60f380289b6ede5e59ca6393848ee7ec05"
+    "model-plan.json": "9be53c89c7f8f52c5b3495343dcb9cdb0bf72142be4e9241590218200282af33",
+    "source-manifest.json": "251db2e8a75bca8fafd271c8720879dac24dd77c1a60bfa93abac7ea138dfe5d",
+    "unknown-module.svg": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a"
   },
   "sharedArtifacts": {
     "seeed-xiao-epaper-ee02/source.kicad_pcb": "f28734de89b5e0452bfd2d56cd1eb2868c11a84d9a2fde0dee7e740f5eca45dd",
@@ -6545,27 +6698,60 @@
       "type": "USB-C",
       "parentPart": "xiao-usb-mouth-estimate",
       "positionMm": [
-        136.0183563232422,
-        21.61711883544922,
-        3.5999999046325684
+        136.03106000000002,
+        22.13151849179734,
+        4.204999999999975
       ],
       "normal": [
-        0,
-        1,
-        0
+        0.0,
+        1.0,
+        0.0
       ],
       "tangent": [
-        1,
-        0,
-        0
+        1.0,
+        0.0,
+        0.0
       ],
       "sourceIds": [
         "pcb-layout",
-        "ee02-front-jpg"
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee02-front-jpg",
+        "official-s3-assembly-for-same-MPN-component-only",
+        "official-s3-UBF31-schematic-crosscheck",
+        "xiao-series-mechanical-datasheet-261103"
       ],
       "allowConnections": false,
-      "basis": "photo-estimated-USB-mouth-on-source-module-footprint",
-      "notes": "Existing open USB frame and its declared estimate retained. Module footprint XY source-backed; insertion depth/contacts remain unknown."
+      "basis": "same-MPN-nativeUSB-NP-hole-feature-registration-factory-seat-plane-version-conflict-retained",
+      "notes": "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete.",
+      "mouthViewSamplesMm": [
+        [
+          136.03106000000002,
+          22.13151849179734,
+          4.204999999999975
+        ],
+        [
+          131.83106000000004,
+          22.13151849179734,
+          4.204999999999975
+        ],
+        [
+          140.23106,
+          22.13151849179734,
+          4.204999999999975
+        ],
+        [
+          136.03106000000002,
+          22.13151849179734,
+          2.854999999999975
+        ],
+        [
+          136.03106000000002,
+          22.13151849179734,
+          5.554999999999975
+        ]
+      ]
     },
     {
       "id": "j1",

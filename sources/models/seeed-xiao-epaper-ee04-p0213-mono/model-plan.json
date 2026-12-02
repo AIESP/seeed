@@ -215,6 +215,289 @@
         "official-hub-config"
       ],
       "notes": "Repository-curated facts, not a raw HTTP body or a manufacturer assembly CAD."
+    },
+    {
+      "id": "ee04-jumper-wiki",
+      "url": "https://wiki.seeedstudio.com/epaper_ee04/",
+      "resolvedUrl": "https://wiki.seeedstudio.com/epaper_ee04/",
+      "httpStatus": 200,
+      "status": "fetched",
+      "mediaType": "text/html; charset=utf-8",
+      "fetchedAt": "2026-12-01T19:36:02.724477+00:00",
+      "bytes": 128723,
+      "sha256": "bf7126f7267049c7886167dcbd5eb702cd37a00c2b841def95bb1fc0a386fca2",
+      "kind": "manufacturer-specification"
+    },
+    {
+      "id": "ee04-jumper-36-png",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+      "httpStatus": 200,
+      "status": "fetched",
+      "mediaType": "image/png",
+      "fetchedAt": "2026-12-01T19:36:17.790572+00:00",
+      "bytes": 13248807,
+      "sha256": "2f2d02a8f7f4c3916fbec03a6cc6927bf355aabb991272c14d26c7b478862adf",
+      "kind": "official-reference-photo"
+    },
+    {
+      "id": "ee04-jumper-37-png",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+      "httpStatus": 200,
+      "status": "fetched",
+      "mediaType": "image/png",
+      "fetchedAt": "2026-12-01T19:36:19.742451+00:00",
+      "bytes": 16347476,
+      "sha256": "b2e9a19abd872a11f5c30d17cb77cd4beb24c72d7a1f594eff72a578e2214eba",
+      "kind": "official-reference-photo"
+    },
+    {
+      "id": "fpc24-native-cad",
+      "file": "source.stp",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.828161Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 27407586,
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "kind": "manufacturer-cad",
+      "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+      "sharedAssetProductId": "seeed-reterminal-sticky",
+      "notes": "Exact manufacturer-referenced FPC0.5K-DH-24PWB.stp geometry recovered as named FPC0_5K-DH-24PWB_1_1 component245 from officialStickyCAD. Use canonical unplaced geometry plus actualEE04PCB 3Dreference offset[-.18,-6.2,0],scale1,rotation0 and90deg footprint mapping; nootherStickyboard/housing copied. Native raised/openlatch posture retained, overall3.19984mm vs~2mm body, not flattened to closedphotoheight. This is an unplugged/open observation pose, not declared connectedpanel or simulated latch/firmwarestate. Native open-latch entry U-window is source-backed; closed-latchcontact/pin1/mating remains uncalibrated."
+    },
+    {
+      "id": "ee04-fpc-connect-gif",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T20:40:34.173132Z",
+      "bytes": 9218399,
+      "sha256": "f22eeadcaa2a7e28497b8d79093fe95e98d29c5409f6334a1411fb1147edeac9",
+      "mediaType": "image/gif",
+      "frameCount": 139,
+      "frameDurationsMs": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "kind": "official-same-SKU-assembly-motion"
+    },
+    {
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "fetchedAt": "2026-12-01T20:46:11.787943Z",
+      "status": "fetched",
+      "httpStatus": 200,
+      "mediaType": "application/zip",
+      "bytes": 678481,
+      "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+      "id": "xiao-plus-native-pcb",
+      "extractedPCBsha256": "8dbb121f13eef95779ef6717b0cf16e4be7b45eefc3934caef13136b9093a930",
+      "extractedPCBpath": "202004052_XIAO ESP32S3 Plus V1.1_SCH&PCB_260115/XIAO ESP32S3 Plus_V1.1_250724.kicad_pcb"
+    },
+    {
+      "id": "ubf31-native-cad",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "fetchedAt": "2026-12-01T20:58:59.229650Z",
+      "status": "fetched",
+      "bytes": 57448168,
+      "sha256": "5be29efb1f8671d68d44afd1f867d0e852adef74427831f6a33bf78479834cb2",
+      "mediaType": "text/plain; charset=utf-8",
+      "sourceRepository": "https://github.com/beagleboard/beagleplay",
+      "sourceCommit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+      "sourcePath": "Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE",
+      "attribution": "Copyright2023SeeedTechnologyCoLtdandBeagleBoardorgFoundation;J14nativecomponentonly; transformationandmeshderivedbythiscandidate"
+    },
+    {
+      "id": "ubf31-reference-bom",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+      "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+      "fetchedAt": "2026-12-01T20:58:54.989161Z",
+      "status": "fetched",
+      "bytes": 15287,
+      "sha256": "d56ede54e1ff1dbf78933c9b378c161acb69c399ea848b4c65520947e3ebe63c",
+      "mediaType": "text/plain; charset=utf-8",
+      "sourceRepository": "https://github.com/beagleboard/beagleplay",
+      "sourceCommit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+      "sourcePath": "BeaglePlay_bom.csv",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE",
+      "attribution": "Copyright2023SeeedTechnologyCoLtdandBeagleBoardorgFoundation;J14nativecomponentonly; transformationandmeshderivedbythiscandidate"
+    },
+    {
+      "id": "official-s3-assembly-for-same-MPN-component-only",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "fetchedAt": "2026-12-01T22:06:42.039344Z",
+      "status": "fetched",
+      "bytes": 4382912,
+      "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+      "mediaType": "application/zip",
+      "extractedMember": "XIAO-ESP32S3 v2.step",
+      "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+      "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
+    },
+    {
+      "id": "official-s3-UBF31-schematic-crosscheck",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+      "fetchedAt": "2026-12-01T22:20:04.709246Z",
+      "status": "fetched",
+      "bytes": 666348,
+      "sha256": "15993097cd695d177af352f4664ca91290a99c833f51d122d1165ef222f9923c",
+      "mediaType": "application/pdf",
+      "scope": "USB0 UBF31-0171 and sharedpartidentity only; current SCH revision is not asserted to equal older factoryCAD revision."
+    },
+    {
+      "id": "xiao-series-mechanical-datasheet-261103",
+      "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+      "fetchedAt": "2026-12-01T22:01:36.465273Z",
+      "status": "fetched",
+      "bytes": 29714002,
+      "sha256": "6953aacbceab787d0a135b19246d2610b50a26b9fd0b922d46e84c618ac68026",
+      "mediaType": "application/pdf"
     }
   ],
   "parts": [
@@ -7088,32 +7371,6 @@
           },
           {
             "sizeMm": [
-              1.651,
-              1.651,
-              0.035
-            ],
-            "centerMm": [
-              37.92336,
-              2.937118499999997,
-              0.8175
-            ],
-            "rotationZRadians": 0.0
-          },
-          {
-            "sizeMm": [
-              1.651,
-              1.651,
-              0.035
-            ],
-            "centerMm": [
-              37.92336,
-              0.3971185000000048,
-              0.8175
-            ],
-            "rotationZRadians": 0.0
-          },
-          {
-            "sizeMm": [
               0.4,
               0.5,
               0.035
@@ -11702,67 +11959,6 @@
       ]
     },
     {
-      "name": "component-j5",
-      "role": "component",
-      "color": "#d9ddd5",
-      "geometry": {
-        "shape": "boxes",
-        "boxes": [
-          {
-            "sizeMm": [
-              5.5,
-              7.62,
-              2.0
-            ],
-            "centerMm": [
-              -7.076639999999998,
-              7.387118500000014,
-              1.8
-            ],
-            "rotationZRadians": 0.0
-          }
-        ]
-      },
-      "basis": "manufacturer-footprint-XY-with-simplified-package",
-      "sourceIds": [
-        "pcb-layout"
-      ],
-      "footprintReference": "J5",
-      "footprintValue": "PH-2.54-3A-PW",
-      "packageGeometry": {
-        "xyBasis": "F.Fab bounding envelope",
-        "heightBasis": "explicit package-height estimate",
-        "heightMm": 2.0
-      },
-      "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
-      "matrixRows": [
-        [
-          1.0,
-          0.0,
-          0.0,
-          20.6
-        ],
-        [
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ]
-    },
-    {
       "name": "component-c14",
       "role": "component",
       "color": "#a8946d",
@@ -11953,53 +12149,52 @@
         "metalness": 0.75,
         "roughness": 0.35
       },
-      "matrixRows": [
-        [
-          1.0,
-          0.0,
-          0.0,
-          46.21836000000001
-        ],
-        [
-          0.0,
-          0.0,
-          1.0,
-          17.967118500000012
-        ],
-        [
-          0.0,
-          -1.0,
-          0.0,
-          3.6
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ],
       "geometry": {
-        "shape": "ring",
-        "outerSizeMm": [
-          8.9,
-          3.2
+        "shape": "same-MPN-native-assembly",
+        "sourceMatrixRows": [
+          [
+            0.0,
+            1.0,
+            0.0,
+            46.231060000000014
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0,
+            14.83151849179734
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            2.604799973788082
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
         ],
-        "innerSizeMm": [
-          8.1,
-          2.4
-        ],
-        "zRangeMm": [
-          -3.65,
-          3.65
+        "sourceDatumCorrectiveMm": [
+          -0.04999999179732195,
+          0.0,
+          0.004799973788081946
         ]
       },
-      "basis": "photo-based-package-estimate",
+      "basis": "same-MPN-nativeUSB-NP-hole-feature-registration-factory-seat-plane-version-conflict-retained",
       "sourceIds": [
         "pcb-layout",
-        "ee04-front-jpg"
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee04-front-jpg",
+        "official-s3-assembly-for-same-MPN-component-only",
+        "official-s3-UBF31-schematic-crosscheck",
+        "xiao-series-mechanical-datasheet-261103"
       ],
-      "notes": "Approximate open Type-C shell only; hidden depth, mating plane and contact geometry are not mechanically verified."
+      "notes": "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete."
     },
     {
       "name": "component-j1",
@@ -13396,61 +13591,45 @@
       "role": "component",
       "color": "#d4d1bb",
       "geometry": {
-        "shape": "boxes",
-        "boxes": [
-          {
-            "sizeMm": [
-              15.5,
-              4.9,
-              2.0
-            ],
-            "centerMm": [
-              9.913360000000011,
-              -18.12288149999999,
-              1.8
-            ],
-            "rotationZRadians": 0.0
-          }
+        "shape": "same-part-native-CAD",
+        "sourceComponent": 245,
+        "sourceMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            30.51040000000002
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            17.7399905
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            4.7590649258380004
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
         ]
       },
-      "basis": "manufacturer-footprint-XY-with-simplified-package",
+      "basis": "exact-referenced-native-part-and-manufacturer-PCB-3D-placement-open-latch",
       "sourceIds": [
-        "pcb-layout"
+        "pcb-layout",
+        "fpc24-native-cad",
+        "ee04-fpc-connect-gif",
+        "ee04-front-jpg"
       ],
       "footprintReference": "J2",
       "footprintValue": "FPC 24P TOP contact",
-      "packageGeometry": {
-        "xyBasis": "F.Fab bounding envelope",
-        "heightBasis": "explicit package-height estimate",
-        "heightMm": 2.0
-      },
-      "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
-      "matrixRows": [
-        [
-          1.0,
-          0.0,
-          0.0,
-          20.6
-        ],
-        [
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ]
+      "notes": "Exact manufacturer-referenced FPC0.5K-DH-24PWB.stp geometry recovered as named FPC0_5K-DH-24PWB_1_1 component245 from officialStickyCAD. Use canonical unplaced geometry plus actualEE04PCB 3Dreference offset[-.18,-6.2,0],scale1,rotation0 and90deg footprint mapping; nootherStickyboard/housing copied. Native raised/openlatch posture retained, overall3.19984mm vs~2mm body, not flattened to closedphotoheight. This is an unplugged/open observation pose, not declared connectedpanel or simulated latch/firmwarestate. Native open-latch entry U-window is source-backed; closed-latchcontact/pin1/mating remains uncalibrated."
     },
     {
       "name": "component-f1",
@@ -16482,35 +16661,1085 @@
         "104990845-mechanical"
       ],
       "notes": "Centered debug window; glass-to-active-edge registration is not calibrated. No mounting/fit claim."
+    },
+    {
+      "name": "component-j5",
+      "role": "component",
+      "color": "#252726",
+      "geometry": {
+        "shape": "boxes",
+        "boxes": [
+          {
+            "sizeMm": [
+              1.8,
+              7.62,
+              2
+            ],
+            "centerMm": [
+              17.17336,
+              7.387118500000014,
+              1.8
+            ],
+            "rotationZRadians": 0
+          }
+        ]
+      },
+      "basis": "manufacturer-PCB-pitch-and-same-SKU-photo-estimated-package",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J5",
+      "notes": "J5 PH-2.54-3A-PW is a populated3pin right-angle display-select jumper, not a third FPC socket.2.54mm pitch and padcentres come from V1.2 PCB; freelead projection6.6mm follows F.Fab line. Blackbase offset/width,0.6mm squarepins,retained2mm height and hiddenlegs are photo/preview estimates (XY±0.5mm,Z±0.5mm,hiddenleg±1.5mm), not retrieved partCAD. F.Fab full boundingrectangle includes pinprojection and must not be treated as solidpackage body."
+    },
+    {
+      "name": "j5-header-pins",
+      "role": "component",
+      "color": "#b8b8af",
+      "geometry": {
+        "shape": "boxes",
+        "boxes": [
+          {
+            "sizeMm": [
+              6.6,
+              0.6,
+              0.6
+            ],
+            "centerMm": [
+              14.073359999999997,
+              9.92711850000002,
+              1.8
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              0.6,
+              0.6,
+              4.0
+            ],
+            "centerMm": [
+              17.373359999999998,
+              9.92711850000002,
+              -0.2
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              6.6,
+              0.6,
+              0.6
+            ],
+            "centerMm": [
+              14.073359999999997,
+              7.387118500000014,
+              1.8
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              0.6,
+              0.6,
+              4.0
+            ],
+            "centerMm": [
+              17.373359999999998,
+              7.387118500000014,
+              -0.2
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              6.6,
+              0.6,
+              0.6
+            ],
+            "centerMm": [
+              14.073359999999997,
+              4.847118500000008,
+              1.8
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              0.6,
+              0.6,
+              4.0
+            ],
+            "centerMm": [
+              17.373359999999998,
+              4.847118500000008,
+              -0.2
+            ],
+            "rotationZRadians": 0
+          }
+        ]
+      },
+      "basis": "manufacturer-PCB-pad-row-F.Fab-lead-projection-photo-estimated-Z-section",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J5",
+      "notes": "J5 PH-2.54-3A-PW is a populated3pin right-angle display-select jumper, not a third FPC socket.2.54mm pitch and padcentres come from V1.2 PCB; freelead projection6.6mm follows F.Fab line. Blackbase offset/width,0.6mm squarepins,retained2mm height and hiddenlegs are photo/preview estimates (XY±0.5mm,Z±0.5mm,hiddenleg±1.5mm), not retrieved partCAD. F.Fab full boundingrectangle includes pinprojection and must not be treated as solidpackage body."
+    },
+    {
+      "name": "j5-shunt-cap",
+      "role": "component",
+      "color": "#292b29",
+      "geometry": {
+        "shape": "boxes",
+        "boxes": [
+          {
+            "sizeMm": [
+              3.6999999999999993,
+              0.35,
+              2.1
+            ],
+            "centerMm": [
+              12.023359999999998,
+              8.44211850000001,
+              1.8
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              3.6999999999999993,
+              0.35,
+              2.1
+            ],
+            "centerMm": [
+              12.023359999999998,
+              3.7921185000000106,
+              1.8
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              3.6999999999999993,
+              4.3,
+              0.35
+            ],
+            "centerMm": [
+              12.023359999999998,
+              6.117118500000011,
+              2.675
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              3.6999999999999993,
+              4.3,
+              0.35
+            ],
+            "centerMm": [
+              12.023359999999998,
+              6.117118500000011,
+              0.925
+            ],
+            "rotationZRadians": 0
+          },
+          {
+            "sizeMm": [
+              0.35,
+              4.3,
+              1.4000000000000001
+            ],
+            "centerMm": [
+              10.34836,
+              6.117118500000011,
+              1.8
+            ],
+            "rotationZRadians": 0
+          }
+        ]
+      },
+      "basis": "same-SKU-photo-estimated-removable-jumper-cap",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J5",
+      "notes": "Separate hollow2pin shunt: official36/overview shows50-pin-side placement;37shows24-pin-side. This kit selects the source-photo side specified in targets, with no electrical simulation. External3.7×5.0×2.1mm and wall0.35mm are photo estimates, internalcontacts unknown; pose is visual only and does not grant electric/firmware selection. No 50/24 pin setting is inferred for running firmware."
+    },
+    {
+      "name": "j4-pads-1-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J4",
+      "notes": "DNP2pad row; outer1.651mm,drill1.1mm fromPCB.0.035mm copper visualization estimate; no populatedheader or NFCfunction.",
+      "matrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.8175
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            57.697860000000006,
+            2.111618499999997
+          ],
+          [
+            59.34886,
+            2.111618499999997
+          ],
+          [
+            59.34886,
+            3.7626184999999968
+          ],
+          [
+            57.697860000000006,
+            3.7626184999999968
+          ]
+        ],
+        "holes": [
+          {
+            "centerMm": [
+              58.523360000000004,
+              2.937118499999997
+            ],
+            "radiusMm": 0.55
+          }
+        ],
+        "thicknessMm": 0.035
+      }
+    },
+    {
+      "name": "j4-pads-1-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J4",
+      "notes": "DNP2pad row; outer1.651mm,drill1.1mm fromPCB.0.035mm copper visualization estimate; no populatedheader or NFCfunction.",
+      "matrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.8175
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            57.697860000000006,
+            2.111618499999997
+          ],
+          [
+            59.34886,
+            2.111618499999997
+          ],
+          [
+            59.34886,
+            3.7626184999999968
+          ],
+          [
+            57.697860000000006,
+            3.7626184999999968
+          ]
+        ],
+        "holes": [
+          {
+            "centerMm": [
+              58.523360000000004,
+              2.937118499999997
+            ],
+            "radiusMm": 0.55
+          }
+        ],
+        "thicknessMm": 0.035
+      }
+    },
+    {
+      "name": "j4-pads-2-front",
+      "role": "component",
+      "color": "#adb4a3",
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J4",
+      "notes": "DNP2pad row; outer1.651mm,drill1.1mm fromPCB.0.035mm copper visualization estimate; no populatedheader or NFCfunction.",
+      "matrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.8175
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            59.34886,
+            0.3971185000000048
+          ],
+          [
+            59.3448849918679,
+            0.4780316493420571
+          ],
+          [
+            59.33299824897287,
+            0.5581655608243187
+          ],
+          [
+            59.31331424714694,
+            0.6367485010735635
+          ],
+          [
+            59.28602255408807,
+            0.7130236734173865
+          ],
+          [
+            59.251386003719574,
+            0.7862565062498659
+          ],
+          [
+            59.20973816495575,
+            0.8557417273576864
+          ],
+          [
+            59.16148012925094,
+            0.9208101560770942
+          ],
+          [
+            59.1070766478695,
+            0.9808351478694998
+          ],
+          [
+            59.047051656077095,
+            1.0352386292509443
+          ],
+          [
+            58.98198322735769,
+            1.083496664955756
+          ],
+          [
+            58.91249800624986,
+            1.125144503719572
+          ],
+          [
+            58.83926517341739,
+            1.159781054088072
+          ],
+          [
+            58.76299000107356,
+            1.187072747146943
+          ],
+          [
+            58.68440706082432,
+            1.2067567489728717
+          ],
+          [
+            58.604273149342056,
+            1.2186434918679034
+          ],
+          [
+            58.523360000000004,
+            1.2226185000000047
+          ],
+          [
+            58.44244685065795,
+            1.2186434918679034
+          ],
+          [
+            58.36231293917569,
+            1.2067567489728717
+          ],
+          [
+            58.28372999892645,
+            1.1870727471469433
+          ],
+          [
+            58.20745482658262,
+            1.159781054088072
+          ],
+          [
+            58.134221993750145,
+            1.125144503719572
+          ],
+          [
+            58.06473677264232,
+            1.083496664955756
+          ],
+          [
+            57.99966834392291,
+            1.0352386292509443
+          ],
+          [
+            57.93964335213051,
+            0.9808351478694999
+          ],
+          [
+            57.88523987074907,
+            0.9208101560770942
+          ],
+          [
+            57.836981835044256,
+            0.8557417273576864
+          ],
+          [
+            57.795333996280434,
+            0.7862565062498661
+          ],
+          [
+            57.76069744591194,
+            0.7130236734173865
+          ],
+          [
+            57.733405752853066,
+            0.6367485010735635
+          ],
+          [
+            57.71372175102714,
+            0.558165560824319
+          ],
+          [
+            57.70183500813211,
+            0.4780316493420573
+          ],
+          [
+            57.697860000000006,
+            0.3971185000000049
+          ],
+          [
+            57.70183500813211,
+            0.3162053506579525
+          ],
+          [
+            57.71372175102714,
+            0.23607143917569084
+          ],
+          [
+            57.733405752853066,
+            0.15748849892644634
+          ],
+          [
+            57.76069744591194,
+            0.08121332658262331
+          ],
+          [
+            57.795333996280434,
+            0.007980493750143758
+          ],
+          [
+            57.836981835044256,
+            -0.06150472735767659
+          ],
+          [
+            57.88523987074906,
+            -0.12657315607708441
+          ],
+          [
+            57.93964335213051,
+            -0.18659814786949014
+          ],
+          [
+            57.99966834392291,
+            -0.24100162925093427
+          ],
+          [
+            58.06473677264232,
+            -0.2892596649557463
+          ],
+          [
+            58.134221993750145,
+            -0.33090750371956223
+          ],
+          [
+            58.20745482658262,
+            -0.36554405408806223
+          ],
+          [
+            58.28372999892645,
+            -0.3928357471469336
+          ],
+          [
+            58.36231293917569,
+            -0.4125197489728618
+          ],
+          [
+            58.44244685065795,
+            -0.4244064918678938
+          ],
+          [
+            58.523360000000004,
+            -0.4283814999999952
+          ],
+          [
+            58.604273149342056,
+            -0.4244064918678938
+          ],
+          [
+            58.68440706082432,
+            -0.4125197489728619
+          ],
+          [
+            58.76299000107356,
+            -0.3928357471469337
+          ],
+          [
+            58.83926517341739,
+            -0.36554405408806234
+          ],
+          [
+            58.91249800624986,
+            -0.33090750371956223
+          ],
+          [
+            58.98198322735769,
+            -0.2892596649557465
+          ],
+          [
+            59.047051656077095,
+            -0.2410016292509345
+          ],
+          [
+            59.1070766478695,
+            -0.18659814786949036
+          ],
+          [
+            59.16148012925094,
+            -0.12657315607708486
+          ],
+          [
+            59.20973816495575,
+            -0.061504727357676814
+          ],
+          [
+            59.251386003719574,
+            0.00798049375014348
+          ],
+          [
+            59.28602255408807,
+            0.0812133265826227
+          ],
+          [
+            59.31331424714694,
+            0.157488498926446
+          ],
+          [
+            59.33299824897287,
+            0.23607143917569057
+          ],
+          [
+            59.3448849918679,
+            0.31620535065795263
+          ]
+        ],
+        "holes": [
+          {
+            "centerMm": [
+              58.523360000000004,
+              0.3971185000000048
+            ],
+            "radiusMm": 0.55
+          }
+        ],
+        "thicknessMm": 0.035
+      }
+    },
+    {
+      "name": "j4-pads-2-back",
+      "role": "component",
+      "color": "#adb4a3",
+      "basis": "manufacturer-PCB-pad-and-drill-XY",
+      "sourceIds": [
+        "pcb-layout",
+        "ee04-overview-png",
+        "ee04-jumper-36-png",
+        "ee04-jumper-37-png",
+        "ee04-jumper-wiki"
+      ],
+      "footprintReference": "J4",
+      "notes": "DNP2pad row; outer1.651mm,drill1.1mm fromPCB.0.035mm copper visualization estimate; no populatedheader or NFCfunction.",
+      "matrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.8175
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            59.34886,
+            0.3971185000000048
+          ],
+          [
+            59.3448849918679,
+            0.4780316493420571
+          ],
+          [
+            59.33299824897287,
+            0.5581655608243187
+          ],
+          [
+            59.31331424714694,
+            0.6367485010735635
+          ],
+          [
+            59.28602255408807,
+            0.7130236734173865
+          ],
+          [
+            59.251386003719574,
+            0.7862565062498659
+          ],
+          [
+            59.20973816495575,
+            0.8557417273576864
+          ],
+          [
+            59.16148012925094,
+            0.9208101560770942
+          ],
+          [
+            59.1070766478695,
+            0.9808351478694998
+          ],
+          [
+            59.047051656077095,
+            1.0352386292509443
+          ],
+          [
+            58.98198322735769,
+            1.083496664955756
+          ],
+          [
+            58.91249800624986,
+            1.125144503719572
+          ],
+          [
+            58.83926517341739,
+            1.159781054088072
+          ],
+          [
+            58.76299000107356,
+            1.187072747146943
+          ],
+          [
+            58.68440706082432,
+            1.2067567489728717
+          ],
+          [
+            58.604273149342056,
+            1.2186434918679034
+          ],
+          [
+            58.523360000000004,
+            1.2226185000000047
+          ],
+          [
+            58.44244685065795,
+            1.2186434918679034
+          ],
+          [
+            58.36231293917569,
+            1.2067567489728717
+          ],
+          [
+            58.28372999892645,
+            1.1870727471469433
+          ],
+          [
+            58.20745482658262,
+            1.159781054088072
+          ],
+          [
+            58.134221993750145,
+            1.125144503719572
+          ],
+          [
+            58.06473677264232,
+            1.083496664955756
+          ],
+          [
+            57.99966834392291,
+            1.0352386292509443
+          ],
+          [
+            57.93964335213051,
+            0.9808351478694999
+          ],
+          [
+            57.88523987074907,
+            0.9208101560770942
+          ],
+          [
+            57.836981835044256,
+            0.8557417273576864
+          ],
+          [
+            57.795333996280434,
+            0.7862565062498661
+          ],
+          [
+            57.76069744591194,
+            0.7130236734173865
+          ],
+          [
+            57.733405752853066,
+            0.6367485010735635
+          ],
+          [
+            57.71372175102714,
+            0.558165560824319
+          ],
+          [
+            57.70183500813211,
+            0.4780316493420573
+          ],
+          [
+            57.697860000000006,
+            0.3971185000000049
+          ],
+          [
+            57.70183500813211,
+            0.3162053506579525
+          ],
+          [
+            57.71372175102714,
+            0.23607143917569084
+          ],
+          [
+            57.733405752853066,
+            0.15748849892644634
+          ],
+          [
+            57.76069744591194,
+            0.08121332658262331
+          ],
+          [
+            57.795333996280434,
+            0.007980493750143758
+          ],
+          [
+            57.836981835044256,
+            -0.06150472735767659
+          ],
+          [
+            57.88523987074906,
+            -0.12657315607708441
+          ],
+          [
+            57.93964335213051,
+            -0.18659814786949014
+          ],
+          [
+            57.99966834392291,
+            -0.24100162925093427
+          ],
+          [
+            58.06473677264232,
+            -0.2892596649557463
+          ],
+          [
+            58.134221993750145,
+            -0.33090750371956223
+          ],
+          [
+            58.20745482658262,
+            -0.36554405408806223
+          ],
+          [
+            58.28372999892645,
+            -0.3928357471469336
+          ],
+          [
+            58.36231293917569,
+            -0.4125197489728618
+          ],
+          [
+            58.44244685065795,
+            -0.4244064918678938
+          ],
+          [
+            58.523360000000004,
+            -0.4283814999999952
+          ],
+          [
+            58.604273149342056,
+            -0.4244064918678938
+          ],
+          [
+            58.68440706082432,
+            -0.4125197489728619
+          ],
+          [
+            58.76299000107356,
+            -0.3928357471469337
+          ],
+          [
+            58.83926517341739,
+            -0.36554405408806234
+          ],
+          [
+            58.91249800624986,
+            -0.33090750371956223
+          ],
+          [
+            58.98198322735769,
+            -0.2892596649557465
+          ],
+          [
+            59.047051656077095,
+            -0.2410016292509345
+          ],
+          [
+            59.1070766478695,
+            -0.18659814786949036
+          ],
+          [
+            59.16148012925094,
+            -0.12657315607708486
+          ],
+          [
+            59.20973816495575,
+            -0.061504727357676814
+          ],
+          [
+            59.251386003719574,
+            0.00798049375014348
+          ],
+          [
+            59.28602255408807,
+            0.0812133265826227
+          ],
+          [
+            59.31331424714694,
+            0.157488498926446
+          ],
+          [
+            59.33299824897287,
+            0.23607143917569057
+          ],
+          [
+            59.3448849918679,
+            0.31620535065795263
+          ]
+        ],
+        "holes": [
+          {
+            "centerMm": [
+              58.523360000000004,
+              0.3971185000000048
+            ],
+            "radiusMm": 0.55
+          }
+        ],
+        "thicknessMm": 0.035
+      }
+    },
+    {
+      "name": "xiao-module-pcb-unknown",
+      "role": "pcb",
+      "color": "#263632",
+      "basis": "officialPlusPCB-all-outline-loops-and-drills-thickness-mountbottom-estimated",
+      "sourceIds": [
+        "pcb-layout",
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee04-front-jpg"
+      ],
+      "notes": "OfficialXIAOESP32S3PlusV1.1 PCB outline,2internalEdge.Cuts slots,43drills(including4ovalUSBmountslotsand23edgecastellations),1.6mmthickness replace the old1.0mmrectangular UNKNOWNboard. Only actualboardgeometry nowknown; internalcomponents/copper/photoappearance remainUNKNOWN. Modulebottom1.0mm retained asprior hostmountingestimate(.2mmabovehostPCB); no calibratedsolder/stackheight claimed. UBF31-0171 matchesSeeedUSB0andBeaglepublicBOMJ14; onlytheexactJ14nativeassembly istransferred, notBeagleboardgeometry. PCBfootprintframe mapsrealUSBsourceorientation; nativeportgeometry/contacts retained, mountingZuncertainty remains.",
+      "geometry": {
+        "shape": "officialPCB-mesh",
+        "sourceThicknessMm": 1.6,
+        "sourceToModelXYRows": [
+          [
+            1.0,
+            -6.123233995736766e-17
+          ],
+          [
+            -6.123233995736766e-17,
+            -1.0
+          ]
+        ],
+        "sourceToModelXYTranslationMm": [
+          -102.27004,
+          115.05961850000003
+        ],
+        "moduleBottomMmEstimate": 1.0
+      }
     }
   ],
   "derivedParts": [
     {
-      "id": "xiao-module-pcb-unknown",
-      "kind": "pcb-placeholder",
-      "color": "#263632",
+      "id": "xiao-module-pcb-unknown-unknown-front",
+      "kind": "label",
+      "texture": "unknown-module.svg",
+      "sourceIds": [
+        "pcb-layout",
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee04-front-jpg"
+      ],
+      "basis": "explicit-internal-unknown-not-product-silkscreen",
+      "notes": "PlatformUNKNOWNannotation,notmanufacturerprinting;7fixed5x7glyphs generatedaslocalSVG; actual14x3.5mmplane continuouslysupportedbyknownPCB.",
       "geometry": {
         "sizeMm": [
-          17.8,
-          20.95,
-          1.0
-        ],
-        "centerMm": [
-          46.21836000000001,
-          10.042118500000015,
-          1.5
-        ],
-        "labelSide": "both",
-        "labelSizeMm": [
           14,
           3.5
+        ],
+        "centerMm": [
+          46.23106002807617,
+          10.056017875671387,
+          2.615
+        ],
+        "rotation": [
+          0,
+          0,
+          0
         ]
-      },
-      "basis": "manufacturer-footprint-envelope-internal-UNKNOWN",
+      }
+    },
+    {
+      "id": "xiao-module-pcb-unknown-unknown-back",
+      "kind": "label",
+      "texture": "unknown-module.svg",
       "sourceIds": [
-        "pcb-layout"
+        "pcb-layout",
+        "xiao-plus-native-pcb",
+        "ubf31-native-cad",
+        "ubf31-reference-bom",
+        "ee04-front-jpg"
       ],
-      "notes": "U3 manufacturer F.Fab gives the XIAO carrier envelope and XY. Separate module PCB layout/package CAD is unavailable here; internal devices are UNKNOWN, not reconstructed from the parent schematic."
+      "basis": "explicit-internal-unknown-not-product-silkscreen",
+      "notes": "PlatformUNKNOWNannotation,notmanufacturerprinting;7fixed5x7glyphs generatedaslocalSVG; actual14x3.5mmplane continuouslysupportedbyknownPCB.",
+      "geometry": {
+        "sizeMm": [
+          14,
+          3.5
+        ],
+        "centerMm": [
+          46.23106002807617,
+          10.056017875671387,
+          0.985
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      }
     }
   ],
   "dimensions": {
@@ -16760,7 +17989,13 @@
     "Board and panel are placed side by side for debugging. No case, battery, antenna, wire/FPC routing or mechanical mounting pose is invented.",
     "Panel active and glass XY dimensions come from the retained datasheet; the active-window offset is deliberately centered and not a calibrated reproduction of the unequal border margins.",
     "The display is a simple dimensioned glass/debug surface. Flexible-panel bending, adhesives, laminations and connector mating are not simulated. The FPC tail is omitted rather than converted to a solid extension.",
-    "Official reference photographs may use a different rotation from the native framebuffer. The model uses the catalog/runtime native orientation."
+    "Official reference photographs may use a different rotation from the native framebuffer. The model uses the catalog/runtime native orientation.",
+    "J5 PH-2.54-3A-PW is a populated3pin right-angle display-select jumper, not a third FPC socket.2.54mm pitch and padcentres come from V1.2 PCB; freelead projection6.6mm follows F.Fab line. Blackbase offset/width,0.6mm squarepins,retained2mm height and hiddenlegs are photo/preview estimates (XY±0.5mm,Z±0.5mm,hiddenleg±1.5mm), not retrieved partCAD. F.Fab full boundingrectangle includes pinprojection and must not be treated as solidpackage body.",
+    "Separate hollow2pin shunt: official36/overview shows50-pin-side placement;37shows24-pin-side. This kit selects the source-photo side specified in targets, with no electrical simulation. External3.7×5.0×2.1mm and wall0.35mm are photo estimates, internalcontacts unknown; pose is visual only and does not grant electric/firmware selection. No 50/24 pin setting is inferred for running firmware.",
+    "J4 oldsolidcoppercaps removed only at2sourceDNPdrills; copper0.035mm/finish estimates, not actualplatingcertification. Officialwiki explicitly noNFC despite annotatedlabel. All other nativeparts,framebuffer,panel pose,USBestimate and moduleUNKNOWN retained. Fullboard/package/remainingFPC mechanicalreview remains incomplete.",
+    "Exact manufacturer-referenced FPC0.5K-DH-24PWB.stp geometry recovered as named FPC0_5K-DH-24PWB_1_1 component245 from officialStickyCAD. Use canonical unplaced geometry plus actualEE04PCB 3Dreference offset[-.18,-6.2,0],scale1,rotation0 and90deg footprint mapping; nootherStickyboard/housing copied. Native raised/openlatch posture retained, overall3.19984mm vs~2mm body, not flattened to closedphotoheight. This is an unplugged/open observation pose, not declared connectedpanel or simulated latch/firmwarestate. Native open-latch entry U-window is source-backed; closed-latchcontact/pin1/mating remains uncalibrated.",
+    "OfficialXIAOESP32S3PlusV1.1 PCB outline,2internalEdge.Cuts slots,43drills(including4ovalUSBmountslotsand23edgecastellations),1.6mmthickness replace the old1.0mmrectangular UNKNOWNboard. Only actualboardgeometry nowknown; internalcomponents/copper/photoappearance remainUNKNOWN. Modulebottom1.0mm retained asprior hostmountingestimate(.2mmabovehostPCB); no calibratedsolder/stackheight claimed. UBF31-0171 matchesSeeedUSB0andBeaglepublicBOMJ14; onlytheexactJ14nativeassembly istransferred, notBeagleboardgeometry. PCBfootprintframe mapsrealUSBsourceorientation; nativeportgeometry/contacts retained, mountingZuncertainty remains.",
+    "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete."
   ],
   "materialBasis": "Official multi-angle product photographs: dark PCB, silver exposed metal, dark actuators, cream FPC/battery connectors. Colors are approximate, not calibrated.",
   "dimensionChecks": [

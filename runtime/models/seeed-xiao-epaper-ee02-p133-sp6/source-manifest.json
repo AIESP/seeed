@@ -182,5 +182,84 @@
       "official-hub-config"
     ],
     "notes": "Repository-curated facts, not a raw HTTP body or a manufacturer assembly CAD."
+  },
+  {
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "fetchedAt": "2026-12-01T20:46:11.787943Z",
+    "status": "fetched",
+    "httpStatus": 200,
+    "mediaType": "application/zip",
+    "bytes": 678481,
+    "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+    "id": "xiao-plus-native-pcb",
+    "extractedPCBsha256": "8dbb121f13eef95779ef6717b0cf16e4be7b45eefc3934caef13136b9093a930",
+    "extractedPCBpath": "202004052_XIAO ESP32S3 Plus V1.1_SCH&PCB_260115/XIAO ESP32S3 Plus_V1.1_250724.kicad_pcb"
+  },
+  {
+    "id": "ubf31-native-cad",
+    "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+    "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+    "fetchedAt": "2026-12-01T20:58:59.229650Z",
+    "status": "fetched",
+    "bytes": 57448168,
+    "sha256": "5be29efb1f8671d68d44afd1f867d0e852adef74427831f6a33bf78479834cb2",
+    "mediaType": "text/plain; charset=utf-8",
+    "sourceRepository": "https://github.com/beagleboard/beagleplay",
+    "sourceCommit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+    "sourcePath": "Design/beagleplayv10_a2_board_3D_20221219.stp",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE",
+    "attribution": "Copyright2023SeeedTechnologyCoLtdandBeagleBoardorgFoundation;J14nativecomponentonly; transformationandmeshderivedbythiscandidate"
+  },
+  {
+    "id": "ubf31-reference-bom",
+    "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+    "resolvedUrl": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+    "fetchedAt": "2026-12-01T20:58:54.989161Z",
+    "status": "fetched",
+    "bytes": 15287,
+    "sha256": "d56ede54e1ff1dbf78933c9b378c161acb69c399ea848b4c65520947e3ebe63c",
+    "mediaType": "text/plain; charset=utf-8",
+    "sourceRepository": "https://github.com/beagleboard/beagleplay",
+    "sourceCommit": "7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea",
+    "sourcePath": "BeaglePlay_bom.csv",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://github.com/beagleboard/beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/LICENSE",
+    "attribution": "Copyright2023SeeedTechnologyCoLtdandBeagleBoardorgFoundation;J14nativecomponentonly; transformationandmeshderivedbythiscandidate"
+  },
+  {
+    "id": "official-s3-assembly-for-same-MPN-component-only",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+    "fetchedAt": "2026-12-01T22:06:42.039344Z",
+    "status": "fetched",
+    "bytes": 4382912,
+    "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+    "mediaType": "application/zip",
+    "extractedMember": "XIAO-ESP32S3 v2.step",
+    "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+    "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
+  },
+  {
+    "id": "official-s3-UBF31-schematic-crosscheck",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+    "fetchedAt": "2026-12-01T22:20:04.709246Z",
+    "status": "fetched",
+    "bytes": 666348,
+    "sha256": "15993097cd695d177af352f4664ca91290a99c833f51d122d1165ef222f9923c",
+    "mediaType": "application/pdf",
+    "scope": "USB0 UBF31-0171 and sharedpartidentity only; current SCH revision is not asserted to equal older factoryCAD revision."
+  },
+  {
+    "id": "xiao-series-mechanical-datasheet-261103",
+    "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+    "fetchedAt": "2026-12-01T22:01:36.465273Z",
+    "status": "fetched",
+    "bytes": 29714002,
+    "sha256": "6953aacbceab787d0a135b19246d2610b50a26b9fd0b922d46e84c618ac68026",
+    "mediaType": "application/pdf"
   }
 ]
