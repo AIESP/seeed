@@ -57,6 +57,48 @@
       "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
       "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "ips114-kicad-archive",
+      "title": "seeed-xiao-ips-114 ips114-kicad-archive",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.14%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+      "checkedAt": "2026-12-02",
+      "notes": "Actual manufacturer archive/member/schematic receipts in source-manifest. No derived SHA in raw asset fields."
+    },
+    {
+      "id": "ips114-kicad-tht-layout",
+      "title": "seeed-xiao-ips-114 ips114-kicad-tht-layout",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.14%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+      "checkedAt": "2026-12-02",
+      "notes": "Actual manufacturer archive/member/schematic receipts in source-manifest. No derived SHA in raw asset fields."
+    },
+    {
+      "id": "ips114-v1-schematic",
+      "title": "seeed-xiao-ips-114 ips114-v1-schematic",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.14%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+      "checkedAt": "2026-12-02",
+      "notes": "Actual manufacturer archive/member/schematic receipts in source-manifest. No derived SHA in raw asset fields."
+    },
+    {
+      "id": "official-cad",
+      "title": "seeed-xiao-ips-114 official-cad",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+      "checkedAt": "2026-11-22",
+      "notes": "Original sameSKU nativeCAD/photo receipt unchanged; no new fetch timestamp."
+    },
+    {
+      "id": "reference-1-jpg",
+      "title": "seeed-xiao-ips-114 reference-1-jpg",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_hardware_hero.jpg",
+      "checkedAt": "2026-11-22",
+      "notes": "Original sameSKU nativeCAD/photo receipt unchanged; no new fetch timestamp."
+    },
+    {
+      "id": "reference-2-png",
+      "title": "seeed-xiao-ips-114 reference-2-png",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_hardware_overviewNEW.png",
+      "checkedAt": "2026-11-22",
+      "notes": "Original sameSKU nativeCAD/photo receipt unchanged; no new fetch timestamp."
     }
   ],
   "model": {

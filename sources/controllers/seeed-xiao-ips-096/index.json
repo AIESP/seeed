@@ -57,6 +57,27 @@
       "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
       "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-cad",
+      "title": "Official seeed-xiao-ips-096 official-cad",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+      "checkedAt": "2026-11-22",
+      "notes": "Original manufacturer CAD/ownSKU reference photo; exact raw receipt retained in source-manifest, no newfetch/derivedrawhash claim."
+    },
+    {
+      "id": "reference-1-jpg",
+      "title": "Official seeed-xiao-ips-096 reference-1-jpg",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+      "checkedAt": "2026-11-22",
+      "notes": "Original manufacturer CAD/ownSKU reference photo; exact raw receipt retained in source-manifest, no newfetch/derivedrawhash claim."
+    },
+    {
+      "id": "reference-2-png",
+      "title": "Official seeed-xiao-ips-096 reference-2-png",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+      "checkedAt": "2026-11-22",
+      "notes": "Original manufacturer CAD/ownSKU reference photo; exact raw receipt retained in source-manifest, no newfetch/derivedrawhash claim."
     }
   ],
   "model": {

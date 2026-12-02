@@ -1,0 +1,93 @@
+[
+  {
+    "id": "official-cad",
+    "file": "source.stp",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:52:12.952547Z",
+    "mediaType": "application/octet-stream",
+    "bytes": 27038524,
+    "sha256": "b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b",
+    "kind": "manufacturer-cad",
+    "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained."
+  },
+  {
+    "id": "reference-1-jpg",
+    "file": "reference-1.jpg",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_hardware_hero.jpg",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_hardware_hero.jpg",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:59:59.348975Z",
+    "mediaType": "image/jpeg",
+    "bytes": 617217,
+    "sha256": "910d23c5791d2974797d3c870d44c3984d13c42273b2c08b26e610d27270f709",
+    "kind": "product-photo"
+  },
+  {
+    "id": "reference-2-png",
+    "file": "reference-2.png",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_hardware_overviewNEW.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_hardware_overviewNEW.png",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:59:59.531424Z",
+    "mediaType": "image/png",
+    "bytes": 6577607,
+    "sha256": "164ba2042647310a1c5ce78c6aa1c297cac830c447c79b06ee357f11a231548f",
+    "kind": "product-photo"
+  },
+  {
+    "id": "official-specification",
+    "status": "linked",
+    "url": "https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3/",
+    "kind": "manufacturer-specification",
+    "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+  },
+  {
+    "id": "ips114-official-datasheet",
+    "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+    "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/1.14%20Inch%20Display%20Datasheet.pdf",
+    "bytes": 2371696,
+    "sha256": "de5886f747d464d84a2f5e2002eeed8e86dbe4e247146912e147a98b83f2c08b",
+    "mediaType": "application/octet-stream",
+    "fetchedAt": "2026-12-01T16:30:21.915720Z",
+    "kind": "manufacturer-LCD-datasheet",
+    "manufacturer": "Hongxian Display Technology Limited",
+    "lcdModel": "0114B001",
+    "sourceTreeSha": "ba7f69f223fb90b1766175afee4d26a045663a97",
+    "status": "fetched",
+    "notes": "Independent original LCD table/drawing. Raw PDF retained in task output; numeric/source receipt public, no duplicate raw CAD or bitmap."
+  },
+  {
+    "id": "ips114-kicad-archive",
+    "file": "ips114-kicad.zip",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.14%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+    "fetchedAt": "2026-12-02T07:29:42.545967Z",
+    "sha256": "f32a4b0cf48c08ef5b004e286760365c26dad59b3944a552dc6ee4a6494bf8e6",
+    "bytes": 492182,
+    "status": "fetched",
+    "license": "CC-BY-SA-4.0",
+    "licenseBasis": "SameSKU schematic title block SeeedStudio CC BY-SA4.0; do not extend to unrelated oldCAD/photos."
+  },
+  {
+    "id": "ips114-kicad-tht-layout",
+    "file": "source-v1.kicad_pcb",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.14%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+    "sha256": "1917ff91a370ab641a189e23b10d0a7e9f89fd55fc0fc4660d8c709be0207e0f",
+    "bytes": 1549354,
+    "status": "extracted",
+    "archiveSourceId": "ips114-kicad-archive",
+    "archiveMember": "1.14 Inch Display Powered by XIAO ESP32-S3 Plus.kicad_pcb",
+    "notes": "Exact archive member, no independent fetch timestamp."
+  },
+  {
+    "id": "ips114-v1-schematic",
+    "file": "ips114-v1-schematic.pdf",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.14%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+    "fetchedAt": "2026-12-02T07:29:43.611152Z",
+    "sha256": "f8e1223f4d549069e763790d6fd43d75cb858d5bd73f72e81474d82617720b91",
+    "bytes": 172242,
+    "status": "fetched",
+    "license": "CC-BY-SA-4.0"
+  }
+]

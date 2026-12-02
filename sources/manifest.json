@@ -153,6 +153,56 @@
       }
     },
     {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-a2001-alternate-manufacturer-drawing-06c0828b8b9b.jpg",
+      "sha256": "06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef",
+      "bytes": 321155,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/06/06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-ee02-overview-png-0db3733a1576.png",
+      "sha256": "0db3733a15766637d71b76185f678c1cefc9d2852988bd6d2314980999d4fb21",
+      "bytes": 883634,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/0d/0db3733a15766637d71b76185f678c1cefc9d2852988bd6d2314980999d4fb21.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-ee03-overview-jpg-06d56766e860.jpg",
+      "sha256": "06d56766e860ad59490fc33bc2986caae83459ca8a09ecb7935b6454267a11c3",
+      "bytes": 143952,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/06/06d56766e860ad59490fc33bc2986caae83459ca8a09ecb7935b6454267a11c3.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-jst-ph-manufacturer-family-drawing-447624f4f2f7.pdf",
+      "sha256": "447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96",
+      "bytes": 103369,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/44/447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-02-fpc50-e1001-fpc50-component-reference-d007d0db5ecd.stp",
+      "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
+      "bytes": 2489776,
+      "mode": 420,
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d0/d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1.stp"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-reterminal-d1001/model-plan.json",
       "sha256": "06001cb19e18dac633f1b7c8781b05b12e5d39827e6bf00ddd8d7768addecfa1",
       "bytes": 9515,
@@ -1448,12 +1498,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
-      "sha256": "6e0b4ffa09d89dbc0f443bd9596cffd5b124548eb0dce9491ec6a98727cd9ed3",
-      "bytes": 32771,
+      "sha256": "00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5",
+      "bytes": 39568,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-xiao-ips-096/model-plan.json"
+        "path": "objects/00/00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5.json"
       },
       "migrationSource": {
         "sha256": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
@@ -1466,6 +1516,17 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
         }
       ]
     },
@@ -1480,13 +1541,61 @@
       }
     },
     {
+      "path": "web/platform/assets/seeed-xiao-ips-114/ips114-kicad.zip",
+      "addedAfterImport": true,
+      "sha256": "f32a4b0cf48c08ef5b004e286760365c26dad59b3944a552dc6ee4a6494bf8e6",
+      "bytes": 492182,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "f32a4b0cf48c08ef5b004e286760365c26dad59b3944a552dc6ee4a6494bf8e6",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/f3/f32a4b0cf48c08ef5b004e286760365c26dad59b3944a552dc6ee4a6494bf8e6.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-114/ips114-v1-schematic.pdf",
+      "addedAfterImport": true,
+      "sha256": "f8e1223f4d549069e763790d6fd43d75cb858d5bd73f72e81474d82617720b91",
+      "bytes": 172242,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "f8e1223f4d549069e763790d6fd43d75cb858d5bd73f72e81474d82617720b91",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/f8/f8e1223f4d549069e763790d6fd43d75cb858d5bd73f72e81474d82617720b91.pdf"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-xiao-ips-114/model-plan.json",
-      "sha256": "b7547c05afa4ee22d6f2803bbe2b23f70dfccf3d8dc76542849f74e4879ef3df",
-      "bytes": 33880,
+      "sha256": "9667fc3b1d61b90fa5f1020bff914aaf997913d23fc7100bd06743f99d919242",
+      "bytes": 50448,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-xiao-ips-114/model-plan.json"
+        "path": "objects/96/9667fc3b1d61b90fa5f1020bff914aaf997913d23fc7100bd06743f99d919242.json"
       },
       "migrationSource": {
         "sha256": "6346f38ce89c26f521cd70c9402f16dbe1b656b9df850b053354de749ed10083",
@@ -1499,8 +1608,43 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "9667fc3b1d61b90fa5f1020bff914aaf997913d23fc7100bd06743f99d919242",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-114/source-v1.kicad_pcb",
+      "addedAfterImport": true,
+      "sha256": "1917ff91a370ab641a189e23b10d0a7e9f89fd55fc0fc4660d8c709be0207e0f",
+      "bytes": 1549354,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "1917ff91a370ab641a189e23b10d0a7e9f89fd55fc0fc4660d8c709be0207e0f",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/19/1917ff91a370ab641a189e23b10d0a7e9f89fd55fc0fc4660d8c709be0207e0f.kicad_pcb"
+      }
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/source.stp",
@@ -1513,13 +1657,103 @@
       }
     },
     {
+      "path": "web/platform/assets/seeed-xiao-ips-147/ips147-kicad.zip",
+      "addedAfterImport": true,
+      "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+      "bytes": 552807,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-147/ips147-v1-schematic.pdf",
+      "addedAfterImport": true,
+      "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+      "bytes": 179444,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-xiao-ips-147/model-plan.json",
-      "sha256": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
-      "bytes": 32634,
+      "sha256": "69c52a3f142c104060baba5cfa576f30666e93b0c46b84faf55937d23357fef8",
+      "bytes": 56229,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-xiao-ips-147/model-plan.json"
+        "path": "objects/69/69c52a3f142c104060baba5cfa576f30666e93b0c46b84faf55937d23357fef8.json"
+      },
+      "migrationSource": {
+        "sha256": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
+        "bytes": 32634,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "69c52a3f142c104060baba5cfa576f30666e93b0c46b84faf55937d23357fef8",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-147/source-v1.kicad_pcb",
+      "addedAfterImport": true,
+      "sha256": "d53062413cd1f87a27623f40240ba987d27d02a2744dfe61b05cdcc53825d95f",
+      "bytes": 1773302,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "d53062413cd1f87a27623f40240ba987d27d02a2744dfe61b05cdcc53825d95f",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d5/d53062413cd1f87a27623f40240ba987d27d02a2744dfe61b05cdcc53825d95f.kicad_pcb"
       }
     },
     {
@@ -1530,56 +1764,6 @@
       "storage": {
         "module": "seeed-sources",
         "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-a2001-alternate-manufacturer-drawing-06c0828b8b9b.jpg",
-      "sha256": "06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef",
-      "bytes": 321155,
-      "mode": 420,
-      "storage": {
-        "module": "seeed-sources",
-        "path": "objects/06/06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef.jpg"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-ee02-overview-png-0db3733a1576.png",
-      "sha256": "0db3733a15766637d71b76185f678c1cefc9d2852988bd6d2314980999d4fb21",
-      "bytes": 883634,
-      "mode": 420,
-      "storage": {
-        "module": "seeed-sources",
-        "path": "objects/0d/0db3733a15766637d71b76185f678c1cefc9d2852988bd6d2314980999d4fb21.png"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-ee03-overview-jpg-06d56766e860.jpg",
-      "sha256": "06d56766e860ad59490fc33bc2986caae83459ca8a09ecb7935b6454267a11c3",
-      "bytes": 143952,
-      "mode": 420,
-      "storage": {
-        "module": "seeed-sources",
-        "path": "objects/06/06d56766e860ad59490fc33bc2986caae83459ca8a09ecb7935b6454267a11c3.jpg"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-01-j3-jst-ph-manufacturer-family-drawing-447624f4f2f7.pdf",
-      "sha256": "447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96",
-      "bytes": 103369,
-      "mode": 420,
-      "storage": {
-        "module": "seeed-sources",
-        "path": "objects/44/447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96.pdf"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-epaper-panel-sources/round07-latest29-source-originals/round07-02-fpc50-e1001-fpc50-component-reference-d007d0db5ecd.stp",
-      "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
-      "bytes": 2489776,
-      "mode": 420,
-      "storage": {
-        "module": "seeed-sources",
-        "path": "objects/d0/d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1.stp"
       }
     }
   ],
@@ -1827,18 +2011,18 @@
     },
     {
       "path": "controllers/seeed-xiao-ips-096/index.json",
-      "sha256": "f4c536b747f0687361c6a43ec539fc3575b25366a1b081ca6682a66f5a46057a",
-      "bytes": 2349
+      "sha256": "27cb0734c9a2708ac0231e0036cbac2923e577f71e03f6a14b67929cdba59d83",
+      "bytes": 3564
     },
     {
       "path": "controllers/seeed-xiao-ips-114/index.json",
-      "sha256": "c730db3a6ce72cf5e3dde73d733ba49c16988ff3df6fbaf715b6fb48d6f81e03",
-      "bytes": 2349
+      "sha256": "f45ecad71d87e2f29cafebb8c66153e2aa46ea41501f0c2aad9e17cccf9c4df2",
+      "bytes": 4643
     },
     {
       "path": "controllers/seeed-xiao-ips-147/index.json",
-      "sha256": "d905876a550314db0c39ec80e7fc2e514d08c8edb1271fa2172b9a846e1cf420",
-      "bytes": 2366
+      "sha256": "afa1484b622721a0aff0ae29204ece74233b392a430ae0048d3dd3329c11c457",
+      "bytes": 4663
     },
     {
       "path": "shared/model-owners.json",
@@ -1849,6 +2033,11 @@
       "path": "shared/source-archives-round07-final47.json",
       "sha256": "4b71d2a12dbb6723e15c9413b020b2ddcd687eec0dcbf227987b1f8532c0dd4e",
       "bytes": 295230
+    },
+    {
+      "path": "shared/source-archives-round08-seven-role.json",
+      "sha256": "522cbc960673d2b19102e3ac74feed183ba218f9cf6f6e6e9b2978d07f253238",
+      "bytes": 20675
     }
   ]
 }
