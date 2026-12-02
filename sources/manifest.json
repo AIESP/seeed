@@ -1498,12 +1498,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
-      "sha256": "f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045",
-      "bytes": 42471,
+      "sha256": "4a644528e86ebf024350d37d534dec1f23f907f829b28969ac2d23121ab79bbe",
+      "bytes": 66479,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/f9/f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045.json"
+        "path": "objects/4a/4a644528e86ebf024350d37d534dec1f23f907f829b28969ac2d23121ab79bbe.json"
       },
       "migrationSource": {
         "sha256": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
@@ -1537,6 +1537,24 @@
           "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
           "newFirmwareOrElectricalPermissions": false,
           "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        },
+        {
+          "kind": "round12-three-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "c26357c0017cf73a8abbdfa85d020bc14068486423841a8ba2eed7835e89d1eb",
+          "inputFreezeSha256": "ea63bf44ba74b4f962808b619cec699c6adca009f1c27f9bdb7986aa0a66ff1a",
+          "sourceArchiveRegistryPlanSha256": "1fb05202f5e34507d70d051cf215dd146ccbbc534cf3eaed86322eb1dfd24db2",
+          "canonicalSourceOwnerCASPlanSha256": "7b7d91b60829ae695b8df34f6652e09f7d109aa6a860ccd4ec27f65fcca4e9e8",
+          "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "round14-fixed-dc2-conditional-source-bound-data-preparation",
+          "status": "PREPARATION_ONLY_NOT_ADOPTED_NOT_RUNTIME_READY",
+          "sourceArtifactSha256": "4a644528e86ebf024350d37d534dec1f23f907f829b28969ac2d23121ab79bbe",
+          "originalN14FreezeSha256": "2d04755a89aa51748fe27ff4d09e72b9772cb02a56a5fddcfe99727850557a2a",
+          "canonicalSourceOwnerCASPlanSha256": "34c7cc7ce3318757fb1f07874d80c878921b9d8e37ea54b341567ea2ff4039d5",
+          "conditionalN12SuccessorFreezeSha256": "330cdf078b3a1540267883c5dca6ea7994bf278b2553e88c726d9cfe6bf9a2e9",
+          "newFirmwareOrElectricalPermissions": false
         }
       ]
     },
@@ -1883,6 +1901,50 @@
         "module": "seeed-sources",
         "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
       }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-096/ips096-kicad-project.zip",
+      "addedAfterImport": true,
+      "sha256": "c1a660c1700df2ef2ce65d063a83dbcd40ca79752d91fcc7b2edd193fd56f5b0",
+      "bytes": 471185,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round12-three-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "c1a660c1700df2ef2ce65d063a83dbcd40ca79752d91fcc7b2edd193fd56f5b0",
+          "inputFreezeSha256": "ea63bf44ba74b4f962808b619cec699c6adca009f1c27f9bdb7986aa0a66ff1a",
+          "sourceArchiveRegistryPlanSha256": "1fb05202f5e34507d70d051cf215dd146ccbbc534cf3eaed86322eb1dfd24db2",
+          "canonicalSourceOwnerCASPlanSha256": "7b7d91b60829ae695b8df34f6652e09f7d109aa6a860ccd4ec27f65fcca4e9e8",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/c1/c1a660c1700df2ef2ce65d063a83dbcd40ca79752d91fcc7b2edd193fd56f5b0.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-ips-096/ips096-native.kicad_pcb",
+      "addedAfterImport": true,
+      "sha256": "5d10bf75e3f37016f693af46bf81805cb45d0c543558c814971a8c7264bff0a6",
+      "bytes": 1464974,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round12-three-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "5d10bf75e3f37016f693af46bf81805cb45d0c543558c814971a8c7264bff0a6",
+          "inputFreezeSha256": "ea63bf44ba74b4f962808b619cec699c6adca009f1c27f9bdb7986aa0a66ff1a",
+          "sourceArchiveRegistryPlanSha256": "1fb05202f5e34507d70d051cf215dd146ccbbc534cf3eaed86322eb1dfd24db2",
+          "canonicalSourceOwnerCASPlanSha256": "7b7d91b60829ae695b8df34f6652e09f7d109aa6a860ccd4ec27f65fcca4e9e8",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/5d/5d10bf75e3f37016f693af46bf81805cb45d0c543558c814971a8c7264bff0a6.kicad_pcb"
+      }
     }
   ],
   "dependencies": [
@@ -2131,8 +2193,8 @@
     },
     {
       "path": "controllers/seeed-xiao-ips-096/index.json",
-      "sha256": "27cb0734c9a2708ac0231e0036cbac2923e577f71e03f6a14b67929cdba59d83",
-      "bytes": 3564
+      "sha256": "d08fa11a5b8d0abe6d0c2c582f25f6b57a825f7f30a5615a452e282f74707f2f",
+      "bytes": 4060
     },
     {
       "path": "controllers/seeed-xiao-ips-114/index.json",
@@ -2173,6 +2235,16 @@
       "path": "shared/source-archives-round11-seven-role.json",
       "sha256": "a56c0cde8c91d6aadf4e6b32540e0b7a7ed7bceecb6113868e3b7b4552e1dabc",
       "bytes": 59080
+    },
+    {
+      "path": "shared/source-archives-round12-three-role.json",
+      "sha256": "69ce94ae5869baef26a02dc47f343aeb81c69ae4353401c2568b75ea93eb9792",
+      "bytes": 9364
+    },
+    {
+      "path": "shared/source-archives-round14-four-role.json",
+      "sha256": "df96d79983ca566e0b6811aafd6c1ef0fcef9b85e402952b970b33cb8dd9c49e",
+      "bytes": 9349
     }
   ]
 }

@@ -78,6 +78,13 @@
       "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
       "checkedAt": "2026-11-22",
       "notes": "Original manufacturer CAD/ownSKU reference photo; exact raw receipt retained in source-manifest, no newfetch/derivedrawhash claim."
+    },
+    {
+      "id": "ips096-pcb-oval-testpads",
+      "title": "Official own096 KiCad oval test-pad design (archive member)",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%200.96%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+      "checkedAt": "2026-12-02",
+      "notes": "Exact extracted ownPCB member bound to actual parentZIP; no independent fetch. OldSTEP round land conflict and nominal .035 vs oldpreview .04mm foil retained."
     }
   ],
   "model": {
