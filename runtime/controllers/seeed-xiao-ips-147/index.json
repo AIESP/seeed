@@ -99,6 +99,20 @@
       "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
       "checkedAt": "2026-11-22",
       "notes": "Original sameSKU nativeCAD/photo receipt unchanged; no new fetch timestamp."
+    },
+    {
+      "id": "plus-v11-pcb-j3",
+      "title": "plus v11 pcb j3",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "checkedAt": "2026-12-01",
+      "notes": "Exact actualmanufacturer/sourceCAD receipt in model provenance. ExtractedPCB points to realparentZIP. Family/revision/profile limitations retained."
+    },
+    {
+      "id": "lbf-family-header-drawing",
+      "title": "lbf family header drawing",
+      "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+      "checkedAt": "2026-12-02",
+      "notes": "Exact actualmanufacturer/sourceCAD receipt in model provenance. ExtractedPCB points to realparentZIP. Family/revision/profile limitations retained."
     }
   ],
   "model": {

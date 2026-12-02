@@ -1,0 +1,115 @@
+[
+  {
+    "id": "official-cad",
+    "file": "source.stp",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:52:13.009531Z",
+    "mediaType": "application/octet-stream",
+    "bytes": 28638956,
+    "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+    "kind": "manufacturer-cad",
+    "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained."
+  },
+  {
+    "id": "reference-1-jpg",
+    "file": "reference-1.jpg",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:59:59.376915Z",
+    "mediaType": "image/jpeg",
+    "bytes": 615178,
+    "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+    "kind": "product-photo"
+  },
+  {
+    "id": "reference-2-png",
+    "file": "reference-2.png",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:59:59.584582Z",
+    "mediaType": "image/png",
+    "bytes": 6920603,
+    "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+    "kind": "product-photo"
+  },
+  {
+    "id": "official-specification",
+    "status": "linked",
+    "url": "https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3/",
+    "kind": "manufacturer-specification",
+    "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+  },
+  {
+    "id": "ips147-kicad-archive",
+    "file": "ips147-kicad.zip",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+    "fetchedAt": "2026-12-02T08:17:23.525187Z",
+    "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+    "bytes": 552807,
+    "status": "fetched",
+    "license": "CC-BY-SA-4.0",
+    "licenseBasis": "SameSKU schematic title block SeeedStudio CC BY-SA4.0; do not extend to unrelated oldCAD/photos."
+  },
+  {
+    "id": "ips147-kicad-tht-layout",
+    "file": "source-v1.kicad_pcb",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+    "sha256": "d53062413cd1f87a27623f40240ba987d27d02a2744dfe61b05cdcc53825d95f",
+    "bytes": 1773302,
+    "status": "extracted",
+    "archiveSourceId": "ips147-kicad-archive",
+    "archiveMember": "1.47 Inch Touch Display Powered by XIAO ESP32-S3 Plus.kicad_pcb",
+    "notes": "Exact archive member, no independent fetch timestamp."
+  },
+  {
+    "id": "ips147-v1-schematic",
+    "file": "ips147-v1-schematic.pdf",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+    "fetchedAt": "2026-12-02T08:17:24.661979Z",
+    "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+    "bytes": 179444,
+    "status": "fetched",
+    "license": "CC-BY-SA-4.0"
+  },
+  {
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "fetchedAt": "2026-12-01T20:46:11.787943Z",
+    "status": "fetched",
+    "httpStatus": 200,
+    "mediaType": "application/zip",
+    "bytes": 678481,
+    "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+    "id": "plus-v11-kicad-archive",
+    "file": "plus-v11-kicad.zip",
+    "kind": "manufacturer-design-archive"
+  },
+  {
+    "id": "plus-v11-pcb-j3",
+    "file": "plus-native.kicad_pcb",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "status": "extracted",
+    "archiveSourceId": "plus-v11-kicad-archive",
+    "archiveMember": "202004052_XIAO ESP32S3 Plus V1.1_SCH&PCB_260115/XIAO ESP32S3 Plus_V1.1_250724.kicad_pcb",
+    "sha256": "8dbb121f13eef95779ef6717b0cf16e4be7b45eefc3934caef13136b9093a930",
+    "bytes": 1500698,
+    "kind": "manufacturer-PCB",
+    "notes": "Exact original ZIP member250724 matches ownCADmodule250724 label. Container260115 is not proof of anotherPCB revision. No separate HTTP fetchtimestamp; CADbody1.11 versus designnominal1.6 remains unexplained."
+  },
+  {
+    "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+    "resolvedUrl": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+    "status": "fetched",
+    "fetchedAt": "2026-12-02T00:41:40.444439Z",
+    "bytes": 505551,
+    "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+    "id": "lbf-family-header-drawing",
+    "file": "lbf-header-family.pdf",
+    "kind": "manufacturer-family-drawing",
+    "notes": "Page1 header family LBF**-G**P-BOR01, exact sourcePCB BOR suffix/revision and orderingglyph remain unknown. OwnPCBdeclaredLBF30 exterior reference only."
+  }
+]
