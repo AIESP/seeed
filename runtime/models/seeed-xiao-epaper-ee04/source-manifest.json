@@ -382,5 +382,126 @@
     "bytes": 29714002,
     "sha256": "6953aacbceab787d0a135b19246d2610b50a26b9fd0b922d46e84c618ac68026",
     "mediaType": "application/pdf"
+  },
+  {
+    "id": "ufl-native-reference-component",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+    "fetchedAt": "2026-12-01T22:06:42.039344Z",
+    "status": "fetched",
+    "bytes": 4382912,
+    "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+    "mediaType": "application/zip",
+    "extractedMember": "XIAO-ESP32S3 v2.step",
+    "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+    "scope": "Only67-face U.FL-R-SMT-1_10_ v1 nativecomponent; ownPlusPCBframe; no standardboard/components transplanted. Supplier of actualPlus unknown."
+  },
+  {
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+    "fetchedAt": "2026-12-01T21:19:18.327571Z",
+    "status": "fetched",
+    "bytes": 2479215,
+    "sha256": "a16289a228731548ccaf7fb31bdf79a12d4cbb69369cf882fc7443fe24dd3b33",
+    "mediaType": "image/png",
+    "id": "plus-antenna-front-illustration"
+  },
+  {
+    "id": "alps-skta-drawing-mirror",
+    "url": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+    "resolvedUrl": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+    "status": "fetched",
+    "fetchedAt": "2026-12-01T23:24:05.545869Z",
+    "bytes": 174603,
+    "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+    "mediaType": "application/pdf",
+    "notes": "Manufacturer Alps productpaper mirrored by distributor; not an officialsite rawdownload. Current primaryproductpage independently agrees2.6x1.6x.53; sourceordinaryS3 CAD.73mm height conflict retained."
+  },
+  {
+    "id": "alps-skta-primary-product",
+    "url": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+    "status": "linked",
+    "kind": "manufacturer-specification",
+    "notes": "Currentprimarypage publicly lists2.6x1.6x.53. DirectlocalHTML/GIF/PDFrequests returned403; webtool couldread publicpage/catalog. No rawHTTParchivehash or fetchedtime invented for thislink."
+  },
+  {
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+    "fetchedAt": "2026-12-01T21:19:18.327571Z",
+    "status": "fetched",
+    "bytes": 2479215,
+    "sha256": "a16289a228731548ccaf7fb31bdf79a12d4cbb69369cf882fc7443fe24dd3b33",
+    "mediaType": "image/png",
+    "id": "plus-control-front-illustration",
+    "kind": "manufacturer-pinout-illustration",
+    "notes": "SamePlusSKU frontillustration identifies R/RESET and B/BOOT; dimensions from exactMPN manufacturerdrawing, not screenshotmetric."
+  },
+  {
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+    "fetchedAt": "2026-12-01T21:19:17.200646Z",
+    "status": "fetched",
+    "bytes": 252656,
+    "sha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+    "mediaType": "image/png",
+    "id": "plus-shield-front-photo"
+  },
+  {
+    "id": "ordinary-s3-shield-height-reference",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+    "fetchedAt": "2026-12-01T22:06:42.039344Z",
+    "status": "fetched",
+    "bytes": 4382912,
+    "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+    "mediaType": "application/zip",
+    "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+    "scope": "Only ordinaryS3family height-scale source; no CAD geometry transferred and exactPlus shieldidentity/supplier unknown."
+  },
+  {
+    "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+    "resolvedUrl": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+    "status": "fetched",
+    "fetchedAt": "2026-12-02T00:41:40.444439Z",
+    "bytes": 505551,
+    "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+    "id": "lxw-lbf-header-drawing",
+    "kind": "manufacturer-family-drawing",
+    "scope": "Page1 30pin/height11/headerP family BOR01. SourcePCB declaresBOR without01; suffixrevision/landpattern differences unresolved; exteriorreference only, no manufacturerCAD."
+  },
+  {
+    "url": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+    "finalUrl": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+    "fetchedAt": "2026-12-02T03:29:33.713180Z",
+    "bytes": 103369,
+    "sha256": "447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96",
+    "contentType": "application/pdf",
+    "id": "jst-ph-manufacturer-family-drawing",
+    "kind": "manufacturer-primary-family-catalog-reference",
+    "scope": "Declared ownPCB 3Dshape reference S2B-PH-SM4-TB, latest primaryJSTcatalog page4. Shipped A2001WF/SIGEYI supplier identity unknown; not exactpartCAD. SourcePDF not copied to publicevidence."
+  },
+  {
+    "url": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+    "fetchedAt": "2026-12-02T03:31:02.058888Z",
+    "bytes": 321155,
+    "sha256": "06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef",
+    "id": "a2001-alternate-manufacturer-drawing",
+    "kind": "alternate-manufacturer-same-partcode-drawing-negative",
+    "scope": "Different manufacturer ZhiCheng/XinCheng branding, same A2001WF-02A code; body8.0mm differs ownPCB7.9. Not exact SIGEYI identity. Actual drawing image from primary productpage."
+  },
+  {
+    "id": "e1001-fpc50-component-reference",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:52:19.426809Z",
+    "mediaType": "application/octet-stream",
+    "bytes": 2489776,
+    "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
+    "kind": "manufacturer-cad-crossSKU-component-reference",
+    "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+    "sourceAssetOwner": "seeed-reterminal-e1001",
+    "sourceAssetFile": "source.stp",
+    "scope": "EE04 ownJ1 declaresCHW05200-501TAPE-2W/XUNPU, no STEP reference; F.Fab28.6x4.9 differs Description29.4x5.12x2 and filter29.4x5.35x2. Exact MPN engineeringdrawing/CAD not obtained, linkedGrabCAD retrieval403 preserved. Official E1001/E1002 CAD has an unlabelled29.4x4.9x2 eleven-face connector-sized sourcebody with real rectangular sourcecavity; ownlibraryStatusR2E1001 is a clue, not partidentity proof. Only this unique dimension/volume/face fingerprint sourcecomponent is referenced; no E1001board/case/otherparts transferred, no scaling/solidtrim. Source cavity27.7449853wide/.9045457high/3.8deep and asymmetriccenter are preserved as-source, not claimed preciseEE04manufacturer mouth metrology. OwnEE04 fourhole photo-plane fit measures outerclipspan29.468/whitefrontbar28.490/blackrearbar26.949/depth4.803mm; +/-0.5mm visual/parallax estimate, feature semantics differ and noexactMPN/supplierrevision established. Whole nativehull is unchanged; topplane is partitioned without duplicate area to approximate27x1.1mm darkrear region from ownphoto, not a separatelymodeled actuator/hinge. NativeCAD coarseprofile/materialdivision/50 internalcontacts/clipdetail and actualelectrical pin1 remain UNKNOWN; no fake50contact geometry is added. Stablej1 observation anchor on true sourcecavity plane, canonical catalogepaper-fpc-50, five actualfocuspoints, outward normal. Other geometry/anchors/AA/UNKNOWN/presentation/input unchanged; no new firmware/mating or completeassembly claim."
   }
 ]

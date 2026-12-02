@@ -2126,33 +2126,31 @@
     {
       "name": "component-j3",
       "role": "component",
-      "color": "#d9ddd5",
-      "basis": "manufacturer-footprint-XY-with-simplified-package",
+      "color": "#deded1",
+      "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
       "sourceIds": [
-        "pcb-layout"
+        "pcb-layout",
+        "jst-ph-manufacturer-family-drawing",
+        "ee05-front-webp",
+        "a2001-alternate-manufacturer-drawing"
       ],
       "footprintReference": "J3",
       "footprintValue": "A2001WF-02A",
-      "packageGeometry": {
-        "xyBasis": "F.Fab bounding envelope",
-        "heightBasis": "explicit package-height estimate",
-        "heightMm": 2.0
-      },
-      "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
+      "notes": "Declared controller seeed-xiao-epaper-ee05 own J3 sourcePCB declares A2001WF-02A with supplier SIGEYI/libraryStatus ReSpeakerV3 and local unavailable S2B-PH-SM4-TB-2.0-BAT STEP reference. Actual declared controller factory photographs show white sideentry housing and two top slots. EE02/EE04 frontphotos label wholeboard7mm; EE03/EE05 photo has no calibrated perconnector height. Common declared PH family nominal5.5mm remains bounded, not exact photogrammetry or a claim every kit shipment used identical supplierrevision. Own F.Fab outer7.9x7.6 includes rear sideflanges and mainbody7.9x6.0, pads2mm pitch. Primary JST PH family catalog S2B-PH-SM4-TB envelope7.9wide/6deep/5.5high is a declared family reference because ownPCB names this 3Dshape, not proof shippedconnector is JST; current official STEP links returnedHTML notCAD. Alternate manufacturer ZhiCheng publishes A2001WF-02A drawing with8.0+/-0.25 width/5.5+/-0.25height, sourcebrand differs from SIGEYI and nominalwidth.1 differs ownPCB/JST, retained. Existing2mm solid placeholder replaced with independent envelope housing and cavity, two2mm-pitch pins/rear tails and ownpad tabs. Cavity5.0wide/4.15high/.8rearwall, top slots.4wide, pinprofile and hiddenmetalpath/clipshape are estimates, not manufacturer nativeCAD or matingprecision. PCBfront.8 retained; contactbody intersections hidden in housing are not claimed electrically/mechanically exact. Nominal family height retains+/-0.5mm supplier/photo uncertainty and XY+/-0.25mm; finer cavity remains visualestimate, not metrology. Stablej3 observationanchor moved to nominal sideentry at ownF.Fab y4.4, profilecenter2.75 abovePCB, normaloutward; fivefocuspoints include lower/upper opening. Insert seats around the estimated metal are reconstructed cuts, not modified manufacturer CAD. No duplicateport/newinput/firmware or completeassembly claim. All other part ranges/anchors/AA/presentation/UNKNOWN remain exact.",
       "sourceFile": null,
       "sourceComponents": [],
       "byteOffset": 3889584,
-      "vertexCount": 36,
+      "vertexCount": 660,
       "boundsMm": [
         [
           -8.921199798583984,
           -8.389200210571289,
-          0.800000011920929
+          0.8500000238418579
         ],
         [
-          -1.3212000131607056,
+          -2.9212000370025635,
           -0.48919999599456787,
-          2.799999952316284
+          6.300000190734863
         ]
       ]
     },
@@ -2174,7 +2172,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3890448,
+      "byteOffset": 3905424,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2207,7 +2205,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3891312,
+      "byteOffset": 3906288,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2240,7 +2238,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3892176,
+      "byteOffset": 3907152,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2273,7 +2271,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3893040,
+      "byteOffset": 3908016,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2306,7 +2304,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3893904,
+      "byteOffset": 3908880,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2339,7 +2337,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3894768,
+      "byteOffset": 3909744,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2372,7 +2370,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3895632,
+      "byteOffset": 3910608,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2405,7 +2403,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3896496,
+      "byteOffset": 3911472,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2438,7 +2436,7 @@
       "notes": "Rectangular preview body, not the unavailable manufacturer STEP package. Exact pins and mechanical insertion are not represented.",
       "sourceFile": null,
       "sourceComponents": [],
-      "byteOffset": 3897360,
+      "byteOffset": 3912336,
       "vertexCount": 36,
       "boundsMm": [
         [
@@ -2462,7 +2460,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "1",
       "sourceSide": "front",
-      "byteOffset": 3898224,
+      "byteOffset": 3913200,
       "vertexCount": 660,
       "boundsMm": [
         [
@@ -2492,7 +2490,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "1",
       "sourceSide": "back",
-      "byteOffset": 3914064,
+      "byteOffset": 3929040,
       "vertexCount": 660,
       "boundsMm": [
         [
@@ -2522,7 +2520,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "2",
       "sourceSide": "front",
-      "byteOffset": 3929904,
+      "byteOffset": 3944880,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2552,7 +2550,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "2",
       "sourceSide": "back",
-      "byteOffset": 3963024,
+      "byteOffset": 3978000,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2582,7 +2580,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "3",
       "sourceSide": "front",
-      "byteOffset": 3996144,
+      "byteOffset": 4011120,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2612,7 +2610,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "3",
       "sourceSide": "back",
-      "byteOffset": 4029264,
+      "byteOffset": 4044240,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2642,7 +2640,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "4",
       "sourceSide": "front",
-      "byteOffset": 4062384,
+      "byteOffset": 4077360,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2672,7 +2670,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "4",
       "sourceSide": "back",
-      "byteOffset": 4095504,
+      "byteOffset": 4110480,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2702,7 +2700,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "5",
       "sourceSide": "front",
-      "byteOffset": 4128624,
+      "byteOffset": 4143600,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2732,7 +2730,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "5",
       "sourceSide": "back",
-      "byteOffset": 4161744,
+      "byteOffset": 4176720,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2762,7 +2760,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "6",
       "sourceSide": "front",
-      "byteOffset": 4194864,
+      "byteOffset": 4209840,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2792,7 +2790,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "6",
       "sourceSide": "back",
-      "byteOffset": 4227984,
+      "byteOffset": 4242960,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2822,7 +2820,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "7",
       "sourceSide": "front",
-      "byteOffset": 4261104,
+      "byteOffset": 4276080,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2852,7 +2850,7 @@
       "sourceFootprint": "J2",
       "sourcePadId": "7",
       "sourceSide": "back",
-      "byteOffset": 4294224,
+      "byteOffset": 4309200,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2882,7 +2880,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "1",
       "sourceSide": "front",
-      "byteOffset": 4327344,
+      "byteOffset": 4342320,
       "vertexCount": 660,
       "boundsMm": [
         [
@@ -2912,7 +2910,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "1",
       "sourceSide": "back",
-      "byteOffset": 4343184,
+      "byteOffset": 4358160,
       "vertexCount": 660,
       "boundsMm": [
         [
@@ -2942,7 +2940,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "2",
       "sourceSide": "front",
-      "byteOffset": 4359024,
+      "byteOffset": 4374000,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -2972,7 +2970,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "2",
       "sourceSide": "back",
-      "byteOffset": 4392144,
+      "byteOffset": 4407120,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3002,7 +3000,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "3",
       "sourceSide": "front",
-      "byteOffset": 4425264,
+      "byteOffset": 4440240,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3032,7 +3030,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "3",
       "sourceSide": "back",
-      "byteOffset": 4458384,
+      "byteOffset": 4473360,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3062,7 +3060,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "4",
       "sourceSide": "front",
-      "byteOffset": 4491504,
+      "byteOffset": 4506480,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3092,7 +3090,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "4",
       "sourceSide": "back",
-      "byteOffset": 4524624,
+      "byteOffset": 4539600,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3122,7 +3120,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "5",
       "sourceSide": "front",
-      "byteOffset": 4557744,
+      "byteOffset": 4572720,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3152,7 +3150,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "5",
       "sourceSide": "back",
-      "byteOffset": 4590864,
+      "byteOffset": 4605840,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3182,7 +3180,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "6",
       "sourceSide": "front",
-      "byteOffset": 4623984,
+      "byteOffset": 4638960,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3212,7 +3210,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "6",
       "sourceSide": "back",
-      "byteOffset": 4657104,
+      "byteOffset": 4672080,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3242,7 +3240,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "7",
       "sourceSide": "front",
-      "byteOffset": 4690224,
+      "byteOffset": 4705200,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3272,7 +3270,7 @@
       "sourceFootprint": "J4",
       "sourcePadId": "7",
       "sourceSide": "back",
-      "byteOffset": 4723344,
+      "byteOffset": 4738320,
       "vertexCount": 1380,
       "boundsMm": [
         [
@@ -3306,7 +3304,7 @@
         "ee05-front-webp"
       ],
       "notes": "OfficialXIAOESP32S3PlusV1.1 PCB outline,2internalEdge.Cuts slots,43drills(including4ovalUSBmountslotsand23edgecastellations),1.6mmthickness replace the old1.0mmrectangular UNKNOWNboard. Only actualboardgeometry nowknown; internalcomponents/copper/photoappearance remainUNKNOWN. Modulebottom1.0mm retained asprior hostmountingestimate(.2mmabovehostPCB); no calibratedsolder/stackheight claimed. UBF31-0171 matchesSeeedUSB0andBeaglepublicBOMJ14; onlytheexactJ14nativeassembly istransferred, notBeagleboardgeometry. PCBfootprintframe mapsrealUSBsourceorientation; nativeportgeometry/contacts retained, mountingZuncertainty remains.",
-      "byteOffset": 4756464,
+      "byteOffset": 4771440,
       "vertexCount": 20052,
       "boundsMm": [
         [
@@ -3318,6 +3316,243 @@
           8.775699615478516,
           26.10540008544922,
           2.5999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "xiao-ufl-native",
+      "role": "component",
+      "color": "#c6b07b",
+      "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "ufl-native-reference-component",
+        "plus-antenna-front-illustration"
+      ],
+      "sourceAssemblyPath": [
+        "XIAO-ESP32S3 v2",
+        "Seeed Studio XIAO-ESP32-S3 (Sense)",
+        "U.FL-R-SMT-1_10_ v1"
+      ],
+      "sourceComponents": [],
+      "notes": "PhysicalANT1 entity now represented by only the published U.FL-R-SMT-1(10) component of officialSeeedS3 CAD, registered to ownPlusV1.1 ANT1 footprint. PlusPCB declares U.FL-R-SMT-1 but does not declare supplier, so this is matching declaredfamily reference geometry, not proof every shippedPlus uses aHirosepart. Native67faces/full3x3.1x1.25mm assembly retained. Componentnative signal terminal points+Y and oppositegroundtabs +/-X; ownPCB D at[-1.397,0] and GND at[0,+/-1.27] establish the90degree/reflected-PCB-Y frame, not arbitrary CAD originmatching. NativebottomZ0 seats on modeledPlusPCBfront2.6mm; hostmodulebottom1mm/.2mmgap stillestimated. Goldtone overall material is approximate from sameSKU officialillustration; native metal/insulator submaterials not separately reproduced. No RFantenna performance/matingcertification or fullwholeproduct stack claim. Other originalUSB/FPC/IO geometries and all existinganchors unchanged; missingRFshield/B2B/keys and screen stack review remain.",
+      "byteOffset": 5252688,
+      "vertexCount": 18852,
+      "boundsMm": [
+        [
+          -6.515699863433838,
+          5.19980001449585,
+          2.5999999046325684
+        ],
+        [
+          -3.4156999588012695,
+          8.199799537658691,
+          3.8499999046325684
+        ]
+      ]
+    },
+    {
+      "name": "xiao-skta-k1",
+      "role": "component",
+      "color": "#979c95",
+      "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+      "footprintReference": "K1",
+      "sourcePartNumber": "SKTAAAE010",
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "alps-skta-drawing-mirror",
+        "alps-skta-primary-product",
+        "plus-control-front-illustration"
+      ],
+      "sourceComponents": [],
+      "notes": "ExactPlusPCB K1/K2 declares SKTAAAE010/311021459; reconstructed only visiblepackage exterior from AlpsDrawingNo1 (manufacturerpaper mirrored bydistributor, currentofficialpage independently confirms body2.6x1.6x.53). Overallterminal length3mm, bodyXYandheight +/-0.1mm per drawing. Domefootprint1.25x.8mm/bodyshoulder.25mm/cornerR.1/earprofile are visualdrawing estimates, not dimensionedmanufacturerCAD or knowninternalcontacts. The officialordinaryS3 native SKTAAAE010v1 bounds have.73mm totalheight versus .53+/-0.1; that prototype is not transferred, scaled, or silentlyre-registered. OwnPlus K1/K2 footprints establish XY/rotation and modeledPCBfront2.6mm establishes nominalmountplane; hostmodulebottom1mm/.2mmgap estimate remains. Surfacecolors are approximate; no newcontrolId/input/firmware behavior or ports added. Originalanchors, alloldgeometry/presentation/AA and fullUFL/USB/FPC/IO repair remain exact; RFshield/B2B/J1FPC50 and fullstackqueue pending.",
+      "byteOffset": 5705136,
+      "vertexCount": 13038,
+      "boundsMm": [
+        [
+          -6.75629997253418,
+          22.95439910888672,
+          2.5999999046325684
+        ],
+        [
+          -5.156300067901611,
+          25.95439910888672,
+          3.130000114440918
+        ]
+      ]
+    },
+    {
+      "name": "xiao-skta-k2",
+      "role": "component",
+      "color": "#979c95",
+      "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+      "footprintReference": "K2",
+      "sourcePartNumber": "SKTAAAE010",
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "alps-skta-drawing-mirror",
+        "alps-skta-primary-product",
+        "plus-control-front-illustration"
+      ],
+      "sourceComponents": [],
+      "notes": "ExactPlusPCB K1/K2 declares SKTAAAE010/311021459; reconstructed only visiblepackage exterior from AlpsDrawingNo1 (manufacturerpaper mirrored bydistributor, currentofficialpage independently confirms body2.6x1.6x.53). Overallterminal length3mm, bodyXYandheight +/-0.1mm per drawing. Domefootprint1.25x.8mm/bodyshoulder.25mm/cornerR.1/earprofile are visualdrawing estimates, not dimensionedmanufacturerCAD or knowninternalcontacts. The officialordinaryS3 native SKTAAAE010v1 bounds have.73mm totalheight versus .53+/-0.1; that prototype is not transferred, scaled, or silentlyre-registered. OwnPlus K1/K2 footprints establish XY/rotation and modeledPCBfront2.6mm establishes nominalmountplane; hostmodulebottom1mm/.2mmgap estimate remains. Surfacecolors are approximate; no newcontrolId/input/firmware behavior or ports added. Originalanchors, alloldgeometry/presentation/AA and fullUFL/USB/FPC/IO repair remain exact; RFshield/B2B/J1FPC50 and fullstackqueue pending.",
+      "byteOffset": 6018048,
+      "vertexCount": 13038,
+      "boundsMm": [
+        [
+          4.927700042724609,
+          22.95439910888672,
+          2.5999999046325684
+        ],
+        [
+          6.527699947357178,
+          25.95439910888672,
+          3.130000114440918
+        ]
+      ]
+    },
+    {
+      "name": "xiao-rf-shield-photo",
+      "role": "component",
+      "color": "#d0d2cd",
+      "material": {
+        "metalness": 0.2,
+        "roughness": 0.65
+      },
+      "basis": "sameSKU-photo-registered-exterior-height-and-profile-estimated",
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "plus-shield-front-photo",
+        "ordinary-s3-shield-height-reference"
+      ],
+      "notes": "Missing visible Plus RF shieldcap reconstructed independently from sameSKU actualfactoryphoto. Fourteen ownPCB throughholes establish imageplane homography (RMS.0144/max.0279mm residual is photo fit only); apparent cap13.1066x10.8438mm supports nominal13.1x10.8 at ownPCBcenter[148.6,106.7]. Elevatedcap parallax/camera distance unknown: XY/size +/-0.5mm is explicit visual estimate, not mechanical metrology. Height2+/-0.5mm above modeledPCBfront, wall.15/cornerR.2/materialtone are estimates. OrdinaryS3native Shield is only a height-scale reference; identity/supplier not proven and its lower.7mm intersects itsPCBtop range, so no nativegeometry is transplanted/trimmed. Thin openbottom cap keeps real enclosing surface; enclosed internals remain UNKNOWN. Overall light metal/label tone approximate; sticker printing/material layers are not reproduced. Existing UNKNOWN labels remain exact and may be physically covered on front by real opaquecap. No new interface/control/firmware or wholeproduct completion; B2B/battery/FPC50 and fullscreen stack review remain pending.",
+      "sourceComponents": [],
+      "byteOffset": 6330960,
+      "vertexCount": 2676,
+      "boundsMm": [
+        [
+          -6.565400123596191,
+          8.441499710083008,
+          2.5999999046325684
+        ],
+        [
+          6.534599781036377,
+          19.241500854492188,
+          4.599999904632568
+        ]
+      ]
+    },
+    {
+      "name": "xiao-btb-30-drawing",
+      "role": "component",
+      "color": "#333635",
+      "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "lxw-lbf-header-drawing",
+        "plus-shield-front-photo"
+      ],
+      "footprintReference": "Plus:J3",
+      "notes": "Plus ownPCB J3 declares LianXingWang LBF11-G30P-BOR and34pads (30contacts+4extra solderpads). PrimaryLXW family drawing page1 header LBF**-G**P-BOR01: heightcode11=1.14H,30P A7.52 B5.60 C1.50, pitch.4, bodydepth2.45/inner1.85/withleads2.97,height1.14+/-0.15; length/depth +/-0.2. PCB omitted01 suffix and manufacturerpage10pin/30pin +1.14/1.15 template inconsistencies are retained, not exact shippedrevision/mating proof. OwnFP F.Fab7.53x2.376 differs nominalbody7.52x2.45; ownrowpadcenters+/-1.15 differ recommendedlandpattern; sourcephysicaltails may extend.01 past nominalownpadend, no solderfitcertification. Exterior blackframe/30innercontactstrips/30tails+4extra soldertabs independently reconstructed, not SenseHiroseCAD transplanted. Innerfloor.30/base.05, wall/end/profile, two shallow1x.25 recesses, stripthickness/materialRGB are explicit profileestimates; hidden metalpath/actual recess throughdepth remain UNKNOWN. Extra32 pad is sourceNC, others31/33/34 sourceGND; no inferred allgroundmapping or electrical pins exposed. Center observationmouth on unmated topplane1.14 above ownmodulePCB; normal+Z follows visiblemanufacturerisometric and actualPlusfrontphoto. No pin1/matingcertification/firmware claim. Existing anchors/oldgeometry/UNKNOWN/AA/presentation/input exact; RFcap estimatedgaps and otherremaining mechanicalqueue retained.",
+      "sourceComponents": [],
+      "byteOffset": 6395184,
+      "vertexCount": 4068,
+      "boundsMm": [
+        [
+          -1.7152999639511108,
+          5.474800109863281,
+          2.6500000953674316
+        ],
+        [
+          5.804699897766113,
+          7.924799919128418,
+          3.740000009536743
+        ]
+      ]
+    },
+    {
+      "name": "xiao-btb-30-contacts",
+      "role": "component",
+      "color": "#bda777",
+      "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "lxw-lbf-header-drawing",
+        "plus-shield-front-photo"
+      ],
+      "footprintReference": "Plus:J3",
+      "notes": "Plus ownPCB J3 declares LianXingWang LBF11-G30P-BOR and34pads (30contacts+4extra solderpads). PrimaryLXW family drawing page1 header LBF**-G**P-BOR01: heightcode11=1.14H,30P A7.52 B5.60 C1.50, pitch.4, bodydepth2.45/inner1.85/withleads2.97,height1.14+/-0.15; length/depth +/-0.2. PCB omitted01 suffix and manufacturerpage10pin/30pin +1.14/1.15 template inconsistencies are retained, not exact shippedrevision/mating proof. OwnFP F.Fab7.53x2.376 differs nominalbody7.52x2.45; ownrowpadcenters+/-1.15 differ recommendedlandpattern; sourcephysicaltails may extend.01 past nominalownpadend, no solderfitcertification. Exterior blackframe/30innercontactstrips/30tails+4extra soldertabs independently reconstructed, not SenseHiroseCAD transplanted. Innerfloor.30/base.05, wall/end/profile, two shallow1x.25 recesses, stripthickness/materialRGB are explicit profileestimates; hidden metalpath/actual recess throughdepth remain UNKNOWN. Extra32 pad is sourceNC, others31/33/34 sourceGND; no inferred allgroundmapping or electrical pins exposed. Center observationmouth on unmated topplane1.14 above ownmodulePCB; normal+Z follows visiblemanufacturerisometric and actualPlusfrontphoto. No pin1/matingcertification/firmware claim. Existing anchors/oldgeometry/UNKNOWN/AA/presentation/input exact; RFcap estimatedgaps and otherremaining mechanicalqueue retained.",
+      "sourceComponents": [],
+      "byteOffset": 6492816,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -1.4053000211715698,
+          5.214799880981445,
+          2.5999999046325684
+        ],
+        [
+          5.494699954986572,
+          8.184800148010254,
+          3.6500000953674316
+        ]
+      ]
+    },
+    {
+      "name": "component-j3-contacts",
+      "role": "component",
+      "color": "#b7b9b3",
+      "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+      "sourceIds": [
+        "pcb-layout",
+        "jst-ph-manufacturer-family-drawing",
+        "ee05-front-webp",
+        "a2001-alternate-manufacturer-drawing"
+      ],
+      "footprintReference": "J3",
+      "notes": "Declared controller seeed-xiao-epaper-ee05 own J3 sourcePCB declares A2001WF-02A with supplier SIGEYI/libraryStatus ReSpeakerV3 and local unavailable S2B-PH-SM4-TB-2.0-BAT STEP reference. Actual declared controller factory photographs show white sideentry housing and two top slots. EE02/EE04 frontphotos label wholeboard7mm; EE03/EE05 photo has no calibrated perconnector height. Common declared PH family nominal5.5mm remains bounded, not exact photogrammetry or a claim every kit shipment used identical supplierrevision. Own F.Fab outer7.9x7.6 includes rear sideflanges and mainbody7.9x6.0, pads2mm pitch. Primary JST PH family catalog S2B-PH-SM4-TB envelope7.9wide/6deep/5.5high is a declared family reference because ownPCB names this 3Dshape, not proof shippedconnector is JST; current official STEP links returnedHTML notCAD. Alternate manufacturer ZhiCheng publishes A2001WF-02A drawing with8.0+/-0.25 width/5.5+/-0.25height, sourcebrand differs from SIGEYI and nominalwidth.1 differs ownPCB/JST, retained. Existing2mm solid placeholder replaced with independent envelope housing and cavity, two2mm-pitch pins/rear tails and ownpad tabs. Cavity5.0wide/4.15high/.8rearwall, top slots.4wide, pinprofile and hiddenmetalpath/clipshape are estimates, not manufacturer nativeCAD or matingprecision. PCBfront.8 retained; contactbody intersections hidden in housing are not claimed electrically/mechanically exact. Nominal family height retains+/-0.5mm supplier/photo uncertainty and XY+/-0.25mm; finer cavity remains visualestimate, not metrology. Stablej3 observationanchor moved to nominal sideentry at ownF.Fab y4.4, profilecenter2.75 abovePCB, normaloutward; fivefocuspoints include lower/upper opening. Insert seats around the estimated metal are reconstructed cuts, not modified manufacturer CAD. No duplicateport/newinput/firmware or completeassembly claim. All other part ranges/anchors/AA/presentation/UNKNOWN remain exact.",
+      "sourceComponents": [],
+      "byteOffset": 6548112,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -7.771200180053711,
+          -5.689199924468994,
+          0.800000011920929
+        ],
+        [
+          -1.3212000131607056,
+          -3.189199924468994,
+          4.150000095367432
+        ]
+      ]
+    },
+    {
+      "name": "component-j3-fitting-tabs",
+      "role": "component",
+      "color": "#b7b9b3",
+      "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+      "sourceIds": [
+        "pcb-layout",
+        "jst-ph-manufacturer-family-drawing",
+        "ee05-front-webp",
+        "a2001-alternate-manufacturer-drawing"
+      ],
+      "footprintReference": "J3",
+      "notes": "Declared controller seeed-xiao-epaper-ee05 own J3 sourcePCB declares A2001WF-02A with supplier SIGEYI/libraryStatus ReSpeakerV3 and local unavailable S2B-PH-SM4-TB-2.0-BAT STEP reference. Actual declared controller factory photographs show white sideentry housing and two top slots. EE02/EE04 frontphotos label wholeboard7mm; EE03/EE05 photo has no calibrated perconnector height. Common declared PH family nominal5.5mm remains bounded, not exact photogrammetry or a claim every kit shipment used identical supplierrevision. Own F.Fab outer7.9x7.6 includes rear sideflanges and mainbody7.9x6.0, pads2mm pitch. Primary JST PH family catalog S2B-PH-SM4-TB envelope7.9wide/6deep/5.5high is a declared family reference because ownPCB names this 3Dshape, not proof shippedconnector is JST; current official STEP links returnedHTML notCAD. Alternate manufacturer ZhiCheng publishes A2001WF-02A drawing with8.0+/-0.25 width/5.5+/-0.25height, sourcebrand differs from SIGEYI and nominalwidth.1 differs ownPCB/JST, retained. Existing2mm solid placeholder replaced with independent envelope housing and cavity, two2mm-pitch pins/rear tails and ownpad tabs. Cavity5.0wide/4.15high/.8rearwall, top slots.4wide, pinprofile and hiddenmetalpath/clipshape are estimates, not manufacturer nativeCAD or matingprecision. PCBfront.8 retained; contactbody intersections hidden in housing are not claimed electrically/mechanically exact. Nominal family height retains+/-0.5mm supplier/photo uncertainty and XY+/-0.25mm; finer cavity remains visualestimate, not metrology. Stablej3 observationanchor moved to nominal sideentry at ownF.Fab y4.4, profilecenter2.75 abovePCB, normaloutward; fivefocuspoints include lower/upper opening. Insert seats around the estimated metal are reconstructed cuts, not modified manufacturer CAD. No duplicateport/newinput/firmware or completeassembly claim. All other part ranges/anchors/AA/presentation/UNKNOWN remain exact.",
+      "sourceComponents": [],
+      "byteOffset": 6553296,
+      "vertexCount": 72,
+      "boundsMm": [
+        [
+          -8.921199798583984,
+          -8.139200210571289,
+          0.800000011920929
+        ],
+        [
+          -6.121200084686279,
+          -0.7391999959945679,
+          0.949999988079071
         ]
       ]
     }
@@ -3938,6 +4173,112 @@
         "bytes": 29714002,
         "sha256": "6953aacbceab787d0a135b19246d2610b50a26b9fd0b922d46e84c618ac68026",
         "mediaType": "application/pdf"
+      },
+      {
+        "id": "ufl-native-reference-component",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "fetchedAt": "2026-12-01T22:06:42.039344Z",
+        "status": "fetched",
+        "bytes": 4382912,
+        "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+        "mediaType": "application/zip",
+        "extractedMember": "XIAO-ESP32S3 v2.step",
+        "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+        "scope": "Only67-face U.FL-R-SMT-1_10_ v1 nativecomponent; ownPlusPCBframe; no standardboard/components transplanted. Supplier of actualPlus unknown."
+      },
+      {
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+        "fetchedAt": "2026-12-01T21:19:18.327571Z",
+        "status": "fetched",
+        "bytes": 2479215,
+        "sha256": "a16289a228731548ccaf7fb31bdf79a12d4cbb69369cf882fc7443fe24dd3b33",
+        "mediaType": "image/png",
+        "id": "plus-antenna-front-illustration"
+      },
+      {
+        "id": "alps-skta-drawing-mirror",
+        "url": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+        "resolvedUrl": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T23:24:05.545869Z",
+        "bytes": 174603,
+        "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+        "mediaType": "application/pdf",
+        "notes": "Manufacturer Alps productpaper mirrored by distributor; not an officialsite rawdownload. Current primaryproductpage independently agrees2.6x1.6x.53; sourceordinaryS3 CAD.73mm height conflict retained."
+      },
+      {
+        "id": "alps-skta-primary-product",
+        "url": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+        "status": "linked",
+        "kind": "manufacturer-specification",
+        "notes": "Currentprimarypage publicly lists2.6x1.6x.53. DirectlocalHTML/GIF/PDFrequests returned403; webtool couldread publicpage/catalog. No rawHTTParchivehash or fetchedtime invented for thislink."
+      },
+      {
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+        "fetchedAt": "2026-12-01T21:19:18.327571Z",
+        "status": "fetched",
+        "bytes": 2479215,
+        "sha256": "a16289a228731548ccaf7fb31bdf79a12d4cbb69369cf882fc7443fe24dd3b33",
+        "mediaType": "image/png",
+        "id": "plus-control-front-illustration",
+        "kind": "manufacturer-pinout-illustration",
+        "notes": "SamePlusSKU frontillustration identifies R/RESET and B/BOOT; dimensions from exactMPN manufacturerdrawing, not screenshotmetric."
+      },
+      {
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+        "fetchedAt": "2026-12-01T21:19:17.200646Z",
+        "status": "fetched",
+        "bytes": 252656,
+        "sha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+        "mediaType": "image/png",
+        "id": "plus-shield-front-photo"
+      },
+      {
+        "id": "ordinary-s3-shield-height-reference",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "fetchedAt": "2026-12-01T22:06:42.039344Z",
+        "status": "fetched",
+        "bytes": 4382912,
+        "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+        "mediaType": "application/zip",
+        "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+        "scope": "Only ordinaryS3family height-scale source; no CAD geometry transferred and exactPlus shieldidentity/supplier unknown."
+      },
+      {
+        "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+        "resolvedUrl": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T00:41:40.444439Z",
+        "bytes": 505551,
+        "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+        "id": "lxw-lbf-header-drawing",
+        "kind": "manufacturer-family-drawing",
+        "scope": "Page1 30pin/height11/headerP family BOR01. SourcePCB declaresBOR without01; suffixrevision/landpattern differences unresolved; exteriorreference only, no manufacturerCAD."
+      },
+      {
+        "url": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+        "finalUrl": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+        "fetchedAt": "2026-12-02T03:29:33.713180Z",
+        "bytes": 103369,
+        "sha256": "447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96",
+        "contentType": "application/pdf",
+        "id": "jst-ph-manufacturer-family-drawing",
+        "kind": "manufacturer-primary-family-catalog-reference",
+        "scope": "Declared ownPCB 3Dshape reference S2B-PH-SM4-TB, latest primaryJSTcatalog page4. Shipped A2001WF/SIGEYI supplier identity unknown; not exactpartCAD. SourcePDF not copied to publicevidence."
+      },
+      {
+        "url": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+        "fetchedAt": "2026-12-02T03:31:02.058888Z",
+        "bytes": 321155,
+        "sha256": "06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef",
+        "id": "a2001-alternate-manufacturer-drawing",
+        "kind": "alternate-manufacturer-same-partcode-drawing-negative",
+        "scope": "Different manufacturer ZhiCheng/XinCheng branding, same A2001WF-02A code; body8.0mm differs ownPCB7.9. Not exact SIGEYI identity. Actual drawing image from primary productpage."
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -3962,17 +4303,22 @@
     "J2/J4 DNP rows retain no pin bodies. Previous simplified copper boxes capped14actualPCBdrills; only those caps replaced by source annuli on both*.Cu surfaces. Pad visual thickness.035mm retained estimate, actual plating thickness/finish, solderability, pin functions and mating unverified.",
     "Exact manufacturer-referenced FPC0.5K-DH-24PWB.stp geometry recovered as named FPC0_5K-DH-24PWB_1_1 component245 from officialStickyCAD. Use canonical unplaced geometry plus actualEE05PCB 3Dreference offset[-.18,-6.2,0],scale1,rotation0 and90deg footprint mapping; nootherStickyboard/housing copied. Native raised/openlatch posture retained, overall3.19984mm vs~2mm body, not flattened to closedphotoheight. This is an unplugged/open observation pose, not declared connectedpanel or simulated latch/firmwarestate. Native open-latch entry U-window is source-backed; closed-latchcontact/pin1/mating remains uncalibrated.",
     "OfficialXIAOESP32S3PlusV1.1 PCB outline,2internalEdge.Cuts slots,43drills(including4ovalUSBmountslotsand23edgecastellations),1.6mmthickness replace the old1.0mmrectangular UNKNOWNboard. Only actualboardgeometry nowknown; internalcomponents/copper/photoappearance remainUNKNOWN. Modulebottom1.0mm retained asprior hostmountingestimate(.2mmabovehostPCB); no calibratedsolder/stackheight claimed. UBF31-0171 matchesSeeedUSB0andBeaglepublicBOMJ14; onlytheexactJ14nativeassembly istransferred, notBeagleboardgeometry. PCBfootprintframe mapsrealUSBsourceorientation; nativeportgeometry/contacts retained, mountingZuncertainty remains.",
-    "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete."
+    "Corrective to prior library-origin assumption: actual native NP-post centers[-1.05,+/-2.89] are registered to PlusV1.1 USB0 NP holes[-1.1,+/-2.89] (nativeX-.05mm). FactorySeeedUSB shell seating plane supplies nativeZ+.0047999738mm, rather than changing rayepsilon or hiding intersection. The canonical lip is[-7.35,0,1.605], inner8.64x2.91; Deep sections of all four native mountlegs fit actual Plusoval drills; front bends retain0.033541mm lateral excess at0.000839mm below seat, while actual sampled vertices below0.01mm are inside. This source-contact residual remains, without zerointersection claim. Only the existing sameMPN nativeUSB is translated; all normals, vertices outside thatcarrier, AA/frame/glass/presentation remain exact. Plus own PCB gives1.5084mm protrusion; ordinaryfactoryCAD itself1.526981mm versus seriesdatasheet1.80+/-0.10. This unresolved publishedversion difference remains explicit: not forced1.8, not a certified mating/measured currentproduction fit. Modulebottom1.0mm/.2mm hostgap stays estimated; RFshield/antenna/B2B/other visiblecomponents remain UNKNOWN and wholeproduct task incomplete.",
+    "PhysicalANT1 entity now represented by only the published U.FL-R-SMT-1(10) component of officialSeeedS3 CAD, registered to ownPlusV1.1 ANT1 footprint. PlusPCB declares U.FL-R-SMT-1 but does not declare supplier, so this is matching declaredfamily reference geometry, not proof every shippedPlus uses aHirosepart. Native67faces/full3x3.1x1.25mm assembly retained. Componentnative signal terminal points+Y and oppositegroundtabs +/-X; ownPCB D at[-1.397,0] and GND at[0,+/-1.27] establish the90degree/reflected-PCB-Y frame, not arbitrary CAD originmatching. NativebottomZ0 seats on modeledPlusPCBfront2.6mm; hostmodulebottom1mm/.2mmgap stillestimated. Goldtone overall material is approximate from sameSKU officialillustration; native metal/insulator submaterials not separately reproduced. No RFantenna performance/matingcertification or fullwholeproduct stack claim. Other originalUSB/FPC/IO geometries and all existinganchors unchanged; missingRFshield/B2B/keys and screen stack review remain.",
+    "ExactPlusPCB K1/K2 declares SKTAAAE010/311021459; reconstructed only visiblepackage exterior from AlpsDrawingNo1 (manufacturerpaper mirrored bydistributor, currentofficialpage independently confirms body2.6x1.6x.53). Overallterminal length3mm, bodyXYandheight +/-0.1mm per drawing. Domefootprint1.25x.8mm/bodyshoulder.25mm/cornerR.1/earprofile are visualdrawing estimates, not dimensionedmanufacturerCAD or knowninternalcontacts. The officialordinaryS3 native SKTAAAE010v1 bounds have.73mm totalheight versus .53+/-0.1; that prototype is not transferred, scaled, or silentlyre-registered. OwnPlus K1/K2 footprints establish XY/rotation and modeledPCBfront2.6mm establishes nominalmountplane; hostmodulebottom1mm/.2mmgap estimate remains. Surfacecolors are approximate; no newcontrolId/input/firmware behavior or ports added. Originalanchors, alloldgeometry/presentation/AA and fullUFL/USB/FPC/IO repair remain exact; RFshield/B2B/J1FPC50 and fullstackqueue pending.",
+    "Missing visible Plus RF shieldcap reconstructed independently from sameSKU actualfactoryphoto. Fourteen ownPCB throughholes establish imageplane homography (RMS.0144/max.0279mm residual is photo fit only); apparent cap13.1066x10.8438mm supports nominal13.1x10.8 at ownPCBcenter[148.6,106.7]. Elevatedcap parallax/camera distance unknown: XY/size +/-0.5mm is explicit visual estimate, not mechanical metrology. Height2+/-0.5mm above modeledPCBfront, wall.15/cornerR.2/materialtone are estimates. OrdinaryS3native Shield is only a height-scale reference; identity/supplier not proven and its lower.7mm intersects itsPCBtop range, so no nativegeometry is transplanted/trimmed. Thin openbottom cap keeps real enclosing surface; enclosed internals remain UNKNOWN. Overall light metal/label tone approximate; sticker printing/material layers are not reproduced. Existing UNKNOWN labels remain exact and may be physically covered on front by real opaquecap. No new interface/control/firmware or wholeproduct completion; B2B/battery/FPC50 and fullscreen stack review remain pending.",
+    "Plus ownPCB J3 declares LianXingWang LBF11-G30P-BOR and34pads (30contacts+4extra solderpads). PrimaryLXW family drawing page1 header LBF**-G**P-BOR01: heightcode11=1.14H,30P A7.52 B5.60 C1.50, pitch.4, bodydepth2.45/inner1.85/withleads2.97,height1.14+/-0.15; length/depth +/-0.2. PCB omitted01 suffix and manufacturerpage10pin/30pin +1.14/1.15 template inconsistencies are retained, not exact shippedrevision/mating proof. OwnFP F.Fab7.53x2.376 differs nominalbody7.52x2.45; ownrowpadcenters+/-1.15 differ recommendedlandpattern; sourcephysicaltails may extend.01 past nominalownpadend, no solderfitcertification. Exterior blackframe/30innercontactstrips/30tails+4extra soldertabs independently reconstructed, not SenseHiroseCAD transplanted. Innerfloor.30/base.05, wall/end/profile, two shallow1x.25 recesses, stripthickness/materialRGB are explicit profileestimates; hidden metalpath/actual recess throughdepth remain UNKNOWN. Extra32 pad is sourceNC, others31/33/34 sourceGND; no inferred allgroundmapping or electrical pins exposed. Center observationmouth on unmated topplane1.14 above ownmodulePCB; normal+Z follows visiblemanufacturerisometric and actualPlusfrontphoto. No pin1/matingcertification/firmware claim. Existing anchors/oldgeometry/UNKNOWN/AA/presentation/input exact; RFcap estimatedgaps and otherremaining mechanicalqueue retained.",
+    "Declared controller seeed-xiao-epaper-ee05 own J3 sourcePCB declares A2001WF-02A with supplier SIGEYI/libraryStatus ReSpeakerV3 and local unavailable S2B-PH-SM4-TB-2.0-BAT STEP reference. Actual declared controller factory photographs show white sideentry housing and two top slots. EE02/EE04 frontphotos label wholeboard7mm; EE03/EE05 photo has no calibrated perconnector height. Common declared PH family nominal5.5mm remains bounded, not exact photogrammetry or a claim every kit shipment used identical supplierrevision. Own F.Fab outer7.9x7.6 includes rear sideflanges and mainbody7.9x6.0, pads2mm pitch. Primary JST PH family catalog S2B-PH-SM4-TB envelope7.9wide/6deep/5.5high is a declared family reference because ownPCB names this 3Dshape, not proof shippedconnector is JST; current official STEP links returnedHTML notCAD. Alternate manufacturer ZhiCheng publishes A2001WF-02A drawing with8.0+/-0.25 width/5.5+/-0.25height, sourcebrand differs from SIGEYI and nominalwidth.1 differs ownPCB/JST, retained. Existing2mm solid placeholder replaced with independent envelope housing and cavity, two2mm-pitch pins/rear tails and ownpad tabs. Cavity5.0wide/4.15high/.8rearwall, top slots.4wide, pinprofile and hiddenmetalpath/clipshape are estimates, not manufacturer nativeCAD or matingprecision. PCBfront.8 retained; contactbody intersections hidden in housing are not claimed electrically/mechanically exact. Nominal family height retains+/-0.5mm supplier/photo uncertainty and XY+/-0.25mm; finer cavity remains visualestimate, not metrology. Stablej3 observationanchor moved to nominal sideentry at ownF.Fab y4.4, profilecenter2.75 abovePCB, normaloutward; fivefocuspoints include lower/upper opening. Insert seats around the estimated metal are reconstructed cuts, not modified manufacturer CAD. No duplicateport/newinput/firmware or completeassembly claim. All other part ranges/anchors/AA/presentation/UNKNOWN remain exact."
   ],
   "artifacts": {
     "source.kicad_pcb": "d0ce11e9614c2b99285e122155a4e05be5ca145291c3e11b423de0a11c07f86c",
     "ee05-front.webp": "1e0ceb22d2844c7ca907147f80eba35dd009ebe37734e769f8497ec041a26d5c",
     "ee05-buttons.jpg": "371a05b78ec95ece16750995b62f430795bb2ab6a4b9bfa31fa19c9e6f063109",
     "ee05-pin.png": "69f9075ab4d852ca72a6a7b477c76e534a4ccef975b7e02f169c65cc0ca8830b",
-    "geometry.bin": "8b4bef41f3cf45a713665a1dc3b2789087db1c7e2aad958ae7f7265a37fd2159",
+    "geometry.bin": "73ca12468af972eeafa9b4bc214d1568ebf700b4a829e091a151e72473467e5b",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "aa271123a8c88949a163d900dc60b3d7eb25ecbe8b3ee29fcfc1d0640d342f91",
-    "source-manifest.json": "2cab71431068c1be0a458cddd9b44c6d661dda37d0f3f1106cbf4858499208a7",
+    "model-plan.json": "88bd2fa60a6417ffe781043feb0f16228782c4a396b3d59710ad898a806b24fa",
+    "source-manifest.json": "b188c3a5e483bea0a03711451921ec648e144f2a8b5ba9630d665aab171d1ab3",
     "unknown-module.svg": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a"
   },
   "connectorAnchors": [
@@ -4107,27 +4453,56 @@
       "type": "JST-PH-2",
       "parentPart": "component-j3",
       "positionMm": [
-        -8.921199798583984,
-        -4.4392001032829285,
-        1.7999999821186066
+        -8.921200000000008,
+        -4.4392,
+        3.55
       ],
       "normal": [
-        -1,
-        0,
-        0
+        -1.0,
+        0.0,
+        0.0
       ],
       "tangent": [
-        0,
-        1,
-        0
+        0.0,
+        -1.0,
+        0.0
       ],
       "sourceIds": [
         "pcb-layout",
-        "ee05-front-webp"
+        "jst-ph-manufacturer-family-drawing",
+        "ee05-front-webp",
+        "a2001-alternate-manufacturer-drawing"
       ],
       "allowConnections": false,
-      "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
-      "notes": "Footprint XY and outward side match official annotated front photo. Z/mouth inset follows the explicitly estimated package; mating/pin1/depth remain uncalibrated."
+      "basis": "manufacturer-drawing-nominal-envelope-estimated-slot-profile-ownPCB",
+      "notes": "Declared controller seeed-xiao-epaper-ee05 own J3 sourcePCB declares A2001WF-02A with supplier SIGEYI/libraryStatus ReSpeakerV3 and local unavailable S2B-PH-SM4-TB-2.0-BAT STEP reference. Actual declared controller factory photographs show white sideentry housing and two top slots. EE02/EE04 frontphotos label wholeboard7mm; EE03/EE05 photo has no calibrated perconnector height. Common declared PH family nominal5.5mm remains bounded, not exact photogrammetry or a claim every kit shipment used identical supplierrevision. Own F.Fab outer7.9x7.6 includes rear sideflanges and mainbody7.9x6.0, pads2mm pitch. Primary JST PH family catalog S2B-PH-SM4-TB envelope7.9wide/6deep/5.5high is a declared family reference because ownPCB names this 3Dshape, not proof shippedconnector is JST; current official STEP links returnedHTML notCAD. Alternate manufacturer ZhiCheng publishes A2001WF-02A drawing with8.0+/-0.25 width/5.5+/-0.25height, sourcebrand differs from SIGEYI and nominalwidth.1 differs ownPCB/JST, retained. Existing2mm solid placeholder replaced with independent envelope housing and cavity, two2mm-pitch pins/rear tails and ownpad tabs. Cavity5.0wide/4.15high/.8rearwall, top slots.4wide, pinprofile and hiddenmetalpath/clipshape are estimates, not manufacturer nativeCAD or matingprecision. PCBfront.8 retained; contactbody intersections hidden in housing are not claimed electrically/mechanically exact. Nominal family height retains+/-0.5mm supplier/photo uncertainty and XY+/-0.25mm; finer cavity remains visualestimate, not metrology. Stablej3 observationanchor moved to nominal sideentry at ownF.Fab y4.4, profilecenter2.75 abovePCB, normaloutward; fivefocuspoints include lower/upper opening. Insert seats around the estimated metal are reconstructed cuts, not modified manufacturer CAD. No duplicateport/newinput/firmware or completeassembly claim. All other part ranges/anchors/AA/presentation/UNKNOWN remain exact.",
+      "mouthViewSamplesMm": [
+        [
+          -8.921200000000008,
+          -4.4392,
+          3.55
+        ],
+        [
+          -8.921200000000008,
+          -2.4391999999999996,
+          3.55
+        ],
+        [
+          -8.921200000000008,
+          -6.4392,
+          3.55
+        ],
+        [
+          -8.921200000000008,
+          -4.4392,
+          1.8
+        ],
+        [
+          -8.921200000000008,
+          -4.4392,
+          5.2
+        ]
+      ]
     },
     {
       "id": "io-j2-pads",
@@ -4468,6 +4843,116 @@
       "allowConnections": false,
       "basis": "manufacturer-PCB-seven-exposed-plated-holes-and-same-SKU-unpopulated-photo",
       "notes": "J4:7bare plated holes at2.54mm pitch. Source marks headerDNP and photos show unpopulated holes; no male pins, connector mating or electrical routing added.28sample points are actual source annulus mids, not invented9point lip grid."
+    },
+    {
+      "id": "ufl-antenna",
+      "type": "U.FL",
+      "parentPart": "xiao-ufl-native",
+      "positionMm": [
+        -4.965700000000027,
+        6.69980000000001,
+        3.85
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -4.965700000000027,
+          6.69980000000001,
+          3.85
+        ],
+        [
+          -4.965700000000027,
+          6.099800000000011,
+          3.85
+        ],
+        [
+          -4.965700000000027,
+          7.29980000000001,
+          3.85
+        ],
+        [
+          -4.365700000000027,
+          6.69980000000001,
+          3.85
+        ],
+        [
+          -5.565700000000026,
+          6.69980000000001,
+          3.85
+        ]
+      ],
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "ufl-native-reference-component",
+        "plus-antenna-front-illustration"
+      ],
+      "allowConnections": false,
+      "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+      "notes": "PhysicalANT1 entity now represented by only the published U.FL-R-SMT-1(10) component of officialSeeedS3 CAD, registered to ownPlusV1.1 ANT1 footprint. PlusPCB declares U.FL-R-SMT-1 but does not declare supplier, so this is matching declaredfamily reference geometry, not proof every shippedPlus uses aHirosepart. Native67faces/full3x3.1x1.25mm assembly retained. Componentnative signal terminal points+Y and oppositegroundtabs +/-X; ownPCB D at[-1.397,0] and GND at[0,+/-1.27] establish the90degree/reflected-PCB-Y frame, not arbitrary CAD originmatching. NativebottomZ0 seats on modeledPlusPCBfront2.6mm; hostmodulebottom1mm/.2mmgap stillestimated. Goldtone overall material is approximate from sameSKU officialillustration; native metal/insulator submaterials not separately reproduced. No RFantenna performance/matingcertification or fullwholeproduct stack claim. Other originalUSB/FPC/IO geometries and all existinganchors unchanged; missingRFshield/B2B/keys and screen stack review remain."
+    },
+    {
+      "id": "xiao-btb-30",
+      "type": "BTB-30-0.4",
+      "parentPart": "xiao-btb-30-drawing",
+      "positionMm": [
+        2.0446999999999775,
+        6.69980000000001,
+        3.74
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1.0,
+        -6.123233995736766e-17,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          2.0446999999999775,
+          6.69980000000001,
+          3.74
+        ],
+        [
+          -0.3553000000000224,
+          6.69980000000001,
+          3.74
+        ],
+        [
+          0.8446999999999776,
+          6.69980000000001,
+          3.74
+        ],
+        [
+          3.2446999999999777,
+          6.69980000000001,
+          3.74
+        ],
+        [
+          4.444699999999978,
+          6.69980000000001,
+          3.74
+        ]
+      ],
+      "sourceIds": [
+        "xiao-plus-native-pcb",
+        "lxw-lbf-header-drawing",
+        "plus-shield-front-photo"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-ownPCB-LBF11-drawing-observation-mouth-profile-estimated",
+      "notes": "Plus ownPCB J3 declares LianXingWang LBF11-G30P-BOR and34pads (30contacts+4extra solderpads). PrimaryLXW family drawing page1 header LBF**-G**P-BOR01: heightcode11=1.14H,30P A7.52 B5.60 C1.50, pitch.4, bodydepth2.45/inner1.85/withleads2.97,height1.14+/-0.15; length/depth +/-0.2. PCB omitted01 suffix and manufacturerpage10pin/30pin +1.14/1.15 template inconsistencies are retained, not exact shippedrevision/mating proof. OwnFP F.Fab7.53x2.376 differs nominalbody7.52x2.45; ownrowpadcenters+/-1.15 differ recommendedlandpattern; sourcephysicaltails may extend.01 past nominalownpadend, no solderfitcertification. Exterior blackframe/30innercontactstrips/30tails+4extra soldertabs independently reconstructed, not SenseHiroseCAD transplanted. Innerfloor.30/base.05, wall/end/profile, two shallow1x.25 recesses, stripthickness/materialRGB are explicit profileestimates; hidden metalpath/actual recess throughdepth remain UNKNOWN. Extra32 pad is sourceNC, others31/33/34 sourceGND; no inferred allgroundmapping or electrical pins exposed. Center observationmouth on unmated topplane1.14 above ownmodulePCB; normal+Z follows visiblemanufacturerisometric and actualPlusfrontphoto. No pin1/matingcertification/firmware claim. Existing anchors/oldgeometry/UNKNOWN/AA/presentation/input exact; RFcap estimatedgaps and otherremaining mechanicalqueue retained."
     }
   ]
 }

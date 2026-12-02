@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-spec"
   ],
-  "updatedAt": "2026-12-01T23:15:06Z",
+  "updatedAt": "2026-12-02T05:59:11.233270Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -449,6 +449,3940 @@
       ],
       "method": "读取固定8cc完整after资产、厂家PCB/CAD及同SKU图示/视频与已冻Node/实际WebGL报告；实际定位柱/板面配准只平移USB实体。来源差异、图像估算和仍未修实体逐项保留，非全层叠验收。",
       "uncertainty": "PlusPCB/原生同料号实体与特征配准有明确来源；USB前伸量三来源差异、前腿极浅残差、模块底高估算、EE04跳帽/隐藏腿照片估计及FPC源接触残差均保留。原AA/玻璃/面板摆放未改变，不宣称整机、品牌48项、制造插合或固件完成。"
+    },
+    {
+      "id": "round07-current-frozen-model-mechanical-review",
+      "label": "Round07当前冻结模型、只读观察口与来源绑定",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "currentBindingScope": "Initial round07 final frozen after only, not live e697/8cc and not later J3",
+        "modelUrl": "./assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
+        "geometryUrl": "./assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
+        "modelSha256": "87d2a0da33e6d3ce2f569e66d98fa397b1f99120360e3e8565da959a58ede1f9",
+        "geometrySha256": "68aadbb1510ec4c71958197ade3334bf936393432f7c84c19173e45e4963f94c",
+        "modelPlanSha256": "12b601815d7b0667472a0f2cebb877a36ba6407eafc4eca036c240121f079692",
+        "sourceManifestSha256": "7d5e06e81633354736d09e4b7a080333d3a74bd6d7195dd2c71a715f733e307b",
+        "sourceArtifacts": [
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
+            "file": "model.json",
+            "sha256": "87d2a0da33e6d3ce2f569e66d98fa397b1f99120360e3e8565da959a58ede1f9",
+            "bytes": 221830,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/model.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json",
+            "file": "model-plan.json",
+            "sha256": "12b601815d7b0667472a0f2cebb877a36ba6407eafc4eca036c240121f079692",
+            "bytes": 468110,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json",
+            "file": "source-manifest.json",
+            "sha256": "7d5e06e81633354736d09e4b7a080333d3a74bd6d7195dd2c71a715f733e307b",
+            "bytes": 22253,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
+            "file": "geometry.bin",
+            "sha256": "68aadbb1510ec4c71958197ade3334bf936393432f7c84c19173e45e4963f94c",
+            "bytes": 6200784,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg",
+            "file": "unknown-module.svg",
+            "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+            "bytes": 3144,
+            "role": "unchanged-derived-render-annotation",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg"
+          }
+        ],
+        "frozenModelEvidence": {
+          "commit": "1f07bafa0cb9d63a1ad23950eaa48846bce3910a",
+          "planPath": "docs/platform/evidence/seeed-ee-plus-btb30-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/change-plan.json",
+          "planSha256": "c4f5ee62d10c508e51ad746e84c5ab838b49a8cecc6999b1066ef3ca30a683ef",
+          "originalNumericGzipPath": "docs/platform/evidence/seeed-ee-plus-btb30-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/node-validation.json.gz",
+          "originalNumericGzipSha256": "a48768ffe550fedd8a84411ea8a9133447aa369a1a856899a9d15fd134a6e74c",
+          "originalBrowserGzipPath": "docs/platform/evidence/seeed-ee-plus-btb30-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/browser-validation.json.gz",
+          "originalBrowserGzipSha256": "2a9a312090ac4ae9a71c4db12d915fcb29dd3332f9320d904460adee39dd2572",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "7c3fe54697dc1979320d9e510c27f205ae0a8ca4b958522560cbf936b1831ef5",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08"
+          },
+          "browserWasNotRerunForKnowledgeUpdate": true,
+          "externalOriginalReceipts": [
+            {
+              "knowledgeSourceId": "round07-lxw-primary-page",
+              "commit": "e7468c24776e61c4a1c3cfb142c5ed6d59ffc8cc",
+              "path": "docs/platform/evidence/seeed-ee04-btb30-drawing-20261202/primary-product-receipt.json",
+              "receiptSha256": "053dceae6502951e3b21d1cc9da8b344671a8852ac4783b6df0e996767563bfa",
+              "originalRecord": {
+                "url": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+                "resolvedUrl": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+                "status": "fetched",
+                "fetchedAt": "2026-12-02T00:46:20.292016Z",
+                "bytes": 22558,
+                "sha256": "4f4927f15a42ea4273c6ce51b327d532551a340cefa1ac5cb653353e54280713"
+              }
+            }
+          ],
+          "e746OptionalFigureCorrection": null
+        },
+        "sameSourceAssertions": {
+          "modelArtifactClosureMatchesActualFinalAfter": true,
+          "sourceReceipts": [
+            {
+              "modelSourceId": "official-pcb-archive",
+              "knowledgeSourceId": "pcb-source",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+              "modelReceiptFetchedAt": "2026-11-22T08:53:17.919200Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:53:17Z",
+              "sourceRecordCanonicalSha256": "44ddd62aeb3282ada417f39275f826ff91637bdec094117328dfe23d45930741",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "pcb-layout",
+              "knowledgeSourceId": "pcb-source",
+              "relationship": "derived-extracted-member-of-actual-parent-archive",
+              "extractedMember": "202004537_XIAO ePaper Display Board EE04_V1.2_SCH & PCB/XIAO ePaper Display Board EE04_V1.2.kicad_pcb",
+              "extractedMemberSha256": "3c1286b5a55b7bd63a3c5f6d82555cb3aab8bd277d1460d128e459cee68d36a2",
+              "sourceRecordCanonicalSha256": "0d404ef327f12a7abd5ff7ca2ebf193077099089e3dd77a5df41640adca16276"
+            },
+            {
+              "modelSourceId": "ee04-front-jpg",
+              "knowledgeSourceId": "round07-ee04-front-jpg",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+              "modelReceiptFetchedAt": "2026-11-22T08:56:56.635233Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:56:56.635233Z",
+              "sourceRecordCanonicalSha256": "4cd362db25091bfcda3b1a0629ea93cd2dbb6af0e5ebcac6216bbec154100200",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "ee04-overview-png",
+              "knowledgeSourceId": "round07-ee04-overview-png",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+              "modelReceiptFetchedAt": "2026-11-22T08:56:56.719101Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:56:56.719101Z",
+              "sourceRecordCanonicalSha256": "36697f4849f48cd44b9e2a6099912057cda5e1f15261758d9c5966ac1d03c4ba",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "ee04-jumper-36-png",
+              "knowledgeSourceId": "phase6-ee04-jumper36",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:17.790572+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:17.790572Z",
+              "sourceRecordCanonicalSha256": "90fdf7ec71fbeb9f039e78c270014c3a9a3ecc19372e3319f221b2fffd773084",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-37-png",
+              "knowledgeSourceId": "phase6-ee04-jumper37",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:19.742451+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:19.742451Z",
+              "sourceRecordCanonicalSha256": "aa6d0523e3d237fa88e21ec700138c345a0cf25cda6b1692382a33997a9143e0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-wiki",
+              "knowledgeSourceId": "phase6-ee04-jumper-wiki",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://wiki.seeedstudio.com/epaper_ee04/",
+              "knowledgeSourceURL": "https://wiki.seeedstudio.com/epaper_ee04/",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:02.724477+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:02.724477Z",
+              "sourceRecordCanonicalSha256": "daaceb992223b05ba57eb0f485f8d45a1dd083645751159467d921ec9f20d1a0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "xiao-plus-native-pcb",
+              "knowledgeSourceId": "phase6-xiao-plus-pcb",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+              "modelReceiptFetchedAt": "2026-12-01T20:46:11.787943Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:46:11.787943Z",
+              "sourceRecordCanonicalSha256": "1707db075cc9fb0e72cdc1049f12feecbdf67ecc176dc8f53a18494ef0dffa68",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ubf31-native-cad",
+              "knowledgeSourceId": "phase6-usb-cad",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+              "modelReceiptFetchedAt": "2026-12-01T20:58:59.229650Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:58:59.229650Z",
+              "sourceRecordCanonicalSha256": "7b6941692ffac84cc4164b21498ebc9105d6785621c620ac943cd0dff7f06168",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ubf31-reference-bom",
+              "knowledgeSourceId": "phase6-usb-bom",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+              "modelReceiptFetchedAt": "2026-12-01T20:58:54.989161Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:58:54.989161Z",
+              "sourceRecordCanonicalSha256": "66ad3f8e04d4738e96727a3d31ce69c1365f6814a47d47bdb98257772b316ad8",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "official-s3-assembly-for-same-MPN-component-only",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "cb9ac305ebb1238239697add20a862c9a9c31882101785a43ac15f9c6c37f92c",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "official-s3-UBF31-schematic-crosscheck",
+              "knowledgeSourceId": "phase6-usb-schematic",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T22:20:04.709246Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:20:04.709246Z",
+              "sourceRecordCanonicalSha256": "2833ba12aca33e9a8bae081a8d9c7b6c8c74c5d649dccb8a84d8d1731b57276a",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "xiao-series-mechanical-datasheet-261103",
+              "knowledgeSourceId": "phase6-series-dimensions",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T22:01:36.465273Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:01:36.465273Z",
+              "sourceRecordCanonicalSha256": "1fe96bc5d57752fcac48a0765882e27d3dc8fd2c67dd3486620c46f1d7c2fd60",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "fpc24-native-cad",
+              "knowledgeSourceId": "phase6-fpc24-cad",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+              "modelReceiptFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "sourceRecordCanonicalSha256": "4474d9baa230a08aa1db64e65c77aa7027f2dfeef0d670032bcb3b3ef142d484",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-fpc-connect-gif",
+              "knowledgeSourceId": "phase6-ee04-fpc-connect",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+              "modelReceiptFetchedAt": "2026-12-01T20:40:34.173132Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:40:34.173132Z",
+              "sourceRecordCanonicalSha256": "70ee7c6a5eed57f6f35ce03aea5cf2e613e48746972c89a8866a7269d34b5238",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ufl-native-reference-component",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "dd779020972dee134cd93b2f3a3b5b8461b0650ef85ad24df5ef08e1109c63e8",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-antenna-front-illustration",
+              "knowledgeSourceId": "round07-plus-antenna-front-illustration",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "sourceRecordCanonicalSha256": "e27d114aaa83836c0e5f14582821ebc4e94fbd24de308cfde651e4a7bf1433e6",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "lxw-lbf-header-drawing",
+              "knowledgeSourceId": "round07-lxw-lbf-header-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+              "knowledgeSourceURL": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+              "modelReceiptFetchedAt": "2026-12-02T00:41:40.444439Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T00:41:40.444439Z",
+              "sourceRecordCanonicalSha256": "330c0a3c06045fafafe52aa1b45b3f49df6cccd3c52347d3ffcf1e44763993c0",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "plus-shield-front-photo",
+              "knowledgeSourceId": "round07-plus-shield-front-photo",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:17.200646Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:17.200646Z",
+              "sourceRecordCanonicalSha256": "4582ef135e7e66b058155cc2c453687122c468a9e54e40fb9165aeb180dba6e7",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "alps-skta-drawing-mirror",
+              "knowledgeSourceId": "round07-alps-skta-drawing-mirror",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+              "knowledgeSourceURL": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T23:24:05.545869Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T23:24:05.545869Z",
+              "sourceRecordCanonicalSha256": "3be3cd4396e433b2fa13ffc9d861f8884ff1cf94da3e2628208735d3c2060aed",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "alps-skta-primary-product",
+              "knowledgeSourceId": "round07-alps-skta-primary-product",
+              "relationship": "linked-original-no-raw-receipt-invented",
+              "sameRawSha256": null,
+              "sameURL": true,
+              "modelSourceURL": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+              "knowledgeSourceURL": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+              "modelReceiptFetchedAt": null,
+              "knowledgeReceiptFetchedAt": null,
+              "sourceRecordCanonicalSha256": "79a81b2868471708b753ea1d00e46067b782b3bcb804e48490b3f8adcde0ef6e",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "plus-control-front-illustration",
+              "knowledgeSourceId": "round07-plus-antenna-front-illustration",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "sourceRecordCanonicalSha256": "3fdd99b82e153890c3bf7f1dba5cdf99809f50495346d9c655c3089a4b49a69c",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ordinary-s3-shield-height-reference",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "832e40b8e3eecb36fcb44c624afdc20602274d9b566a889cdbc4ddf800897d96",
+              "newSourceAppended": false
+            }
+          ],
+          "sameRawArtifactDoesNotEstablishExactSupplierOrShipmentRevision": true,
+          "historicalBindingFactIds": [
+            "phase6-derived-model-mechanical-review"
+          ],
+          "historicalFactsPreservedVerbatimNotCurrentArtifacts": true
+        },
+        "observablePorts": [
+          {
+            "id": "j3",
+            "type": "JST-PH-2",
+            "parentPart": "component-j3",
+            "positionMm": [
+              61.41521072387695,
+              -7.642881393432617,
+              1.7999999821186066
+            ],
+            "normal": [
+              1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-front-jpg"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-front-jpg"
+            ],
+            "modelNotesSha256": "a3ddd2da2fe3dd46657a526ce5ad1b84e6d383482a6b37448aca9c1060a43efb"
+          },
+          {
+            "id": "j5",
+            "type": "2.54mm-3pin-jumper",
+            "parentPart": "j5-header-pins",
+            "positionMm": [
+              14.523359999999998,
+              7.387118500000014,
+              1.8
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                14.523359999999998,
+                9.92711850000002,
+                1.8
+              ]
+            ],
+            "basis": "manufacturer-PCB-F.Fab-lead-end-and-official-photo-right-angle-direction-estimated-Z",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-overview-png",
+              "phase6-ee04-jumper36",
+              "phase6-ee04-jumper37",
+              "phase6-ee04-jumper-wiki"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-overview-png",
+              "ee04-jumper-36-png",
+              "ee04-jumper-37-png",
+              "ee04-jumper-wiki"
+            ],
+            "modelNotesSha256": "a969577ce66f7748607b84ef070b71786aae104d33b8708e7c175cec15e9b00a"
+          },
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "xiao-usb-mouth-estimate",
+            "positionMm": [
+              49.981060000000014,
+              22.13151849179734,
+              4.204999999999975
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                49.981060000000014,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                45.78106000000001,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                54.181060000000016,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                49.981060000000014,
+                22.13151849179734,
+                2.854999999999975
+              ],
+              [
+                49.981060000000014,
+                22.13151849179734,
+                5.554999999999975
+              ]
+            ],
+            "basis": "same-MPN-nativeUSB-NP-hole-feature-registration-factory-seat-plane-version-conflict-retained",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-cad",
+              "phase6-usb-bom",
+              "round07-ee04-front-jpg",
+              "phase6-usb-seat-reference",
+              "phase6-usb-schematic",
+              "phase6-series-dimensions"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "xiao-plus-native-pcb",
+              "ubf31-native-cad",
+              "ubf31-reference-bom",
+              "ee04-front-jpg",
+              "official-s3-assembly-for-same-MPN-component-only",
+              "official-s3-UBF31-schematic-crosscheck",
+              "xiao-series-mechanical-datasheet-261103"
+            ],
+            "modelNotesSha256": "d829ee57c8261b96c82f7ca429b312f5dc11882c58c8b3500e93e263c8d359ca"
+          },
+          {
+            "id": "j1",
+            "type": "ePaper-FPC",
+            "parentPart": "component-j1",
+            "positionMm": [
+              9.343360185623169,
+              -19.86288070678711,
+              1.7999999821186066
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-front-jpg"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-front-jpg"
+            ],
+            "modelNotesSha256": "a3ddd2da2fe3dd46657a526ce5ad1b84e6d383482a6b37448aca9c1060a43efb"
+          },
+          {
+            "id": "j2",
+            "type": "ePaper-FPC",
+            "parentPart": "component-j2",
+            "positionMm": [
+              34.24745090910002,
+              -20.579699681818052,
+              2.2200000000001
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                28.247450909100017,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                30.247450909100017,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                32.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                34.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                36.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                38.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                40.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ]
+            ],
+            "basis": "native-concave-front-U-opening-centre-with-exact-PCB-3Dreference-transform",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "phase6-fpc24-cad",
+              "phase6-ee04-fpc-connect",
+              "round07-ee04-front-jpg"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "fpc24-native-cad",
+              "ee04-fpc-connect-gif",
+              "ee04-front-jpg"
+            ],
+            "modelNotesSha256": "8e259e69f4aebd2712a46db2fb436defb79cbd960b5c9ab7e12eff518ba41374"
+          },
+          {
+            "id": "j4-pads",
+            "type": "2.54mm-solder-pad-row",
+            "parentPart": "j4-pads-1-front",
+            "positionMm": [
+              62.273360000000004,
+              1.6671185000000008,
+              0.835
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                62.961110000000005,
+                2.937118499999997,
+                0.835
+              ],
+              [
+                61.58561,
+                2.937118499999997,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                3.624868499999997,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                2.2493684999999966,
+                0.835
+              ],
+              [
+                62.961110000000005,
+                0.3971185000000048,
+                0.835
+              ],
+              [
+                61.58561,
+                0.3971185000000048,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                1.084868500000005,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                -0.29063149999999527,
+                0.835
+              ]
+            ],
+            "basis": "manufacturer-PCB-DNP-drills-and-official-photo-unpopulated-holes",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-overview-png",
+              "phase6-ee04-jumper36",
+              "phase6-ee04-jumper37",
+              "phase6-ee04-jumper-wiki"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-overview-png",
+              "ee04-jumper-36-png",
+              "ee04-jumper-37-png",
+              "ee04-jumper-wiki"
+            ],
+            "modelNotesSha256": "d22232b1da5df238ce81bf2fedddbd1030b07707dfdc957687a4658e759dead2"
+          },
+          {
+            "id": "ufl-antenna",
+            "type": "U.FL",
+            "parentPart": "xiao-ufl-native",
+            "positionMm": [
+              45.12966,
+              1.2179185000000103,
+              3.85
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "tangent": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                45.12966,
+                1.2179185000000103,
+                3.85
+              ],
+              [
+                45.12966,
+                0.6179185000000104,
+                3.85
+              ],
+              [
+                45.12966,
+                1.8179185000000104,
+                3.85
+              ],
+              [
+                45.72966,
+                1.2179185000000103,
+                3.85
+              ],
+              [
+                44.52966,
+                1.2179185000000103,
+                3.85
+              ]
+            ],
+            "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-seat-reference",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "ufl-native-reference-component",
+              "plus-antenna-front-illustration"
+            ],
+            "modelNotesSha256": "634b695c152be856bc8869bcae8e2d81c324a7f6be5549d16aa44e60b4a583c3"
+          },
+          {
+            "id": "xiao-btb-30",
+            "type": "BTB-30-0.4",
+            "parentPart": "xiao-btb-30-drawing",
+            "positionMm": [
+              52.140060000000005,
+              1.2179185000000103,
+              3.74
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                52.140060000000005,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                49.74006000000001,
+                1.2179185000000106,
+                3.74
+              ],
+              [
+                50.94006,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                53.34006000000001,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                54.540060000000004,
+                1.2179185000000101,
+                3.74
+              ]
+            ],
+            "basis": "manufacturer-ownPCB-LBF11-drawing-observation-mouth-profile-estimated",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          }
+        ],
+        "observableModuleParts": [
+          {
+            "part": "xiao-ufl-native",
+            "boundsMm": [
+              [
+                43.57965850830078,
+                -0.2820815145969391,
+                2.5999999046325684
+              ],
+              [
+                46.67966079711914,
+                2.7179183959960938,
+                3.8499999046325684
+              ]
+            ],
+            "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-seat-reference",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "ufl-native-reference-component",
+              "plus-antenna-front-illustration"
+            ],
+            "modelNotesSha256": "634b695c152be856bc8869bcae8e2d81c324a7f6be5549d16aa44e60b4a583c3"
+          },
+          {
+            "part": "xiao-skta-k1",
+            "boundsMm": [
+              [
+                43.33906173706055,
+                17.472518920898438,
+                2.5999999046325684
+              ],
+              [
+                44.93906021118164,
+                20.472518920898438,
+                3.130000114440918
+              ]
+            ],
+            "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-alps-skta-drawing-mirror",
+              "round07-alps-skta-primary-product",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "alps-skta-drawing-mirror",
+              "alps-skta-primary-product",
+              "plus-control-front-illustration"
+            ],
+            "modelNotesSha256": "6a7f5147741ce133afa9d46e4f6b98960325baca14e1b2cfcc8a7fe8766698e7"
+          },
+          {
+            "part": "xiao-skta-k2",
+            "boundsMm": [
+              [
+                55.0230598449707,
+                17.472518920898438,
+                2.5999999046325684
+              ],
+              [
+                56.6230583190918,
+                20.472518920898438,
+                3.130000114440918
+              ]
+            ],
+            "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-alps-skta-drawing-mirror",
+              "round07-alps-skta-primary-product",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "alps-skta-drawing-mirror",
+              "alps-skta-primary-product",
+              "plus-control-front-illustration"
+            ],
+            "modelNotesSha256": "6a7f5147741ce133afa9d46e4f6b98960325baca14e1b2cfcc8a7fe8766698e7"
+          },
+          {
+            "part": "xiao-rf-shield-photo",
+            "boundsMm": [
+              [
+                43.52996063232422,
+                2.95961856842041,
+                2.5999999046325684
+              ],
+              [
+                56.62995910644531,
+                13.759618759155273,
+                4.599999904632568
+              ]
+            ],
+            "basis": "sameSKU-photo-registered-exterior-height-and-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-plus-shield-front-photo",
+              "phase6-usb-seat-reference"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "plus-shield-front-photo",
+              "ordinary-s3-shield-height-reference"
+            ],
+            "modelNotesSha256": "98a1deecf84ff32f8622da202be99c59756f0bd1bcee8c54fcb3b137feae331a"
+          },
+          {
+            "part": "xiao-btb-30-drawing",
+            "boundsMm": [
+              [
+                48.38005828857422,
+                -0.0070814997889101505,
+                2.6500000953674316
+              ],
+              [
+                55.90005874633789,
+                2.442918539047241,
+                3.740000009536743
+              ]
+            ],
+            "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          },
+          {
+            "part": "xiao-btb-30-contacts",
+            "boundsMm": [
+              [
+                48.690059661865234,
+                -0.26708149909973145,
+                2.5999999046325684
+              ],
+              [
+                55.59006118774414,
+                2.702918529510498,
+                3.6500000953674316
+              ]
+            ],
+            "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          }
+        ],
+        "mechanicalReview": {
+          "UFL": {
+            "sourceGeometry": "67-face published component only, 3x3.1x1.25mm",
+            "supplierUnknown": true,
+            "familyReferenceNotExactShippedHiroseClaim": true
+          },
+          "K1K2": {
+            "declaredMPN": "SKTAAAE010",
+            "manufacturerEnvelopeMm": [
+              2.6,
+              1.6,
+              0.53
+            ],
+            "heightToleranceMm": 0.1,
+            "ordinaryS3CADHeightMm": 0.73,
+            "differentNativeHeightNotTransferred": true,
+            "finerProfileEstimated": true,
+            "newControlsOrInputAdded": false
+          },
+          "RFShield": {
+            "declaredSharedModulePhotoNotEveryKitShipmentPhoto": true,
+            "nominalMm": [
+              13.1,
+              10.8,
+              2.0
+            ],
+            "XYAndHeightEstimateBoundMm": 0.5,
+            "wallEstimateMm": 0.15,
+            "ordinaryS3NativeGeometryNotTransferred": true,
+            "nominalNeighborGapsBelowEstimate": true,
+            "printingAndHiddenInternalsNotReproduced": true,
+            "originalUnknownDataPreserved": true
+          },
+          "BTB30": {
+            "stableAnchorId": "xiao-btb-30",
+            "canonicalInterfaceId": "xiao-btb-30",
+            "declaredPCBMPN": "LBF11-G30P-BOR",
+            "manufacturerDrawingFamily": "LBF**-G**P-BOR01/B0R01 ordering glyph",
+            "suffixRevisionUnknown": true,
+            "nominalMm": [
+              7.52,
+              2.97,
+              1.14
+            ],
+            "pitchMm": 0.4,
+            "sourceOwnPads": 34,
+            "contactPads": 30,
+            "extra32IsSourceNCNotAllGroundAssumption": true,
+            "ownAndRecommendedPadPatternMismatchRetained": true,
+            "fineFrameRecessMetalProfileEstimated": true,
+            "allowConnections": false,
+            "firmwareOrMatingSupportAdded": false
+          },
+          "EE03FPC40": null,
+          "carriedNativeFPC24": {
+            "sourceOpenLatchHeightMm": 3.19984,
+            "sourceBottomMm": 0.75,
+            "hostPCBFrontMm": 0.8,
+            "contactResidualMm": -0.05,
+            "sourceNotFlattened": true
+          },
+          "carriedModuleMountEstimate": {
+            "moduleBottomMm": 1.0,
+            "estimatedGapToHostMm": 0.2,
+            "preciseStackClaimed": false
+          },
+          "carriedUSBLegResidual": {
+            "lateralExcessMm": 0.03354040164495847,
+            "belowSeatDepthMm": 0.0008388724081342261,
+            "zeroAssemblyIntersectionClaimed": false
+          },
+          "AAFramebufferAndExternalDisplayPoseUnchangedByRound07": true,
+          "screenStackFourEdgesCarrierDepthComplete": false,
+          "wholeProductMechanicalComplete": false,
+          "remaining": [
+            "Initial round07 battery J3 still historical simplified box; later6018/022 fixes are separate and excluded",
+            "EE04FPC50/EE02FPC60 and other missing physical entities remain source/model queue",
+            "Whole48 AA/glass/aperture/four-edge/support depth review remains incomplete"
+          ],
+          "excludedLaterJ3Commits": [
+            "6018a10697017b7590c83c27d0ca3725399323be",
+            "022bd76fd03e97bf0270724b07933d9c6af3dd08"
+          ]
+        },
+        "wholeProductMechanicalComplete": false,
+        "firmwareSupportAdded": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "pcb-source",
+        "round07-ee04-front-jpg",
+        "round07-ee04-overview-png",
+        "phase6-ee04-jumper36",
+        "phase6-ee04-jumper37",
+        "phase6-ee04-jumper-wiki",
+        "phase6-xiao-plus-pcb",
+        "phase6-usb-cad",
+        "phase6-usb-bom",
+        "phase6-usb-seat-reference",
+        "phase6-usb-schematic",
+        "phase6-series-dimensions",
+        "phase6-fpc24-cad",
+        "phase6-ee04-fpc-connect",
+        "round07-plus-antenna-front-illustration",
+        "round07-lxw-lbf-header-drawing",
+        "round07-plus-shield-front-photo",
+        "round07-alps-skta-drawing-mirror",
+        "round07-alps-skta-primary-product",
+        "round07-lxw-primary-page"
+      ],
+      "method": "读取固定e746裸EE04/1f07其余28款实际五资产与原Node/WebGL报告，逐SHA闭合model.artifacts；逐口投影实际metadata的位置/方向/只读与显式focusSamples，逐来源映射实际原收据/既有归档别名。保留2EE03 FPC40来源阶段、RF照片估算、BOR/BOR01及焊盘差异。没有重跑浏览器或制造测试。",
+      "uncertainty": "来源CAD/PCB/图片约束各有边界：UFL供应商未知，SKTA细轮廓估计与.73/.53差异、RF罩XY/高度±.5mm且名义间隙小于误差、BTB订货尾缀和推荐焊盘不同、FPC40插槽/接触细节估算均保留。方向位置按实际冻结metadata记录，不称制造口沿精校、整机层叠、插合或固件支持。"
+    },
+    {
+      "id": "round07-j3-current-model-mechanical-review",
+      "label": "J3修正后的当前模型/只读观察口与来源绑定",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "currentBindingScope": "Latest29 stage 01-j3 exact frozen after; all prior binding facts remain historical prefix, not the current artifact set",
+        "modelUrl": "./assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
+        "geometryUrl": "./assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
+        "modelSha256": "08c444dfc7b8a053294171c5701e1e17c7d01dbf6e6ce72aa8963c9d232a059f",
+        "geometrySha256": "502e78cec969206eb4c887144703b78973643c7e2f1519c1bfe86a994a2aa07b",
+        "modelPlanSha256": "bb386724825d59456a505536374749edba0e6e434f24b47280897fa31a123a2f",
+        "sourceManifestSha256": "2391782f72d7c7791c2226c19abdcaa158d61ee30f5548e1297a0bdec6cc8f24",
+        "sourceArtifacts": [
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
+            "file": "model.json",
+            "sha256": "08c444dfc7b8a053294171c5701e1e17c7d01dbf6e6ce72aa8963c9d232a059f",
+            "bytes": 234695,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/model.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json",
+            "file": "model-plan.json",
+            "sha256": "bb386724825d59456a505536374749edba0e6e434f24b47280897fa31a123a2f",
+            "bytes": 478151,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json",
+            "file": "source-manifest.json",
+            "sha256": "2391782f72d7c7791c2226c19abdcaa158d61ee30f5548e1297a0bdec6cc8f24",
+            "bytes": 23443,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
+            "file": "geometry.bin",
+            "sha256": "502e78cec969206eb4c887144703b78973643c7e2f1519c1bfe86a994a2aa07b",
+            "bytes": 6222672,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg",
+            "file": "unknown-module.svg",
+            "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+            "bytes": 3144,
+            "role": "unchanged-derived-render-annotation",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg"
+          }
+        ],
+        "frozenModelEvidence": {
+          "commit": "022bd76fd03e97bf0270724b07933d9c6af3dd08",
+          "planPath": "docs/platform/evidence/seeed-ee-plus-battery-ph-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/change-plan.json",
+          "planSha256": "cc5fb8dca20ea03a2da47e6ba5c78169c1fb66197e0ada208587888123beea6d",
+          "originalNumericGzipPath": "docs/platform/evidence/seeed-ee-plus-battery-ph-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/node-validation.json.gz",
+          "originalNumericGzipSha256": "8c593b1d0446a3b011948209c385262d80f8b6b2ab6a4342a76956686cd97d32",
+          "originalBrowserGzipPath": "docs/platform/evidence/seeed-ee-plus-battery-ph-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/browser-validation.json.gz",
+          "originalBrowserGzipSha256": "253821a2de92e4d422cb8ae0b7dc81288332806d1267ae8d71a69c3dfa6a6a50",
+          "sourceRegistrationPath": "docs/platform/evidence/seeed-ee-plus-battery-ph-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/source-registration.json",
+          "sourceRegistrationSha256": "5fd0001e837324c5776de05c3852c52e1b85f2b79472b8e6b5c224987b796670",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "7c3fe54697dc1979320d9e510c27f205ae0a8ca4b958522560cbf936b1831ef5",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08"
+          },
+          "browserWasNotRerunForKnowledgeUpdate": true,
+          "externalOriginalReceipts": [
+            {
+              "knowledgeSourceId": "round07-lxw-primary-page",
+              "commit": "e7468c24776e61c4a1c3cfb142c5ed6d59ffc8cc",
+              "path": "docs/platform/evidence/seeed-ee04-btb30-drawing-20261202/primary-product-receipt.json",
+              "receiptSha256": "053dceae6502951e3b21d1cc9da8b344671a8852ac4783b6df0e996767563bfa",
+              "originalRecord": {
+                "url": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+                "resolvedUrl": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+                "status": "fetched",
+                "fetchedAt": "2026-12-02T00:46:20.292016Z",
+                "bytes": 22558,
+                "sha256": "4f4927f15a42ea4273c6ce51b327d532551a340cefa1ac5cb653353e54280713"
+              }
+            }
+          ],
+          "priorInitialOptionalFigureCorrectionPreserved": null
+        },
+        "sameSourceAssertions": {
+          "modelArtifactClosureMatchesActualFinalAfter": true,
+          "sourceReceipts": [
+            {
+              "modelSourceId": "official-pcb-archive",
+              "knowledgeSourceId": "pcb-source",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+              "modelReceiptFetchedAt": "2026-11-22T08:53:17.919200Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:53:17Z",
+              "sourceRecordCanonicalSha256": "44ddd62aeb3282ada417f39275f826ff91637bdec094117328dfe23d45930741",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "pcb-layout",
+              "knowledgeSourceId": "pcb-source",
+              "relationship": "derived-extracted-member-of-actual-parent-archive",
+              "extractedMember": "202004537_XIAO ePaper Display Board EE04_V1.2_SCH & PCB/XIAO ePaper Display Board EE04_V1.2.kicad_pcb",
+              "extractedMemberSha256": "3c1286b5a55b7bd63a3c5f6d82555cb3aab8bd277d1460d128e459cee68d36a2",
+              "sourceRecordCanonicalSha256": "0d404ef327f12a7abd5ff7ca2ebf193077099089e3dd77a5df41640adca16276"
+            },
+            {
+              "modelSourceId": "jst-ph-manufacturer-family-drawing",
+              "knowledgeSourceId": "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+              "knowledgeSourceURL": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+              "modelReceiptFetchedAt": "2026-12-02T03:29:33.713180Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T03:29:33.713180Z",
+              "sourceRecordCanonicalSha256": "dedc73b0841f64f6fa0c61813c14fce0b3ba7a1468fd22fdd6ec1b5b6efd90bd",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "ee04-front-jpg",
+              "knowledgeSourceId": "round07-ee04-front-jpg",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+              "modelReceiptFetchedAt": "2026-11-22T08:56:56.635233Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:56:56.635233Z",
+              "sourceRecordCanonicalSha256": "4cd362db25091bfcda3b1a0629ea93cd2dbb6af0e5ebcac6216bbec154100200",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-overview-png",
+              "knowledgeSourceId": "round07-ee04-overview-png",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+              "modelReceiptFetchedAt": "2026-11-22T08:56:56.719101Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:56:56.719101Z",
+              "sourceRecordCanonicalSha256": "36697f4849f48cd44b9e2a6099912057cda5e1f15261758d9c5966ac1d03c4ba",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "a2001-alternate-manufacturer-drawing",
+              "knowledgeSourceId": "round07-01-j3-a2001-alternate-manufacturer-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+              "knowledgeSourceURL": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+              "modelReceiptFetchedAt": "2026-12-02T03:31:02.058888Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T03:31:02.058888Z",
+              "sourceRecordCanonicalSha256": "971850b86375ef8e2d7bcd5c45469cd127bbf42283f6a5e6beb36592bc2a49a4",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "ee04-jumper-36-png",
+              "knowledgeSourceId": "phase6-ee04-jumper36",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:17.790572+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:17.790572Z",
+              "sourceRecordCanonicalSha256": "90fdf7ec71fbeb9f039e78c270014c3a9a3ecc19372e3319f221b2fffd773084",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-37-png",
+              "knowledgeSourceId": "phase6-ee04-jumper37",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:19.742451+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:19.742451Z",
+              "sourceRecordCanonicalSha256": "aa6d0523e3d237fa88e21ec700138c345a0cf25cda6b1692382a33997a9143e0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-wiki",
+              "knowledgeSourceId": "phase6-ee04-jumper-wiki",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://wiki.seeedstudio.com/epaper_ee04/",
+              "knowledgeSourceURL": "https://wiki.seeedstudio.com/epaper_ee04/",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:02.724477+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:02.724477Z",
+              "sourceRecordCanonicalSha256": "daaceb992223b05ba57eb0f485f8d45a1dd083645751159467d921ec9f20d1a0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "xiao-plus-native-pcb",
+              "knowledgeSourceId": "phase6-xiao-plus-pcb",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+              "modelReceiptFetchedAt": "2026-12-01T20:46:11.787943Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:46:11.787943Z",
+              "sourceRecordCanonicalSha256": "1707db075cc9fb0e72cdc1049f12feecbdf67ecc176dc8f53a18494ef0dffa68",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ubf31-native-cad",
+              "knowledgeSourceId": "phase6-usb-cad",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+              "modelReceiptFetchedAt": "2026-12-01T20:58:59.229650Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:58:59.229650Z",
+              "sourceRecordCanonicalSha256": "7b6941692ffac84cc4164b21498ebc9105d6785621c620ac943cd0dff7f06168",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ubf31-reference-bom",
+              "knowledgeSourceId": "phase6-usb-bom",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+              "modelReceiptFetchedAt": "2026-12-01T20:58:54.989161Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:58:54.989161Z",
+              "sourceRecordCanonicalSha256": "66ad3f8e04d4738e96727a3d31ce69c1365f6814a47d47bdb98257772b316ad8",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "official-s3-assembly-for-same-MPN-component-only",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "cb9ac305ebb1238239697add20a862c9a9c31882101785a43ac15f9c6c37f92c",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "official-s3-UBF31-schematic-crosscheck",
+              "knowledgeSourceId": "phase6-usb-schematic",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T22:20:04.709246Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:20:04.709246Z",
+              "sourceRecordCanonicalSha256": "2833ba12aca33e9a8bae081a8d9c7b6c8c74c5d649dccb8a84d8d1731b57276a",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "xiao-series-mechanical-datasheet-261103",
+              "knowledgeSourceId": "phase6-series-dimensions",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T22:01:36.465273Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:01:36.465273Z",
+              "sourceRecordCanonicalSha256": "1fe96bc5d57752fcac48a0765882e27d3dc8fd2c67dd3486620c46f1d7c2fd60",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "fpc24-native-cad",
+              "knowledgeSourceId": "phase6-fpc24-cad",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+              "modelReceiptFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "sourceRecordCanonicalSha256": "4474d9baa230a08aa1db64e65c77aa7027f2dfeef0d670032bcb3b3ef142d484",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-fpc-connect-gif",
+              "knowledgeSourceId": "phase6-ee04-fpc-connect",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+              "modelReceiptFetchedAt": "2026-12-01T20:40:34.173132Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:40:34.173132Z",
+              "sourceRecordCanonicalSha256": "70ee7c6a5eed57f6f35ce03aea5cf2e613e48746972c89a8866a7269d34b5238",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ufl-native-reference-component",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "dd779020972dee134cd93b2f3a3b5b8461b0650ef85ad24df5ef08e1109c63e8",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-antenna-front-illustration",
+              "knowledgeSourceId": "round07-plus-antenna-front-illustration",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "sourceRecordCanonicalSha256": "e27d114aaa83836c0e5f14582821ebc4e94fbd24de308cfde651e4a7bf1433e6",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "lxw-lbf-header-drawing",
+              "knowledgeSourceId": "round07-lxw-lbf-header-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+              "knowledgeSourceURL": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+              "modelReceiptFetchedAt": "2026-12-02T00:41:40.444439Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T00:41:40.444439Z",
+              "sourceRecordCanonicalSha256": "330c0a3c06045fafafe52aa1b45b3f49df6cccd3c52347d3ffcf1e44763993c0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-shield-front-photo",
+              "knowledgeSourceId": "round07-plus-shield-front-photo",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:17.200646Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:17.200646Z",
+              "sourceRecordCanonicalSha256": "4582ef135e7e66b058155cc2c453687122c468a9e54e40fb9165aeb180dba6e7",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "alps-skta-drawing-mirror",
+              "knowledgeSourceId": "round07-alps-skta-drawing-mirror",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+              "knowledgeSourceURL": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T23:24:05.545869Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T23:24:05.545869Z",
+              "sourceRecordCanonicalSha256": "3be3cd4396e433b2fa13ffc9d861f8884ff1cf94da3e2628208735d3c2060aed",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "alps-skta-primary-product",
+              "knowledgeSourceId": "round07-alps-skta-primary-product",
+              "relationship": "linked-original-no-raw-receipt-invented",
+              "sameRawSha256": null,
+              "sameURL": true,
+              "modelSourceURL": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+              "knowledgeSourceURL": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+              "modelReceiptFetchedAt": null,
+              "knowledgeReceiptFetchedAt": null,
+              "sourceRecordCanonicalSha256": "79a81b2868471708b753ea1d00e46067b782b3bcb804e48490b3f8adcde0ef6e",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-control-front-illustration",
+              "knowledgeSourceId": "round07-plus-antenna-front-illustration",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "sourceRecordCanonicalSha256": "3fdd99b82e153890c3bf7f1dba5cdf99809f50495346d9c655c3089a4b49a69c",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ordinary-s3-shield-height-reference",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "832e40b8e3eecb36fcb44c624afdc20602274d9b566a889cdbc4ddf800897d96",
+              "newSourceAppended": false
+            }
+          ],
+          "sameRawArtifactDoesNotEstablishExactSupplierOrShipmentRevision": true,
+          "historicalBindingFactIds": [
+            "phase6-derived-model-mechanical-review",
+            "round07-current-frozen-model-mechanical-review"
+          ],
+          "historicalFactsPreservedVerbatimNotCurrentArtifacts": true,
+          "priorCurrentFactId": "round07-current-frozen-model-mechanical-review",
+          "priorModelSha256": "87d2a0da33e6d3ce2f569e66d98fa397b1f99120360e3e8565da959a58ede1f9",
+          "beforeModelPlanGuardMatchesPriorCurrentArtifact": true
+        },
+        "observablePorts": [
+          {
+            "id": "j3",
+            "type": "JST-PH-2",
+            "parentPart": "component-j3",
+            "positionMm": [
+              61.415210000000016,
+              -7.642881499999988,
+              3.55
+            ],
+            "normal": [
+              1.0,
+              -1.2246467991473532e-16,
+              0.0
+            ],
+            "tangent": [
+              1.2246467991473532e-16,
+              1.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                61.415210000000016,
+                -7.642881499999988,
+                3.55
+              ],
+              [
+                61.415210000000016,
+                -9.642881499999987,
+                3.55
+              ],
+              [
+                61.415210000000016,
+                -5.642881499999988,
+                3.55
+              ],
+              [
+                61.415210000000016,
+                -7.642881499999988,
+                1.8
+              ],
+              [
+                61.415210000000016,
+                -7.642881499999988,
+                5.2
+              ]
+            ],
+            "basis": "manufacturer-drawing-nominal-envelope-estimated-slot-profile-ownPCB",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "id": "j5",
+            "type": "2.54mm-3pin-jumper",
+            "parentPart": "j5-header-pins",
+            "positionMm": [
+              14.523359999999998,
+              7.387118500000014,
+              1.8
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                14.523359999999998,
+                9.92711850000002,
+                1.8
+              ]
+            ],
+            "basis": "manufacturer-PCB-F.Fab-lead-end-and-official-photo-right-angle-direction-estimated-Z",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-overview-png",
+              "phase6-ee04-jumper36",
+              "phase6-ee04-jumper37",
+              "phase6-ee04-jumper-wiki"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-overview-png",
+              "ee04-jumper-36-png",
+              "ee04-jumper-37-png",
+              "ee04-jumper-wiki"
+            ],
+            "modelNotesSha256": "a969577ce66f7748607b84ef070b71786aae104d33b8708e7c175cec15e9b00a"
+          },
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "xiao-usb-mouth-estimate",
+            "positionMm": [
+              49.981060000000014,
+              22.13151849179734,
+              4.204999999999975
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                49.981060000000014,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                45.78106000000001,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                54.181060000000016,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                49.981060000000014,
+                22.13151849179734,
+                2.854999999999975
+              ],
+              [
+                49.981060000000014,
+                22.13151849179734,
+                5.554999999999975
+              ]
+            ],
+            "basis": "same-MPN-nativeUSB-NP-hole-feature-registration-factory-seat-plane-version-conflict-retained",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-cad",
+              "phase6-usb-bom",
+              "round07-ee04-front-jpg",
+              "phase6-usb-seat-reference",
+              "phase6-usb-schematic",
+              "phase6-series-dimensions"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "xiao-plus-native-pcb",
+              "ubf31-native-cad",
+              "ubf31-reference-bom",
+              "ee04-front-jpg",
+              "official-s3-assembly-for-same-MPN-component-only",
+              "official-s3-UBF31-schematic-crosscheck",
+              "xiao-series-mechanical-datasheet-261103"
+            ],
+            "modelNotesSha256": "d829ee57c8261b96c82f7ca429b312f5dc11882c58c8b3500e93e263c8d359ca"
+          },
+          {
+            "id": "j1",
+            "type": "ePaper-FPC",
+            "parentPart": "component-j1",
+            "positionMm": [
+              9.343360185623169,
+              -19.86288070678711,
+              1.7999999821186066
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "basis": "manufacturer-footprint-XY-photo-direction-estimated-mouth",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-front-jpg"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-front-jpg"
+            ],
+            "modelNotesSha256": "a3ddd2da2fe3dd46657a526ce5ad1b84e6d383482a6b37448aca9c1060a43efb"
+          },
+          {
+            "id": "j2",
+            "type": "ePaper-FPC",
+            "parentPart": "component-j2",
+            "positionMm": [
+              34.24745090910002,
+              -20.579699681818052,
+              2.2200000000001
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                28.247450909100017,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                30.247450909100017,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                32.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                34.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                36.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                38.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                40.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ]
+            ],
+            "basis": "native-concave-front-U-opening-centre-with-exact-PCB-3Dreference-transform",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "phase6-fpc24-cad",
+              "phase6-ee04-fpc-connect",
+              "round07-ee04-front-jpg"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "fpc24-native-cad",
+              "ee04-fpc-connect-gif",
+              "ee04-front-jpg"
+            ],
+            "modelNotesSha256": "8e259e69f4aebd2712a46db2fb436defb79cbd960b5c9ab7e12eff518ba41374"
+          },
+          {
+            "id": "j4-pads",
+            "type": "2.54mm-solder-pad-row",
+            "parentPart": "j4-pads-1-front",
+            "positionMm": [
+              62.273360000000004,
+              1.6671185000000008,
+              0.835
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                62.961110000000005,
+                2.937118499999997,
+                0.835
+              ],
+              [
+                61.58561,
+                2.937118499999997,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                3.624868499999997,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                2.2493684999999966,
+                0.835
+              ],
+              [
+                62.961110000000005,
+                0.3971185000000048,
+                0.835
+              ],
+              [
+                61.58561,
+                0.3971185000000048,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                1.084868500000005,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                -0.29063149999999527,
+                0.835
+              ]
+            ],
+            "basis": "manufacturer-PCB-DNP-drills-and-official-photo-unpopulated-holes",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-overview-png",
+              "phase6-ee04-jumper36",
+              "phase6-ee04-jumper37",
+              "phase6-ee04-jumper-wiki"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-overview-png",
+              "ee04-jumper-36-png",
+              "ee04-jumper-37-png",
+              "ee04-jumper-wiki"
+            ],
+            "modelNotesSha256": "d22232b1da5df238ce81bf2fedddbd1030b07707dfdc957687a4658e759dead2"
+          },
+          {
+            "id": "ufl-antenna",
+            "type": "U.FL",
+            "parentPart": "xiao-ufl-native",
+            "positionMm": [
+              45.12966,
+              1.2179185000000103,
+              3.85
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "tangent": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                45.12966,
+                1.2179185000000103,
+                3.85
+              ],
+              [
+                45.12966,
+                0.6179185000000104,
+                3.85
+              ],
+              [
+                45.12966,
+                1.8179185000000104,
+                3.85
+              ],
+              [
+                45.72966,
+                1.2179185000000103,
+                3.85
+              ],
+              [
+                44.52966,
+                1.2179185000000103,
+                3.85
+              ]
+            ],
+            "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-seat-reference",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "ufl-native-reference-component",
+              "plus-antenna-front-illustration"
+            ],
+            "modelNotesSha256": "634b695c152be856bc8869bcae8e2d81c324a7f6be5549d16aa44e60b4a583c3"
+          },
+          {
+            "id": "xiao-btb-30",
+            "type": "BTB-30-0.4",
+            "parentPart": "xiao-btb-30-drawing",
+            "positionMm": [
+              52.140060000000005,
+              1.2179185000000103,
+              3.74
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                52.140060000000005,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                49.74006000000001,
+                1.2179185000000106,
+                3.74
+              ],
+              [
+                50.94006,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                53.34006000000001,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                54.540060000000004,
+                1.2179185000000101,
+                3.74
+              ]
+            ],
+            "basis": "manufacturer-ownPCB-LBF11-drawing-observation-mouth-profile-estimated",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          }
+        ],
+        "observableModuleParts": [
+          {
+            "part": "xiao-ufl-native",
+            "boundsMm": [
+              [
+                43.57965850830078,
+                -0.2820815145969391,
+                2.5999999046325684
+              ],
+              [
+                46.67966079711914,
+                2.7179183959960938,
+                3.8499999046325684
+              ]
+            ],
+            "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-seat-reference",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "ufl-native-reference-component",
+              "plus-antenna-front-illustration"
+            ],
+            "modelNotesSha256": "634b695c152be856bc8869bcae8e2d81c324a7f6be5549d16aa44e60b4a583c3"
+          },
+          {
+            "part": "xiao-skta-k1",
+            "boundsMm": [
+              [
+                43.33906173706055,
+                17.472518920898438,
+                2.5999999046325684
+              ],
+              [
+                44.93906021118164,
+                20.472518920898438,
+                3.130000114440918
+              ]
+            ],
+            "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-alps-skta-drawing-mirror",
+              "round07-alps-skta-primary-product",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "alps-skta-drawing-mirror",
+              "alps-skta-primary-product",
+              "plus-control-front-illustration"
+            ],
+            "modelNotesSha256": "6a7f5147741ce133afa9d46e4f6b98960325baca14e1b2cfcc8a7fe8766698e7"
+          },
+          {
+            "part": "xiao-skta-k2",
+            "boundsMm": [
+              [
+                55.0230598449707,
+                17.472518920898438,
+                2.5999999046325684
+              ],
+              [
+                56.6230583190918,
+                20.472518920898438,
+                3.130000114440918
+              ]
+            ],
+            "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-alps-skta-drawing-mirror",
+              "round07-alps-skta-primary-product",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "alps-skta-drawing-mirror",
+              "alps-skta-primary-product",
+              "plus-control-front-illustration"
+            ],
+            "modelNotesSha256": "6a7f5147741ce133afa9d46e4f6b98960325baca14e1b2cfcc8a7fe8766698e7"
+          },
+          {
+            "part": "xiao-rf-shield-photo",
+            "boundsMm": [
+              [
+                43.52996063232422,
+                2.95961856842041,
+                2.5999999046325684
+              ],
+              [
+                56.62995910644531,
+                13.759618759155273,
+                4.599999904632568
+              ]
+            ],
+            "basis": "sameSKU-photo-registered-exterior-height-and-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-plus-shield-front-photo",
+              "phase6-usb-seat-reference"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "plus-shield-front-photo",
+              "ordinary-s3-shield-height-reference"
+            ],
+            "modelNotesSha256": "98a1deecf84ff32f8622da202be99c59756f0bd1bcee8c54fcb3b137feae331a"
+          },
+          {
+            "part": "xiao-btb-30-drawing",
+            "boundsMm": [
+              [
+                48.38005828857422,
+                -0.0070814997889101505,
+                2.6500000953674316
+              ],
+              [
+                55.90005874633789,
+                2.442918539047241,
+                3.740000009536743
+              ]
+            ],
+            "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          },
+          {
+            "part": "xiao-btb-30-contacts",
+            "boundsMm": [
+              [
+                48.690059661865234,
+                -0.26708149909973145,
+                2.5999999046325684
+              ],
+              [
+                55.59006118774414,
+                2.702918529510498,
+                3.6500000953674316
+              ]
+            ],
+            "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          },
+          {
+            "part": "component-j3",
+            "boundsMm": [
+              [
+                55.41521072387695,
+                -11.592881202697754,
+                0.8500000238418579
+              ],
+              [
+                61.41521072387695,
+                -3.6928815841674805,
+                6.300000190734863
+              ]
+            ],
+            "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "part": "component-j3-contacts",
+            "boundsMm": [
+              [
+                53.815208435058594,
+                -8.892881393432617,
+                0.800000011920929
+              ],
+              [
+                60.26520919799805,
+                -6.392881393432617,
+                4.150000095367432
+              ]
+            ],
+            "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "part": "component-j3-fitting-tabs",
+            "boundsMm": [
+              [
+                58.615211486816406,
+                -11.342881202697754,
+                0.800000011920929
+              ],
+              [
+                61.41521072387695,
+                -3.9428815841674805,
+                0.949999988079071
+              ]
+            ],
+            "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          }
+        ],
+        "mechanicalReview": {
+          "UFL": {
+            "sourceGeometry": "67-face published component only, 3x3.1x1.25mm",
+            "supplierUnknown": true,
+            "familyReferenceNotExactShippedHiroseClaim": true
+          },
+          "K1K2": {
+            "declaredMPN": "SKTAAAE010",
+            "manufacturerEnvelopeMm": [
+              2.6,
+              1.6,
+              0.53
+            ],
+            "heightToleranceMm": 0.1,
+            "ordinaryS3CADHeightMm": 0.73,
+            "differentNativeHeightNotTransferred": true,
+            "finerProfileEstimated": true,
+            "newControlsOrInputAdded": false
+          },
+          "RFShield": {
+            "declaredSharedModulePhotoNotEveryKitShipmentPhoto": true,
+            "nominalMm": [
+              13.1,
+              10.8,
+              2.0
+            ],
+            "XYAndHeightEstimateBoundMm": 0.5,
+            "wallEstimateMm": 0.15,
+            "ordinaryS3NativeGeometryNotTransferred": true,
+            "nominalNeighborGapsBelowEstimate": true,
+            "printingAndHiddenInternalsNotReproduced": true,
+            "originalUnknownDataPreserved": true
+          },
+          "BTB30": {
+            "stableAnchorId": "xiao-btb-30",
+            "canonicalInterfaceId": "xiao-btb-30",
+            "declaredPCBMPN": "LBF11-G30P-BOR",
+            "manufacturerDrawingFamily": "LBF**-G**P-BOR01/B0R01 ordering glyph",
+            "suffixRevisionUnknown": true,
+            "nominalMm": [
+              7.52,
+              2.97,
+              1.14
+            ],
+            "pitchMm": 0.4,
+            "sourceOwnPads": 34,
+            "contactPads": 30,
+            "extra32IsSourceNCNotAllGroundAssumption": true,
+            "ownAndRecommendedPadPatternMismatchRetained": true,
+            "fineFrameRecessMetalProfileEstimated": true,
+            "allowConnections": false,
+            "firmwareOrMatingSupportAdded": false
+          },
+          "EE03FPC40": null,
+          "carriedNativeFPC24": {
+            "sourceOpenLatchHeightMm": 3.19984,
+            "sourceBottomMm": 0.75,
+            "hostPCBFrontMm": 0.8,
+            "contactResidualMm": -0.05,
+            "sourceNotFlattened": true
+          },
+          "carriedModuleMountEstimate": {
+            "moduleBottomMm": 1.0,
+            "estimatedGapToHostMm": 0.2,
+            "preciseStackClaimed": false
+          },
+          "carriedUSBLegResidual": {
+            "lateralExcessMm": 0.03354040164495847,
+            "belowSeatDepthMm": 0.0008388724081342261,
+            "zeroAssemblyIntersectionClaimed": false
+          },
+          "AAFramebufferAndExternalDisplayPoseUnchangedByRound07": true,
+          "screenStackFourEdgesCarrierDepthComplete": false,
+          "wholeProductMechanicalComplete": false,
+          "remaining": [
+            "EE04 FPC50 still prior solid in this intermediate layer; ready stage02 must be adopted before latest29 publication, do not advertise intermediate as latest",
+            "Physical screen AA/glass/window/four edges and support depth remain perSKU queue",
+            "Other visible package/connection details and hidden module internals remain source-bounded, not fullassembly complete"
+          ],
+          "batteryJ3": {
+            "ownPCBDeclaredMPN": "A2001WF-02A",
+            "ownPCBDeclaredSupplier": "SIGEYI",
+            "sourceLocal3DName": "S2B-PH-SM4-TB-2.0-BAT unavailable reference",
+            "reference": "JST PH manufacturer family catalog S2B-PH-SM4-TB, not precise shipped supplier identity",
+            "mainEnvelopeMm": [
+              7.9,
+              6.0,
+              5.5
+            ],
+            "outerWithRearFlangeMm": [
+              7.9,
+              7.6,
+              5.5
+            ],
+            "XYEnvelopeUncertaintyMm": 0.25,
+            "heightUncertaintyMm": 0.5,
+            "alternateManufacturer": "ZhiCheng/XinCheng brand, differs SIGEYI",
+            "alternateWidthMm": 8.0,
+            "alternateWidthUncertaintyMm": 0.25,
+            "alternateWidthDifferenceMm": 0.1,
+            "finerCavitySlotsPinsTabsHiddenPathsEstimated": true,
+            "estimatedCavityMm": [
+              5.0,
+              4.15
+            ],
+            "exactSupplierRevisionProven": false,
+            "nativeExactMPNCADObtained": false,
+            "stableAnchorId": "j3",
+            "canonicalInterfaceId": "battery",
+            "allowConnections": false,
+            "actualSourceGeometryAndAnchorMetadataBound": true,
+            "declaredControllerPhotosDoNotProveEveryShipment": true,
+            "currentSourceRegistration": {
+              "path": "docs/platform/evidence/seeed-ee-plus-battery-ph-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/source-registration.json",
+              "sha256": "5fd0001e837324c5776de05c3852c52e1b85f2b79472b8e6b5c224987b796670"
+            }
+          }
+        },
+        "wholeProductMechanicalComplete": false,
+        "firmwareSupportAdded": false,
+        "adoptionStage": "01-j3"
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "pcb-source",
+        "round07-01-j3-jst-ph-manufacturer-family-drawing",
+        "round07-ee04-front-jpg",
+        "round07-ee04-overview-png",
+        "round07-01-j3-a2001-alternate-manufacturer-drawing",
+        "phase6-ee04-jumper36",
+        "phase6-ee04-jumper37",
+        "phase6-ee04-jumper-wiki",
+        "phase6-xiao-plus-pcb",
+        "phase6-usb-cad",
+        "phase6-usb-bom",
+        "phase6-usb-seat-reference",
+        "phase6-usb-schematic",
+        "phase6-series-dimensions",
+        "phase6-fpc24-cad",
+        "phase6-ee04-fpc-connect",
+        "round07-plus-antenna-front-illustration",
+        "round07-lxw-lbf-header-drawing",
+        "round07-plus-shield-front-photo",
+        "round07-alps-skta-drawing-mirror",
+        "round07-alps-skta-primary-product",
+        "round07-lxw-primary-page"
+      ],
+      "method": "固定Git读取本阶段实际五资产、原Node/WebGL和源注册；逐SHA绑定来源闭包、全部观察口/位置/方向/readonly。以已冻上一层KB after为before，只追加新事实，不改变旧raw/facts/source/UTC/runtime。未重跑旧浏览器。",
+      "uncertainty": "数值绑定指实际派生模型，不代表制造精度。电池J3的JST家族和其他A2001供应商宽度差异保留，XY±.25/高度±.5且细腔/接触几何估算；FPC50若存在只用未标注E1001参考与自身照片约±.5mm外形约束，精确CHW05200/批次/内部50触点UNKNOWN。既有RF/BOR/BOR01/UFL/装配间隙/显示层叠限制不升级。"
+    },
+    {
+      "id": "round07-fpc50-current-model-mechanical-review",
+      "label": "FPC50修正后的当前模型/只读观察口与来源绑定",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "currentBindingScope": "Latest29 stage 02-fpc50 exact frozen after; all prior binding facts remain historical prefix, not the current artifact set",
+        "modelUrl": "./assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
+        "geometryUrl": "./assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
+        "modelSha256": "86f142b6d95ed3fa3ba62766f9212e86c160b0b59800ed42fdc3f43d7cc2bd81",
+        "geometrySha256": "92ce8d2861ff161ad4f91c39f135fe6732e352a6dc096b98c9676530a05cc0b3",
+        "modelPlanSha256": "eb7c666d8453a038dbbc752a869ea1e019b045dd2459a4705d0942cf9a11ba0b",
+        "sourceManifestSha256": "c9c74f717871616b62d5f4f508c4b9a3f4aeab465c7cfe67aeeb3425d3d6a53b",
+        "sourceArtifacts": [
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
+            "file": "model.json",
+            "sha256": "86f142b6d95ed3fa3ba62766f9212e86c160b0b59800ed42fdc3f43d7cc2bd81",
+            "bytes": 244488,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/model.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json",
+            "file": "model-plan.json",
+            "sha256": "eb7c666d8453a038dbbc752a869ea1e019b045dd2459a4705d0942cf9a11ba0b",
+            "bytes": 485836,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/model-plan.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json",
+            "file": "source-manifest.json",
+            "sha256": "c9c74f717871616b62d5f4f508c4b9a3f4aeab465c7cfe67aeeb3425d3d6a53b",
+            "bytes": 25804,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
+            "file": "geometry.bin",
+            "sha256": "92ce8d2861ff161ad4f91c39f135fe6732e352a6dc096b98c9676530a05cc0b3",
+            "bytes": 6224256,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg",
+            "file": "unknown-module.svg",
+            "sha256": "c6a3b3682fabffacb006571671ab2958d0f031f7d8f829e8cd6e83ddcd4bb59a",
+            "bytes": 3144,
+            "role": "unchanged-derived-render-annotation",
+            "url": "./assets/seeed-xiao-epaper-ee04-p029-mono/unknown-module.svg"
+          }
+        ],
+        "frozenModelEvidence": {
+          "commit": "2579bee9acd20ab41b1d384ca0fd430444aa18d3",
+          "planPath": "docs/platform/evidence/seeed-ee04-fpc50-native-reference-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/change-plan.json",
+          "planSha256": "fff6c92af4460ea27620d9f05f02fed80b3c5d3956b3378f80ba9e5c5c977b24",
+          "originalNumericGzipPath": "docs/platform/evidence/seeed-ee04-fpc50-native-reference-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/node-validation.json.gz",
+          "originalNumericGzipSha256": "b4e607701cf422c8b6b6805886b818e160eb91ea2d836dad520576a0beea134d",
+          "originalBrowserGzipPath": "docs/platform/evidence/seeed-ee04-fpc50-native-reference-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/browser-validation.json.gz",
+          "originalBrowserGzipSha256": "f404e107576b59b859f01a2a9232168023ce969e106d3bfe67d8cfeed4904224",
+          "sourceRegistrationPath": "docs/platform/evidence/seeed-ee04-fpc50-native-reference-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/source-registration.json",
+          "sourceRegistrationSha256": "35d2b231496e4942379f39f7b3e49664399bf73387f9a0689f909c872df00a97",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "7c3fe54697dc1979320d9e510c27f205ae0a8ca4b958522560cbf936b1831ef5",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08"
+          },
+          "browserWasNotRerunForKnowledgeUpdate": true,
+          "externalOriginalReceipts": [
+            {
+              "knowledgeSourceId": "round07-lxw-primary-page",
+              "commit": "e7468c24776e61c4a1c3cfb142c5ed6d59ffc8cc",
+              "path": "docs/platform/evidence/seeed-ee04-btb30-drawing-20261202/primary-product-receipt.json",
+              "receiptSha256": "053dceae6502951e3b21d1cc9da8b344671a8852ac4783b6df0e996767563bfa",
+              "originalRecord": {
+                "url": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+                "resolvedUrl": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+                "status": "fetched",
+                "fetchedAt": "2026-12-02T00:46:20.292016Z",
+                "bytes": 22558,
+                "sha256": "4f4927f15a42ea4273c6ce51b327d532551a340cefa1ac5cb653353e54280713"
+              }
+            }
+          ],
+          "priorInitialOptionalFigureCorrectionPreserved": null
+        },
+        "sameSourceAssertions": {
+          "modelArtifactClosureMatchesActualFinalAfter": true,
+          "sourceReceipts": [
+            {
+              "modelSourceId": "official-pcb-archive",
+              "knowledgeSourceId": "pcb-source",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+              "modelReceiptFetchedAt": "2026-11-22T08:53:17.919200Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:53:17Z",
+              "sourceRecordCanonicalSha256": "44ddd62aeb3282ada417f39275f826ff91637bdec094117328dfe23d45930741",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "pcb-layout",
+              "knowledgeSourceId": "pcb-source",
+              "relationship": "derived-extracted-member-of-actual-parent-archive",
+              "extractedMember": "202004537_XIAO ePaper Display Board EE04_V1.2_SCH & PCB/XIAO ePaper Display Board EE04_V1.2.kicad_pcb",
+              "extractedMemberSha256": "3c1286b5a55b7bd63a3c5f6d82555cb3aab8bd277d1460d128e459cee68d36a2",
+              "sourceRecordCanonicalSha256": "0d404ef327f12a7abd5ff7ca2ebf193077099089e3dd77a5df41640adca16276"
+            },
+            {
+              "modelSourceId": "jst-ph-manufacturer-family-drawing",
+              "knowledgeSourceId": "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+              "knowledgeSourceURL": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+              "modelReceiptFetchedAt": "2026-12-02T03:29:33.713180Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T03:29:33.713180Z",
+              "sourceRecordCanonicalSha256": "dedc73b0841f64f6fa0c61813c14fce0b3ba7a1468fd22fdd6ec1b5b6efd90bd",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-front-jpg",
+              "knowledgeSourceId": "round07-ee04-front-jpg",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+              "modelReceiptFetchedAt": "2026-11-22T08:56:56.635233Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:56:56.635233Z",
+              "sourceRecordCanonicalSha256": "4cd362db25091bfcda3b1a0629ea93cd2dbb6af0e5ebcac6216bbec154100200",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-overview-png",
+              "knowledgeSourceId": "round07-ee04-overview-png",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+              "modelReceiptFetchedAt": "2026-11-22T08:56:56.719101Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T08:56:56.719101Z",
+              "sourceRecordCanonicalSha256": "36697f4849f48cd44b9e2a6099912057cda5e1f15261758d9c5966ac1d03c4ba",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "a2001-alternate-manufacturer-drawing",
+              "knowledgeSourceId": "round07-01-j3-a2001-alternate-manufacturer-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+              "knowledgeSourceURL": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+              "modelReceiptFetchedAt": "2026-12-02T03:31:02.058888Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T03:31:02.058888Z",
+              "sourceRecordCanonicalSha256": "971850b86375ef8e2d7bcd5c45469cd127bbf42283f6a5e6beb36592bc2a49a4",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-36-png",
+              "knowledgeSourceId": "phase6-ee04-jumper36",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:17.790572+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:17.790572Z",
+              "sourceRecordCanonicalSha256": "90fdf7ec71fbeb9f039e78c270014c3a9a3ecc19372e3319f221b2fffd773084",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-37-png",
+              "knowledgeSourceId": "phase6-ee04-jumper37",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:19.742451+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:19.742451Z",
+              "sourceRecordCanonicalSha256": "aa6d0523e3d237fa88e21ec700138c345a0cf25cda6b1692382a33997a9143e0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-jumper-wiki",
+              "knowledgeSourceId": "phase6-ee04-jumper-wiki",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://wiki.seeedstudio.com/epaper_ee04/",
+              "knowledgeSourceURL": "https://wiki.seeedstudio.com/epaper_ee04/",
+              "modelReceiptFetchedAt": "2026-12-01T19:36:02.724477+00:00",
+              "knowledgeReceiptFetchedAt": "2026-12-01T19:36:02.724477Z",
+              "sourceRecordCanonicalSha256": "daaceb992223b05ba57eb0f485f8d45a1dd083645751159467d921ec9f20d1a0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "xiao-plus-native-pcb",
+              "knowledgeSourceId": "phase6-xiao-plus-pcb",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+              "modelReceiptFetchedAt": "2026-12-01T20:46:11.787943Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:46:11.787943Z",
+              "sourceRecordCanonicalSha256": "1707db075cc9fb0e72cdc1049f12feecbdf67ecc176dc8f53a18494ef0dffa68",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ubf31-native-cad",
+              "knowledgeSourceId": "phase6-usb-cad",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+              "modelReceiptFetchedAt": "2026-12-01T20:58:59.229650Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:58:59.229650Z",
+              "sourceRecordCanonicalSha256": "7b6941692ffac84cc4164b21498ebc9105d6785621c620ac943cd0dff7f06168",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ubf31-reference-bom",
+              "knowledgeSourceId": "phase6-usb-bom",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+              "modelReceiptFetchedAt": "2026-12-01T20:58:54.989161Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:58:54.989161Z",
+              "sourceRecordCanonicalSha256": "66ad3f8e04d4738e96727a3d31ce69c1365f6814a47d47bdb98257772b316ad8",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "official-s3-assembly-for-same-MPN-component-only",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "cb9ac305ebb1238239697add20a862c9a9c31882101785a43ac15f9c6c37f92c",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "official-s3-UBF31-schematic-crosscheck",
+              "knowledgeSourceId": "phase6-usb-schematic",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T22:20:04.709246Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:20:04.709246Z",
+              "sourceRecordCanonicalSha256": "2833ba12aca33e9a8bae081a8d9c7b6c8c74c5d649dccb8a84d8d1731b57276a",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "xiao-series-mechanical-datasheet-261103",
+              "knowledgeSourceId": "phase6-series-dimensions",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T22:01:36.465273Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:01:36.465273Z",
+              "sourceRecordCanonicalSha256": "1fe96bc5d57752fcac48a0765882e27d3dc8fd2c67dd3486620c46f1d7c2fd60",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "e1001-fpc50-component-reference",
+              "knowledgeSourceId": "round07-02-fpc50-e1001-fpc50-component-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+              "modelReceiptFetchedAt": "2026-11-22T06:52:19.426809Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T06:52:19.426809Z",
+              "sourceRecordCanonicalSha256": "fcff3c06599cceb7307f73ff8bba8722f8f93b7ed0f07f5aabd3c8369ed25542",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "fpc24-native-cad",
+              "knowledgeSourceId": "phase6-fpc24-cad",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+              "modelReceiptFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "sourceRecordCanonicalSha256": "4474d9baa230a08aa1db64e65c77aa7027f2dfeef0d670032bcb3b3ef142d484",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ee04-fpc-connect-gif",
+              "knowledgeSourceId": "phase6-ee04-fpc-connect",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+              "modelReceiptFetchedAt": "2026-12-01T20:40:34.173132Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T20:40:34.173132Z",
+              "sourceRecordCanonicalSha256": "70ee7c6a5eed57f6f35ce03aea5cf2e613e48746972c89a8866a7269d34b5238",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ufl-native-reference-component",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "dd779020972dee134cd93b2f3a3b5b8461b0650ef85ad24df5ef08e1109c63e8",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-antenna-front-illustration",
+              "knowledgeSourceId": "round07-plus-antenna-front-illustration",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "sourceRecordCanonicalSha256": "e27d114aaa83836c0e5f14582821ebc4e94fbd24de308cfde651e4a7bf1433e6",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "lxw-lbf-header-drawing",
+              "knowledgeSourceId": "round07-lxw-lbf-header-drawing",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+              "knowledgeSourceURL": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+              "modelReceiptFetchedAt": "2026-12-02T00:41:40.444439Z",
+              "knowledgeReceiptFetchedAt": "2026-12-02T00:41:40.444439Z",
+              "sourceRecordCanonicalSha256": "330c0a3c06045fafafe52aa1b45b3f49df6cccd3c52347d3ffcf1e44763993c0",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-shield-front-photo",
+              "knowledgeSourceId": "round07-plus-shield-front-photo",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:17.200646Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:17.200646Z",
+              "sourceRecordCanonicalSha256": "4582ef135e7e66b058155cc2c453687122c468a9e54e40fb9165aeb180dba6e7",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "alps-skta-drawing-mirror",
+              "knowledgeSourceId": "round07-alps-skta-drawing-mirror",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+              "knowledgeSourceURL": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T23:24:05.545869Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T23:24:05.545869Z",
+              "sourceRecordCanonicalSha256": "3be3cd4396e433b2fa13ffc9d861f8884ff1cf94da3e2628208735d3c2060aed",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "alps-skta-primary-product",
+              "knowledgeSourceId": "round07-alps-skta-primary-product",
+              "relationship": "linked-original-no-raw-receipt-invented",
+              "sameRawSha256": null,
+              "sameURL": true,
+              "modelSourceURL": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+              "knowledgeSourceURL": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+              "modelReceiptFetchedAt": null,
+              "knowledgeReceiptFetchedAt": null,
+              "sourceRecordCanonicalSha256": "79a81b2868471708b753ea1d00e46067b782b3bcb804e48490b3f8adcde0ef6e",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "plus-control-front-illustration",
+              "knowledgeSourceId": "round07-plus-antenna-front-illustration",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+              "modelReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T21:19:18.327571Z",
+              "sourceRecordCanonicalSha256": "3fdd99b82e153890c3bf7f1dba5cdf99809f50495346d9c655c3089a4b49a69c",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "ordinary-s3-shield-height-reference",
+              "knowledgeSourceId": "phase6-usb-seat-reference",
+              "relationship": "same-raw-SHA-artifact",
+              "sameRawSha256": true,
+              "sameURL": true,
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "modelReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T22:06:42.039344Z",
+              "sourceRecordCanonicalSha256": "832e40b8e3eecb36fcb44c624afdc20602274d9b566a889cdbc4ddf800897d96",
+              "newSourceAppended": false
+            }
+          ],
+          "sameRawArtifactDoesNotEstablishExactSupplierOrShipmentRevision": true,
+          "historicalBindingFactIds": [
+            "phase6-derived-model-mechanical-review",
+            "round07-current-frozen-model-mechanical-review",
+            "round07-j3-current-model-mechanical-review"
+          ],
+          "historicalFactsPreservedVerbatimNotCurrentArtifacts": true,
+          "priorCurrentFactId": "round07-j3-current-model-mechanical-review",
+          "priorModelSha256": "08c444dfc7b8a053294171c5701e1e17c7d01dbf6e6ce72aa8963c9d232a059f",
+          "beforeModelPlanGuardMatchesPriorCurrentArtifact": true
+        },
+        "observablePorts": [
+          {
+            "id": "j3",
+            "type": "JST-PH-2",
+            "parentPart": "component-j3",
+            "positionMm": [
+              61.415210000000016,
+              -7.642881499999988,
+              3.55
+            ],
+            "normal": [
+              1.0,
+              -1.2246467991473532e-16,
+              0.0
+            ],
+            "tangent": [
+              1.2246467991473532e-16,
+              1.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                61.415210000000016,
+                -7.642881499999988,
+                3.55
+              ],
+              [
+                61.415210000000016,
+                -9.642881499999987,
+                3.55
+              ],
+              [
+                61.415210000000016,
+                -5.642881499999988,
+                3.55
+              ],
+              [
+                61.415210000000016,
+                -7.642881499999988,
+                1.8
+              ],
+              [
+                61.415210000000016,
+                -7.642881499999988,
+                5.2
+              ]
+            ],
+            "basis": "manufacturer-drawing-nominal-envelope-estimated-slot-profile-ownPCB",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "id": "j5",
+            "type": "2.54mm-3pin-jumper",
+            "parentPart": "j5-header-pins",
+            "positionMm": [
+              14.523359999999998,
+              7.387118500000014,
+              1.8
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                14.523359999999998,
+                9.92711850000002,
+                1.8
+              ]
+            ],
+            "basis": "manufacturer-PCB-F.Fab-lead-end-and-official-photo-right-angle-direction-estimated-Z",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-overview-png",
+              "phase6-ee04-jumper36",
+              "phase6-ee04-jumper37",
+              "phase6-ee04-jumper-wiki"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-overview-png",
+              "ee04-jumper-36-png",
+              "ee04-jumper-37-png",
+              "ee04-jumper-wiki"
+            ],
+            "modelNotesSha256": "a969577ce66f7748607b84ef070b71786aae104d33b8708e7c175cec15e9b00a"
+          },
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "xiao-usb-mouth-estimate",
+            "positionMm": [
+              49.981060000000014,
+              22.13151849179734,
+              4.204999999999975
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                49.981060000000014,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                45.78106000000001,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                54.181060000000016,
+                22.13151849179734,
+                4.204999999999975
+              ],
+              [
+                49.981060000000014,
+                22.13151849179734,
+                2.854999999999975
+              ],
+              [
+                49.981060000000014,
+                22.13151849179734,
+                5.554999999999975
+              ]
+            ],
+            "basis": "same-MPN-nativeUSB-NP-hole-feature-registration-factory-seat-plane-version-conflict-retained",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-cad",
+              "phase6-usb-bom",
+              "round07-ee04-front-jpg",
+              "phase6-usb-seat-reference",
+              "phase6-usb-schematic",
+              "phase6-series-dimensions"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "xiao-plus-native-pcb",
+              "ubf31-native-cad",
+              "ubf31-reference-bom",
+              "ee04-front-jpg",
+              "official-s3-assembly-for-same-MPN-component-only",
+              "official-s3-UBF31-schematic-crosscheck",
+              "xiao-series-mechanical-datasheet-261103"
+            ],
+            "modelNotesSha256": "d829ee57c8261b96c82f7ca429b312f5dc11882c58c8b3500e93e263c8d359ca"
+          },
+          {
+            "id": "j1",
+            "type": "ePaper-FPC",
+            "parentPart": "component-j1",
+            "positionMm": [
+              9.202521479184998,
+              -19.862881499999993,
+              1.8966655552259999
+            ],
+            "normal": [
+              -6.123233995736766e-17,
+              -1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                9.202521479184998,
+                -19.862881499999993,
+                1.8966655552259999
+              ],
+              [
+                -2.7974785208150017,
+                -19.862881499999993,
+                1.8966655552259999
+              ],
+              [
+                3.2025214791849974,
+                -19.862881499999993,
+                1.8966655552259999
+              ],
+              [
+                15.202521479184998,
+                -19.862881499999993,
+                1.8966655552259999
+              ],
+              [
+                21.202521479185,
+                -19.862881499999993,
+                1.8966655552259999
+              ]
+            ],
+            "basis": "unlabelled-manufacturer-CAD-cavity-reference-ownPCB-photo-registration-bounded",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-02-fpc50-e1001-fpc50-component-reference"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "e1001-fpc50-component-reference"
+            ],
+            "modelNotesSha256": "faeaba67fc4bffacb20247fcc6aa8a236af0c9971648d2105aebd06f79c6fc4e"
+          },
+          {
+            "id": "j2",
+            "type": "ePaper-FPC",
+            "parentPart": "component-j2",
+            "positionMm": [
+              34.24745090910002,
+              -20.579699681818052,
+              2.2200000000001
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                28.247450909100017,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                30.247450909100017,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                32.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                34.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                36.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                38.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ],
+              [
+                40.24745090910002,
+                -20.579699681818052,
+                2.2200000000001
+              ]
+            ],
+            "basis": "native-concave-front-U-opening-centre-with-exact-PCB-3Dreference-transform",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "phase6-fpc24-cad",
+              "phase6-ee04-fpc-connect",
+              "round07-ee04-front-jpg"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "fpc24-native-cad",
+              "ee04-fpc-connect-gif",
+              "ee04-front-jpg"
+            ],
+            "modelNotesSha256": "8e259e69f4aebd2712a46db2fb436defb79cbd960b5c9ab7e12eff518ba41374"
+          },
+          {
+            "id": "j4-pads",
+            "type": "2.54mm-solder-pad-row",
+            "parentPart": "j4-pads-1-front",
+            "positionMm": [
+              62.273360000000004,
+              1.6671185000000008,
+              0.835
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                62.961110000000005,
+                2.937118499999997,
+                0.835
+              ],
+              [
+                61.58561,
+                2.937118499999997,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                3.624868499999997,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                2.2493684999999966,
+                0.835
+              ],
+              [
+                62.961110000000005,
+                0.3971185000000048,
+                0.835
+              ],
+              [
+                61.58561,
+                0.3971185000000048,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                1.084868500000005,
+                0.835
+              ],
+              [
+                62.273360000000004,
+                -0.29063149999999527,
+                0.835
+              ]
+            ],
+            "basis": "manufacturer-PCB-DNP-drills-and-official-photo-unpopulated-holes",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-overview-png",
+              "phase6-ee04-jumper36",
+              "phase6-ee04-jumper37",
+              "phase6-ee04-jumper-wiki"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-overview-png",
+              "ee04-jumper-36-png",
+              "ee04-jumper-37-png",
+              "ee04-jumper-wiki"
+            ],
+            "modelNotesSha256": "d22232b1da5df238ce81bf2fedddbd1030b07707dfdc957687a4658e759dead2"
+          },
+          {
+            "id": "ufl-antenna",
+            "type": "U.FL",
+            "parentPart": "xiao-ufl-native",
+            "positionMm": [
+              45.12966,
+              1.2179185000000103,
+              3.85
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "tangent": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                45.12966,
+                1.2179185000000103,
+                3.85
+              ],
+              [
+                45.12966,
+                0.6179185000000104,
+                3.85
+              ],
+              [
+                45.12966,
+                1.8179185000000104,
+                3.85
+              ],
+              [
+                45.72966,
+                1.2179185000000103,
+                3.85
+              ],
+              [
+                44.52966,
+                1.2179185000000103,
+                3.85
+              ]
+            ],
+            "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-seat-reference",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "ufl-native-reference-component",
+              "plus-antenna-front-illustration"
+            ],
+            "modelNotesSha256": "634b695c152be856bc8869bcae8e2d81c324a7f6be5549d16aa44e60b4a583c3"
+          },
+          {
+            "id": "xiao-btb-30",
+            "type": "BTB-30-0.4",
+            "parentPart": "xiao-btb-30-drawing",
+            "positionMm": [
+              52.140060000000005,
+              1.2179185000000103,
+              3.74
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                52.140060000000005,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                49.74006000000001,
+                1.2179185000000106,
+                3.74
+              ],
+              [
+                50.94006,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                53.34006000000001,
+                1.2179185000000103,
+                3.74
+              ],
+              [
+                54.540060000000004,
+                1.2179185000000101,
+                3.74
+              ]
+            ],
+            "basis": "manufacturer-ownPCB-LBF11-drawing-observation-mouth-profile-estimated",
+            "allowConnections": false,
+            "readonly": true,
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          }
+        ],
+        "observableModuleParts": [
+          {
+            "part": "xiao-ufl-native",
+            "boundsMm": [
+              [
+                43.57965850830078,
+                -0.2820815145969391,
+                2.5999999046325684
+              ],
+              [
+                46.67966079711914,
+                2.7179183959960938,
+                3.8499999046325684
+              ]
+            ],
+            "basis": "declared-UFL-family-primary-CAD-reference-ownPlus-pad-pattern",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "phase6-usb-seat-reference",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "ufl-native-reference-component",
+              "plus-antenna-front-illustration"
+            ],
+            "modelNotesSha256": "634b695c152be856bc8869bcae8e2d81c324a7f6be5549d16aa44e60b4a583c3"
+          },
+          {
+            "part": "xiao-skta-k1",
+            "boundsMm": [
+              [
+                43.33906173706055,
+                17.472518920898438,
+                2.5999999046325684
+              ],
+              [
+                44.93906021118164,
+                20.472518920898438,
+                3.130000114440918
+              ]
+            ],
+            "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-alps-skta-drawing-mirror",
+              "round07-alps-skta-primary-product",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "alps-skta-drawing-mirror",
+              "alps-skta-primary-product",
+              "plus-control-front-illustration"
+            ],
+            "modelNotesSha256": "6a7f5147741ce133afa9d46e4f6b98960325baca14e1b2cfcc8a7fe8766698e7"
+          },
+          {
+            "part": "xiao-skta-k2",
+            "boundsMm": [
+              [
+                55.0230598449707,
+                17.472518920898438,
+                2.5999999046325684
+              ],
+              [
+                56.6230583190918,
+                20.472518920898438,
+                3.130000114440918
+              ]
+            ],
+            "basis": "exact-MPN-manufacturer-drawing-exterior-reconstruction-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-alps-skta-drawing-mirror",
+              "round07-alps-skta-primary-product",
+              "round07-plus-antenna-front-illustration"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "alps-skta-drawing-mirror",
+              "alps-skta-primary-product",
+              "plus-control-front-illustration"
+            ],
+            "modelNotesSha256": "6a7f5147741ce133afa9d46e4f6b98960325baca14e1b2cfcc8a7fe8766698e7"
+          },
+          {
+            "part": "xiao-rf-shield-photo",
+            "boundsMm": [
+              [
+                43.52996063232422,
+                2.95961856842041,
+                2.5999999046325684
+              ],
+              [
+                56.62995910644531,
+                13.759618759155273,
+                4.599999904632568
+              ]
+            ],
+            "basis": "sameSKU-photo-registered-exterior-height-and-profile-estimated",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-plus-shield-front-photo",
+              "phase6-usb-seat-reference"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "plus-shield-front-photo",
+              "ordinary-s3-shield-height-reference"
+            ],
+            "modelNotesSha256": "98a1deecf84ff32f8622da202be99c59756f0bd1bcee8c54fcb3b137feae331a"
+          },
+          {
+            "part": "xiao-btb-30-drawing",
+            "boundsMm": [
+              [
+                48.38005828857422,
+                -0.0070814997889101505,
+                2.6500000953674316
+              ],
+              [
+                55.90005874633789,
+                2.442918539047241,
+                3.740000009536743
+              ]
+            ],
+            "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          },
+          {
+            "part": "xiao-btb-30-contacts",
+            "boundsMm": [
+              [
+                48.690059661865234,
+                -0.26708149909973145,
+                2.5999999046325684
+              ],
+              [
+                55.59006118774414,
+                2.702918529510498,
+                3.6500000953674316
+              ]
+            ],
+            "basis": "manufacturer-LBF11-family-drawing-ownPCB-exterior-profile-estimated-suffix-unknown",
+            "sourceIds": [
+              "phase6-xiao-plus-pcb",
+              "round07-lxw-lbf-header-drawing",
+              "round07-plus-shield-front-photo"
+            ],
+            "modelSourceIds": [
+              "xiao-plus-native-pcb",
+              "lxw-lbf-header-drawing",
+              "plus-shield-front-photo"
+            ],
+            "modelNotesSha256": "01baef49efc8ded194cf3d22ba07d9c59202e03875d90aa0c83a25e68b56abe3"
+          },
+          {
+            "part": "component-j3",
+            "boundsMm": [
+              [
+                55.41521072387695,
+                -11.592881202697754,
+                0.8500000238418579
+              ],
+              [
+                61.41521072387695,
+                -3.6928815841674805,
+                6.300000190734863
+              ]
+            ],
+            "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "part": "component-j3-contacts",
+            "boundsMm": [
+              [
+                53.815208435058594,
+                -8.892881393432617,
+                0.800000011920929
+              ],
+              [
+                60.26520919799805,
+                -6.392881393432617,
+                4.150000095367432
+              ]
+            ],
+            "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "part": "component-j3-fitting-tabs",
+            "boundsMm": [
+              [
+                58.615211486816406,
+                -11.342881202697754,
+                0.800000011920929
+              ],
+              [
+                61.41521072387695,
+                -3.9428815841674805,
+                0.949999988079071
+              ]
+            ],
+            "basis": "ownPCB-photo-family-reference-exterior-profile-estimated",
+            "sourceIds": [
+              "pcb-source",
+              "round07-01-j3-jst-ph-manufacturer-family-drawing",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-01-j3-a2001-alternate-manufacturer-drawing"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "jst-ph-manufacturer-family-drawing",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "a2001-alternate-manufacturer-drawing"
+            ],
+            "modelNotesSha256": "a158005195e45024fece300c2ad313340d5123967c7a536cfa060cd89c92dea4"
+          },
+          {
+            "part": "component-j1",
+            "boundsMm": [
+              [
+                -5.356639862060547,
+                -19.86288070678711,
+                0.800000011920929
+              ],
+              [
+                24.043359756469727,
+                -14.962881088256836,
+                2.799999952316284
+              ]
+            ],
+            "basis": "official-CAD-crossSKU-reference-ownPCB-photo-exterior-bounded",
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-02-fpc50-e1001-fpc50-component-reference"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "e1001-fpc50-component-reference"
+            ],
+            "modelNotesSha256": "faeaba67fc4bffacb20247fcc6aa8a236af0c9971648d2105aebd06f79c6fc4e"
+          },
+          {
+            "part": "component-j1-dark-top-estimate",
+            "boundsMm": [
+              [
+                -4.15664005279541,
+                -16.062881469726562,
+                2.799999952316284
+              ],
+              [
+                22.843360900878906,
+                -14.962881088256836,
+                2.799999952316284
+              ]
+            ],
+            "basis": "ownphoto-estimated-material-region-of-unmodified-native-topplane",
+            "sourceIds": [
+              "pcb-source",
+              "round07-ee04-front-jpg",
+              "round07-ee04-overview-png",
+              "round07-02-fpc50-e1001-fpc50-component-reference"
+            ],
+            "modelSourceIds": [
+              "pcb-layout",
+              "ee04-front-jpg",
+              "ee04-overview-png",
+              "e1001-fpc50-component-reference"
+            ],
+            "modelNotesSha256": "faeaba67fc4bffacb20247fcc6aa8a236af0c9971648d2105aebd06f79c6fc4e"
+          }
+        ],
+        "mechanicalReview": {
+          "UFL": {
+            "sourceGeometry": "67-face published component only, 3x3.1x1.25mm",
+            "supplierUnknown": true,
+            "familyReferenceNotExactShippedHiroseClaim": true
+          },
+          "K1K2": {
+            "declaredMPN": "SKTAAAE010",
+            "manufacturerEnvelopeMm": [
+              2.6,
+              1.6,
+              0.53
+            ],
+            "heightToleranceMm": 0.1,
+            "ordinaryS3CADHeightMm": 0.73,
+            "differentNativeHeightNotTransferred": true,
+            "finerProfileEstimated": true,
+            "newControlsOrInputAdded": false
+          },
+          "RFShield": {
+            "declaredSharedModulePhotoNotEveryKitShipmentPhoto": true,
+            "nominalMm": [
+              13.1,
+              10.8,
+              2.0
+            ],
+            "XYAndHeightEstimateBoundMm": 0.5,
+            "wallEstimateMm": 0.15,
+            "ordinaryS3NativeGeometryNotTransferred": true,
+            "nominalNeighborGapsBelowEstimate": true,
+            "printingAndHiddenInternalsNotReproduced": true,
+            "originalUnknownDataPreserved": true
+          },
+          "BTB30": {
+            "stableAnchorId": "xiao-btb-30",
+            "canonicalInterfaceId": "xiao-btb-30",
+            "declaredPCBMPN": "LBF11-G30P-BOR",
+            "manufacturerDrawingFamily": "LBF**-G**P-BOR01/B0R01 ordering glyph",
+            "suffixRevisionUnknown": true,
+            "nominalMm": [
+              7.52,
+              2.97,
+              1.14
+            ],
+            "pitchMm": 0.4,
+            "sourceOwnPads": 34,
+            "contactPads": 30,
+            "extra32IsSourceNCNotAllGroundAssumption": true,
+            "ownAndRecommendedPadPatternMismatchRetained": true,
+            "fineFrameRecessMetalProfileEstimated": true,
+            "allowConnections": false,
+            "firmwareOrMatingSupportAdded": false
+          },
+          "EE03FPC40": null,
+          "carriedNativeFPC24": {
+            "sourceOpenLatchHeightMm": 3.19984,
+            "sourceBottomMm": 0.75,
+            "hostPCBFrontMm": 0.8,
+            "contactResidualMm": -0.05,
+            "sourceNotFlattened": true
+          },
+          "carriedModuleMountEstimate": {
+            "moduleBottomMm": 1.0,
+            "estimatedGapToHostMm": 0.2,
+            "preciseStackClaimed": false
+          },
+          "carriedUSBLegResidual": {
+            "lateralExcessMm": 0.03354040164495847,
+            "belowSeatDepthMm": 0.0008388724081342261,
+            "zeroAssemblyIntersectionClaimed": false
+          },
+          "AAFramebufferAndExternalDisplayPoseUnchangedByRound07": true,
+          "screenStackFourEdgesCarrierDepthComplete": false,
+          "wholeProductMechanicalComplete": false,
+          "remaining": [
+            "Physical screen AA/glass/window/four edges and support depth remain perSKU queue",
+            "Other visible package/connection details and hidden module internals remain source-bounded, not fullassembly complete"
+          ],
+          "batteryJ3": {
+            "ownPCBDeclaredMPN": "A2001WF-02A",
+            "ownPCBDeclaredSupplier": "SIGEYI",
+            "sourceLocal3DName": "S2B-PH-SM4-TB-2.0-BAT unavailable reference",
+            "reference": "JST PH manufacturer family catalog S2B-PH-SM4-TB, not precise shipped supplier identity",
+            "mainEnvelopeMm": [
+              7.9,
+              6.0,
+              5.5
+            ],
+            "outerWithRearFlangeMm": [
+              7.9,
+              7.6,
+              5.5
+            ],
+            "XYEnvelopeUncertaintyMm": 0.25,
+            "heightUncertaintyMm": 0.5,
+            "alternateManufacturer": "ZhiCheng/XinCheng brand, differs SIGEYI",
+            "alternateWidthMm": 8.0,
+            "alternateWidthUncertaintyMm": 0.25,
+            "alternateWidthDifferenceMm": 0.1,
+            "finerCavitySlotsPinsTabsHiddenPathsEstimated": true,
+            "estimatedCavityMm": [
+              5.0,
+              4.15
+            ],
+            "exactSupplierRevisionProven": false,
+            "nativeExactMPNCADObtained": false,
+            "stableAnchorId": "j3",
+            "canonicalInterfaceId": "battery",
+            "allowConnections": false,
+            "actualSourceGeometryAndAnchorMetadataBound": true,
+            "declaredControllerPhotosDoNotProveEveryShipment": true,
+            "currentSourceRegistration": {
+              "path": "docs/platform/evidence/seeed-ee-plus-battery-ph-drawing-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/source-registration.json",
+              "sha256": "5fd0001e837324c5776de05c3852c52e1b85f2b79472b8e6b5c224987b796670"
+            }
+          },
+          "FPC50": {
+            "ownPCBDeclaredMPN": "CHW05200-501TAPE-2W",
+            "ownPCBDeclaredManufacturer": "XUNPU",
+            "ownPCBLocal3DReferenceCount": 0,
+            "sourcePCBEnvelopesMm": {
+              "fabSilkCourtyard": [
+                28.6,
+                4.9
+              ],
+              "description": [
+                29.4,
+                5.12,
+                2.0
+              ],
+              "filter": [
+                29.4,
+                5.35,
+                2.0
+              ]
+            },
+            "referenceCADOwner": "seeed-reterminal-e1001",
+            "reference": "Unlabelled official E1001/E1002 connector-sized eleven-face solid, not exact EE04 MPN identity",
+            "referenceEnvelopeMm": [
+              29.4,
+              4.9,
+              2.0
+            ],
+            "referenceSourceVolumeMm3": 192.75289283835687,
+            "ownPhotoExteriorEstimateUncertaintyMm": 0.5,
+            "ownPhotoPlaneOnlyNoCavityMetrology": true,
+            "nativeCavityPreservedAsReferenceNotPreciseEE04Lip": true,
+            "materialSplitMm": [
+              27.0,
+              1.1
+            ],
+            "coplanarMaterialRegionOnlyNoNewActuator": true,
+            "internal50ContactsClipDetailsUnknown": true,
+            "sourceAssetOwnerAndFileExplicit": true,
+            "stableAnchorId": "j1",
+            "canonicalInterfaceId": "epaper-fpc-50",
+            "actualFocusSampleCount": 5,
+            "exactMPNAndShipmentRevisionProven": false,
+            "allowConnections": false,
+            "sourceRegistration": {
+              "path": "docs/platform/evidence/seeed-ee04-fpc50-native-reference-remaining-20261202/products/seeed-xiao-epaper-ee04-p029-mono/source-registration.json",
+              "sha256": "35d2b231496e4942379f39f7b3e49664399bf73387f9a0689f909c872df00a97"
+            }
+          }
+        },
+        "wholeProductMechanicalComplete": false,
+        "firmwareSupportAdded": false,
+        "adoptionStage": "02-fpc50"
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "pcb-source",
+        "round07-01-j3-jst-ph-manufacturer-family-drawing",
+        "round07-ee04-front-jpg",
+        "round07-ee04-overview-png",
+        "round07-01-j3-a2001-alternate-manufacturer-drawing",
+        "phase6-ee04-jumper36",
+        "phase6-ee04-jumper37",
+        "phase6-ee04-jumper-wiki",
+        "phase6-xiao-plus-pcb",
+        "phase6-usb-cad",
+        "phase6-usb-bom",
+        "phase6-usb-seat-reference",
+        "phase6-usb-schematic",
+        "phase6-series-dimensions",
+        "round07-02-fpc50-e1001-fpc50-component-reference",
+        "phase6-fpc24-cad",
+        "phase6-ee04-fpc-connect",
+        "round07-plus-antenna-front-illustration",
+        "round07-lxw-lbf-header-drawing",
+        "round07-plus-shield-front-photo",
+        "round07-alps-skta-drawing-mirror",
+        "round07-alps-skta-primary-product",
+        "round07-lxw-primary-page"
+      ],
+      "method": "固定Git读取本阶段实际五资产、原Node/WebGL和源注册；逐SHA绑定来源闭包、全部观察口/位置/方向/readonly。以已冻上一层KB after为before，只追加新事实，不改变旧raw/facts/source/UTC/runtime。未重跑旧浏览器。",
+      "uncertainty": "数值绑定指实际派生模型，不代表制造精度。电池J3的JST家族和其他A2001供应商宽度差异保留，XY±.25/高度±.5且细腔/接触几何估算；FPC50若存在只用未标注E1001参考与自身照片约±.5mm外形约束，精确CHW05200/批次/内部50触点UNKNOWN。既有RF/BOR/BOR01/UFL/装配间隙/显示层叠限制不升级。"
     }
   ],
   "sources": [
@@ -890,6 +4824,153 @@
       "archiveName": "phase6-ee04-jumper-wiki-bf7126f72670.html",
       "notes": "继承实际取得原文收据与UTC精度；archiveName指向本次真实创建且逐SHA校验的只读原文别名，不冒充服务器下载文件名。派生模型SHA仅位于独立fact.value。",
       "httpStatus": 200
+    },
+    {
+      "id": "round07-ee04-front-jpg",
+      "title": "ee04 front jpg",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+      "kind": "official-reference-photo",
+      "status": "fetched",
+      "notes": " 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-11-22T08:56:56.635233Z",
+      "sha256": "8506ee303059b647ca33cf19f16162c60a157ef2ac61aaf12c027046a72282fd",
+      "bytes": 139282,
+      "archiveName": "round07-ee04-front-jpg-8506ee303059.jpg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg"
+    },
+    {
+      "id": "round07-ee04-overview-png",
+      "title": "ee04 overview png",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+      "kind": "official-reference-photo",
+      "status": "fetched",
+      "notes": " 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-11-22T08:56:56.719101Z",
+      "sha256": "e18108778032fc6b86d9d93b006c7fb8abdc80da79293100bf132389a4b04391",
+      "bytes": 921364,
+      "archiveName": "round07-ee04-overview-png-e18108778032.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+      "httpStatus": 200,
+      "mediaType": "image/png"
+    },
+    {
+      "id": "round07-plus-antenna-front-illustration",
+      "title": "plus antenna front illustration",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "notes": " 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-12-01T21:19:18.327571Z",
+      "sha256": "a16289a228731548ccaf7fb31bdf79a12d4cbb69369cf882fc7443fe24dd3b33",
+      "bytes": 2479215,
+      "archiveName": "round07-plus-antenna-front-illustration-a16289a22873.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+      "mediaType": "image/png"
+    },
+    {
+      "id": "round07-lxw-lbf-header-drawing",
+      "title": "lxw lbf header drawing",
+      "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+      "kind": "manufacturer-family-drawing",
+      "status": "fetched",
+      "notes": "Page1 30pin/height11/headerP family BOR01. SourcePCB declaresBOR without01; suffixrevision/landpattern differences unresolved; exteriorreference only, no manufacturerCAD. 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-12-02T00:41:40.444439Z",
+      "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+      "bytes": 505551,
+      "archiveName": "round07-lxw-lbf-header-drawing-433673de67b5.pdf",
+      "resolvedUrl": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf"
+    },
+    {
+      "id": "round07-plus-shield-front-photo",
+      "title": "plus shield front photo",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "notes": " 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-12-01T21:19:17.200646Z",
+      "sha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+      "bytes": 252656,
+      "archiveName": "round07-plus-shield-front-photo-584843d408c0.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+      "mediaType": "image/png"
+    },
+    {
+      "id": "round07-alps-skta-drawing-mirror",
+      "title": "alps skta drawing mirror",
+      "url": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "notes": "Manufacturer Alps productpaper mirrored by distributor; not an officialsite rawdownload. Current primaryproductpage independently agrees2.6x1.6x.53; sourceordinaryS3 CAD.73mm height conflict retained. 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-12-01T23:24:05.545869Z",
+      "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+      "bytes": 174603,
+      "archiveName": "round07-alps-skta-drawing-mirror-84014a402b8a.pdf",
+      "resolvedUrl": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+      "mediaType": "application/pdf"
+    },
+    {
+      "id": "round07-alps-skta-primary-product",
+      "title": "alps skta primary product",
+      "url": "https://tech.alpsalpine.com/e/products/detail/SKTAAAE010/",
+      "kind": "manufacturer-specification",
+      "status": "linked",
+      "notes": "Currentprimarypage publicly lists2.6x1.6x.53. DirectlocalHTML/GIF/PDFrequests returned403; webtool couldread publicpage/catalog. No rawHTTParchivehash or fetchedtime invented for thislink. 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。"
+    },
+    {
+      "id": "round07-lxw-primary-page",
+      "title": "lxw primary page",
+      "url": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html",
+      "kind": "manufacturer-product-page",
+      "status": "fetched",
+      "notes": "Primary page30title/10description and1.14/1.15 inconsistent template retained; no exactsuffix identity. 原来源收据/URL/SHA保持；派生模型SHA仅存独立fact.value，不冒充厂家raw资产。",
+      "fetchedAt": "2026-12-02T00:46:20.292016Z",
+      "sha256": "4f4927f15a42ea4273c6ce51b327d532551a340cefa1ac5cb653353e54280713",
+      "bytes": 22558,
+      "archiveName": "round07-lxw-primary-page-4f4927f15a42.html",
+      "resolvedUrl": "https://www.lxwco.com/0.4mmbanduibanlianjieqi/1511.html"
+    },
+    {
+      "id": "round07-01-j3-jst-ph-manufacturer-family-drawing",
+      "title": "jst ph manufacturer family drawing",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "kind": "manufacturer-primary-family-catalog-reference",
+      "status": "fetched",
+      "notes": "Declared ownPCB 3Dshape reference S2B-PH-SM4-TB, latest primaryJSTcatalog page4. Shipped A2001WF/SIGEYI supplier identity unknown; not exactpartCAD. SourcePDF not copied to publicevidence. 实际原文URL/SHA/原抓取UTC保持；仅参考形状/家族不证明精确出货料号。派生SHA绑定只在独立fact.value。",
+      "fetchedAt": "2026-12-02T03:29:33.713180Z",
+      "sha256": "447624f4f2f7d37c58c1eaa7ee314ad757fe7aff48f6186491ef6f69fbc00b96",
+      "bytes": 103369,
+      "archiveName": "round07-01-j3-jst-ph-manufacturer-family-drawing-447624f4f2f7.pdf",
+      "finalUrl": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "contentType": "application/pdf"
+    },
+    {
+      "id": "round07-01-j3-a2001-alternate-manufacturer-drawing",
+      "title": "a2001 alternate manufacturer drawing",
+      "url": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+      "kind": "alternate-manufacturer-same-partcode-drawing-negative",
+      "status": "fetched",
+      "notes": "Different manufacturer ZhiCheng/XinCheng branding, same A2001WF-02A code; body8.0mm differs ownPCB7.9. Not exact SIGEYI identity. Actual drawing image from primary productpage. 实际原文URL/SHA/原抓取UTC保持；仅参考形状/家族不证明精确出货料号。派生SHA绑定只在独立fact.value。",
+      "fetchedAt": "2026-12-02T03:31:02.058888Z",
+      "sha256": "06c0828b8b9ba9d537cc035a084ea6f91cbbb24e8f2f297f8221380a4c3756ef",
+      "bytes": 321155,
+      "archiveName": "round07-01-j3-a2001-alternate-manufacturer-drawing-06c0828b8b9b.jpg"
+    },
+    {
+      "id": "round07-02-fpc50-e1001-fpc50-component-reference",
+      "title": "e1001 fpc50 component reference",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+      "kind": "manufacturer-cad-crossSKU-component-reference",
+      "status": "fetched",
+      "notes": "EE04 ownJ1 declaresCHW05200-501TAPE-2W/XUNPU, no STEP reference; F.Fab28.6x4.9 differs Description29.4x5.12x2 and filter29.4x5.35x2. Declared EE04 controller photos/PCB do not prove every kit shipment identical. Exact MPN engineeringdrawing/CAD not obtained, linkedGrabCAD retrieval403 preserved. Official E1001/E1002 CAD has an unlabelled29.4x4.9x2 eleven-face connector-sized sourcebody with real rectangular sourcecavity; ownlibraryStatusR2E1001 is a clue, not partidentity proof. Only this unique dimension/volume/face fingerprint sourcecomponent is referenced; no E1001board/case/otherparts transferred, no scaling/solidtrim. Source cavity27.7449853wide/.9045457high/3.8deep and asymmetriccenter are preserved as-source, not claimed preciseEE04manufacturer mouth metrology. OwnEE04 fourhole photo-plane fit measures outerclipspan29.468/whitefrontbar28.490/blackrearbar26.949/depth4.803mm; +/-0.5mm visual/parallax estimate, feature semantics differ and noexactMPN/supplierrevision established. Whole nativehull is unchanged; topplane is partitioned without duplicate area to approximate27x1.1mm darkrear region from ownphoto, not a separatelymodeled actuator/hinge. NativeCAD coarseprofile/materialdivision/50 internalcontacts/clipdetail and actualelectrical pin1 remain UNKNOWN; no fake50contact geometry is added. Stablej1 observation anchor on true sourcecavity plane, canonical catalogepaper-fpc-50, five actualfocuspoints, outward normal. Other geometry/anchors/AA/UNKNOWN/presentation/input unchanged; no new firmware/mating or completeassembly claim. 实际原文URL/SHA/原抓取UTC保持；仅参考形状/家族不证明精确出货料号。派生SHA绑定只在独立fact.value。",
+      "fetchedAt": "2026-11-22T06:52:19.426809Z",
+      "sha256": "d007d0db5ecd78f2109ee9115aa562b31d058fc054172b7237a4692c6e30a6b1",
+      "bytes": 2489776,
+      "archiveName": "round07-02-fpc50-e1001-fpc50-component-reference-d007d0db5ecd.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+      "mediaType": "application/octet-stream",
+      "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained."
     }
   ],
   "revisions": [],
@@ -961,6 +5042,9 @@
     "Fetched sources identify actual original HTTP bodies with final URL, UTC, bytes and SHA-256. Linked/failed sources do not invent body receipts.",
     "A pinned firmware image and a source-based model do not establish complete runtime or physical-hardware validation.",
     "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates.",
-    "追加phase6独立派生fact，绑定8cc最终after及明确机械子任务；原raw资产、事实、来源、未知和运行状态完整保留。第五批IO事实不覆盖；HOLD中间包及后续UFL不混入此模型版本。"
+    "追加phase6独立派生fact，绑定8cc最终after及明确机械子任务；原raw资产、事实、来源、未知和运行状态完整保留。第五批IO事实不覆盖；HOLD中间包及后续UFL不混入此模型版本。",
+    "新增round07独立当前冻结绑定fact：sourceArtifacts仅绑定裸e746/其余1f07；phase6/8cc等旧facts/sourceArtifacts为历史原样保留，不冒称当前。两EE03 FPC40修复保留；J3 6018/022与FPC50调查未混入。",
+    "追加01-j3独立当前冻结绑定；所有先前sourceArtifacts/facts为历史原样保留，本阶段sourceArtifacts仅绑定实际022bd76f after。参考件/家族与实际出货型号的差异不消除。",
+    "追加02-fpc50独立当前冻结绑定；所有先前sourceArtifacts/facts为历史原样保留，本阶段sourceArtifacts仅绑定实际2579bee9 after。参考件/家族与实际出货型号的差异不消除。"
   ]
 }

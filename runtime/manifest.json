@@ -1969,12 +1969,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/geometry.bin",
-      "sha256": "7d6a613640d61da898e255cfa52b255208b52288f38369db8586169e3b7224ee",
-      "bytes": 3293424,
+      "sha256": "5087351e7cee6991bb0c3c521cb95619bb3e665910daef162d67a9734227dd45",
+      "bytes": 4610736,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/7d/7d6a613640d61da898e255cfa52b255208b52288f38369db8586169e3b7224ee.bin"
+        "path": "objects/50/5087351e7cee6991bb0c3c521cb95619bb3e665910daef162d67a9734227dd45.bin"
       },
       "migrationSource": {
         "sha256": "78034171421c89b72ae4ab834dce05e0e738df83338494816350f41edf72d91d",
@@ -1998,8 +1998,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/model.json",
-      "sha256": "4c1b1385c14266c13a1cccd5ff434b6d58c1d93976e8bc7ba6ab988f3f24b362",
-      "bytes": 207702,
+      "sha256": "5cc576192a869c59a6fda5ca7f406162e142ae5143243d721dfb46328387eb39",
+      "bytes": 246033,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2027,8 +2027,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02-p133-sp6/source-manifest.json",
-      "sha256": "251db2e8a75bca8fafd271c8720879dac24dd77c1a60bfa93abac7ea138dfe5d",
-      "bytes": 12646,
+      "sha256": "c1b7340dbbe22f900d2623faf6e49ef7dac9e2b5c35c7d40e3763a1d855be5a4",
+      "bytes": 18717,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2109,12 +2109,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/geometry.bin",
-      "sha256": "5d66276604260a02fb9017b1a3fb397a53f912fd82257ab2d9f4504389b03da3",
-      "bytes": 3289104,
+      "sha256": "9dfca5f6ddbe3636e1c5a668f4adc12a3c1f4625811baf5c4f2e2e81036a6fd6",
+      "bytes": 4606416,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/5d/5d66276604260a02fb9017b1a3fb397a53f912fd82257ab2d9f4504389b03da3.bin"
+        "path": "objects/9d/9dfca5f6ddbe3636e1c5a668f4adc12a3c1f4625811baf5c4f2e2e81036a6fd6.bin"
       },
       "migrationSource": {
         "sha256": "ea82d15bc35681a1b55e7e895b1ed8ad64fd895d0c5d9c98dac0d3c46f6422ad",
@@ -2132,8 +2132,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/model.json",
-      "sha256": "acb5985cc2f386a7381d432d81682b59c21a49260321e73e4b0f8d8c89fe232c",
-      "bytes": 198912,
+      "sha256": "ba60d773ed1d2b75801bca3eb195431e67ecb00a919056bfa4a8463c6915cf59",
+      "bytes": 237287,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2161,8 +2161,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee02/source-manifest.json",
-      "sha256": "84bc802143f85cec018314f1dfe048466cc2268b917d399ed4ffe9346848c1ee",
-      "bytes": 8846,
+      "sha256": "4072c4525ee22c805b9b522e7542f6c710a74277eb620108627c70c6069da1a6",
+      "bytes": 14917,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2223,12 +2223,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/geometry.bin",
-      "sha256": "ad4366a675db7fbc91facfa74a0ceca17b25fe64c9432e29b053753a3ed0affa",
-      "bytes": 3735504,
+      "sha256": "76eb84771a6c488840d7a99bb6c9e2b93784b61d72dc5e56a8fcc06e0c9b3378",
+      "bytes": 5161392,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/ad/ad4366a675db7fbc91facfa74a0ceca17b25fe64c9432e29b053753a3ed0affa.bin"
+        "path": "objects/76/76eb84771a6c488840d7a99bb6c9e2b93784b61d72dc5e56a8fcc06e0c9b3378.bin"
       },
       "migrationSource": {
         "sha256": "d247c8f127c744478fa9eba82123e1a93554101ff62b3235a04ce944d18b79a1",
@@ -2252,8 +2252,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/model.json",
-      "sha256": "ca7e89a2290de03b143d9d06d9977b11a363b6cb39fec3fec336c2638c4c3c63",
-      "bytes": 306751,
+      "sha256": "48ce149c8e6e90c202ccc0fdabef1f2322ec92e75a275a5cfa8da3790cc23912",
+      "bytes": 355998,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2281,8 +2281,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/source-manifest.json",
-      "sha256": "ac48ab74b11f9cd890b80c5b4e295d098cc81187d5651a53ac9b0f933be8f0a5",
-      "bytes": 12859,
+      "sha256": "2adc40362d1300db2d474e75a60d11c73802e496069d8cfde880f28f47be14bb",
+      "bytes": 19598,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2363,12 +2363,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/geometry.bin",
-      "sha256": "dcdb85effe9e2ebf251fd1893c3001dc834146afb9b549328093219812f18f90",
-      "bytes": 3731184,
+      "sha256": "5fa1a891ac5fc1b8811e0779f6e75656b1135fa0b584cf24c7383c3e87c3b048",
+      "bytes": 5157072,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/dc/dcdb85effe9e2ebf251fd1893c3001dc834146afb9b549328093219812f18f90.bin"
+        "path": "objects/5f/5fa1a891ac5fc1b8811e0779f6e75656b1135fa0b584cf24c7383c3e87c3b048.bin"
       },
       "migrationSource": {
         "sha256": "fe1201d7235299306be289730c848467f6c0ba89cb675bc41a1bb252eed567f3",
@@ -2386,8 +2386,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/model.json",
-      "sha256": "f37e5dd0ae426ca4cd700eaa36009c34fbe6b1943caf54f648da49936b8f28a8",
-      "bytes": 298152,
+      "sha256": "35ab8201240839dd1ff14d2866944b69b9edd73298752a91028e768ec2548711",
+      "bytes": 346726,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2415,8 +2415,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee03/source-manifest.json",
-      "sha256": "66d911870b834643c0b1a92981c08592deb4c3b731a9c330fad4e43010141814",
-      "bytes": 9057,
+      "sha256": "79d4bf280eb6a2fa10f6e6d84fac6e7b08e7530f90fbf0b844f853929586d057",
+      "bytes": 15796,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2477,12 +2477,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/geometry.bin",
-      "sha256": "5fd0a935bc7df1be7fb1266dfefe1d7718381bdf67e0536ff3b82ed6e0b3e4a7",
-      "bytes": 4905360,
+      "sha256": "c64e62cabf96fa9dd8a50bdab52355105f39aa9dc797ecc4a43934660021f9f0",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/5f/5fd0a935bc7df1be7fb1266dfefe1d7718381bdf67e0536ff3b82ed6e0b3e4a7.bin"
+        "path": "objects/c6/c64e62cabf96fa9dd8a50bdab52355105f39aa9dc797ecc4a43934660021f9f0.bin"
       },
       "migrationSource": {
         "sha256": "59ee4bb9919158cd8e204769ef281e85c38a104e83f5a1367fbb9372c57ab0d8",
@@ -2506,8 +2506,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/model.json",
-      "sha256": "7059f6ecc83be7e565e831f0aa7a322b9afcf212d55b7a37ce9cc0830e529591",
-      "bytes": 196237,
+      "sha256": "f9498aa8b3e33886308c05e2957f1049132c43dacb47dc7b1da4d6cce072988d",
+      "bytes": 244472,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2535,8 +2535,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/source-manifest.json",
-      "sha256": "d7e53f1c1597a97794a2d9056a722517eca9dedfa2128b41b428e1e184d41cc9",
-      "bytes": 17377,
+      "sha256": "3c9ea1b973ef115cc17784100e9bf8932b51ba01a527f374a1b209bf51dc0e73",
+      "bytes": 25809,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2597,12 +2597,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/geometry.bin",
-      "sha256": "9a557713d0d5b78b3cb540db9902f3845b875ccee4fe75d1a4f1c75a71dbdb36",
-      "bytes": 4905360,
+      "sha256": "c5f67d7382b968178476d85373314f1db453837c933de027c9f9fea0cb332786",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/9a/9a557713d0d5b78b3cb540db9902f3845b875ccee4fe75d1a4f1c75a71dbdb36.bin"
+        "path": "objects/c5/c5f67d7382b968178476d85373314f1db453837c933de027c9f9fea0cb332786.bin"
       },
       "migrationSource": {
         "sha256": "10553f6a1f47116d66eb863bac9965253505c8580aba1a6a54d4a4eb2a68561d",
@@ -2626,8 +2626,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/model.json",
-      "sha256": "b2746396a27d81c41db3c22ea9a551a10f4b42d37f9ea2657e922e3e4a2a1ab2",
-      "bytes": 196420,
+      "sha256": "0113bd4994d0954a9e956fe470fa56e4f627ea79fec6518fbb020d867ddb37b4",
+      "bytes": 244583,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2655,8 +2655,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-flex/source-manifest.json",
-      "sha256": "44c0a998626027850c57e01f69e576f4b00db6a14f891bfb004521876b1241c4",
-      "bytes": 17383,
+      "sha256": "d6229e03808682f86189e22f8c375a7e1e56636aad3d37d582d0395473710423",
+      "bytes": 25815,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2717,12 +2717,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/geometry.bin",
-      "sha256": "2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64",
-      "bytes": 4905360,
+      "sha256": "cceabd44ab8e4635cdad775e2a1347ed1401e358243fadb4c8ca6d8256ca3477",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/2c/2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64.bin"
+        "path": "objects/cc/cceabd44ab8e4635cdad775e2a1347ed1401e358243fadb4c8ca6d8256ca3477.bin"
       },
       "migrationSource": {
         "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
@@ -2746,8 +2746,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/model.json",
-      "sha256": "9b3ee62f4cb9c41cdeaf8c449b1b193d80a2d124b2ac132a2d04d6e08ec2c00a",
-      "bytes": 196353,
+      "sha256": "96edb4ca44fe6a4d2084a60c466b58b3befe60928be016fe0662ee2018b3286c",
+      "bytes": 244516,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2775,8 +2775,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-mono/source-manifest.json",
-      "sha256": "95afbc7e1e67d277db8eae3101eb4fdd918bba3d633774979ffc4be5b3f1ddba",
-      "bytes": 17377,
+      "sha256": "6c1d9b8a4fe8675c6f9e18f987c08a66c7d72010cfc10a6205b51eb7f87ae262",
+      "bytes": 25809,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2837,12 +2837,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/geometry.bin",
-      "sha256": "2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64",
-      "bytes": 4905360,
+      "sha256": "cceabd44ab8e4635cdad775e2a1347ed1401e358243fadb4c8ca6d8256ca3477",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/2c/2c706d7bfe7b92f396eac164314f0d49c27f7c88d1191d788cf7b77814a54e64.bin"
+        "path": "objects/cc/cceabd44ab8e4635cdad775e2a1347ed1401e358243fadb4c8ca6d8256ca3477.bin"
       },
       "migrationSource": {
         "sha256": "f7f96560fcd5c090412502c376b70550e1e944cb0bd7017144f856285ee90e27",
@@ -2866,8 +2866,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/model.json",
-      "sha256": "79675b3fa7a28b3131f72306f26f9f8d0e2cb3cf002e91496e331dcaadf26ad4",
-      "bytes": 196360,
+      "sha256": "be542bd64ece738c9c33c6c633413cb51c2e1f9ea34218b06d29256c465e25b3",
+      "bytes": 244523,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2895,8 +2895,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0213-quad/source-manifest.json",
-      "sha256": "41b5d4cb9f7d5b501aac0eae1388dda3804a2557eabd7039701dd8616ee51592",
-      "bytes": 17384,
+      "sha256": "b61e4bcdce80055f89e2c0159943bd3e44bb5583311ca13c6b76d17f8c8327f7",
+      "bytes": 25816,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2957,12 +2957,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/geometry.bin",
-      "sha256": "6c31e2b50f03528752c6de610c986335dd75fac79e2c2cb8a31d86e27605b7de",
-      "bytes": 4905360,
+      "sha256": "4f716202473b6fb3a1971ffb0b4d13af2c62f8f2bfc2e878793618f4e81c7930",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6c/6c31e2b50f03528752c6de610c986335dd75fac79e2c2cb8a31d86e27605b7de.bin"
+        "path": "objects/4f/4f716202473b6fb3a1971ffb0b4d13af2c62f8f2bfc2e878793618f4e81c7930.bin"
       },
       "migrationSource": {
         "sha256": "789149d0996bac1ea7e4067f8bacaa73d312a33c319078c9b71e74fe67bad31a",
@@ -2986,8 +2986,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/model.json",
-      "sha256": "cf8b81e9926952fae7a1e14257e6cc30d914647c2f9ec3182d6f73745bde6f7e",
-      "bytes": 196338,
+      "sha256": "5248dd3f53170cfaab198d205f442d755f7a1f173dab1b711dd98b6422f39094",
+      "bytes": 244500,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3015,8 +3015,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-flex/source-manifest.json",
-      "sha256": "51566767245d57fd98a23bdc0bb5af4182c8167b7e7be2dd180787b9a6e4ef1d",
-      "bytes": 17377,
+      "sha256": "2befa2c1b8f3716433e0efb96ab5829161bc1b85c1b350908185c264b43cf83a",
+      "bytes": 25809,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3077,12 +3077,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/geometry.bin",
-      "sha256": "930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237",
-      "bytes": 4905360,
+      "sha256": "92ce8d2861ff161ad4f91c39f135fe6732e352a6dc096b98c9676530a05cc0b3",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/93/930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237.bin"
+        "path": "objects/92/92ce8d2861ff161ad4f91c39f135fe6732e352a6dc096b98c9676530a05cc0b3.bin"
       },
       "migrationSource": {
         "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
@@ -3106,8 +3106,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/model.json",
-      "sha256": "ddc003b1cf0e6855ef2a86fc03757fc26950e78b03f68600f004befcff940491",
-      "bytes": 196326,
+      "sha256": "86f142b6d95ed3fa3ba62766f9212e86c160b0b59800ed42fdc3f43d7cc2bd81",
+      "bytes": 244488,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3135,8 +3135,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-mono/source-manifest.json",
-      "sha256": "8c38754fe0b4e1ea2f6c4c3584f3f526bcdf5c49c74bd3d9ac6ce968c2e878df",
-      "bytes": 17372,
+      "sha256": "c9c74f717871616b62d5f4f508c4b9a3f4aeab465c7cfe67aeeb3425d3d6a53b",
+      "bytes": 25804,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3197,12 +3197,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/geometry.bin",
-      "sha256": "930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237",
-      "bytes": 4905360,
+      "sha256": "92ce8d2861ff161ad4f91c39f135fe6732e352a6dc096b98c9676530a05cc0b3",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/93/930dde3602f6ef09b48b17153947d73dd22a4388d7c2261a48574decb4188237.bin"
+        "path": "objects/92/92ce8d2861ff161ad4f91c39f135fe6732e352a6dc096b98c9676530a05cc0b3.bin"
       },
       "migrationSource": {
         "sha256": "5b15f557d6a4da4835654d2a7a7cda46a4745a96eaedec752225fe8d6387e22e",
@@ -3226,8 +3226,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/model.json",
-      "sha256": "8ee562d355c859b0e03c0f045a3f61c4d04b7735446b791a0f06c1d70da7a6dc",
-      "bytes": 196332,
+      "sha256": "5b9fc42ad1a2aefd860b47676ae8f05a154ad543b26678931095f2e63a303322",
+      "bytes": 244494,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3255,8 +3255,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p029-quad/source-manifest.json",
-      "sha256": "fe009860e2aec053d2962eef4ca00c1cdf3569c519f5bf0774d46cf4dadd2965",
-      "bytes": 17378,
+      "sha256": "93e82613b0e4267a74384879a142baaf864e77782d801ddacd2df0e96dc48a2c",
+      "bytes": 25810,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3317,12 +3317,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/geometry.bin",
-      "sha256": "6e7be04778a3031c6d2bdd4ea43b1fdf06dd487bbaa4f4f086e94de4cc7399a0",
-      "bytes": 4905360,
+      "sha256": "cb8d2d0cba5fe7c6cac7ac8d22851dd6bb56a306df1d3760c1e1cc042f522d8b",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/6e/6e7be04778a3031c6d2bdd4ea43b1fdf06dd487bbaa4f4f086e94de4cc7399a0.bin"
+        "path": "objects/cb/cb8d2d0cba5fe7c6cac7ac8d22851dd6bb56a306df1d3760c1e1cc042f522d8b.bin"
       },
       "migrationSource": {
         "sha256": "2a7a0a0f881cba537fb6ab09b0495af2a2f3eac2a34db232843169c7d61c0337",
@@ -3346,8 +3346,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/model.json",
-      "sha256": "b43c7ed59cb9232e9e61e7a3a2db519726c10573645e564ab6bb10a21ac83119",
-      "bytes": 195932,
+      "sha256": "75eccdf27299814af72ffc0d73c32eb76adaf88acde2bc95f4a33f036632bafc",
+      "bytes": 244091,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3375,8 +3375,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p042-mono/source-manifest.json",
-      "sha256": "b2882ffa55259788fcaeb1eebfecfd3cbcbe9ae239855bedefaac654ed0b2d43",
-      "bytes": 17371,
+      "sha256": "bb02d854b7993a3a23686d2ec2ddf410b37588f2ba3c4cb331ce56d20317e2df",
+      "bytes": 25803,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3437,12 +3437,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/geometry.bin",
-      "sha256": "9d4f37c2185245b4f90711d68df682ce049c79f4f5fd2545d2ef637f3cc1cc19",
-      "bytes": 4905360,
+      "sha256": "fdb6c9fce451dfc26f93ad396616c04beb2ca3813735544efe36906d5a9cbc8f",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/9d/9d4f37c2185245b4f90711d68df682ce049c79f4f5fd2545d2ef637f3cc1cc19.bin"
+        "path": "objects/fd/fdb6c9fce451dfc26f93ad396616c04beb2ca3813735544efe36906d5a9cbc8f.bin"
       },
       "migrationSource": {
         "sha256": "486f86f0e799054a2f06ed3983324dafbc672f76e65f57fc91f377a71eb5281f",
@@ -3466,8 +3466,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/model.json",
-      "sha256": "2805dc22b2152aeddbfadd8caf58549c5326f10fb97017ccbb098d6e497fd2c9",
-      "bytes": 196348,
+      "sha256": "537a757e55a2a0c079e8c414af2b6ec193cd69353644a16911e42c54076e622f",
+      "bytes": 244463,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3495,8 +3495,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0426-mono/source-manifest.json",
-      "sha256": "64b0c26e121d197435175ef26458c3aceb9719c883cc9acd9c1dbd214238e805",
-      "bytes": 17445,
+      "sha256": "51385d374334055b16f60a1a26897a6cb6703f3b2ebc14012c7e4e328b0f1dc8",
+      "bytes": 25877,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3557,12 +3557,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/geometry.bin",
-      "sha256": "67cc6f8dd99f14f769cc60e95339d8af671d3d1f1af673ba3de2bc6f3040a55c",
-      "bytes": 4905360,
+      "sha256": "e670ba8434de5c6dd3fff6b5b88f656131ad2263d6fd2b39e4f164d027c5cddc",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/67/67cc6f8dd99f14f769cc60e95339d8af671d3d1f1af673ba3de2bc6f3040a55c.bin"
+        "path": "objects/e6/e670ba8434de5c6dd3fff6b5b88f656131ad2263d6fd2b39e4f164d027c5cddc.bin"
       },
       "migrationSource": {
         "sha256": "0d839ab5222172d615a4a9f14a40e19d8527712aabd51e66a3e1783b61860ab0",
@@ -3586,8 +3586,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/model.json",
-      "sha256": "53a6ed949a345d6795386d147ef843c6dc4fdd412693cec62b806e4fc4c7a65a",
-      "bytes": 196105,
+      "sha256": "ae737b22791dc01c3063b4e059f5695afa473942775d4baa9d3cfc5b66f6658a",
+      "bytes": 244207,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3615,8 +3615,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0583-mono/source-manifest.json",
-      "sha256": "08aa9bcb953f2e2c5e5576491bc8c88b5744cc3a2c2d87e423df10ee84e378f3",
-      "bytes": 17378,
+      "sha256": "fde4d8a8a46bd662d438020330b4c2f0665340ce561cdabe4c550172a9c13622",
+      "bytes": 25810,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3677,12 +3677,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/geometry.bin",
-      "sha256": "a26cd6ef694cd70a95bd367caf27bc06efcc6dca2e98fa3ed9663106c0723c9a",
-      "bytes": 4905360,
+      "sha256": "9f44ed5b0cb3b9d5d411ff00c9d845bf0ef3262d817ce2ff0ad4aef8b32041ea",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/a2/a26cd6ef694cd70a95bd367caf27bc06efcc6dca2e98fa3ed9663106c0723c9a.bin"
+        "path": "objects/9f/9f44ed5b0cb3b9d5d411ff00c9d845bf0ef3262d817ce2ff0ad4aef8b32041ea.bin"
       },
       "migrationSource": {
         "sha256": "04ea56731bb158c7135b4ff3a1dd52875112729ba8ee2a52d478c69635a300ed",
@@ -3706,8 +3706,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/model.json",
-      "sha256": "053c08ecf697bcec878e9af5d1c2a8b4968178422bf7b18afe6c23f526b6a7c1",
-      "bytes": 196317,
+      "sha256": "f465103bc66c03d907bdbfa572cfc8467ba29cd0d982cee53863c95e7a527af7",
+      "bytes": 244479,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3735,8 +3735,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p073-sp6/source-manifest.json",
-      "sha256": "9f8e7e81b1a595033e15fdb67442c2d175a41dbcc87ba3897a183b04cde1d45d",
-      "bytes": 17454,
+      "sha256": "d9a15851f3c0b177a904890a5d160af7c8d5f0b29580074839939153e3d440e8",
+      "bytes": 25886,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3797,12 +3797,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/geometry.bin",
-      "sha256": "1ff18aeec8dc9d2b88bdfc7e5974b83a16856f7d2a4a6630bc493552a098f390",
-      "bytes": 4905360,
+      "sha256": "74d8d6ba206259d8c4dfcd6337ea8261436cf3cbd68204e19f5bcd65203e71b6",
+      "bytes": 6224256,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/1f/1ff18aeec8dc9d2b88bdfc7e5974b83a16856f7d2a4a6630bc493552a098f390.bin"
+        "path": "objects/74/74d8d6ba206259d8c4dfcd6337ea8261436cf3cbd68204e19f5bcd65203e71b6.bin"
       },
       "migrationSource": {
         "sha256": "c7effee12b0ea53b01975dd9d64294217737b86d919f7eeb3e6d7f19a8ba684f",
@@ -3826,8 +3826,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/model.json",
-      "sha256": "620efff68bbe75811b6afbe4f5a8b5c634ad3b1a9689737aa7e10e6b3300981d",
-      "bytes": 196189,
+      "sha256": "be6c0c623040a3caa3a80c1dbf0c0b4f396abcf0bbafd3a8ceed3c9c77eda682",
+      "bytes": 244351,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3855,8 +3855,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p075-mono/source-manifest.json",
-      "sha256": "4f84b322359f5e0cca4767ccf9e2be10603951b65c0ac5a23077c6da7248479e",
-      "bytes": 17441,
+      "sha256": "31117ee86068c5b603754e9faf27b4eda20e0bbb5a7a93dbe201f8f56947c098",
+      "bytes": 25873,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3937,12 +3937,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/geometry.bin",
-      "sha256": "7715134277b54d6a1788b0ce771b855826c51207387a263924eeb5ae9e5ac0fa",
-      "bytes": 4901040,
+      "sha256": "3f1bc085ca279aac81421d6cf729233d3c9f44d44c161bfb7a8f3fa19f7d05f7",
+      "bytes": 6219936,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/77/7715134277b54d6a1788b0ce771b855826c51207387a263924eeb5ae9e5ac0fa.bin"
+        "path": "objects/3f/3f1bc085ca279aac81421d6cf729233d3c9f44d44c161bfb7a8f3fa19f7d05f7.bin"
       },
       "migrationSource": {
         "sha256": "e722ab20925e10f0eb744f23f326d5dffd5d049ca9f78bb9a4a41daa0762b2d5",
@@ -3960,8 +3960,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/model.json",
-      "sha256": "a2ddbae19973b6a85d5796c3c4febe6f5a25302167c4a54640db18f26c3e2fe5",
-      "bytes": 187155,
+      "sha256": "8463a3d83296304e52abbfe74ec1aa3774579954190030e2ec97297245558e0e",
+      "bytes": 234133,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -3989,8 +3989,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04/source-manifest.json",
-      "sha256": "693e4941208195f048ee84be9a6edb748146e9e65167e47ab636c7bbdb35d22b",
-      "bytes": 13645,
+      "sha256": "274c40cb42075750263dea37d70983e6eabc1c683fe730a2cfe48ed448894310",
+      "bytes": 21998,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4051,12 +4051,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/geometry.bin",
-      "sha256": "9c214189a2f7a299c654a077d0b403e72018930d65311218492c33b9fe2e62e8",
-      "bytes": 5242032,
+      "sha256": "5b70ca4f07ac520d13f6fdbd0a1483da0539254c618708e1b3f944d43a4eac59",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/9c/9c214189a2f7a299c654a077d0b403e72018930d65311218492c33b9fe2e62e8.bin"
+        "path": "objects/5b/5b70ca4f07ac520d13f6fdbd0a1483da0539254c618708e1b3f944d43a4eac59.bin"
       },
       "migrationSource": {
         "sha256": "8c148d6f916296b0aa282729bfb85579a9771c8d86886a4cfbdee786940f80b1",
@@ -4091,8 +4091,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/model.json",
-      "sha256": "b710a4318e7b431767c992dcf298d5e1b1a1a59a545ceafc34e90278e55e8258",
-      "bytes": 148599,
+      "sha256": "4427ab92d422e6e9f9893ed4c2373074b3b9710faff3003b26fcfcd958609325",
+      "bytes": 186794,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4131,8 +4131,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/source-manifest.json",
-      "sha256": "65565365fe532755fce61e8fa941e31ee43c39227db907ad2c30fafc99895e1b",
-      "bytes": 16020,
+      "sha256": "7c03ecd287b49612ef5f32c05235d416393a185ea5259dd1063ccfd6504b9f3a",
+      "bytes": 22091,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4204,12 +4204,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/geometry.bin",
-      "sha256": "e36c2ba5dbdfeac685d453641deac9c0f4904f29b4646073b44b918b1bc04e0c",
-      "bytes": 5242032,
+      "sha256": "7834beac444a0566c3b397b304c87bbdef6d7fadbc7c58ec2264f94f28c88474",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/e3/e36c2ba5dbdfeac685d453641deac9c0f4904f29b4646073b44b918b1bc04e0c.bin"
+        "path": "objects/78/7834beac444a0566c3b397b304c87bbdef6d7fadbc7c58ec2264f94f28c88474.bin"
       },
       "migrationSource": {
         "sha256": "37bde941117a35f2a00eda3eb9f40a62f958087ea2e8a8f2eae803d4c9be98bd",
@@ -4244,8 +4244,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/model.json",
-      "sha256": "1817f177bfd7ddf76be690bd8285d7281110dc14885531cf5a42561efba22ebf",
-      "bytes": 148634,
+      "sha256": "26cee0619309adc03d8ef52e3793795c7328204e8c47ae05f5dd0a29ddea302b",
+      "bytes": 186839,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4284,8 +4284,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-flex/source-manifest.json",
-      "sha256": "3958c63c659acb3b2a2ad63a87e31c1c0e19756580ce1d6bbde231c3bd2b788e",
-      "bytes": 16026,
+      "sha256": "2f811f264c9ef6b23e26e08be1e6da2e84f5a18ac7ce4d098ac3ffd96694947e",
+      "bytes": 22097,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4357,12 +4357,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/geometry.bin",
-      "sha256": "840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90",
-      "bytes": 5242032,
+      "sha256": "cd02d86522c5631bd462ce49a8c8ed1eda78157ae62ca01e42d3f75248e5a7b6",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/84/840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90.bin"
+        "path": "objects/cd/cd02d86522c5631bd462ce49a8c8ed1eda78157ae62ca01e42d3f75248e5a7b6.bin"
       },
       "migrationSource": {
         "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
@@ -4397,8 +4397,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/model.json",
-      "sha256": "0ad6001d619d87fa15183924d42921fc95e575df526f1f21c7e4cbd5af4694c2",
-      "bytes": 148566,
+      "sha256": "815d59928ba475cef5001536e3c2a713fb07ee9bf73d036e0bc3bb5eb0f4548e",
+      "bytes": 186771,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4437,8 +4437,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-mono/source-manifest.json",
-      "sha256": "01e39d2112d6bb2579dc7126682c91cb36a6b4f75f430d780430e68a35913b13",
-      "bytes": 16020,
+      "sha256": "b8068d046d721f2c0cdb18660928ff1095a83e6e2c8d8a6d492251f2909d78e2",
+      "bytes": 22091,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4510,12 +4510,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/geometry.bin",
-      "sha256": "840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90",
-      "bytes": 5242032,
+      "sha256": "cd02d86522c5631bd462ce49a8c8ed1eda78157ae62ca01e42d3f75248e5a7b6",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/84/840c7af73ac36f8f5bc58b0d8d92445800be00954160f0a7adb3cf89539c3f90.bin"
+        "path": "objects/cd/cd02d86522c5631bd462ce49a8c8ed1eda78157ae62ca01e42d3f75248e5a7b6.bin"
       },
       "migrationSource": {
         "sha256": "bbd0790632c59372ff8ed1f722be93eb61e963c637928fd58de135b1df9c459e",
@@ -4550,8 +4550,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/model.json",
-      "sha256": "e2227bf6b17a181c3b57cfb1d41b36254ac53d73128cf0505678e73035133b2a",
-      "bytes": 148573,
+      "sha256": "9bae4b1e448fc5ecfdf49e831fd49958164dc6d5a13bdaa0d7f80380f1d04e0c",
+      "bytes": 186778,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4590,8 +4590,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0213-quad/source-manifest.json",
-      "sha256": "839831792eba90165ef7903f65837297d2caf4168497f37ec14fc2a60672ffb4",
-      "bytes": 16027,
+      "sha256": "94885c15f62531f6e5361a1efd39aa569b8eab95e8488c72edc1d87d84ef27c9",
+      "bytes": 22098,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4663,12 +4663,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/geometry.bin",
-      "sha256": "cc7b625543c10568c02b45a4839aa8d1beb051d6cbe5871bbb637f254fa15e61",
-      "bytes": 5242032,
+      "sha256": "6a0df2fb639d58cb1f63c3d523640a9adad0a0f56b349a7b869a277fe4cafaca",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/cc/cc7b625543c10568c02b45a4839aa8d1beb051d6cbe5871bbb637f254fa15e61.bin"
+        "path": "objects/6a/6a0df2fb639d58cb1f63c3d523640a9adad0a0f56b349a7b869a277fe4cafaca.bin"
       },
       "migrationSource": {
         "sha256": "6719e8176e4860c1185628f37894414927e2cb42c4bbdbd04eaa51d0af629133",
@@ -4703,8 +4703,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/model.json",
-      "sha256": "42bea2687436db86f4814293d489b07b6200aaaabb1d798c82288ffc480f2571",
-      "bytes": 148639,
+      "sha256": "e0f1d9cfa98281a69dc4366633ac760dd31db60742f2f8f3a016eadf606f5952",
+      "bytes": 186843,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4743,8 +4743,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-flex/source-manifest.json",
-      "sha256": "b2fe138fdf50f27300803e6dc1ab7bd05164c4217fbe7918d89b591fe0f09fec",
-      "bytes": 16020,
+      "sha256": "5f4ed60002677d8edb6e11ebd6b408ff5a79d7fa6b703798e5d1f002a640cc8e",
+      "bytes": 22091,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4816,12 +4816,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/geometry.bin",
-      "sha256": "16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277",
-      "bytes": 5242032,
+      "sha256": "82a4a37eba39eab23bdb61879392b25f540aa4bd2cd36acaacddde29d75226c4",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/16/16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277.bin"
+        "path": "objects/82/82a4a37eba39eab23bdb61879392b25f540aa4bd2cd36acaacddde29d75226c4.bin"
       },
       "migrationSource": {
         "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
@@ -4856,8 +4856,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/model.json",
-      "sha256": "2409def82c2a6f9162fcc5c00217d9086c7036f6eacd306fff7d955a342b128a",
-      "bytes": 148627,
+      "sha256": "5f5fd0cb577d02ca247e195cddf1b2fe21d94916dfebf2a9b8f6c7cb3b6ec695",
+      "bytes": 186831,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4896,8 +4896,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-mono/source-manifest.json",
-      "sha256": "856f0116fe198e55b1525738fe8a2b2121f84eee9ff4f257f429f93fc9e3b5a2",
-      "bytes": 16015,
+      "sha256": "29d187ebd3f7a38bde61450e1bb0f02c5ccdd8d126e42055c436bf98dc79a2c6",
+      "bytes": 22086,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -4969,12 +4969,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/geometry.bin",
-      "sha256": "16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277",
-      "bytes": 5242032,
+      "sha256": "82a4a37eba39eab23bdb61879392b25f540aa4bd2cd36acaacddde29d75226c4",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/16/16c4794a43e54481fbd4785f4eacfd63de7cd1a4f714e2d5ec03d2c471688277.bin"
+        "path": "objects/82/82a4a37eba39eab23bdb61879392b25f540aa4bd2cd36acaacddde29d75226c4.bin"
       },
       "migrationSource": {
         "sha256": "6cf9359bb11eba030575a185a582c1c861bdc4c1e3aa79f5ffb2995fdc9aeaf1",
@@ -5009,8 +5009,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/model.json",
-      "sha256": "0f382aae10a19025ab3802a89141043568e498da86d065c720c9a47bb9666bd3",
-      "bytes": 148633,
+      "sha256": "9c74ff60aea21f899b66dfe8514f06f72ea4c7242d44dd6cfc130ba901770fac",
+      "bytes": 186837,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5049,8 +5049,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p029-quad/source-manifest.json",
-      "sha256": "77dd8234f5e47332e1a2541386cb79cc0946a85695221d5c3a00c0c128c0b863",
-      "bytes": 16021,
+      "sha256": "5ef70201f16a6479167c15206ab8e1ce2d52f8e016fbc635a604c2b664cd0af5",
+      "bytes": 22092,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5122,12 +5122,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/geometry.bin",
-      "sha256": "8a66d9e04561224a4bb099235daccf5ffcb2cf9bdd1ae3d1922cd6bf3100477c",
-      "bytes": 5242032,
+      "sha256": "8e6a7629821cfde407c0d533d7ce5708547072893988186a03fcf8269fe6b1c7",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/8a/8a66d9e04561224a4bb099235daccf5ffcb2cf9bdd1ae3d1922cd6bf3100477c.bin"
+        "path": "objects/8e/8e6a7629821cfde407c0d533d7ce5708547072893988186a03fcf8269fe6b1c7.bin"
       },
       "migrationSource": {
         "sha256": "375a021acf8d5f4f43e9c45d4a0829235324d89f47ef94eb73c68658469a1881",
@@ -5162,8 +5162,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/model.json",
-      "sha256": "aeff14ac9fc0e1a5b3a835623e9bacad30996a99b1bd21821876ab70aa9f8c17",
-      "bytes": 148457,
+      "sha256": "fceffd7f4f517f2c4b8cbb6905bf56c7856b0f2ea3cd1743c229e3dc15561129",
+      "bytes": 186645,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5202,8 +5202,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p042-mono/source-manifest.json",
-      "sha256": "3af4d8b4043bb219e100f73a18d94464702578281a8f5d1118b58cc945c73466",
-      "bytes": 16014,
+      "sha256": "51c95b37fc3f5048c3b9d419981318c3e797b2432e49795c6c52345acc28270b",
+      "bytes": 22085,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5275,12 +5275,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/geometry.bin",
-      "sha256": "dc861e5f4ecdcb628d804b6cb1758055d65c96e82c09af8ccf20bffc0e19dc9a",
-      "bytes": 5242032,
+      "sha256": "6f715560bb3d00b11d2db7a318a45acb50048607da6858f894cfff0eaa7f50b9",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/dc/dc861e5f4ecdcb628d804b6cb1758055d65c96e82c09af8ccf20bffc0e19dc9a.bin"
+        "path": "objects/6f/6f715560bb3d00b11d2db7a318a45acb50048607da6858f894cfff0eaa7f50b9.bin"
       },
       "migrationSource": {
         "sha256": "59bb675e70fe65e10d18fee2b77f45cc8f18f1352464566717665d93ee7d1b5c",
@@ -5315,8 +5315,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/model.json",
-      "sha256": "d4bbe8dfdf3b0f3725f8f382a7f7b845d77268306d06d5c99d88be13b6902e1a",
-      "bytes": 148984,
+      "sha256": "6a15df0e62c86e3330415dc88385e97229e6b7ac7a59302733e8a493c08fd026",
+      "bytes": 187167,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5355,8 +5355,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0426-mono/source-manifest.json",
-      "sha256": "ccde396a5998601da26c0366998c10769761ad5883fef9eb96395b01486506d6",
-      "bytes": 16088,
+      "sha256": "c40ac6870c7a220a46424fb3cd1c462e6650dd2be348c598cd933870ff24a395",
+      "bytes": 22159,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5428,12 +5428,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/geometry.bin",
-      "sha256": "767a50be32e7e14bb3f5399d846f4f900ee387d5f76a981719718a81d6c09d61",
-      "bytes": 5242032,
+      "sha256": "5aa2d164995d6cbff56012a4aa3d33022bb5e867c22446e3a889420c17743a41",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/76/767a50be32e7e14bb3f5399d846f4f900ee387d5f76a981719718a81d6c09d61.bin"
+        "path": "objects/5a/5aa2d164995d6cbff56012a4aa3d33022bb5e867c22446e3a889420c17743a41.bin"
       },
       "migrationSource": {
         "sha256": "5aa85ab840cc4b5e365a434c23609264cd333b78ca8261ca927b7d9e5bd65586",
@@ -5468,8 +5468,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/model.json",
-      "sha256": "9b7aa259216369c661e55401883e955e86c22b45dab3c91c3c16fae9af701253",
-      "bytes": 148524,
+      "sha256": "b530cb5f7229033b778572e0081cadf7e4054d2b16b03d6bca3188a9560b139a",
+      "bytes": 186642,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5508,8 +5508,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0583-mono/source-manifest.json",
-      "sha256": "f21c4ee91ca4b9dda39b8893667d93503304478fee71a7d6c629725c7eab9418",
-      "bytes": 16021,
+      "sha256": "32f97716e4d08838396cc1cd20c1769e923b60160601f2fe2d346448a078a89f",
+      "bytes": 22092,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5581,12 +5581,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/geometry.bin",
-      "sha256": "4c3e5d467b36787fa196751da69b66d408d7582890ea4618a5012c7b6a6d3af0",
-      "bytes": 5242032,
+      "sha256": "a5768349dc4de5895c6980ddc7284c44a3306c2052d0ce0a28b5af4ca086166c",
+      "bytes": 6559344,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/4c/4c3e5d467b36787fa196751da69b66d408d7582890ea4618a5012c7b6a6d3af0.bin"
+        "path": "objects/a5/a5768349dc4de5895c6980ddc7284c44a3306c2052d0ce0a28b5af4ca086166c.bin"
       },
       "migrationSource": {
         "sha256": "80ba87ba1d2e484c18ff3f13a777c3d5de0c1fffbab4a89c89e8939b9e4b9d57",
@@ -5621,8 +5621,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/model.json",
-      "sha256": "5e2395f3b111241a385ae1d3608ff20ccd008420c18fdab4c968c4b2c6afe1cc",
-      "bytes": 148592,
+      "sha256": "e613e8ffa1608e02c53e152e8c717e0837de709ae1e85dd4fa2d6373cf38a827",
+      "bytes": 186766,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5661,8 +5661,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p075-mono/source-manifest.json",
-      "sha256": "6925759e45bd998e5bec1acb8a6446869717b44ab33fa2ec704dd555f8c10142",
-      "bytes": 16084,
+      "sha256": "b8245ff3bf41abd31df9e5671a844b841666b15a3ca646ce019a5162ae3b30a6",
+      "bytes": 22155,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5764,12 +5764,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/geometry.bin",
-      "sha256": "8b4bef41f3cf45a713665a1dc3b2789087db1c7e2aad958ae7f7265a37fd2159",
-      "bytes": 5237712,
+      "sha256": "73ca12468af972eeafa9b4bc214d1568ebf700b4a829e091a151e72473467e5b",
+      "bytes": 6555024,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/8b/8b4bef41f3cf45a713665a1dc3b2789087db1c7e2aad958ae7f7265a37fd2159.bin"
+        "path": "objects/73/73ca12468af972eeafa9b4bc214d1568ebf700b4a829e091a151e72473467e5b.bin"
       },
       "migrationSource": {
         "sha256": "a354dd44edd6148396e411d1ff71657919712c291d508fc68a00f6a4eb1837ac",
@@ -5798,8 +5798,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/model.json",
-      "sha256": "96336c8bf5162cbaff72c2555cc2605d32cf8e9a0024061abb667a75b3645038",
-      "bytes": 138982,
+      "sha256": "6185f86707d881fc324eb8e898df755137ec272034038f269ce740b2badfdca4",
+      "bytes": 177191,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -5838,8 +5838,8 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05/source-manifest.json",
-      "sha256": "2cab71431068c1be0a458cddd9b44c6d661dda37d0f3f1106cbf4858499208a7",
-      "bytes": 12234,
+      "sha256": "b188c3a5e483bea0a03711451921ec648e144f2a8b5ba9630d665aab171d1ab3",
+      "bytes": 18305,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6486,8 +6486,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee02-p133-sp6.json",
-      "sha256": "354dcc5f7695819c013b2e10bd0972d31544eed800f53f41782951d4d9bda73e",
-      "bytes": 37256,
+      "sha256": "8dee8359cbd2a092aa56f8b64f4ec76e4a81cfaf38f42c5d0fce27d5e5a3d316",
+      "bytes": 130351,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6509,8 +6509,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee02.json",
-      "sha256": "e222ea37c0da237bafd3f0012b54ab9707be45b134085047e8490e272188a3b9",
-      "bytes": 28468,
+      "sha256": "d3d0ae670055a34fe96737578f98fa5d29e2cd36a6589af7941b9560a6e8db04",
+      "bytes": 121396,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6532,8 +6532,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee03-p103-mono.json",
-      "sha256": "3da5b25ef8d6941902302fae68c4199de8654097a381e94b40b6351be0c2aa39",
-      "bytes": 37732,
+      "sha256": "de2b3b7645700badd1451d74aee64178a3ec30ce068784682649f325643309bf",
+      "bytes": 136489,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6555,8 +6555,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee03.json",
-      "sha256": "98a69709db91123f642cce80b606ce7702fad9691990062744d4d901a429b498",
-      "bytes": 28428,
+      "sha256": "c2487cb3b8b1045a9cf23964eac089179cee727f58d2f9cbc2b066a893c5bdbb",
+      "bytes": 127139,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6578,8 +6578,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0154-mono.json",
-      "sha256": "ab5f29670a077a8e3b63eb1734d848a06c82100d713f04dc3652d8c83f8b631f",
-      "bytes": 43388,
+      "sha256": "92f477d79fdaea83b0f45abd4428e257539faa46d73dd1d993721b8841512903",
+      "bytes": 222048,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6601,8 +6601,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0213-flex.json",
-      "sha256": "ea53f9501fc08307cb0ccd7045749591978f8eecbd826db9bcf9313cf1d9c3ec",
-      "bytes": 39979,
+      "sha256": "4e1d5e4635d4ddf47d8f35a4c5bb4edba6b7a9c9073df196cf7f4dea12ff5874",
+      "bytes": 218793,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6624,8 +6624,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0213-mono.json",
-      "sha256": "755385723b8879c942b7e66f3243d4e9b9e0fe21304a9097ac804e90bf97c886",
-      "bytes": 43447,
+      "sha256": "69e7e4682b89b0a30c3c3e361402a27d8fd185d304950f3caedc3a88692f2964",
+      "bytes": 222261,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6647,8 +6647,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0213-quad.json",
-      "sha256": "4d470f64eae6db82bbb81f59c11fb72cbe850f83ca037ff17c5bdbb6de2840a1",
-      "bytes": 43903,
+      "sha256": "f44949659bd41736d645be5e777ea944b47bc941792fbf59a1da276aec065479",
+      "bytes": 222717,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6670,8 +6670,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p029-flex.json",
-      "sha256": "93c2275c8a0491e35f3967381428dbe15f12404ff235e174470f73c65396faf8",
-      "bytes": 38192,
+      "sha256": "e4b6647e4b4d8a849dc78392aaa5b4a00485fca52928b1ffd3f40818e7dc81c0",
+      "bytes": 216949,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6693,8 +6693,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p029-mono.json",
-      "sha256": "8dce4e50dcd2bd56f8e1885ea7e4350c25f94a5b766b8210f57546f834e9abd4",
-      "bytes": 43355,
+      "sha256": "dc8779ab39f86372a821fcd378f5498dd7daa0496c073f714ef4535b2391a2d7",
+      "bytes": 222112,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6716,8 +6716,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p029-quad.json",
-      "sha256": "54595127ca6f5fa0b30b8fdb77b5633630c9431f972d7220226ce5214b5b867a",
-      "bytes": 43385,
+      "sha256": "273dc7010d37a9501d7581bed302af67f017c43ecd92d9f5aa8e017686c2a9f8",
+      "bytes": 222142,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6739,8 +6739,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p042-mono.json",
-      "sha256": "74ae0d8ab22625c97fb6f3ddbe5ed3e2ba637cc1921b6fb0c642c8ef918ae699",
-      "bytes": 37012,
+      "sha256": "f78a0377c80f74eb088e340a9eea0c65363433b866c195a8fd20a189479d58f6",
+      "bytes": 215462,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6762,8 +6762,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0426-mono.json",
-      "sha256": "e4d6d67c6517e4907341b16414333ee0dcdc3c84c0f1ebfd5acfcb10b4a25041",
-      "bytes": 42640,
+      "sha256": "5822b90df317b6eaf715405d279f57b0fbf116b5c30e1b040ee36cc784a6ecdd",
+      "bytes": 221125,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6785,8 +6785,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0583-mono.json",
-      "sha256": "d639720449e77c954ca27cae70d3a29603e70d6e0c543bf8c65a17cf9895928c",
-      "bytes": 37020,
+      "sha256": "6215bd73f5cc7dfa95a469960320a2638156c7d7b5cba93e53521e2abab1c455",
+      "bytes": 215438,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6808,8 +6808,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p073-sp6.json",
-      "sha256": "647f668594f6fa2d0b1bdc91171c0d150ff7fbf44ef4f2384b4bd358abc218fd",
-      "bytes": 42575,
+      "sha256": "8fecac766e38152fbb4b0b2add4062f4ade5fce6aee3f9a06e3b8e396e43bdde",
+      "bytes": 220967,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6831,8 +6831,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p075-mono.json",
-      "sha256": "f45ddf11b3961b422d99e3a7ec5e51095ba52fee5520091569d389ef9fde61a1",
-      "bytes": 43354,
+      "sha256": "1f9f4215b373f6e6e6de9cf9a7ffc140173f0778615ac4f3126e06e7c623939a",
+      "bytes": 221793,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6854,8 +6854,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04.json",
-      "sha256": "fabbfef298d65a0154e19387d34e12650ede8be7fc44f56000b2f9d239183b53",
-      "bytes": 34187,
+      "sha256": "d006837d08a24e32b5b0b46cf18ec955ef220eed3540e4b809e6fe3fabf55d2f",
+      "bytes": 212431,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6877,8 +6877,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0154-mono.json",
-      "sha256": "50784945dccc34eaa5a2b9a540d4412e883fef9f89e556541e50df26f9404288",
-      "bytes": 48352,
+      "sha256": "34f6f71152b85ef764ce0264287990161feeb3e7541ebb92192752b651293c42",
+      "bytes": 168252,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6910,8 +6910,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0213-flex.json",
-      "sha256": "68d49e41465d967b540f76df5d7a0ea1b774292b0a0601ef2a568a1f2009677f",
-      "bytes": 44943,
+      "sha256": "470ad4ae2c29d0ff0b72e0725330d7ed1180c7dbe5e622a3dc476df6228f629e",
+      "bytes": 164772,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6943,8 +6943,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0213-mono.json",
-      "sha256": "bb67fb41feb4b7ed16f2e497ec576bb5e6d6c6161f97c65abbf0522954a02e36",
-      "bytes": 48411,
+      "sha256": "ad2be68e222f2ff650cd90ddf93212e9044bf26f9772fbc50361cf33ee114693",
+      "bytes": 168240,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -6976,8 +6976,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0213-quad.json",
-      "sha256": "2d8785521b1b13f6bb037832fa29fb1c5277f84dd6fd2f17e5a5ca6863521d34",
-      "bytes": 48867,
+      "sha256": "c70488483e2024a423122826f7791ade92be6689f33b6731691bfee9a5b66e91",
+      "bytes": 168696,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7009,8 +7009,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p029-flex.json",
-      "sha256": "45412a7f9927e8cf2fd0a6aced7be6da24dc11b5072b81723204f6088dcaad99",
-      "bytes": 43164,
+      "sha256": "d29b4925c72e11550f67927327910d1afb0e5a0974edf25701c18bc766f7dc6f",
+      "bytes": 163112,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7042,8 +7042,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p029-mono.json",
-      "sha256": "29b6b7ede47b91a29d9f0a2740b58e61adfe7c87c08c15d83d3fafb74c73cb7c",
-      "bytes": 48317,
+      "sha256": "8135673845961ea3680380bbabf4642656bc8a0ab34adbc0927fb63ed4efebf9",
+      "bytes": 168265,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7075,8 +7075,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p029-quad.json",
-      "sha256": "8e6aa6caaf888537431727748f0d4157f925c5b6abd45484aa2a2e08cf25c2cd",
-      "bytes": 48347,
+      "sha256": "6276ae7637bd9fe58e92b85280272a267b11560cf3f49338e2360913677de608",
+      "bytes": 168295,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7108,8 +7108,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p042-mono.json",
-      "sha256": "8d0b873c154320e473db6f42d95bba7e44ecaba6e6b03a04f24b13ec621afde8",
-      "bytes": 41974,
+      "sha256": "fb0edd7174f6739dc5bbfa43280e1d4c9fe92d1166c97b0024c1c5e34e7c3a9f",
+      "bytes": 161770,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7141,8 +7141,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0426-mono.json",
-      "sha256": "7defddd7fff060f7ac895597d7f6dedb4d66b96e3de781113d8d5255340fa7a4",
-      "bytes": 47608,
+      "sha256": "b60e51344f747cd151665e915166b54b14ac8c74c36fb3b419ac99010f3b1b9f",
+      "bytes": 167705,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7174,8 +7174,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0583-mono.json",
-      "sha256": "c8204ed267346a1d9e2ace4ae4a41520d38eeff3fc043e0240f02da27022b63a",
-      "bytes": 41977,
+      "sha256": "43265beb8620485add023689673379f6663e8f2d90860565f3688c67036e2860",
+      "bytes": 161824,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7207,8 +7207,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p075-mono.json",
-      "sha256": "1594f4bcce4de9abfb93db9c3f57e150896de64275878457693c49ea55c03403",
-      "bytes": 48277,
+      "sha256": "2cc20f67be85dd2589f194d3dc57d299e3b5e16d4397cca358f3f9913698f07f",
+      "bytes": 168131,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -7240,8 +7240,8 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05.json",
-      "sha256": "3baba355bab86dbe8533f0d9f6dd13e3520b6c516457e2715e5684adfcdbacc2",
-      "bytes": 38602,
+      "sha256": "1273b7773055e082b8d6f5de0138fe5bac2981d422d1446ecab4309cc3ba9aca",
+      "bytes": 158259,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
