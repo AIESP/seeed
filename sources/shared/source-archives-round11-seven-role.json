@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+  "scopeRoles": 7,
+  "canonicalOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+  "compatibilityMappingSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3",
+  "scope": "110 source bindings classified across four physical/logical states. 52 new absent docs aliases and10 prior registry-only proposals stay metadata, not brand.files. Current2 rows refer one real new data photo; old46 actual entries remain verbatim. Historical153/71 debts intersect47 union177 remain separate.",
+  "aliases": [
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-official-cad",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-official-cad",
+        "title": "seeed-xiao-ips-147 official-cad",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-11-22T06:52:13.009531Z",
+        "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+        "bytes": 28638956,
+        "archiveName": "seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+        "mediaType": "application/octet-stream",
+        "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained."
+      },
+      "archiveName": "seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+      "fetchedAt": "2026-11-22T06:52:13.009531Z",
+      "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+      "bytes": 28638956,
+      "storedSha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+      "storedBytes": 28638956,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-official-cad",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-official-cad",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+          "rawBodyBytes": 28638956,
+          "sourceRecord": {
+            "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+            "fetchedAt": "2026-11-22T06:52:13.009531Z",
+            "archiveName": "seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+            "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+            "bytes": 28638956
+          },
+          "origin": {
+            "kind": "current-fixed-material",
+            "module": "seeed-sources",
+            "gitCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/source.stp",
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+            },
+            "manifestEntry": {
+              "path": "web/platform/assets/seeed-xiao-ips-147/source.stp",
+              "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+              "bytes": 28638956,
+              "mode": 420,
+              "storage": {
+                "module": "seeed-sources",
+                "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+              }
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+            },
+            "bodyDisposition": "REUSE_EXISTING_BRAND_BODY_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": true
+        },
+        "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+        "bytes": 28638956,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+        },
+        "sourceRecord": {
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+          "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.47%27%27%20IPS%20Display.step",
+          "fetchedAt": "2026-11-22T06:52:13.009531Z",
+          "archiveName": "seeed-xiao-ips-147-official-cad-24d83bb6b1d8.stp",
+          "sha256": "24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56",
+          "bytes": 28638956
+        },
+        "actualOrigin": {
+          "kind": "fixed-C-CAS-exact-object",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/source.stp",
+          "owner": "seeed-sources",
+          "storage": {
+            "module": "seeed-sources",
+            "path": "objects/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp"
+          },
+          "materialCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8"
+        },
+        "ownedBody": "source-payload/24/24d83bb6b1d8a7e449c779fbd9a6efe8c20009994e941b2efd18276b7dca2a56.stp",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-reference-1-jpg",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-reference-1-jpg",
+        "title": "seeed-xiao-ips-147 reference-1-jpg",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+        "kind": "product-photo",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-11-22T06:59:59.376915Z",
+        "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+        "bytes": 615178,
+        "archiveName": "seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+        "mediaType": "image/jpeg"
+      },
+      "archiveName": "seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+      "fetchedAt": "2026-11-22T06:59:59.376915Z",
+      "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+      "bytes": 615178,
+      "storedSha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+      "storedBytes": 615178,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-reference-1-jpg",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-reference-1-jpg",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+          "rawBodyBytes": 615178,
+          "sourceRecord": {
+            "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+            "fetchedAt": "2026-11-22T06:59:59.376915Z",
+            "archiveName": "seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+            "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+            "bytes": 615178
+          },
+          "origin": {
+            "kind": "current-fixed-material",
+            "module": "seeed-runtime",
+            "gitCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/reference-1.jpg",
+            "storage": {
+              "module": "seeed-runtime",
+              "path": "objects/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg"
+            },
+            "manifestEntry": {
+              "path": "web/platform/assets/seeed-xiao-ips-147/reference-1.jpg",
+              "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+              "bytes": 615178,
+              "mode": 420,
+              "storage": {
+                "module": "seeed-runtime",
+                "path": "objects/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg"
+              }
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-runtime",
+              "path": "objects/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg"
+            },
+            "bodyDisposition": "REUSE_EXISTING_BRAND_BODY_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": true
+        },
+        "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+        "bytes": 615178,
+        "storage": {
+          "module": "seeed-runtime",
+          "path": "objects/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg"
+        },
+        "sourceRecord": {
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+          "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_heroNEW.jpg",
+          "fetchedAt": "2026-11-22T06:59:59.376915Z",
+          "archiveName": "seeed-xiao-ips-147-reference-1-jpg-c476fef1b2d9.jpg",
+          "sha256": "c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa",
+          "bytes": 615178
+        },
+        "actualOrigin": {
+          "kind": "fixed-C-CAS-exact-object",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/reference-1.jpg",
+          "owner": "seeed-runtime",
+          "storage": {
+            "module": "seeed-runtime",
+            "path": "objects/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg"
+          },
+          "materialCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8"
+        },
+        "ownedBody": "source-payload/c4/c476fef1b2d9092d133e70fadd42a4adb4f0eb142cfffc064cf2b963d90b26aa.jpg",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-reference-2-png",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-reference-2-png",
+        "title": "seeed-xiao-ips-147 reference-2-png",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+        "kind": "product-photo",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-11-22T06:59:59.584582Z",
+        "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+        "bytes": 6920603,
+        "archiveName": "seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+        "mediaType": "image/png"
+      },
+      "archiveName": "seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+      "fetchedAt": "2026-11-22T06:59:59.584582Z",
+      "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+      "bytes": 6920603,
+      "storedSha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+      "storedBytes": 6920603,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-reference-2-png",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-reference-2-png",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+          "rawBodyBytes": 6920603,
+          "sourceRecord": {
+            "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+            "fetchedAt": "2026-11-22T06:59:59.584582Z",
+            "archiveName": "seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+            "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+            "bytes": 6920603
+          },
+          "origin": {
+            "kind": "current-fixed-material",
+            "module": "seeed-runtime",
+            "gitCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/reference-2.png",
+            "storage": {
+              "module": "seeed-runtime",
+              "path": "objects/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png"
+            },
+            "manifestEntry": {
+              "path": "web/platform/assets/seeed-xiao-ips-147/reference-2.png",
+              "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+              "bytes": 6920603,
+              "mode": 420,
+              "storage": {
+                "module": "seeed-runtime",
+                "path": "objects/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png"
+              }
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-runtime",
+              "path": "objects/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png"
+            },
+            "bodyDisposition": "REUSE_EXISTING_BRAND_BODY_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": true
+        },
+        "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+        "bytes": 6920603,
+        "storage": {
+          "module": "seeed-runtime",
+          "path": "objects/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png"
+        },
+        "sourceRecord": {
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+          "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_hardware_overviewNEW.png",
+          "fetchedAt": "2026-11-22T06:59:59.584582Z",
+          "archiveName": "seeed-xiao-ips-147-reference-2-png-d8d783e18b91.png",
+          "sha256": "d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d",
+          "bytes": 6920603
+        },
+        "actualOrigin": {
+          "kind": "fixed-C-CAS-exact-object",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/reference-2.png",
+          "owner": "seeed-runtime",
+          "storage": {
+            "module": "seeed-runtime",
+            "path": "objects/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png"
+          },
+          "materialCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8"
+        },
+        "ownedBody": "source-payload/d8/d8d783e18b916c3500526a046fb1494b8732d4d0e0dcfe12897a0a24bcc62c5d.png",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-ips147-kicad-archive",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-ips147-kicad-archive",
+        "title": "seeed-xiao-ips-147 ips147-kicad-archive",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-12-02T08:17:23.525187Z",
+        "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+        "bytes": 552807,
+        "archiveName": "seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+        "license": "CC-BY-SA-4.0"
+      },
+      "archiveName": "seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+      "fetchedAt": "2026-12-02T08:17:23.525187Z",
+      "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+      "bytes": 552807,
+      "storedSha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+      "storedBytes": 552807,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-ips147-kicad-archive",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-ips147-kicad-archive",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+          "rawBodyBytes": 552807,
+          "sourceRecord": {
+            "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+            "fetchedAt": "2026-12-02T08:17:23.525187Z",
+            "archiveName": "seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+            "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+            "bytes": 552807
+          },
+          "origin": {
+            "kind": "current-fixed-material",
+            "module": "seeed-sources",
+            "gitCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/ips147-kicad.zip",
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+            },
+            "manifestEntry": {
+              "path": "web/platform/assets/seeed-xiao-ips-147/ips147-kicad.zip",
+              "addedAfterImport": true,
+              "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+              "bytes": 552807,
+              "mode": 420,
+              "updateProvenance": [
+                {
+                  "kind": "round08-seven-role-local-data-composition",
+                  "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+                  "sourceArtifactSha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+                  "inputFreezes": [
+                    "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+                    "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+                    "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+                  ],
+                  "firmwareAndElectricalPermissionsChanged": false
+                }
+              ],
+              "storage": {
+                "module": "seeed-sources",
+                "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+              }
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+            },
+            "bodyDisposition": "REUSE_EXISTING_BRAND_BODY_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": true
+        },
+        "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+        "bytes": 552807,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+        },
+        "sourceRecord": {
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/kicad/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20KiCad%20Project.zip",
+          "resolvedUrl": null,
+          "fetchedAt": "2026-12-02T08:17:23.525187Z",
+          "archiveName": "seeed-xiao-ips-147-ips147-kicad-archive-e31ff35c5cb8.zip",
+          "sha256": "e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120",
+          "bytes": 552807
+        },
+        "actualOrigin": {
+          "kind": "fixed-C-CAS-exact-object",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/ips147-kicad.zip",
+          "owner": "seeed-sources",
+          "storage": {
+            "module": "seeed-sources",
+            "path": "objects/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip"
+          },
+          "materialCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8"
+        },
+        "ownedBody": "source-payload/e3/e31ff35c5cb8a326beefccfa3f95bde3dba51480b9599078decff054a089f120.zip",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-ips147-v1-schematic",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-ips147-v1-schematic",
+        "title": "seeed-xiao-ips-147 ips147-v1-schematic",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-12-02T08:17:24.661979Z",
+        "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+        "bytes": 179444,
+        "archiveName": "seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+        "license": "CC-BY-SA-4.0"
+      },
+      "archiveName": "seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+      "fetchedAt": "2026-12-02T08:17:24.661979Z",
+      "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+      "bytes": 179444,
+      "storedSha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+      "storedBytes": 179444,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-ips147-v1-schematic",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-ips147-v1-schematic",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+          "rawBodyBytes": 179444,
+          "sourceRecord": {
+            "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+            "fetchedAt": "2026-12-02T08:17:24.661979Z",
+            "archiveName": "seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+            "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+            "bytes": 179444
+          },
+          "origin": {
+            "kind": "current-fixed-material",
+            "module": "seeed-sources",
+            "gitCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/ips147-v1-schematic.pdf",
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+            },
+            "manifestEntry": {
+              "path": "web/platform/assets/seeed-xiao-ips-147/ips147-v1-schematic.pdf",
+              "addedAfterImport": true,
+              "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+              "bytes": 179444,
+              "mode": 420,
+              "updateProvenance": [
+                {
+                  "kind": "round08-seven-role-local-data-composition",
+                  "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+                  "sourceArtifactSha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+                  "inputFreezes": [
+                    "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+                    "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+                    "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+                  ],
+                  "firmwareAndElectricalPermissionsChanged": false
+                }
+              ],
+              "storage": {
+                "module": "seeed-sources",
+                "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+              }
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+            },
+            "bodyDisposition": "REUSE_EXISTING_BRAND_BODY_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": true
+        },
+        "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+        "bytes": 179444,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+        },
+        "sourceRecord": {
+          "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf",
+          "resolvedUrl": null,
+          "fetchedAt": "2026-12-02T08:17:24.661979Z",
+          "archiveName": "seeed-xiao-ips-147-ips147-v1-schematic-7447fe86abf6.pdf",
+          "sha256": "7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4",
+          "bytes": 179444
+        },
+        "actualOrigin": {
+          "kind": "fixed-C-CAS-exact-object",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/ips147-v1-schematic.pdf",
+          "owner": "seeed-sources",
+          "storage": {
+            "module": "seeed-sources",
+            "path": "objects/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf"
+          },
+          "materialCommit": "5f9472ff5571fe109d70430d9a0764da869a33a8"
+        },
+        "ownedBody": "source-payload/74/7447fe86abf64e70bb33b1b441dfcadd3e4603149bce4e5a37376e970818fbe4.pdf",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-btb-plus-v11-kicad-archive",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-btb-plus-v11-kicad-archive",
+        "title": "seeed-xiao-ips-147 plus-v11-kicad-archive",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T20:46:11.787943Z",
+        "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+        "bytes": 678481,
+        "archiveName": "seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+        "notes": "实际已冻结厂家原文，与模型原始来源URL/SHA/抓取UTC一致；此处仅同字节别名，不是再次HTTP抓取。PCB压缩包成员单独按ZIP闭包，不另造抓取时间；家族图不证明精确出货后缀。原厂权利保留，未推定其它材料许可。"
+      },
+      "archiveName": "seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "fetchedAt": "2026-12-01T20:46:11.787943Z",
+      "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+      "bytes": 678481,
+      "storedSha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+      "storedBytes": 678481,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/8a/8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd.zip"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-btb-plus-v11-kicad-archive",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-btb-plus-v11-kicad-archive",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+          "rawBodyBytes": 678481,
+          "sourceRecord": {
+            "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+            "fetchedAt": "2026-12-01T20:46:11.787943Z",
+            "archiveName": "seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+            "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+            "bytes": 678481
+          },
+          "origin": {
+            "kind": "owned-final-asset-full-source-body",
+            "source": "final/web/platform/assets/seeed-xiao-ips-147/plus-v11-kicad.zip",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/plus-v11-kicad.zip",
+            "note": "Source and KB archive aliases share bytes; not a new acquisition."
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/8a/8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd.zip"
+            },
+            "bodyDisposition": "REUSE_SAME_FINAL_DATA_OBJECT_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": false
+        },
+        "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+        "bytes": 678481,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/8a/8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd.zip"
+        },
+        "sourceRecord": {
+          "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+          "resolvedUrl": null,
+          "fetchedAt": "2026-12-01T20:46:11.787943Z",
+          "archiveName": "seeed-xiao-ips-147-plus-v11-kicad-archive-8a90aa5990a8.zip",
+          "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+          "bytes": 678481
+        },
+        "actualOrigin": {
+          "kind": "exact-model-dependency",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/plus-v11-kicad.zip",
+          "owned": "closure-inputs/web/platform/assets/seeed-xiao-ips-147/plus-v11-kicad.zip"
+        },
+        "ownedBody": "source-payload/8a/8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd.zip",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-btb-lbf-family-header-drawing",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-btb-lbf-family-header-drawing",
+        "title": "seeed-xiao-ips-147 lbf-family-header-drawing",
+        "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T00:41:40.444439Z",
+        "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+        "bytes": 505551,
+        "archiveName": "seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+        "notes": "实际已冻结厂家原文，与模型原始来源URL/SHA/抓取UTC一致；此处仅同字节别名，不是再次HTTP抓取。PCB压缩包成员单独按ZIP闭包，不另造抓取时间；家族图不证明精确出货后缀。原厂权利保留，未推定其它材料许可。"
+      },
+      "archiveName": "seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+      "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+      "fetchedAt": "2026-12-02T00:41:40.444439Z",
+      "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+      "bytes": 505551,
+      "storedSha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+      "storedBytes": 505551,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/43/433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386.pdf"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-btb-lbf-family-header-drawing",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+        "owner": "seeed-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "seeed-xiao-ips-147",
+          "sourceId": "round08-ips-btb-lbf-family-header-drawing",
+          "owner": "seeed-sources",
+          "path": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+          "rawBodyBytes": 505551,
+          "sourceRecord": {
+            "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+            "fetchedAt": "2026-12-02T00:41:40.444439Z",
+            "archiveName": "seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+            "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+            "bytes": 505551
+          },
+          "origin": {
+            "kind": "owned-final-asset-full-source-body",
+            "source": "final/web/platform/assets/seeed-xiao-ips-147/lbf-header-family.pdf",
+            "logicalPath": "web/platform/assets/seeed-xiao-ips-147/lbf-header-family.pdf",
+            "note": "Source and KB archive aliases share bytes; not a new acquisition."
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "seeed-sources",
+              "path": "objects/43/433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386.pdf"
+            },
+            "bodyDisposition": "REUSE_SAME_FINAL_DATA_OBJECT_NO_COPY"
+          },
+          "ownedBodySource": null,
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": false
+        },
+        "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+        "bytes": 505551,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/43/433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386.pdf"
+        },
+        "sourceRecord": {
+          "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+          "resolvedUrl": null,
+          "fetchedAt": "2026-12-02T00:41:40.444439Z",
+          "archiveName": "seeed-xiao-ips-147-lbf-family-header-drawing-433673de67b5.pdf",
+          "sha256": "433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386",
+          "bytes": 505551
+        },
+        "actualOrigin": {
+          "kind": "exact-model-dependency",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/lbf-header-family.pdf",
+          "owned": "closure-inputs/web/platform/assets/seeed-xiao-ips-147/lbf-header-family.pdf"
+        },
+        "ownedBody": "source-payload/43/433673de67b51d3931187a86e3d7e7d720682314812f2386c01e124238cf2386.pdf",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-147",
+      "sourceId": "round08-ips-skta-alps-skta-drawing-mirror",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-alps-skta-drawing-mirror-84014a402b8a.pdf",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-skta-alps-skta-drawing-mirror",
+        "title": "seeed-xiao-ips-147 alps-skta-drawing-mirror",
+        "url": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T23:24:05.545869Z",
+        "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+        "bytes": 174603,
+        "archiveName": "seeed-xiao-ips-147-alps-skta-drawing-mirror-84014a402b8a.pdf",
+        "notes": "实际已冻结厂家纸的经销商镜像，与模型原来源URL/SHA/抓取UTC一致；仅复用同字节别名，不再次HTTP抓取。形状细节是图纸约束下估算，不是厂家CAD。原厂权利保留，未推定其它原文许可。"
+      },
+      "archiveName": "seeed-xiao-ips-147-alps-skta-drawing-mirror-84014a402b8a.pdf",
+      "url": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+      "fetchedAt": "2026-12-01T23:24:05.545869Z",
+      "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+      "bytes": 174603,
+      "storedSha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+      "storedBytes": 174603,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/84/84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9.pdf"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "seeed-xiao-ips-147",
+        "sourceId": "round08-ips-skta-alps-skta-drawing-mirror",
+        "logicalPath": "docs/platform/research/sources/seeed-xiao-ips-147/seeed-xiao-ips-147-alps-skta-drawing-mirror-84014a402b8a.pdf",
+        "owner": "seeed-sources",
+        "operation": "append-source-alias-after-absence-guard",
+        "beforeEntryOrProposal": null,
+        "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+        "bytes": 174603,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/84/84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9.pdf"
+        },
+        "sourceRecord": {
+          "url": "https://www1.futureelectronics.com/doc/Alps%20Electric/SKTAAAE010.pdf",
+          "resolvedUrl": null,
+          "fetchedAt": "2026-12-01T23:24:05.545869Z",
+          "archiveName": "seeed-xiao-ips-147-alps-skta-drawing-mirror-84014a402b8a.pdf",
+          "sha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
+          "bytes": 174603
+        },
+        "actualOrigin": {
+          "kind": "exact-model-dependency",
+          "logicalPath": "web/platform/assets/seeed-xiao-ips-147/alps-skta-datasheet.pdf",
+          "owned": "closure-inputs/web/platform/assets/seeed-xiao-ips-147/alps-skta-datasheet.pdf"
+        },
+        "ownedBody": "source-payload/84/84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9.pdf",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-096",
+      "sourceId": "round04-native-cad-fetched",
+      "logicalArchiveAlias": "web/platform/assets/seeed-xiao-ips-096/source.stp",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": "seeed-sources",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round04-native-cad-fetched",
+        "title": "本轮测量使用的原厂CAD实际下载收据",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T06:52:12.848006Z",
+        "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+        "bytes": 25389959,
+        "archiveName": "source.stp",
+        "mediaType": "application/octet-stream",
+        "notes": "保留原始取得URL、时间与文件散列；archiveName是现有原文文件名。派生模型JSON与geometry散列仅位于独立事实值，不冒充原厂原文散列。"
+      },
+      "archiveName": "source.stp",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+      "fetchedAt": "2026-11-22T06:52:12.848006Z",
+      "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+      "bytes": 25389959,
+      "storedSha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+      "storedBytes": 25389959,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/63/63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495.stp"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/seeed-xiao-ips-096/source.stp",
+        "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+        "bytes": 25389959,
+        "mode": 420,
+        "storage": {
+          "module": "seeed-sources",
+          "path": "objects/63/63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495.stp"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-096",
+      "sourceId": "round08-ips-reference-1-jpg",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-096/seeed-xiao-ips-096-reference-1-jpg-a30282e2b31f.jpg",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-reference-1-jpg",
+        "title": "seeed-xiao-ips-096 reference-1-jpg",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+        "kind": "product-photo",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-11-22T07:00:03.951185Z",
+        "sha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+        "bytes": 661129,
+        "archiveName": "seeed-xiao-ips-096-reference-1-jpg-a30282e2b31f.jpg",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+        "mediaType": "image/jpeg"
+      },
+      "archiveName": "seeed-xiao-ips-096-reference-1-jpg-a30282e2b31f.jpg",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+      "fetchedAt": "2026-11-22T07:00:03.951185Z",
+      "sha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+      "bytes": 661129,
+      "storedSha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+      "storedBytes": 661129,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/a3/a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/seeed-xiao-ips-096/seeed-xiao-ips-096-reference-1-jpg-a30282e2b31f.jpg",
+        "sha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+        "bytes": 661129,
+        "mode": 420,
+        "storage": {
+          "module": "seeed-runtime",
+          "path": "objects/a3/a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6.jpg"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "seeed-xiao-ips-096",
+      "sourceId": "round08-ips-reference-2-png",
+      "logicalArchiveAlias": "docs/platform/research/sources/seeed-xiao-ips-096/seeed-xiao-ips-096-reference-2-png-77e59352ef06.png",
+      "logicalOwner": "seeed-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "round08-ips-reference-2-png",
+        "title": "seeed-xiao-ips-096 reference-2-png",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+        "kind": "product-photo",
+        "status": "fetched",
+        "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+        "fetchedAt": "2026-11-22T07:00:04.171991Z",
+        "sha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+        "bytes": 6427022,
+        "archiveName": "seeed-xiao-ips-096-reference-2-png-77e59352ef06.png",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+        "mediaType": "image/png"
+      },
+      "archiveName": "seeed-xiao-ips-096-reference-2-png-77e59352ef06.png",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+      "fetchedAt": "2026-11-22T07:00:04.171991Z",
+      "sha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+      "bytes": 6427022,
+      "storedSha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+      "storedBytes": 6427022,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/77/77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d.png"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/seeed-xiao-ips-096/seeed-xiao-ips-096-reference-2-png-77e59352ef06.png",
+        "sha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+        "bytes": 6427022,
+        "mode": 420,
+        "storage": {
+          "module": "seeed-runtime",
+          "path": "objects/77/77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d.png"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    }
+  ]
+}

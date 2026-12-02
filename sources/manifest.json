@@ -1498,12 +1498,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
-      "sha256": "00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5",
-      "bytes": 39568,
+      "sha256": "f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045",
+      "bytes": 42471,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/00/00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5.json"
+        "path": "objects/f9/f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045.json"
       },
       "migrationSource": {
         "sha256": "3b87fbda1db93949b338ef05ca0a636d6c3b6a5f1da6076b66387222e1715541",
@@ -1527,6 +1527,16 @@
             "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
           ],
           "firmwareAndElectricalPermissionsChanged": false
+        },
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
         }
       ]
     },
@@ -1749,12 +1759,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-147/model-plan.json",
-      "sha256": "0e1b588e12526612f2384063f10b1d28e2c4890529a9052ac897dfcf518a96cc",
-      "bytes": 72848,
+      "sha256": "3bb6ecae669dd09c84a8cc9e00092d5952bf238722fe2f1f8deabde934d1d746",
+      "bytes": 76670,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/0e/0e1b588e12526612f2384063f10b1d28e2c4890529a9052ac897dfcf518a96cc.json"
+        "path": "objects/3b/3bb6ecae669dd09c84a8cc9e00092d5952bf238722fe2f1f8deabde934d1d746.json"
       },
       "migrationSource": {
         "sha256": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
@@ -1787,6 +1797,16 @@
           "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
           "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "3bb6ecae669dd09c84a8cc9e00092d5952bf238722fe2f1f8deabde934d1d746",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
         }
       ]
     },
@@ -2130,6 +2150,11 @@
       "bytes": 7197
     },
     {
+      "path": "shared/source-archives-next10-seven-role.json",
+      "sha256": "3eabbfe05693d47d62b2fc5ebc8782a1da6ca7bdf60ed69095f07e60f4cc39da",
+      "bytes": 16561
+    },
+    {
       "path": "shared/source-archives-round07-final47.json",
       "sha256": "4b71d2a12dbb6723e15c9413b020b2ddcd687eec0dcbf227987b1f8532c0dd4e",
       "bytes": 295230
@@ -2145,9 +2170,9 @@
       "bytes": 14605
     },
     {
-      "path": "shared/source-archives-next10-seven-role.json",
-      "sha256": "3eabbfe05693d47d62b2fc5ebc8782a1da6ca7bdf60ed69095f07e60f4cc39da",
-      "bytes": 16561
+      "path": "shared/source-archives-round11-seven-role.json",
+      "sha256": "a56c0cde8c91d6aadf4e6b32540e0b7a7ed7bceecb6113868e3b7b4552e1dabc",
+      "bytes": 59080
     }
   ]
 }

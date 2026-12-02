@@ -1,0 +1,2701 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-xiao-ips-096",
+  "kind": "product",
+  "catalogId": "seeed-xiao-ips-096",
+  "title": "Seeed Studio XIAO 0.96\" IPS Display (ESP32-S3)",
+  "summary": "ESP32-S3R8 / XIAO ESP32-S3 Plus；0.96 英寸 80×160 IPS TFT LCD。已建立部分板级显示与输入适配。",
+  "summarySourceIds": [
+    "official-wiki"
+  ],
+  "updatedAt": "2026-12-02T15:14:38.936703Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "manufacturer": "Seeed Studio",
+    "sku": "100037468",
+    "family": {
+      "id": "seeed-xiao-display",
+      "name": "Seeed Studio XIAO 显示设备"
+    },
+    "scope": "exact catalog model / commercial edition",
+    "releaseDateBasis": "official-announcement"
+  },
+  "facts": [
+    {
+      "id": "processor",
+      "label": "主控与协处理器",
+      "value": {
+        "main": "ESP32-S3R8 / XIAO ESP32-S3 Plus"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "flash-memory",
+      "label": "主控 Flash",
+      "value": 16,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "容量单位 MB；不是协处理器 Flash。"
+    },
+    {
+      "id": "psram-memory",
+      "label": "主控 PSRAM",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "未查证容量保留未知，不按芯片系列猜测。"
+    },
+    {
+      "id": "display",
+      "label": "显示与触摸规格",
+      "value": {
+        "width": 80,
+        "height": 160,
+        "diagonalInches": 0.96,
+        "type": "IPS TFT LCD",
+        "interface": "SPI",
+        "colorBits": 16,
+        "touch": false
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki",
+        "panel-config"
+      ]
+    },
+    {
+      "id": "display-controller",
+      "label": "屏幕控制器 / 面板",
+      "value": {
+        "driver": "ST7789"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "panel-config"
+      ]
+    },
+    {
+      "id": "product-envelope",
+      "label": "官方外形尺寸",
+      "value": {
+        "width": 18.8,
+        "height": 43.6,
+        "depth": 10.6
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "不含支架展开后的额外深度。"
+    },
+    {
+      "id": "pins",
+      "label": "已查证的板载信号 / GPIO",
+      "value": {
+        "lcd": {
+          "cs": 3,
+          "dc": 4,
+          "sck": 7,
+          "mosi": 9,
+          "rst": 13,
+          "backlight": 12
+        },
+        "i2c": {
+          "sda": 5,
+          "scl": 6
+        },
+        "mic": {
+          "type": "PDM",
+          "clk": 1,
+          "data": 2
+        },
+        "imu": {
+          "type": "LSM6DS3",
+          "interrupt": 41
+        },
+        "batteryAdc": 10,
+        "buttons": {
+          "usr1": 43,
+          "usr2": 44
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki",
+        "board-config",
+        "chip-pinmap"
+      ],
+      "notes": "GPIO 是 ESP32 原生编号；XIAO D 编号已按官方 variant 映射。"
+    },
+    {
+      "id": "announcement-date",
+      "label": "官方发布公告日期",
+      "value": {
+        "date": "2026-09-15",
+        "precision": "day"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "launch-announcement"
+      ],
+      "notes": "用于本批优先级排序；公告日不等于每个地区的首发销售日，也不是 Wiki 最后更新日期。"
+    },
+    {
+      "id": "round04-derived-model-mechanical-review",
+      "label": "派生模型产物绑定与本轮机械检查范围",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-xiao-ips-096/model.json",
+        "geometryUrl": "./assets/seeed-xiao-ips-096/geometry.bin",
+        "modelSha256": "8fe82d80aba4c05d9e703c0789c848117d991af10e5f716c75147240937ed4ac",
+        "geometrySha256": "044331242e316200e38c8b3ffefc3cb93c4083d4f368de4260b9fc253c4b3f39",
+        "mechanicalReview": {
+          "scope": "physical-AA-and-visible-screen-plane-only",
+          "basis": "frozen-source-comparison-and-actual-artifact-hashes",
+          "frozenCommits": [
+            "ba21d6d7"
+          ],
+          "sourceIds": [
+            "official-model",
+            "round04-lcd-datasheet"
+          ],
+          "factsUsed": {
+            "activeAreaMm": [
+              10.8,
+              21.7
+            ],
+            "pixelPitchMm": [
+              0.135,
+              0.1356
+            ],
+            "pixelCount": [
+              80,
+              160
+            ],
+            "framebufferFrontMm": 5.360000000000001,
+            "nativeFrontMm": 5.340000000000002,
+            "renderOffsetMm": 0.019999999999999574,
+            "sourcePdfSha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef"
+          },
+          "primarySourceCheck": {
+            "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+            "sha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef",
+            "receiptPath": "docs/platform/evidence/seeed-ips096-aa-20261202/ips096-lcd-source-receipt.json"
+          },
+          "evidence": [
+            {
+              "path": "docs/platform/evidence/seeed-ips096-aa-20261202/ips096-source-registration.json",
+              "sha256": "4396f0a9f442fcd6c32bd32efbde2fcdb833accf8a38caa90b4fa091dde5e98a"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-ips096-aa-20261202/ips096-node-checks.json",
+              "sha256": "80a5b69b84c487b2f7a2efba955fa8af63ca1c1143d947497c84b63f19340787"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-ips096-aa-20261202/ips096-browser-checks.json",
+              "sha256": "1ac06b14ede0fd1085c9486e2e3cac4b77d2a2a958feea3a1752914769c43a61"
+            }
+          ],
+          "limits": [
+            "原生约2mm后层身份/支撑接触仍未核实",
+            "完整封装/支撑/实体接口与整板同视角叠合仍待核",
+            "绘制偏移不是制造装配公差；未新增电气/固件测试"
+          ],
+          "status": "partial-subtask-source-checked-whole-assembly-unverified"
+        }
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "official-model",
+        "round04-lcd-datasheet",
+        "round04-lcd-datasheet-fetched",
+        "round04-native-cad-fetched"
+      ],
+      "method": "按已冻结证据逐项比较原厂CAD/机械图与实际framebuffer承载面；复用原数值、Node与真实WebGL验收结果，并对当前已采用model.json及geometry.bin实际字节计算SHA-256。此条是派生模型检查事实，原始下载信息另存sources，原始asset条目恢复不变。",
+      "uncertainty": "仅限mechanicalReview.scope与limits所列的显示面子任务；绘制偏移不是制造公差，未知后层/支撑/精确AA及商业SKU隐藏版次差异继续保持未知，不新增固件或电气认证。",
+      "notes": "原unknown/collectionNotes中提到的mechanicalReview现由本事实value.mechanicalReview承载；不再附于原厂raw asset。"
+    },
+    {
+      "id": "round08-ips-current-frozen-model-mechanical-review",
+      "label": "本轮IPS最终模型、原生PCB与只读观察口的来源绑定",
+      "value": {
+        "artifactRole": "locally-derived-preview-binding-not-manufacturer-raw",
+        "currentBindingScope": "Round08 final seeed-xiao-ips-096 frozen after; all old derived binding facts remain verbatim historical prefix.",
+        "modelSha256": "0107f0997bf7639c5f2a3191f50963e4de161f43ffa493b7580713c6314153e9",
+        "geometrySha256": "4dc642cbc706957e5819eb10fe9387b62c5f347d146ceb7b4fa626f896b39f88",
+        "modelPlanSha256": "00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5",
+        "sourceManifestSha256": "d393bf9e732547a9345588d7d4d30a735422ef6fc100abda6de9f61bfe4dd885",
+        "sourceArtifacts": [
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/model.json",
+            "file": "model.json",
+            "sha256": "0107f0997bf7639c5f2a3191f50963e4de161f43ffa493b7580713c6314153e9",
+            "bytes": 50089,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/model.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/source.stp",
+            "file": "source.stp",
+            "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+            "bytes": 25389959,
+            "role": "manufacturer-raw-original",
+            "url": "./assets/seeed-xiao-ips-096/source.stp"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/reference-1.jpg",
+            "file": "reference-1.jpg",
+            "sha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+            "bytes": 661129,
+            "role": "manufacturer-raw-original",
+            "url": "./assets/seeed-xiao-ips-096/reference-1.jpg"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/reference-2.png",
+            "file": "reference-2.png",
+            "sha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+            "bytes": 6427022,
+            "role": "manufacturer-raw-original",
+            "url": "./assets/seeed-xiao-ips-096/reference-2.png"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/geometry.bin",
+            "file": "geometry.bin",
+            "sha256": "4dc642cbc706957e5819eb10fe9387b62c5f347d146ceb7b4fa626f896b39f88",
+            "bytes": 3987648,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/geometry.bin"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/SOURCE-RIGHTS.txt",
+            "file": "SOURCE-RIGHTS.txt",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648,
+            "role": "source-rights-note",
+            "url": "./assets/seeed-xiao-ips-096/SOURCE-RIGHTS.txt"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
+            "file": "model-plan.json",
+            "sha256": "00a7cbd973bed9c10000914df9ed422305f628636acf91f0eb0bb265425997b5",
+            "bytes": 39568,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/model-plan.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/source-manifest.json",
+            "file": "source-manifest.json",
+            "sha256": "d393bf9e732547a9345588d7d4d30a735422ef6fc100abda6de9f61bfe4dd885",
+            "bytes": 2995,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/source-manifest.json"
+          }
+        ],
+        "observablePorts": [
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "components-cbcbcb",
+            "positionMm": [
+              -1.0524914273446484e-13,
+              22.662937582065823,
+              -2.135000000000001
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+            "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "battery",
+            "type": "JST-PH-2",
+            "parentPart": "components-fff2d9",
+            "positionMm": [
+              -6.210000100179492,
+              -10.500000000000021,
+              -2.540000018325885
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+            "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "front-contact-pads",
+            "type": "Solder-Pads",
+            "parentPart": "pcb-front-contact-pads-native",
+            "positionMm": [
+              0.0,
+              -16.5,
+              1.795
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -4.0,
+                -16.5,
+                1.795
+              ],
+              [
+                -2.0,
+                -16.5,
+                1.795
+              ],
+              [
+                0.0,
+                -16.5,
+                1.795
+              ],
+              [
+                2.0,
+                -16.5,
+                1.795
+              ],
+              [
+                4.0,
+                -16.5,
+                1.795
+              ]
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+            "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-1-jpg",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-1-jpg",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "back-contact-pads",
+            "type": "Solder-Pads",
+            "parentPart": "pcb-back-contact-pads-native",
+            "positionMm": [
+              -1.0,
+              -18.5,
+              0.205
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -3.0,
+                -18.5,
+                0.205
+              ],
+              [
+                -1.0,
+                -18.5,
+                0.205
+              ],
+              [
+                1.0,
+                -18.5,
+                0.205
+              ],
+              [
+                3.0,
+                -18.5,
+                0.205
+              ]
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+            "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-1-jpg",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-1-jpg",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          }
+        ],
+        "screenPresentation": {
+          "bodySizeMm": [
+            18.952700000000466,
+            43.652950100000005,
+            10.680000026043954
+          ],
+          "screen": {
+            "sizeMm": [
+              10.8,
+              21.7
+            ],
+            "positionMm": [
+              0.0,
+              8.399999999999999,
+              5.360000000000001
+            ],
+            "basis": "independent-manufacturer-LCD-AA-and-native-CAD-registration",
+            "sourceIds": [
+              "official-cad",
+              "ips096-official-datasheet"
+            ],
+            "notes": "0096A001 datasheetp4/p10 specifies10.80x21.70mm AA and80x160 pixels with0.135x0.1356mm pixel pitch. Physical pixels are not square. Runtime framebuffer fills the actual AA without changing framebuffer resolution or source CAD. Native front plane plus0.02mm render offset. Native2mm rear layer1177 is outside the datasheet1.5mm module thickness and remains an unresolved CAD layering issue; no whole stack certification."
+          },
+          "inspectionGroups": [
+            {
+              "id": "display",
+              "parts": [
+                "display-1177",
+                "display-1178",
+                "display-1179",
+                "live-display"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                19.643827545000004
+              ],
+              "sourceIds": [
+                "official-cad"
+              ],
+              "notes": "ActualLCD source solids and framebuffer lifted together; native PCB silkscreen stays on its PCB. Separation is a viewer convention, not physical motion."
+            }
+          ]
+        },
+        "nativeSilkscreenCarriers": [
+          {
+            "part": "display-1649",
+            "role": "silkscreen",
+            "sourceIds": [
+              "round04-native-cad-fetched"
+            ],
+            "modelSourceIds": [
+              "official-cad"
+            ],
+            "boundsMm": [
+              [
+                -6.724999904632568,
+                -7.074999809265137,
+                1.8300000429153442
+              ],
+              [
+                6.724999904632568,
+                21.0,
+                1.8300000429153442
+              ]
+            ],
+            "basis": "manufacturer-XCAF-named-PCB-silkscreen-exact-topology-fingerprint"
+          }
+        ],
+        "mechanicalReview": {
+          "scope": "仅恢复9个原生实心接触焊盘：正5背4，不是通孔/环孔；135个自身pad中只恢复已证实9个，不宣称其余与模块374个pad完成。",
+          "finalStageLimits": [
+            "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+          ],
+          "nativeSourceRegistration": {
+            "schemaVersion": 1,
+            "productId": "seeed-xiao-ips-096",
+            "sourceCADsha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+            "sourceMatrixRows": [
+              [
+                -1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -21.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0,
+                1.755
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "ownPadLeafPath": [
+              {
+                "instance": "0.96 Inch Display for XIAO ESP32-S3 Plus v0",
+                "definition": "0.96 Inch Display for XIAO ESP32-S3 Plus v0"
+              },
+              {
+                "instance": "0.96 Inch Display for XIAO ESP32-S3 Plus_pad:1",
+                "definition": "0.96 Inch Display for XIAO ESP32-S3 Plus_pad"
+              }
+            ],
+            "sourceAuditSha256": "9d48cabeb9bce6c8155ce990a02646e91743bb80a92c59513058f849616944a5",
+            "nativeSelectedPads": [
+              {
+                "sourceComponent": 1186,
+                "boundsMm": [
+                  [
+                    -0.6,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    0.6,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "6b8815664b034fb2f6b5742f05d698fbe1f8144b8e03e3972eae54e9dba6937f",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1188,
+                "boundsMm": [
+                  [
+                    1.4,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    2.6,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "dcccd3d848df86f74eed3e4cbb294b81c5d845506139e1109e08a941bf801b88",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1190,
+                "boundsMm": [
+                  [
+                    3.4,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    4.6,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "bf3c490800778ae4ecdf0301f7b29c83b9a096adebd4bff9add7d3ffe6070c55",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1195,
+                "boundsMm": [
+                  [
+                    -3.6,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    -2.4,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "0fdd771fa639fc41e016bc8bb38cd61e92636b689e52cd5accc05df7c6337f4f",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1198,
+                "boundsMm": [
+                  [
+                    -1.6,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    -0.4,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "357cd38f8039d1c96c43df1d1074f0315f2d2446a4862e90957f885f1312137e",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1239,
+                "boundsMm": [
+                  [
+                    0.4,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    1.6,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "87649e2eb4eaf2721d1a04cceb69259ee6c3944170fea93901319f69333b2889",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1251,
+                "boundsMm": [
+                  [
+                    -4.6,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    -3.4,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "87d95afa18f2788a336a0e0e22e6856dbc49e686ca86ada1d60c342ed80023bc",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1268,
+                "boundsMm": [
+                  [
+                    2.4,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    3.6,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "58aea5f76c3a4ea73145daa3684799a7f9df58abc7247273344310b7aedc7a67",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1282,
+                "boundsMm": [
+                  [
+                    -2.6,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    -1.4,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "c75c72d69670529d83cf2f1531d16123244c23fac6ec8daf2904422480105ee9",
+                "alreadyPreservedInModel": false
+              }
+            ],
+            "actualAddedParts": [
+              {
+                "name": "pcb-front-contact-pads-native",
+                "sourceComponents": [
+                  1251,
+                  1282,
+                  1186,
+                  1188,
+                  1190
+                ],
+                "actualPadFaceSamplesMm": [
+                  [
+                    -4.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    -2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    0.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    4.0,
+                    -16.5,
+                    1.795
+                  ]
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "vertexCount": 6240,
+                "boundsMm": [
+                  [
+                    -4.5997314453125,
+                    -17.099933624267578,
+                    1.7549999952316284
+                  ],
+                  [
+                    4.599999904632568,
+                    -15.900067329406738,
+                    1.7949999570846558
+                  ]
+                ]
+              },
+              {
+                "name": "pcb-back-contact-pads-native",
+                "sourceComponents": [
+                  1195,
+                  1198,
+                  1239,
+                  1268
+                ],
+                "actualPadFaceSamplesMm": [
+                  [
+                    -3.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    -1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    3.0,
+                    -18.5,
+                    0.205
+                  ]
+                ],
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "vertexCount": 4992,
+                "boundsMm": [
+                  [
+                    -3.5997314453125,
+                    -19.099933624267578,
+                    0.20499999821186066
+                  ],
+                  [
+                    3.5999999046325684,
+                    -17.900066375732422,
+                    0.24500000476837158
+                  ]
+                ]
+              }
+            ],
+            "actualAddedAnchors": [
+              {
+                "id": "front-contact-pads",
+                "type": "Solder-Pads",
+                "parentPart": "pcb-front-contact-pads-native",
+                "positionMm": [
+                  0.0,
+                  -16.5,
+                  1.795
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "tangent": [
+                  1,
+                  0,
+                  0
+                ],
+                "mouthViewSamplesMm": [
+                  [
+                    -4.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    -2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    0.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    4.0,
+                    -16.5,
+                    1.795
+                  ]
+                ],
+                "sourceIds": [
+                  "official-cad",
+                  "reference-1-jpg",
+                  "reference-2-png"
+                ],
+                "allowConnections": false,
+                "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+                "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+              },
+              {
+                "id": "back-contact-pads",
+                "type": "Solder-Pads",
+                "parentPart": "pcb-back-contact-pads-native",
+                "positionMm": [
+                  -1.0,
+                  -18.5,
+                  0.205
+                ],
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "tangent": [
+                  1,
+                  0,
+                  0
+                ],
+                "mouthViewSamplesMm": [
+                  [
+                    -3.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    -1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    3.0,
+                    -18.5,
+                    0.205
+                  ]
+                ],
+                "sourceIds": [
+                  "official-cad",
+                  "reference-1-jpg",
+                  "reference-2-png"
+                ],
+                "allowConnections": false,
+                "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+                "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+              }
+            ],
+            "oldGeometryBytes": 3718080,
+            "oldGeometrySha256": "044331242e316200e38c8b3ffefc3cb93c4083d4f368de4260b9fc253c4b3f39",
+            "newGeometryBytes": 3987648,
+            "oldTwoAnchorsExact": true,
+            "nativePadBodyDiameterMm": 1.2,
+            "nativeModeledThicknessMm": 0.04,
+            "filledPadsNotAnnuli": true,
+            "sourceUTCAndCalendarValidatedCount": 4,
+            "noNewFetchTimestampClaimed": true,
+            "unrestoredOwnPadCount": 126,
+            "unrestoredOtherModulePadCount": 374,
+            "limits": [
+              "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+            ]
+          },
+          "sourceAndPreviewNominalThicknessNotManufacturingMetrology": true,
+          "physicalPixelDepthAndCompleteStackUnknown": true,
+          "priorAARearLayerLimitsRemainHistoricalAndUnresolved": true,
+          "wholeAssemblyNotCertified": true
+        },
+        "frozenModelEvidence": {
+          "commit": "d87ea6b53d5bc91ec320fba8e82901bc914b084a",
+          "planPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/change-plan.json",
+          "planSha256": "db9dd671557218548ea0362f6536577b3442caa1df8b3ee4b0e62a2212f24258",
+          "originalNumericPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/numeric-validation.json.gz",
+          "originalNumericSha256": "4b393d55a1f1d9f94098170dc11ef8cf45d61822df7621644d46deb1b3f4cfcc",
+          "originalBrowserPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/browser-validation.json.gz",
+          "originalBrowserSha256": "d973e74c900b2740162f21210fa7e606f37edd0d8812492e2cf672e6de541480",
+          "sourceRegistrationPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/source-registration.json",
+          "sourceRegistrationSha256": "0ccf0c986430c7ae7fc1b11fb719f78d2c3de9d7cbc8254a47406eac0bbfef89",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "7c3fe54697dc1979320d9e510c27f205ae0a8ca4b958522560cbf936b1831ef5",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08"
+          },
+          "numericSummary": [
+            {
+              "state": "before",
+              "fixedNativePadSurfaceRays": 72,
+              "actualNativePadSurfaceHits": 0,
+              "actualExplicitPadFocusPoints": 9,
+              "finiteViews": 0,
+              "finiteClear": 0,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            },
+            {
+              "state": "after",
+              "fixedNativePadSurfaceRays": 72,
+              "actualNativePadSurfaceHits": 72,
+              "actualExplicitPadFocusPoints": 9,
+              "finiteViews": 12,
+              "finiteClear": 12,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            }
+          ],
+          "browserSummary": [
+            {
+              "state": "before",
+              "fixedNativePadSurfaceRays": 72,
+              "actualNativePadSurfaceHits": 0,
+              "actualExplicitPadFocusPoints": 9,
+              "finiteViews": 0,
+              "finiteClear": 0,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            },
+            {
+              "state": "after",
+              "fixedNativePadSurfaceRays": 72,
+              "actualNativePadSurfaceHits": 72,
+              "actualExplicitPadFocusPoints": 9,
+              "finiteViews": 12,
+              "finiteClear": 12,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            }
+          ],
+          "browserWasNotRerunForKnowledge": true,
+          "rendererCondition": {
+            "measuredRendererSha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "measuredPhysicalSource": "own fixed seeed-plus-source507 snapshot",
+            "publication528NotMeasuredOrResigned": true
+          },
+          "chain": [
+            {
+              "commit": "05d4d5bcd0eb1131cc04ac688a52ff16f685fc64",
+              "planPath": "docs/platform/evidence/seeed-ips096-pcb-silkscreen-carrier-20261202/change-plan.json",
+              "planSha256": "d0334c420660bc1504d081ca6d58237bd6966457ad9941767a391dc3bb1a6505",
+              "modelBeforeSha256": "8fe82d80aba4c05d9e703c0789c848117d991af10e5f716c75147240937ed4ac",
+              "modelAfterSha256": "9810fe91c7f7c9971ecc2f7fcd54151a16437f0db4e96c05f6d7a61263ff4b2d",
+              "publicManifestPath": "docs/platform/evidence/seeed-ips096-pcb-silkscreen-carrier-20261202/public-evidence-manifest.json",
+              "publicManifestSha256": "5b571b050b715eaab9eb48a8fdd6f21aee8a7e56a26c6bd3cec41ce9f2493844"
+            },
+            {
+              "commit": "d87ea6b53d5bc91ec320fba8e82901bc914b084a",
+              "planPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/change-plan.json",
+              "planSha256": "db9dd671557218548ea0362f6536577b3442caa1df8b3ee4b0e62a2212f24258",
+              "modelBeforeSha256": "9810fe91c7f7c9971ecc2f7fcd54151a16437f0db4e96c05f6d7a61263ff4b2d",
+              "modelAfterSha256": "0107f0997bf7639c5f2a3191f50963e4de161f43ffa493b7580713c6314153e9",
+              "publicManifestPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/public-evidence-manifest.json",
+              "publicManifestSha256": "f8afa64ae32d5d4cdc6d5fff8471cf4378f9f4235aec2c2fbcdbbe407a43e864"
+            }
+          ]
+        },
+        "sameSourceAssertions": {
+          "sourceReceipts": [
+            {
+              "modelSourceId": "official-cad",
+              "knowledgeSourceId": "round04-native-cad-fetched",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+              "modelReceiptFetchedAt": "2026-11-22T06:52:12.848006Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T06:52:12.848006Z",
+              "sameRawSha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+              "sourceRecordCanonicalSha256": "ca7a76779f47df582c509b31711491dd2b48e1f57e0c06e49a79b1b86748ff10",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "reference-1-jpg",
+              "knowledgeSourceId": "round08-ips-reference-1-jpg",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+              "modelReceiptFetchedAt": "2026-11-22T07:00:03.951185Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T07:00:03.951185Z",
+              "sameRawSha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+              "sourceRecordCanonicalSha256": "029b5417be228b1d0eb1e2105a291aae7f8fd7b96f0467887eff5461243655cf",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "reference-2-png",
+              "knowledgeSourceId": "round08-ips-reference-2-png",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+              "modelReceiptFetchedAt": "2026-11-22T07:00:04.171991Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T07:00:04.171991Z",
+              "sameRawSha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+              "sourceRecordCanonicalSha256": "475415e80571dc29a9851bb435ec6183c3b211dbea58af584a9bbca75afe0bda",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "official-specification",
+              "knowledgeSourceId": "round08-ips-official-specification",
+              "relationship": "linked-exact-URL-no-new-fetch",
+              "modelSourceURL": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+              "knowledgeSourceURL": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+              "modelReceiptFetchedAt": null,
+              "knowledgeReceiptFetchedAt": null,
+              "sameRawSha256": null,
+              "sourceRecordCanonicalSha256": "29b2637e4313daf497704b2dac9e75766bdf219f5a04891a96c1bf45fc6d46c7",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "ips096-official-datasheet",
+              "knowledgeSourceId": "round04-lcd-datasheet-fetched",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T16:45:13.437691Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T16:45:13.437691Z",
+              "sameRawSha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef",
+              "sourceRecordCanonicalSha256": "5e1980d5513237fcf213ab27d8ffea1689326f03aaa8acea43c064b0a4689e03",
+              "newSourceAppended": false
+            }
+          ],
+          "actualAllArtifactsMatchFinalFrozenModel": true,
+          "extractedPCBNotIndependentHTTPReceipt": true,
+          "historicalFactIds": [
+            "processor",
+            "flash-memory",
+            "psram-memory",
+            "display",
+            "display-controller",
+            "product-envelope",
+            "pins",
+            "announcement-date",
+            "round04-derived-model-mechanical-review"
+          ],
+          "rawAssetsAndOldSourcesFactsRuntimePreserved": true
+        },
+        "wholeProductMechanicalComplete": false,
+        "firmwareSupportAdded": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "round04-native-cad-fetched",
+        "round08-ips-reference-1-jpg",
+        "round08-ips-reference-2-png",
+        "round08-ips-official-specification",
+        "round04-lcd-datasheet-fetched"
+      ],
+      "method": "固定提交读取丝印载体与本SKU最终原生焊盘/通孔修复；按真实模型全部artifact、屏幕presentation、全部观察口位置/法向/显式采样与readonly逐项绑定。复用原Node/WebGL收据，不重跑或改签旧GPU；原raw assets/facts/sources/UTC/runtime保持前缀原样。",
+      "uncertainty": "仅恢复9个原生实心接触焊盘：正5背4，不是通孔/环孔；135个自身pad中只恢复已证实9个，不宣称其余与模块374个pad完成。 原始CAD铜厚/阻焊层与KiCad名义值差异保留，渲染微偏移不是制造公差；完整层叠、物理像素深度、隐藏内部及具体出货版次仍未知。模型观察不增加插合、电气或固件支持。"
+    },
+    {
+      "id": "ips096-native-rf-current-model-mechanical-review-20261202",
+      "label": "IPS096原生RF恢复后的当前模型与全部只读口绑定",
+      "value": {
+        "artifactRole": "locally-derived-preview-binding-not-manufacturer-raw",
+        "currentBindingScope": "Independent RF stage after exact8c455d1b IPS096 KG after; all prior facts remain historical verbatim.",
+        "modelSha256": "64ed3170453977b8ff266a6f293c45e60e9d3832c6543f7b0620dfadc0fdc36d",
+        "geometrySha256": "d89cabdac2339574b2d94263e26137030755b3125bfff4f7782c9cc0659fd714",
+        "modelPlanSha256": "f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045",
+        "sourceManifestSha256": "d393bf9e732547a9345588d7d4d30a735422ef6fc100abda6de9f61bfe4dd885",
+        "sourceArtifacts": [
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/model.json",
+            "file": "model.json",
+            "sha256": "64ed3170453977b8ff266a6f293c45e60e9d3832c6543f7b0620dfadc0fdc36d",
+            "bytes": 55012,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/model.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/source.stp",
+            "file": "source.stp",
+            "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+            "bytes": 25389959,
+            "role": "manufacturer-raw-original",
+            "url": "./assets/seeed-xiao-ips-096/source.stp"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/reference-1.jpg",
+            "file": "reference-1.jpg",
+            "sha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+            "bytes": 661129,
+            "role": "manufacturer-raw-original",
+            "url": "./assets/seeed-xiao-ips-096/reference-1.jpg"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/reference-2.png",
+            "file": "reference-2.png",
+            "sha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+            "bytes": 6427022,
+            "role": "manufacturer-raw-original",
+            "url": "./assets/seeed-xiao-ips-096/reference-2.png"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/geometry.bin",
+            "file": "geometry.bin",
+            "sha256": "d89cabdac2339574b2d94263e26137030755b3125bfff4f7782c9cc0659fd714",
+            "bytes": 5143824,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/geometry.bin"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/SOURCE-RIGHTS.txt",
+            "file": "SOURCE-RIGHTS.txt",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648,
+            "role": "source-rights-note",
+            "url": "./assets/seeed-xiao-ips-096/SOURCE-RIGHTS.txt"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/model-plan.json",
+            "file": "model-plan.json",
+            "sha256": "f9725dea92516761aa467c54c53509071b063a12fe1cbbc659cfd14a8c816045",
+            "bytes": 42471,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/model-plan.json"
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-ips-096/source-manifest.json",
+            "file": "source-manifest.json",
+            "sha256": "d393bf9e732547a9345588d7d4d30a735422ef6fc100abda6de9f61bfe4dd885",
+            "bytes": 2995,
+            "role": "locally-derived-preview-not-manufacturer-raw",
+            "url": "./assets/seeed-xiao-ips-096/source-manifest.json"
+          }
+        ],
+        "observablePorts": [
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "components-cbcbcb",
+            "positionMm": [
+              -1.0524914273446484e-13,
+              22.662937582065823,
+              -2.135000000000001
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+            "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "battery",
+            "type": "JST-PH-2",
+            "parentPart": "components-fff2d9",
+            "positionMm": [
+              -6.210000100179492,
+              -10.500000000000021,
+              -2.540000018325885
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-bounds-and-official-photo-direction",
+            "notes": "Source CAD connector body extremum with source photo outward direction. Port lip center/inset is draft pending close-up insertion; pin1, hidden depth and mating not certified.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "front-contact-pads",
+            "type": "Solder-Pads",
+            "parentPart": "pcb-front-contact-pads-native",
+            "positionMm": [
+              0.0,
+              -16.5,
+              1.795
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -4.0,
+                -16.5,
+                1.795
+              ],
+              [
+                -2.0,
+                -16.5,
+                1.795
+              ],
+              [
+                0.0,
+                -16.5,
+                1.795
+              ],
+              [
+                2.0,
+                -16.5,
+                1.795
+              ],
+              [
+                4.0,
+                -16.5,
+                1.795
+              ]
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+            "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-1-jpg",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-1-jpg",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "back-contact-pads",
+            "type": "Solder-Pads",
+            "parentPart": "pcb-back-contact-pads-native",
+            "positionMm": [
+              -1.0,
+              -18.5,
+              0.205
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -3.0,
+                -18.5,
+                0.205
+              ],
+              [
+                -1.0,
+                -18.5,
+                0.205
+              ],
+              [
+                1.0,
+                -18.5,
+                0.205
+              ],
+              [
+                3.0,
+                -18.5,
+                0.205
+              ]
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+            "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-1-jpg",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-1-jpg",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "rf-antenna",
+            "type": "RF-Coax",
+            "parentPart": "xiao-rf-native",
+            "positionMm": [
+              4.78,
+              1.7089500000000015,
+              -2.240212775233
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                5.634588567572941,
+                2.0629321749377096,
+                -2.240212775233
+              ],
+              [
+                5.133982174937708,
+                2.563538567572942,
+                -2.240212775233
+              ],
+              [
+                4.426017825062292,
+                2.563538567572942,
+                -2.240212775233
+              ],
+              [
+                3.92541143242706,
+                2.0629321749377096,
+                -2.240212775233
+              ],
+              [
+                3.92541143242706,
+                1.3549678250622936,
+                -2.240212775233
+              ],
+              [
+                4.426017825062292,
+                0.8543614324270614,
+                -2.240212775233
+              ],
+              [
+                5.133982174937708,
+                0.8543614324270613,
+                -2.240212775233
+              ],
+              [
+                5.634588567572941,
+                1.354967825062293,
+                -2.240212775233
+              ]
+            ],
+            "allowConnections": false,
+            "basis": "ownSKU-native-original-placed-CAD-and-ownPhoto-populated-unplugged-socket",
+            "notes": "OwnSKU manufacturer STEP original placed MICRO-RFB01-S00-02/H00-02/T00-03 three solids62/69/18faces retained; no EE or otherproduct U.FL reference geometry. Ownoverviewphoto shows a populated unplugged circular RFsocket leftofBTB below the module shield; photo cannot prove everyshipment exactMICRO-RFB01 MPN/revision. Original source placement/matrix andall3solids preserved; silvergray uniform material is a visualestimate, not measuredmetal/insulator optics. Actual outer shell face17 defines mouthplane, radius.925mm eight sourceface-classified annular samples; normal-Z. No cable, antenna, optional batteryplug, SDcard or duplicate socket is added. Observation-only/no pins/connections/RFperformance/firmware or wholeassembly certification. Own096 sourcePCBversion, existing AA10.8x21.7 and unresolved2mm rear layer/support depth retained. Original mouth [4.78,1.70895,-2.240212775233] is independently read from this096 face17; no147 pose transfer.",
+            "modelSourceIds": [
+              "official-cad",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "round08-ips-reference-2-png"
+            ],
+            "readonly": true
+          }
+        ],
+        "screenPresentation": {
+          "bodySizeMm": [
+            18.952700000000466,
+            43.652950100000005,
+            10.680000026043954
+          ],
+          "screen": {
+            "sizeMm": [
+              10.8,
+              21.7
+            ],
+            "positionMm": [
+              0.0,
+              8.399999999999999,
+              5.360000000000001
+            ],
+            "basis": "independent-manufacturer-LCD-AA-and-native-CAD-registration",
+            "sourceIds": [
+              "official-cad",
+              "ips096-official-datasheet"
+            ],
+            "notes": "0096A001 datasheetp4/p10 specifies10.80x21.70mm AA and80x160 pixels with0.135x0.1356mm pixel pitch. Physical pixels are not square. Runtime framebuffer fills the actual AA without changing framebuffer resolution or source CAD. Native front plane plus0.02mm render offset. Native2mm rear layer1177 is outside the datasheet1.5mm module thickness and remains an unresolved CAD layering issue; no whole stack certification."
+          },
+          "inspectionGroups": [
+            {
+              "id": "display",
+              "parts": [
+                "display-1177",
+                "display-1178",
+                "display-1179",
+                "live-display"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                19.643827545000004
+              ],
+              "sourceIds": [
+                "official-cad"
+              ],
+              "notes": "ActualLCD source solids and framebuffer lifted together; native PCB silkscreen stays on its PCB. Separation is a viewer convention, not physical motion."
+            }
+          ]
+        },
+        "nativeSilkscreenCarriers": [
+          {
+            "part": "display-1649",
+            "role": "silkscreen",
+            "sourceIds": [
+              "round04-native-cad-fetched"
+            ],
+            "modelSourceIds": [
+              "official-cad"
+            ],
+            "boundsMm": [
+              [
+                -6.724999904632568,
+                -7.074999809265137,
+                1.8300000429153442
+              ],
+              [
+                6.724999904632568,
+                21.0,
+                1.8300000429153442
+              ]
+            ],
+            "basis": "manufacturer-XCAF-named-PCB-silkscreen-exact-topology-fingerprint"
+          }
+        ],
+        "mechanicalReview": {
+          "scope": "当前层绑定8实际资产/5只读观察口：原9个接触焊盘/丝印/AA保持，新增自身原装配RF三实体；此前pad-only scope只属于原历史事实，不升级为整机完成。",
+          "finalStageLimits": [
+            "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion.",
+            "OwnSKU manufacturer STEP original placed MICRO-RFB01-S00-02/H00-02/T00-03 three solids62/69/18faces retained; no EE or otherproduct U.FL reference geometry. Ownoverviewphoto shows a populated unplugged circular RFsocket leftofBTB below the module shield; photo cannot prove everyshipment exactMICRO-RFB01 MPN/revision. Original source placement/matrix andall3solids preserved; silvergray uniform material is a visualestimate, not measuredmetal/insulator optics. Actual outer shell face17 defines mouthplane, radius.925mm eight sourceface-classified annular samples; normal-Z. No cable, antenna, optional batteryplug, SDcard or duplicate socket is added. Observation-only/no pins/connections/RFperformance/firmware or wholeassembly certification. Own096 sourcePCBversion, existing AA10.8x21.7 and unresolved2mm rear layer/support depth retained. Original mouth [4.78,1.70895,-2.240212775233] is independently read from this096 face17; no147 pose transfer."
+          ],
+          "nativeSourceRegistration": {
+            "schemaVersion": 1,
+            "productId": "seeed-xiao-ips-096",
+            "sourceCADsha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+            "sourceMatrixRows": [
+              [
+                -1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -21.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0,
+                1.755
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "ownPadLeafPath": [
+              {
+                "instance": "0.96 Inch Display for XIAO ESP32-S3 Plus v0",
+                "definition": "0.96 Inch Display for XIAO ESP32-S3 Plus v0"
+              },
+              {
+                "instance": "0.96 Inch Display for XIAO ESP32-S3 Plus_pad:1",
+                "definition": "0.96 Inch Display for XIAO ESP32-S3 Plus_pad"
+              }
+            ],
+            "sourceAuditSha256": "9d48cabeb9bce6c8155ce990a02646e91743bb80a92c59513058f849616944a5",
+            "nativeSelectedPads": [
+              {
+                "sourceComponent": 1186,
+                "boundsMm": [
+                  [
+                    -0.6,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    0.6,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "6b8815664b034fb2f6b5742f05d698fbe1f8144b8e03e3972eae54e9dba6937f",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1188,
+                "boundsMm": [
+                  [
+                    1.4,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    2.6,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "dcccd3d848df86f74eed3e4cbb294b81c5d845506139e1109e08a941bf801b88",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1190,
+                "boundsMm": [
+                  [
+                    3.4,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    4.6,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "bf3c490800778ae4ecdf0301f7b29c83b9a096adebd4bff9add7d3ffe6070c55",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1195,
+                "boundsMm": [
+                  [
+                    -3.6,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    -2.4,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "0fdd771fa639fc41e016bc8bb38cd61e92636b689e52cd5accc05df7c6337f4f",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1198,
+                "boundsMm": [
+                  [
+                    -1.6,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    -0.4,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "357cd38f8039d1c96c43df1d1074f0315f2d2446a4862e90957f885f1312137e",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1239,
+                "boundsMm": [
+                  [
+                    0.4,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    1.6,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "87649e2eb4eaf2721d1a04cceb69259ee6c3944170fea93901319f69333b2889",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1251,
+                "boundsMm": [
+                  [
+                    -4.6,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    -3.4,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "87d95afa18f2788a336a0e0e22e6856dbc49e686ca86ada1d60c342ed80023bc",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1268,
+                "boundsMm": [
+                  [
+                    2.4,
+                    -19.1,
+                    0.205
+                  ],
+                  [
+                    3.6,
+                    -17.9,
+                    0.245
+                  ]
+                ],
+                "fingerprintSha256": "58aea5f76c3a4ea73145daa3684799a7f9df58abc7247273344310b7aedc7a67",
+                "alreadyPreservedInModel": false
+              },
+              {
+                "sourceComponent": 1282,
+                "boundsMm": [
+                  [
+                    -2.6,
+                    -17.1,
+                    1.755
+                  ],
+                  [
+                    -1.4,
+                    -15.9,
+                    1.795
+                  ]
+                ],
+                "fingerprintSha256": "c75c72d69670529d83cf2f1531d16123244c23fac6ec8daf2904422480105ee9",
+                "alreadyPreservedInModel": false
+              }
+            ],
+            "actualAddedParts": [
+              {
+                "name": "pcb-front-contact-pads-native",
+                "sourceComponents": [
+                  1251,
+                  1282,
+                  1186,
+                  1188,
+                  1190
+                ],
+                "actualPadFaceSamplesMm": [
+                  [
+                    -4.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    -2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    0.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    4.0,
+                    -16.5,
+                    1.795
+                  ]
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "vertexCount": 6240,
+                "boundsMm": [
+                  [
+                    -4.5997314453125,
+                    -17.099933624267578,
+                    1.7549999952316284
+                  ],
+                  [
+                    4.599999904632568,
+                    -15.900067329406738,
+                    1.7949999570846558
+                  ]
+                ]
+              },
+              {
+                "name": "pcb-back-contact-pads-native",
+                "sourceComponents": [
+                  1195,
+                  1198,
+                  1239,
+                  1268
+                ],
+                "actualPadFaceSamplesMm": [
+                  [
+                    -3.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    -1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    3.0,
+                    -18.5,
+                    0.205
+                  ]
+                ],
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "vertexCount": 4992,
+                "boundsMm": [
+                  [
+                    -3.5997314453125,
+                    -19.099933624267578,
+                    0.20499999821186066
+                  ],
+                  [
+                    3.5999999046325684,
+                    -17.900066375732422,
+                    0.24500000476837158
+                  ]
+                ]
+              }
+            ],
+            "actualAddedAnchors": [
+              {
+                "id": "front-contact-pads",
+                "type": "Solder-Pads",
+                "parentPart": "pcb-front-contact-pads-native",
+                "positionMm": [
+                  0.0,
+                  -16.5,
+                  1.795
+                ],
+                "normal": [
+                  0,
+                  0,
+                  1
+                ],
+                "tangent": [
+                  1,
+                  0,
+                  0
+                ],
+                "mouthViewSamplesMm": [
+                  [
+                    -4.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    -2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    0.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    2.0,
+                    -16.5,
+                    1.795
+                  ],
+                  [
+                    4.0,
+                    -16.5,
+                    1.795
+                  ]
+                ],
+                "sourceIds": [
+                  "official-cad",
+                  "reference-1-jpg",
+                  "reference-2-png"
+                ],
+                "allowConnections": false,
+                "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+                "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+              },
+              {
+                "id": "back-contact-pads",
+                "type": "Solder-Pads",
+                "parentPart": "pcb-back-contact-pads-native",
+                "positionMm": [
+                  -1.0,
+                  -18.5,
+                  0.205
+                ],
+                "normal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "tangent": [
+                  1,
+                  0,
+                  0
+                ],
+                "mouthViewSamplesMm": [
+                  [
+                    -3.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    -1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    1.0,
+                    -18.5,
+                    0.205
+                  ],
+                  [
+                    3.0,
+                    -18.5,
+                    0.205
+                  ]
+                ],
+                "sourceIds": [
+                  "official-cad",
+                  "reference-1-jpg",
+                  "reference-2-png"
+                ],
+                "allowConnections": false,
+                "basis": "manufacturer-own-CAD-exact-exposed-pad-face-and-sameSKU-photo",
+                "notes": "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+              }
+            ],
+            "oldGeometryBytes": 3718080,
+            "oldGeometrySha256": "044331242e316200e38c8b3ffefc3cb93c4083d4f368de4260b9fc253c4b3f39",
+            "newGeometryBytes": 3987648,
+            "oldTwoAnchorsExact": true,
+            "nativePadBodyDiameterMm": 1.2,
+            "nativeModeledThicknessMm": 0.04,
+            "filledPadsNotAnnuli": true,
+            "sourceUTCAndCalendarValidatedCount": 4,
+            "noNewFetchTimestampClaimed": true,
+            "unrestoredOwnPadCount": 126,
+            "unrestoredOtherModulePadCount": 374,
+            "limits": [
+              "Own096 native named PCB pad leaf135 bodies mapped exactly, zero ambiguous matches. Recover only nine already-omitted exposed circular contact lands: frontfive at y-16.5/x-4,-2,0,2,4 and backfour at y-18.5/x-3,-1,1,3. Actual native1.2mm diameter/.04mm modeledcopper thickness retained, not claimed measured plating/finish. Allnine are filled pads (one-wire faces), not annuli/throughholes; do not call them platedholes. Other ownboard pads and374 XIAOmodule padbodies not transferred. No component pad/DNP/hidden circuitry semantics inferred. SourceCAD first; official ownSKU front/back photos bind visibleexposure/layout, not exact everylot pinmap. Tone/metalness visualapproximation; no fabricated headerpins, portslot or interior geometry. Each observationanchor sits on an actual nativepad top/front or bottom/back face, outward +/-Z, actual5/4 focus samples; no electrical pins assigned and allowConnections=false. PriorAA10.8x21.7@5.36/2mmrearunknown/oldanchors/input/alloldmesh bytes kept exact. NativePCB silkscreen correction is retained. Not a fullPCB/assembly/mating/firmware completion."
+            ]
+          },
+          "sourceAndPreviewNominalThicknessNotManufacturingMetrology": true,
+          "physicalPixelDepthAndCompleteStackUnknown": true,
+          "priorAARearLayerLimitsRemainHistoricalAndUnresolved": true,
+          "wholeAssemblyNotCertified": true,
+          "priorPadRegistrationIsRetainedHistoricalSource": true,
+          "nativeRFsocket": {
+            "ownPlacedSourceComponents": [
+              1063,
+              1064,
+              1065
+            ],
+            "ownSourceDefinitionNames": [
+              "MICRO-RFB01-S00-02",
+              "MICRO-RFB01-H00-02",
+              "MICRO-RFB01-T00-03"
+            ],
+            "actualNativeFaces": 149,
+            "originalSourceMatrixRows": [
+              [
+                -1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -21.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0,
+                1.755
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "mouthCenterMm": [
+              4.78,
+              1.7089500000000015,
+              -2.240212775233
+            ],
+            "mouthNormal": [
+              0,
+              0,
+              -1
+            ],
+            "actualSourceFace17ClassifiedSamples": [
+              {
+                "angleDegrees": 22.5,
+                "positionMm": [
+                  5.634588567572941,
+                  2.0629321749377096,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 67.5,
+                "positionMm": [
+                  5.133982174937708,
+                  2.563538567572942,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 112.5,
+                "positionMm": [
+                  4.426017825062292,
+                  2.563538567572942,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 157.5,
+                "positionMm": [
+                  3.92541143242706,
+                  2.0629321749377096,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 202.5,
+                "positionMm": [
+                  3.92541143242706,
+                  1.3549678250622936,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 247.49999999999997,
+                "positionMm": [
+                  4.426017825062292,
+                  0.8543614324270614,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 292.5,
+                "positionMm": [
+                  5.133982174937708,
+                  0.8543614324270613,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              },
+              {
+                "angleDegrees": 337.5,
+                "positionMm": [
+                  5.634588567572941,
+                  1.354967825062293,
+                  -2.240212775233
+                ],
+                "radiusMm": 0.925,
+                "sourceComponent": 1063,
+                "sourceFace": 17,
+                "actualFaceClassifier": "TopAbs_State.TopAbs_IN"
+              }
+            ],
+            "sourceOriginalSeatUnchanged": true,
+            "partColorVisualEstimate": true,
+            "sameSKUPhoto": "Populated/unplugged socket left of BTB below module shield; no cable/plug/card added",
+            "exactShipmentMPNRevisionProven": false,
+            "noOtherProductUFLReference": true,
+            "sourceRegistrationPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/source-registration.json",
+            "sourceRegistrationSha256": "8d9d61fed1b25de4f573a9fd3acc30a5c95fcf0fb951aeab6e4fbc19b6501aa3",
+            "fullStackAndOtherNativeGapsNotCompleted": true
+          }
+        },
+        "frozenModelEvidence": {
+          "commit": "d6520bdd1869125380a1ff4928c9f73ba4c9e42e",
+          "planPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/change-plan.json",
+          "planSha256": "16d5c07796c4ec6dfd7092135069ff8530369127bab97772c17a1ed860f274d5",
+          "originalNumericPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/numeric-validation.json.gz",
+          "originalNumericSha256": "38d360df4824de62ea18991b84b403d2922cadf7cf55ac1fdaa53bde77d80ab6",
+          "originalBrowserPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/browser-validation.json.gz",
+          "originalBrowserSha256": "8c7c2af2b0e41085cf08e22acddae860f5380c466c94340f38c28441b8651264",
+          "sourceRegistrationPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/source-registration.json",
+          "sourceRegistrationSha256": "8d9d61fed1b25de4f573a9fd3acc30a5c95fcf0fb951aeab6e4fbc19b6501aa3",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+          },
+          "numericSummary": [
+            {
+              "state": "before",
+              "actualNativeRimRays": 64,
+              "actualNativeRimHits": 0,
+              "newFiniteViews": 0,
+              "newFiniteClear": 0,
+              "actualSourceFocusSamples": 8,
+              "oldFiniteViews": 24,
+              "oldFiniteClear": 24,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            },
+            {
+              "state": "after",
+              "actualNativeRimRays": 64,
+              "actualNativeRimHits": 64,
+              "newFiniteViews": 6,
+              "newFiniteClear": 6,
+              "actualSourceFocusSamples": 8,
+              "oldFiniteViews": 24,
+              "oldFiniteClear": 24,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            }
+          ],
+          "browserSummary": [
+            {
+              "state": "before",
+              "actualNativeRimRays": 64,
+              "actualNativeRimHits": 0,
+              "newFiniteViews": 0,
+              "newFiniteClear": 0,
+              "actualSourceFocusSamples": 8,
+              "oldFiniteViews": 24,
+              "oldFiniteClear": 24,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            },
+            {
+              "state": "after",
+              "actualNativeRimRays": 64,
+              "actualNativeRimHits": 64,
+              "newFiniteViews": 6,
+              "newFiniteClear": 6,
+              "actualSourceFocusSamples": 8,
+              "oldFiniteViews": 24,
+              "oldFiniteClear": 24,
+              "oldSilkscreenPCBStable": 8,
+              "oldAAFramebufferHits": 72,
+              "inputTargetCount": 2
+            }
+          ],
+          "browserWasNotRerunForKnowledge": true,
+          "rendererCondition": {
+            "measuredRendererSha256": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+            "measuredPhysicalSource": "<AIESP>/.worktrees/round07-publication-20261202 renderer52862602; exact current receipt in model evidence",
+            "oldADFE424TestsNotResignedTo528": true
+          },
+          "chain": [
+            {
+              "commit": "05d4d5bcd0eb1131cc04ac688a52ff16f685fc64",
+              "planPath": "docs/platform/evidence/seeed-ips096-pcb-silkscreen-carrier-20261202/change-plan.json",
+              "planSha256": "d0334c420660bc1504d081ca6d58237bd6966457ad9941767a391dc3bb1a6505",
+              "modelBeforeSha256": "8fe82d80aba4c05d9e703c0789c848117d991af10e5f716c75147240937ed4ac",
+              "modelAfterSha256": "9810fe91c7f7c9971ecc2f7fcd54151a16437f0db4e96c05f6d7a61263ff4b2d",
+              "publicManifestPath": "docs/platform/evidence/seeed-ips096-pcb-silkscreen-carrier-20261202/public-evidence-manifest.json",
+              "publicManifestSha256": "5b571b050b715eaab9eb48a8fdd6f21aee8a7e56a26c6bd3cec41ce9f2493844"
+            },
+            {
+              "commit": "d87ea6b53d5bc91ec320fba8e82901bc914b084a",
+              "planPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/change-plan.json",
+              "planSha256": "db9dd671557218548ea0362f6536577b3442caa1df8b3ee4b0e62a2212f24258",
+              "modelBeforeSha256": "9810fe91c7f7c9971ecc2f7fcd54151a16437f0db4e96c05f6d7a61263ff4b2d",
+              "modelAfterSha256": "0107f0997bf7639c5f2a3191f50963e4de161f43ffa493b7580713c6314153e9",
+              "publicManifestPath": "docs/platform/evidence/seeed-ips096-native-contact-pads-20261202/public-evidence-manifest.json",
+              "publicManifestSha256": "f8afa64ae32d5d4cdc6d5fff8471cf4378f9f4235aec2c2fbcdbbe407a43e864"
+            },
+            {
+              "commit": "d6520bdd1869125380a1ff4928c9f73ba4c9e42e",
+              "planPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/change-plan.json",
+              "planSha256": "16d5c07796c4ec6dfd7092135069ff8530369127bab97772c17a1ed860f274d5",
+              "modelBeforeSha256": "0107f0997bf7639c5f2a3191f50963e4de161f43ffa493b7580713c6314153e9",
+              "modelAfterSha256": "64ed3170453977b8ff266a6f293c45e60e9d3832c6543f7b0620dfadc0fdc36d",
+              "publicManifestPath": "docs/platform/evidence/seeed-ips096-native-rf-socket-20261202/public-evidence-manifest.json",
+              "publicManifestSha256": "77d5b3373728b0bfa5018d9aeafbe5cb329a9dd821f0854de12a84db6dd86c5e"
+            }
+          ]
+        },
+        "sameSourceAssertions": {
+          "sourceReceipts": [
+            {
+              "modelSourceId": "official-cad",
+              "knowledgeSourceId": "round04-native-cad-fetched",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+              "modelReceiptFetchedAt": "2026-11-22T06:52:12.848006Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T06:52:12.848006Z",
+              "sameRawSha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+              "sourceRecordCanonicalSha256": "ca7a76779f47df582c509b31711491dd2b48e1f57e0c06e49a79b1b86748ff10",
+              "newSourceAppended": false
+            },
+            {
+              "modelSourceId": "reference-1-jpg",
+              "knowledgeSourceId": "round08-ips-reference-1-jpg",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+              "modelReceiptFetchedAt": "2026-11-22T07:00:03.951185Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T07:00:03.951185Z",
+              "sameRawSha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+              "sourceRecordCanonicalSha256": "029b5417be228b1d0eb1e2105a291aae7f8fd7b96f0467887eff5461243655cf",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "reference-2-png",
+              "knowledgeSourceId": "round08-ips-reference-2-png",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+              "knowledgeSourceURL": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+              "modelReceiptFetchedAt": "2026-11-22T07:00:04.171991Z",
+              "knowledgeReceiptFetchedAt": "2026-11-22T07:00:04.171991Z",
+              "sameRawSha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+              "sourceRecordCanonicalSha256": "475415e80571dc29a9851bb435ec6183c3b211dbea58af584a9bbca75afe0bda",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "official-specification",
+              "knowledgeSourceId": "round08-ips-official-specification",
+              "relationship": "linked-exact-URL-no-new-fetch",
+              "modelSourceURL": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+              "knowledgeSourceURL": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+              "modelReceiptFetchedAt": null,
+              "knowledgeReceiptFetchedAt": null,
+              "sameRawSha256": null,
+              "sourceRecordCanonicalSha256": "29b2637e4313daf497704b2dac9e75766bdf219f5a04891a96c1bf45fc6d46c7",
+              "newSourceAppended": true
+            },
+            {
+              "modelSourceId": "ips096-official-datasheet",
+              "knowledgeSourceId": "round04-lcd-datasheet-fetched",
+              "relationship": "same-raw-SHA-and-URL",
+              "modelSourceURL": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+              "knowledgeSourceURL": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+              "modelReceiptFetchedAt": "2026-12-01T16:45:13.437691Z",
+              "knowledgeReceiptFetchedAt": "2026-12-01T16:45:13.437691Z",
+              "sameRawSha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef",
+              "sourceRecordCanonicalSha256": "5e1980d5513237fcf213ab27d8ffea1689326f03aaa8acea43c064b0a4689e03",
+              "newSourceAppended": false
+            }
+          ],
+          "actualAllArtifactsMatchFinalFrozenModel": true,
+          "extractedPCBNotIndependentHTTPReceipt": true,
+          "historicalFactIds": [
+            "processor",
+            "flash-memory",
+            "psram-memory",
+            "display",
+            "display-controller",
+            "product-envelope",
+            "pins",
+            "announcement-date",
+            "round04-derived-model-mechanical-review",
+            "round08-ips-current-frozen-model-mechanical-review"
+          ],
+          "rawAssetsAndOldSourcesFactsRuntimePreserved": true,
+          "priorCurrentFactId": "round08-ips-current-frozen-model-mechanical-review",
+          "priorModelSha256": "0107f0997bf7639c5f2a3191f50963e4de161f43ffa493b7580713c6314153e9"
+        },
+        "wholeProductMechanicalComplete": false,
+        "firmwareSupportAdded": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "round04-native-cad-fetched",
+        "round08-ips-reference-1-jpg",
+        "round08-ips-reference-2-png",
+        "round08-ips-official-specification",
+        "round04-lcd-datasheet-fetched"
+      ],
+      "method": "以8c455d1b已冻单ID知识after为严格before，只追加本SKU原装配RF三实体149面恢复后的8资产/5观察口绑定。复用新RF实际528 Node/WebGL收据；保留原三IPS事实/源/UTC/raw/runtime原前缀，不修改旧adf/e424 GPU条件。无新原文下载或浏览器重跑。",
+      "uncertainty": "同SKU照片证明图中RF座已装且未插线，不能证明每批MICRO-RFB01精确MPN或制造商。统一灰色是视觉估计；原装配高度/原生容差与0.01mm/0.24rad预览离散保留，不认证焊接/镀层/插合。物理像素深度、完整层叠、其他遗漏触点/按键和整机机械任务仍未完成，不增加电气/RF/固件能力。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+      "fetchedAt": "2026-11-22T06:54:06Z",
+      "sha256": "adf89c74859114e986eaad59ca52542702de340acca797b7472d513feb80eb14",
+      "bytes": 75769,
+      "mediaType": "text/html",
+      "archiveName": "8b924125d2d97cad.html"
+    },
+    {
+      "id": "official-product",
+      "title": "Seeed Studio 精确商品入口",
+      "url": "https://www.seeedstudio.com/0-96-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6993.html",
+      "kind": "official-product-page",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T07:00:21Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "launch-announcement",
+      "title": "官方发布公告（不是网页更新日期）",
+      "url": "https://www.seeedstudio.com/blog/2026/09/15/xiao-ips-display-series-now-has-wi-fi-meet-the-xiao-ips-display-esp32s3-series/",
+      "kind": "official-announcement",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/blog/2026/09/15/xiao-ips-display-series-now-has-wi-fi-meet-the-xiao-ips-display-esp32s3-series/",
+      "fetchedAt": "2026-11-22T07:00:27Z",
+      "sha256": "2c259ee88758fbf49fe8910c215447e77436c82c71f425fb05d4733cadf472a4",
+      "bytes": 238125,
+      "mediaType": "text/html",
+      "archiveName": "1d8e43b399c7dc1d.html"
+    },
+    {
+      "id": "official-model",
+      "title": "官方 CAD / 结构模型入口",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+      "kind": "manufacturer-cad",
+      "status": "linked"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交 XIAO 屏幕板配置",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/XIAO_LCD_Board_Configs.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/XIAO_LCD_Board_Configs.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "6cc11d79774d9920a2dae77ad6f2ff2ca8ba6ce2ff6d616bfdbb7429040c8e11",
+      "bytes": 3942,
+      "mediaType": "text/plain",
+      "archiveName": "fdf3678b403ee031.txt"
+    },
+    {
+      "id": "chip-pinmap",
+      "title": "Espressif XIAO ESP32-S3 Plus 数字引脚映射",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/XIAO_ESP32S3_Plus/pins_arduino.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/XIAO_ESP32S3_Plus/pins_arduino.h",
+      "fetchedAt": "2026-11-22T06:54:00Z",
+      "sha256": "1c4ec96ee832e5e53f654cbb17b570dcd41c1d580af8cafdd1a5dd0723f907f7",
+      "bytes": 2387,
+      "mediaType": "text/plain",
+      "archiveName": "028d4df7d5b25a01.txt"
+    },
+    {
+      "id": "panel-config",
+      "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050",
+      "bytes": 21298,
+      "mediaType": "text/plain",
+      "archiveName": "50ce12cf9fb7d65a.txt"
+    },
+    {
+      "id": "factory-source-1",
+      "title": "官方产品与 Factory Firmware 下载",
+      "url": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+      "fetchedAt": "2026-11-22T06:54:06Z",
+      "sha256": "adf89c74859114e986eaad59ca52542702de340acca797b7472d513feb80eb14",
+      "bytes": 75769,
+      "mediaType": "text/html",
+      "archiveName": "8b924125d2d97cad.html"
+    },
+    {
+      "id": "factory-source-2",
+      "title": "官方固定提交原厂 ZIP",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/firmware/XIAO%200.96%27%27%20IPS%20Display%20%28ESP32-S3%29%20Factory%20Firmware.zip",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/firmware/XIAO%200.96%27%27%20IPS%20Display%20%28ESP32-S3%29%20Factory%20Firmware.zip",
+      "fetchedAt": "2026-11-22T07:05:19Z",
+      "sha256": "64e023a67710a66405097f7487e0ac3e4fc080437c723b76ce160232c63d1216",
+      "bytes": 655966,
+      "mediaType": "application/zip",
+      "archiveName": "65e8458e1e18b361.txt"
+    },
+    {
+      "id": "factory-archive",
+      "title": "已校验的官方多段原厂 ZIP",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/firmware/XIAO%200.96%27%27%20IPS%20Display%20%28ESP32-S3%29%20Factory%20Firmware.zip",
+      "kind": "official-firmware-archive",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/firmware/XIAO%200.96%27%27%20IPS%20Display%20%28ESP32-S3%29%20Factory%20Firmware.zip",
+      "fetchedAt": "2026-11-22T07:05:19Z",
+      "sha256": "64e023a67710a66405097f7487e0ac3e4fc080437c723b76ce160232c63d1216",
+      "bytes": 655966,
+      "mediaType": "application/zip",
+      "archiveName": "65e8458e1e18b361.txt"
+    },
+    {
+      "id": "uiflow1-guide",
+      "title": "M5Stack UIFlow1 官方设备入口",
+      "url": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "fetchedAt": "2026-11-22T07:05:10Z",
+      "sha256": "813a40fedd984c50e71f2039c033453be3ffd2d71514ba257a6dbccf6d6950ae",
+      "bytes": 267692,
+      "mediaType": "text/html",
+      "archiveName": "46a04534dcc20b0a.html"
+    },
+    {
+      "id": "uiflow2-source",
+      "title": "UIFlow2 固定提交官方项目说明",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "1c10ad4b5d86789a4eb5e8c87b7c499ac670fbfdcbfcc17dae736ea69a2ed4a9",
+      "bytes": 3777,
+      "mediaType": "text/plain",
+      "archiveName": "c70f132f0306edb1.txt"
+    },
+    {
+      "id": "uiflow2-xiao-board",
+      "title": "UIFlow2 基础 XIAO ESP32-S3 目标（不是整机屏幕适配）",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "68d76df90144f2f5d86b13b19a177723472ac52be5d8c279757edb9bb732b183",
+      "bytes": 336,
+      "mediaType": "text/plain",
+      "archiveName": "2f8b229988ce9bcc.json"
+    },
+    {
+      "id": "xiaozhi-board-inventory",
+      "title": "小智固定提交板型目录（逐型号调查范围）",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
+      "kind": "upstream-source-code",
+      "status": "linked"
+    },
+    {
+      "id": "round04-lcd-datasheet",
+      "title": "0096A001原厂LCD机械资料（表格p4/绘图p10）",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+      "kind": "manufacturer-display-datasheet",
+      "status": "linked",
+      "notes": "原始PDF已实际读取，原文SHA/UTC/字节收据在下列冻结模型证据；知识记录只链接，不重复归档原文或虚构新的下载记录。仅采用机械AA/节距/外形，不覆盖旧GPIO/控制器/固件核查。"
+    },
+    {
+      "id": "round04-lcd-datasheet-fetched",
+      "title": "本轮实际读取的原厂LCD机械PDF",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Display-Gadgets/ba7f69f223fb90b1766175afee4d26a045663a97/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf",
+      "kind": "manufacturer-display-datasheet",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T16:45:13.437691Z",
+      "sha256": "bf87c48d523a6b2f13d3e592a854fcbbdaa705a2eae96a3c9f2dad56547bf3ef",
+      "bytes": 874315,
+      "archiveName": "ips096-datasheet.pdf",
+      "mediaType": "application/octet-stream",
+      "discoveredFrom": "round04-lcd-datasheet",
+      "notes": "继承冻结模型证据中的实际下载收据；archiveName为已核散列的任务原文文件名。原文只保留于本地任务输出，不重复装入此知识补丁。"
+    },
+    {
+      "id": "round04-native-cad-fetched",
+      "title": "本轮测量使用的原厂CAD实际下载收据",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:12.848006Z",
+      "sha256": "63b50ed6999b1c30703467371548a2994077a7a58fecdee2cf707c8be3aaa495",
+      "bytes": 25389959,
+      "archiveName": "source.stp",
+      "mediaType": "application/octet-stream",
+      "notes": "保留原始取得URL、时间与文件散列；archiveName是现有原文文件名。派生模型JSON与geometry散列仅位于独立事实值，不冒充原厂原文散列。"
+    },
+    {
+      "id": "round08-ips-reference-1-jpg",
+      "title": "seeed-xiao-ips-096 reference-1-jpg",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+      "fetchedAt": "2026-11-22T07:00:03.951185Z",
+      "sha256": "a30282e2b31fa30d63f7a1a7490071b1ec0ebebf920f6d158de44c0b04738fb6",
+      "bytes": 661129,
+      "archiveName": "seeed-xiao-ips-096-reference-1-jpg-a30282e2b31f.jpg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_hero.jpg",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "id": "round08-ips-reference-2-png",
+      "title": "seeed-xiao-ips-096 reference-2-png",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。",
+      "fetchedAt": "2026-11-22T07:00:04.171991Z",
+      "sha256": "77e59352ef06c4892d976ac5817e29c259cc65dfe85b8c572ca23475c00abc3d",
+      "bytes": 6427022,
+      "archiveName": "seeed-xiao-ips-096-reference-2-png-77e59352ef06.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_hardware_overviewNEW.png",
+      "mediaType": "image/png"
+    },
+    {
+      "id": "round08-ips-official-specification",
+      "title": "seeed-xiao-ips-096 official-specification",
+      "url": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+      "kind": "manufacturer-specification",
+      "status": "linked",
+      "notes": "保留实际模型来源原记录。派生产物绑定只在独立fact.value；相同原文不推定所有出货版次。"
+    }
+  ],
+  "assets": [
+    {
+      "id": "official-cad",
+      "sourceId": "official-model",
+      "role": "manufacturer-cad",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%200.96%27%27%20IPS%20Display.step",
+      "localUrl": "./assets/seeed-xiao-ips-096/model.json"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "hardware-revision",
+      "label": "用户实物的 PCB / 生产版次",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "不将当前官方文档版次当作用户实物的版次。"
+    },
+    {
+      "id": "uiflow1",
+      "label": "此精确整机的官方 UIFlow1 适配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow1-guide"
+      ],
+      "notes": "已检查 UIFlow1 官方设备入口和 Seeed 官方设备文档；未定位此精确整机目标。不是断言上游永不支持。"
+    },
+    {
+      "id": "uiflow2",
+      "label": "此精确整机的官方 UIFlow2 适配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow2-source",
+        "uiflow2-xiao-board"
+      ],
+      "notes": "固定 UIFlow2 提交中有基础 XIAO ESP32-S3 目标；未找到本机屏幕、引脚和容量的完整整机适配，不能继承基础板兼容性。"
+    },
+    {
+      "id": "xiaozhi",
+      "label": "此精确整机的小智固件映射",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "xiaozhi-board-inventory"
+      ],
+      "notes": "已检查固定小智板型目录及本机官方文档；未确认此精确屏幕整机目标，不借用同 MCU 的其它板型。"
+    },
+    {
+      "id": "complete-runtime",
+      "label": "完整模拟与实机兼容性",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "产品目录中的 partial / unavailable 描述当前板级实现。来源、模型与镜像校验不等于完整执行验证。"
+    },
+    {
+      "id": "mechanical-assembly-completion",
+      "label": "完整装配、层叠与机械配合精校",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-model",
+        "round04-lcd-datasheet"
+      ],
+      "notes": "本轮按原厂非正方像素尺寸恢复真实AA10.80×21.70mm，仅修显示面；原CAD另有约2mm后层，身份、支撑和完整层叠仍待核，不据此证明针序、插合或固件支持。 具体未完成范围见资产mechanicalReview.limits。"
+    }
+  ],
+  "collectionNotes": [
+    "按官方公告日期优先近期带屏设备；未知日期排在已查证公告之后。",
+    "所有 fetched 记录来自实际 HTTP 原文，含最终 URL、UTC、字节数和 SHA-256；linked / failed 不伪造下载收据。",
+    "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
+    "模型加载器 type 为 manufacturer-cad；实际模型依据为 manufacturer-cad，细节与误差见模型 provenance。",
+    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。",
+    "0.96 英寸控制器仅按已证实的窗口与方向支持；不推定所有 ST7789 的 GRAM 几何相同。",
+    "本轮按原厂非正方像素尺寸恢复真实AA10.80×21.70mm，仅修显示面；原CAD另有约2mm后层，身份、支撑和完整层叠仍待核，不据此证明针序、插合或固件支持。",
+    "修正知识元数据归属：原厂assets恢复材料仓库基线原条目；实际派生模型哈希与机械限定完整移入fact round04-derived-model-mechanical-review，不改变旧事实、来源、未知项或运行结论。",
+    "追加本轮最终冻结模型与RO观察口绑定；旧round04事实按历史保留，不将其旧model SHA冒称当前；源版本差异、真实遮挡与未核层叠继续保留。",
+    "独立追加RF后当前模型绑定；8c455d1b三IPS知识包与其前置0107模型事实作为历史原样保留。没有新rawsource别名或能力升级。"
+  ]
+}
