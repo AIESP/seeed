@@ -1669,7 +1669,9 @@
           "sourceArtifactSha256": "84014a402b8a78c9f16e36a513a06babec5a2ef16d546b3702eeff3dd308dfc9",
           "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
           "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
-          "newFirmwareOrElectricalPermissions": false
+          "newFirmwareOrElectricalPermissions": false,
+          "ownerCorrectionFreezeSha256": "a3cf67b8d422a919155e8ea82cb48f3ac21f916ec3d3ceff283bf72dee4a6a70",
+          "canonicalOwnerPlanSha256": "a27019b2a88d5044e6b28758b23a03567088a5d092adbd18e29b1bd87eb6f926"
         }
       ],
       "storage": {
