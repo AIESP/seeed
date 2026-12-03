@@ -1894,6 +1894,35 @@
           }
         }
       ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/0489ce749ab330f2694b0a9463715cc36a84310c7fd875bcdfd123fd6de22684.bin.gz",
+      "wire": {
+        "sha256": "0489ce749ab330f2694b0a9463715cc36a84310c7fd875bcdfd123fd6de22684",
+        "bytes": 915311,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
+        "bytes": 9879624
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-ips-096/geometry.bin",
+          "logicalSource": {
+            "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
+            "bytes": 9879624,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "13f65cd0386304bb888c5d836e4f2a635d61b887",
+            "path": "runtime/objects/c4/c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d.bin",
+            "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
+            "bytes": 9879624
+          }
+        }
+      ]
     }
   ]
 }
