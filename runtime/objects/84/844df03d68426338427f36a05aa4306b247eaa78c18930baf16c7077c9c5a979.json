@@ -1,0 +1,1395 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-reterminal-sticky",
+  "kind": "product",
+  "catalogId": "seeed-reterminal-sticky",
+  "title": "Seeed Studio reTerminal Sticky",
+  "summary": "ESP32S3；3.97 英寸 800×480 ePaper。已建立部分板级显示与输入适配。",
+  "summarySourceIds": [
+    "official-wiki"
+  ],
+  "updatedAt": "2026-12-02T21:41:04.706143Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "manufacturer": "Seeed Studio",
+    "sku": "100056818",
+    "family": {
+      "id": "seeed-reterminal",
+      "name": "Seeed Studio reTerminal"
+    },
+    "scope": "exact catalog model / commercial edition",
+    "releaseDateBasis": "official-announcement"
+  },
+  "facts": [
+    {
+      "id": "processor",
+      "label": "主控与协处理器",
+      "value": {
+        "main": "ESP32S3"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "flash-memory",
+      "label": "主控 Flash",
+      "value": 32,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "容量单位 MB；不是协处理器 Flash。"
+    },
+    {
+      "id": "psram-memory",
+      "label": "主控 PSRAM",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "未查证容量保留未知，不按芯片系列猜测。"
+    },
+    {
+      "id": "display",
+      "label": "显示与触摸规格",
+      "value": {
+        "width": 800,
+        "height": 480,
+        "diagonalInches": 3.97,
+        "type": "ePaper",
+        "grayscaleLevels": 4,
+        "interface": "SPI",
+        "touch": true
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki",
+        "panel-config"
+      ]
+    },
+    {
+      "id": "display-controller",
+      "label": "屏幕控制器 / 面板",
+      "value": {
+        "driver": "SSD1677 / SSD2677 (production-unit variant)"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "panel-config"
+      ]
+    },
+    {
+      "id": "product-envelope",
+      "label": "官方外形尺寸",
+      "value": {
+        "width": 106,
+        "height": 65.5,
+        "depth": 7.3
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "不含支架展开后的额外深度。"
+    },
+    {
+      "id": "battery",
+      "label": "电池容量",
+      "value": 750,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "单位 mAh；续航取决于实际工作负载。"
+    },
+    {
+      "id": "pins",
+      "label": "已查证的板载信号 / GPIO",
+      "value": {
+        "display": {
+          "sck": 13,
+          "mosi": 14,
+          "miso": 12,
+          "cs": 15,
+          "dc": 16,
+          "rst": 17,
+          "busy": 18,
+          "enable": 47
+        },
+        "touch": {
+          "chip": "GT911",
+          "sda": 3,
+          "scl": 2,
+          "interrupt": 21,
+          "rst": 41,
+          "enable": 42
+        },
+        "buttons": {
+          "ai": 4,
+          "up": 5,
+          "down": 6
+        },
+        "sd": {
+          "cs": 8,
+          "enable": 10,
+          "detect": 11,
+          "sck": 13,
+          "mosi": 14,
+          "miso": 12
+        },
+        "powerHold": 45,
+        "powerLock": 46,
+        "mic": {
+          "clk": 19,
+          "data": 20
+        },
+        "buzzer": 48,
+        "sensorI2C": {
+          "sda": 1,
+          "scl": 0
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki",
+        "board-config",
+        "board-pins",
+        "interaction-guide"
+      ],
+      "notes": "GPIO 是 ESP32 原生编号；XIAO D 编号已按官方 variant 映射。"
+    },
+    {
+      "id": "announcement-date",
+      "label": "官方发布公告日期",
+      "value": {
+        "date": "2026-07-30",
+        "precision": "day"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "launch-announcement"
+      ],
+      "notes": "用于本批优先级排序；公告日不等于每个地区的首发销售日，也不是 Wiki 最后更新日期。"
+    },
+    {
+      "id": "sticky-under-glass-aa-current-model-review-20261203",
+      "label": "Sticky原生玻璃下有效区、几何接触与当前只读口绑定",
+      "value": {
+        "modelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+        "geometrySha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
+        "modelPlanSha256": "b61d13a210601030124a8664e43316d5845a9cc2ce3273b10b6803b704182ff5",
+        "sourceManifestSha256": "b210f3c0038b6cb61e97b2638213e14da1c2e9afe8ccf48e7c8c34ecacb423e7",
+        "buildCheckCompanionSha256": "5842ccc4051a0c579c04ffa50e3bf5042dde12547693532957faa582e7b2c8dd",
+        "sourceArtifacts": [
+          {
+            "file": "model.json",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/model.json",
+            "sha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+            "bytes": 63244,
+            "shared": false
+          },
+          {
+            "file": "source.stp",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/source.stp",
+            "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+            "bytes": 27407586,
+            "shared": false
+          },
+          {
+            "file": "reference-overview.png",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/reference-overview.png",
+            "sha256": "196a5bc8dc03da5646ad00dd36d14d4f9ecfba7a98804183d9dc44b1d169af2e",
+            "bytes": 1084329,
+            "shared": false
+          },
+          {
+            "file": "specs-panel.webp",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/specs-panel.webp",
+            "sha256": "7afe228186f92a875b576c8906e5cf9dd6836f8e05169da3f6f10a6f471479be",
+            "bytes": 4790025,
+            "shared": false
+          },
+          {
+            "file": "specs-mobile-1.png",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/specs-mobile-1.png",
+            "sha256": "34605bc0439b4082a9fa822966ba8e263afe68cba620929db7b82ec241e2bb1c",
+            "bytes": 2302765,
+            "shared": false
+          },
+          {
+            "file": "specs-mobile-2.png",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/specs-mobile-2.png",
+            "sha256": "7200c599c83cadaeeef89a78e715d877fa4eb596ecbd4c1324f47ee2af2df94e",
+            "bytes": 555853,
+            "shared": false
+          },
+          {
+            "file": "sticky-hardware.html",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/sticky-hardware.html",
+            "sha256": "4438c1c9298e39684f337c227ac8260acb84d378917d6f83ade9e5f16d868153",
+            "bytes": 55073,
+            "shared": false
+          },
+          {
+            "file": "geometry.bin",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/geometry.bin",
+            "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
+            "bytes": 9893664,
+            "shared": false
+          },
+          {
+            "file": "SOURCE-RIGHTS.txt",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/SOURCE-RIGHTS.txt",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648,
+            "shared": false
+          },
+          {
+            "file": "model-plan.json",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/model-plan.json",
+            "sha256": "b61d13a210601030124a8664e43316d5845a9cc2ce3273b10b6803b704182ff5",
+            "bytes": 54738,
+            "shared": false
+          },
+          {
+            "file": "source-manifest.json",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/source-manifest.json",
+            "sha256": "b210f3c0038b6cb61e97b2638213e14da1c2e9afe8ccf48e7c8c34ecacb423e7",
+            "bytes": 6886,
+            "shared": false
+          },
+          {
+            "file": "seeed-panel-config.h",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/seeed-panel-config.h",
+            "sha256": "d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050",
+            "bytes": 21298,
+            "shared": false
+          },
+          {
+            "file": "gdem0397t81p-mirror.pdf",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/gdem0397t81p-mirror.pdf",
+            "sha256": "22838ba9fb717445a424871802e9bba81db1b5eea230e483057334ae7a8bc785",
+            "bytes": 3304164,
+            "shared": false
+          },
+          {
+            "file": "build-check.json",
+            "ownerProductId": "seeed-reterminal-sticky",
+            "path": "web/platform/assets/seeed-reterminal-sticky/build-check.json",
+            "sha256": "5842ccc4051a0c579c04ffa50e3bf5042dde12547693532957faa582e7b2c8dd",
+            "bytes": 9552,
+            "shared": false
+          }
+        ],
+        "observablePorts": [
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "usb-c-native-open-assembly",
+            "positionMm": [
+              51.673248291015625,
+              15.619999885559082,
+              -0.2940102219581604
+            ],
+            "normal": [
+              1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-native-connector-assembly-extremum",
+            "notes": "Native CAD connector body mouth extremum. Mechanical lip inset, pin1 and mating remain draft; position is attached to the original board group.",
+            "modelSourceIds": [
+              "official-cad"
+            ],
+            "sourceIds": [
+              "official-cad"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "micro-sd",
+            "type": "microSD",
+            "parentPart": "pcba-hardware",
+            "positionMm": [
+              35.82287199999999,
+              -29.97204124338119,
+              -0.16022092583800052
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-XCAF-named-TF-body-extremum-on-original-carrier",
+            "notes": "Named ST-TF-003J_1_1 body extremum, not the merged PCBA bounding center. Root outward-Y retained from native case slot. Exact lip inset/contact plane/pin1/insertion remain draft.",
+            "modelSourceIds": [
+              "official-cad"
+            ],
+            "sourceIds": [
+              "official-cad"
+            ],
+            "readonly": true
+          }
+        ],
+        "screenPresentation": {
+          "bodySizeMm": [
+            105.82,
+            65.44,
+            7.601763
+          ],
+          "screen": {
+            "sizeMm": [
+              86.4,
+              51.84
+            ],
+            "positionMm": [
+              -2.86,
+              0.01,
+              2.3403590741625
+            ],
+            "basis": "compatible-family-AA-on-own-native-lower-module-rim-estimate",
+            "sourceIds": [
+              "official-cad",
+              "specs-mobile-1-png",
+              "sticky-hardware",
+              "sticky-panel-choice-pinned-sdk",
+              "compatible-gdem0397-family-drawing",
+              "compatible-gdey0397-primary-product"
+            ],
+            "notes": "AA86.4x51.84 matches compatible3.97 manufacturer family and unchanged800480 framebuffer. Native lower-moduleOD96.62x56.24x.926 supports nominal.92 family registration. Family2.2mm short-edge and8.02mm FPC-side long margin, with declared FPC-to-model+X orientation estimate, gives centre[-2.86,.01]. Lower native ring2.320359+.02 render bias is an estimated reflective representation, not measured pixel/adhesive depth. Real native glass front3.670359 remains above; no external screen proxy. Exact shippingPN and internal stack unknown."
+          },
+          "inspectionGroups": [
+            {
+              "id": "front-display",
+              "parts": [
+                "shell-frame",
+                "front-glass",
+                "live-display",
+                "button-ai",
+                "upper-button-unverified",
+                "lower-button-unverified",
+                "front-glass-window-native"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                43
+              ],
+              "sourceIds": [
+                "official-cad"
+              ],
+              "notes": "The perimeter frame retains its front glass, attached live display surface and the three physical edge caps."
+            },
+            {
+              "id": "pcba",
+              "parts": [
+                "pcb-main",
+                "pcb-native-detail",
+                "pcba-hardware",
+                "usb-c-native-open-assembly"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                4
+              ],
+              "sourceIds": [
+                "official-cad"
+              ],
+              "notes": "The native PCBA retains its card and display sockets and other modeled mounted packages."
+            },
+            {
+              "id": "battery",
+              "parts": [
+                "battery"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -24
+              ],
+              "sourceIds": [
+                "official-cad"
+              ],
+              "notes": "The independent native battery occupies its own viewing layer."
+            },
+            {
+              "id": "rear-cover",
+              "parts": [
+                "rear-cover",
+                "rear-magnetic-hardware"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -54
+              ],
+              "sourceIds": [
+                "official-cad"
+              ],
+              "notes": "The four magnets and centered ring travel with the rear glass that backs them."
+            }
+          ],
+          "displayContact": {
+            "id": "sticky-real-cover-contact",
+            "parentPart": "front-glass-window-native",
+            "sourceIds": [
+              "official-cad",
+              "specs-mobile-1-png",
+              "sticky-hardware",
+              "sticky-panel-choice-pinned-sdk",
+              "compatible-gdem0397-family-drawing",
+              "compatible-gdey0397-primary-product"
+            ],
+            "basis": "source-planar-registration",
+            "contactFrame": {
+              "originMm": [
+                -2.86,
+                0.01,
+                3.6703591346740723
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ]
+            },
+            "activeRegion": {
+              "outlineMm": [
+                [
+                  -43.2,
+                  -25.92
+                ],
+                [
+                  43.2,
+                  -25.92
+                ],
+                [
+                  43.2,
+                  25.92
+                ],
+                [
+                  -43.2,
+                  25.92
+                ]
+              ],
+              "holesMm": []
+            },
+            "notes": "Geometric registration from real native front glass to qualified fullAA below; source-bound region is an AA footprint estimate, not touch-controller calibration. Existing runtime.touch capability unchanged; no new guest/firmware permission."
+          }
+        },
+        "sameSourceAssertions": {
+          "sourceReceipts": [
+            {
+              "modelSourceId": "official-cad",
+              "knowledgeSourceId": "official-cad",
+              "modelSourceRecordCanonicalSha256": "c630e1aa2ba8630d497e149902cda6ac2ab9157f8c032be398d9307ba8a0732c",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "knowledgeFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-overview-png",
+              "knowledgeSourceId": "reference-overview-png",
+              "modelSourceRecordCanonicalSha256": "ca5ed172cb87e416ec17d7da50e6b724272e8a18f0a14e75738240a67dc11f1e",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T07:01:15.859063Z",
+              "knowledgeFetchedAt": "2026-11-22T07:01:15.859063Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "official-specification",
+              "knowledgeSourceId": "official-specification",
+              "modelSourceRecordCanonicalSha256": "00edbed00cff335f622fa670e2d7a0fb01749dddcba8a4ebef8e70b4e2cea30b",
+              "modelReceiptStatus": "linked",
+              "modelStatusFieldPresent": true
+            },
+            {
+              "modelSourceId": "specs-panel-webp",
+              "knowledgeSourceId": "specs-panel-webp",
+              "modelSourceRecordCanonicalSha256": "9df93a5d1befd7fbf23d1b7e267ab4ed7e11c48f210ba75c208b0c7854a08877",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "originalHTTPResponseSha256": "b7a53233c9f593c9f8b491e0349ab6880a4e4719b532a0901d7f8519902cf09a",
+              "retainedArtifactSha256": "7afe228186f92a875b576c8906e5cf9dd6836f8e05169da3f6f10a6f471479be",
+              "sameBytesArchiveClaimed": false,
+              "originalResponseNotReimported": true,
+              "knowledgeProjection": "linked-original-response-with-separate-retained-artifact"
+            },
+            {
+              "modelSourceId": "specs-mobile-1-png",
+              "knowledgeSourceId": "specs-mobile-1-png",
+              "modelSourceRecordCanonicalSha256": "dcc9ba4c94c40c48c0f687a0213ce682bd40fc97b8a41cb0c302be379a48c348",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T07:20:02.528423Z",
+              "knowledgeFetchedAt": "2026-11-22T07:20:02.528423Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "specs-mobile-2-png",
+              "knowledgeSourceId": "specs-mobile-2-png",
+              "modelSourceRecordCanonicalSha256": "85f046cfb6e6a2bfa0791d63af8b3aa2c70c449c505ddfb8b99cd7c398000fbd",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T07:20:07.048247Z",
+              "knowledgeFetchedAt": "2026-11-22T07:20:07.048247Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "sticky-hardware",
+              "knowledgeSourceId": "sticky-hardware",
+              "modelSourceRecordCanonicalSha256": "7b6a50a311a3a5431cd29915dc992f5af699e3e3c941b18cb00cf33b4471a433",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T06:54:49Z",
+              "knowledgeFetchedAt": "2026-11-22T06:54:49Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "sticky-panel-choice-pinned-sdk",
+              "knowledgeSourceId": "panel-config",
+              "modelSourceRecordCanonicalSha256": "cc72073c36b292bd5b9550a32a8e18cd2bb617d385df399d27fe980757d9c97e",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-12-02T20:58:33.403864Z",
+              "knowledgeFetchedAt": "2026-11-22T07:00:15Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "compatible-gdem0397-family-drawing",
+              "knowledgeSourceId": "compatible-gdem0397-family-drawing",
+              "modelSourceRecordCanonicalSha256": "085a9d05cfaa277a5a4e05e8d5e78e28756c23261bb4fbd35dcbf342f1a40363",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-12-02T20:59:04.401008Z",
+              "knowledgeFetchedAt": "2026-12-02T20:59:04.401008Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "compatible-gdey0397-primary-product",
+              "knowledgeSourceId": "compatible-gdey0397-primary-product",
+              "modelSourceRecordCanonicalSha256": "a32fcf0f46e6053fc034d3c4c9e7756c19a457421dc7bedd97bfe41de73fd064",
+              "modelReceiptStatus": "linked",
+              "modelStatusFieldPresent": true
+            }
+          ],
+          "historicalFactIds": [
+            "processor",
+            "flash-memory",
+            "psram-memory",
+            "display",
+            "display-controller",
+            "product-envelope",
+            "battery",
+            "pins",
+            "announcement-date"
+          ],
+          "oldFetchedTimesUnchanged": true,
+          "sameContentDifferentReceiptTimesNotConflated": true,
+          "originalResponseAndRetainedArtifactNotConflated": true
+        },
+        "retainedPhotoEvidence": {
+          "schemaVersion": 1,
+          "sourceFixedGit": {
+            "commit": "b37919435b41b08f98befcbf8df54a24c8d8491e",
+            "path": "docs/platform/evidence/seeed-retained-photo-source-snapshot-20261203/original-metadata-privacy.json",
+            "sha256": "4d01fe65f5b69ca6a16a00ae9e29389419c41278deaa127726c38ed1da8d0d27"
+          },
+          "originalReportCheckedAt": "2026-11-22T08:29:05.438026Z",
+          "originalStickyRow": {
+            "productId": "seeed-reterminal-sticky",
+            "sourceFile": "specs-panel.webp",
+            "originalHttpResponse": {
+              "url": "https://www.seeedstudio.com/sticky/specs-panel.webp",
+              "resolvedUrl": "https://www.seeedstudio.com/sticky/specs-panel.webp",
+              "fetchedAt": "2026-11-22T07:19:57.462965Z",
+              "mediaType": "image/webp",
+              "bytes": 4790025,
+              "sha256": "b7a53233c9f593c9f8b491e0349ab6880a4e4719b532a0901d7f8519902cf09a"
+            },
+            "retainedFile": {
+              "path": "web/platform/assets/seeed-reterminal-sticky/specs-panel.webp",
+              "bytes": 4790025,
+              "sha256": "7afe228186f92a875b576c8906e5cf9dd6836f8e05169da3f6f10a6f471479be"
+            },
+            "transformation": "Replace only XMP stRef:filePath text values containing a Windows user-directory label with [local-editor-path-removed], padded with spaces to preserve the exact packet length. The JPEG/WebP bytes outside XMP are unchanged; no image re-encoding.",
+            "redactedFieldCount": 6,
+            "fieldScope": "XMP editing history: xmpMM:Manifest or xmpMM:Ingredients / stRef:filePath. Copyright, license and attribution fields are untouched.",
+            "pixelVerification": {
+              "format": "RGBA",
+              "dimensions": [
+                5197,
+                2897
+              ],
+              "beforeSha256": "6dc2cd9305a02c2ccdbf5ccc8595c38d35af0457244b329e549d5bfa5be0db96",
+              "afterSha256": "6dc2cd9305a02c2ccdbf5ccc8595c38d35af0457244b329e549d5bfa5be0db96",
+              "byteIdentical": true
+            },
+            "xmpVerification": {
+              "beforeSha256": "69af97d04364cafa0afe74c8534b7e093e9943e1ddc422ae1b85beedeb0a78d8",
+              "afterSha256": "99eb4ea494f7bc03938f0d0cbea9ef5178dab690e25e103e9dc46b88332627ea",
+              "bytes": 51066,
+              "outsideXmpByteIdentical": true,
+              "reencoded": false
+            },
+            "unchangedArtifacts": {
+              "geometry.bin": "f3c1a83e6fb6cb95a0082ceef13ef24da227b132bc236428f6561fb75add8c63",
+              "source.stp": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e"
+            },
+            "metadataUpdates": [
+              {
+                "path": "web/platform/assets/seeed-reterminal-sticky/specs-panel.webp",
+                "beforeSha256": "b7a53233c9f593c9f8b491e0349ab6880a4e4719b532a0901d7f8519902cf09a",
+                "afterSha256": "7afe228186f92a875b576c8906e5cf9dd6836f8e05169da3f6f10a6f471479be"
+              },
+              {
+                "path": "web/platform/assets/seeed-reterminal-sticky/specs-panel.webp.receipt.json",
+                "beforeSha256": "a4c35d31c8ebc7269c2058ec9a43530faba7ecbf08a5565c47f67788c0cc350c",
+                "afterSha256": "cf2418fa5b2e23aa0a23ac1c4648d2e915ab7cc17f7124a1afa2bdac517f9dbd"
+              },
+              {
+                "path": "web/platform/assets/seeed-reterminal-sticky/source-manifest.json",
+                "beforeSha256": "a5f918f188dffd1ac601213ef29b5eaf8a5894ca5ba3a879993b6c936bb90187",
+                "afterSha256": "1bf63a9ac90b7be4dd05f8b49f7c28b563dd4110240e6180d52fd412d1088558"
+              },
+              {
+                "path": "web/platform/assets/seeed-reterminal-sticky/model-plan.json",
+                "beforeSha256": "5d283b2e3917c1a9fd447f265797d4829cf3c644dcc75de1c876d309444836ef",
+                "afterSha256": "230012f55736b7723bf524866be81286556dccb24ceb6b7004e2ff1fb75523b3"
+              },
+              {
+                "path": "web/platform/assets/seeed-reterminal-sticky/model.json",
+                "beforeSha256": "c992f37f916ee73b6c6d424586961aaa3d0db9c94743c2f059adbed53063e122",
+                "afterSha256": "ec02dab4e8261c69fdf440eb485a67f20e273322208dbda5fb4681db59dc6870"
+              },
+              {
+                "path": "web/platform/assets/seeed-reterminal-sticky/build-check.json",
+                "beforeSha256": "da40676a036040d4e4cb2cc719e90908c62cff900caa08a43d31b497333c4bca",
+                "afterSha256": "0c9f05961064400af35eac656f56aa1867ca03bbeb7c18d104c07ab898e474c0"
+              }
+            ]
+          },
+          "originalRowCanonicalSha256": "d8515e3e3a5dea0bce6db51dfc56cd29e80dac1aec1951a7afdb4ec1c1bb6c7d",
+          "currentRetainedArtifactSha256": "7afe228186f92a875b576c8906e5cf9dd6836f8e05169da3f6f10a6f471479be",
+          "currentRetainedRGBAsha256": "6dc2cd9305a02c2ccdbf5ccc8595c38d35af0457244b329e549d5bfa5be0db96",
+          "currentRetainedDimensions": [
+            5197,
+            2897
+          ],
+          "currentPixelsEqualOldReportedRetainedPixels": true,
+          "originalResponseNotRetrievedOrReprocessed": true,
+          "newPrivacyTransformationPerformed": false,
+          "noSameBytesArchiveClaimForOriginalResponse": true,
+          "knowledgeSourceProjection": "Only linked original URL; actual sanitized artifact is separately byte-bound in the current model fact. No invented HTTP acquisition for retained bytes.",
+          "assembledReadCondition": {
+            "coreCommit": "cac85d0d933507a289374d257c68dfc54a4d28f5",
+            "logicalPath": "docs/platform/evidence/seeed-models/metadata-privacy.json",
+            "trackedInThatCoreGitTree": false
+          },
+          "originalReportCheckedAtIsAsRecordedOnly": true,
+          "originalExecutionOrAuthorshipTimeIndependentlyReverified": false
+        },
+        "mechanicalReview": {
+          "AAmm": [
+            86.4,
+            51.84
+          ],
+          "AApositionMm": [
+            -2.86,
+            0.01,
+            2.3403590741625
+          ],
+          "nativeCoverFrontMm": 3.6703590741625,
+          "nativeLowerModuleFrontMm": 2.3203590741625,
+          "actualPixelDepthMeasured": false,
+          "unconditionalActualDepthRangeMm": null,
+          "opticalOpacity": {
+            "value": 0.08,
+            "basis": "visual-estimate",
+            "measuredTransmission": false
+          },
+          "physicalVAOrPrintedMaskMeasured": false,
+          "FPCOrientationToModelPositiveX": "Compatible-family assembly registration estimate consistent with native socket side and same-SKU photos; hidden actual routing unknown.",
+          "surfaceUnionAreaResidualMm2": 0.00048828125,
+          "oldGeometryPrefixSha256": "3283f703697438ba47eec4a29fdce9c640846de8eb38ebeb4558da6d7ff6633d",
+          "nativeNonTopTrianglesExact": true,
+          "publishedBodyMm": [
+            106,
+            65.5,
+            7.3
+          ],
+          "nativeRoundedFrameEnvelopeMm": [
+            105.82,
+            65.44,
+            7.601763
+          ],
+          "sourceBodyVersionOrToleranceUnknown": true,
+          "limits": [
+            "Native360 GG00_2 is a combined solid cover/module envelope; no independent AA or internal pixel/glue plane is given. Source lower module96.62x56.24x.926 agrees with compatible.92+/- .10 family dimensions, but this is not a shipped GDEM/GDEY MPN certificate. SSD1677/SSD2677 production variants are explicitly permitted by Seeed source; do not infer all stack materials from controller identity.",
+            "Full AA86.4x51.84 uses a compatible manufacturer family. Its asymmetric centre[-2.86,.01] and FPC-to-model+X orientation are qualified assembly estimates consistent with native socket side and same-SKU photos, not exact stock FPC routing proof. Reflective representation2.340359 follows native lower rim2.320359+.02 render bias; real optical pixel/adhesive depth and unconditional depth range remain unknown.",
+            "Native glass front3.670359 is partitioned at an estimated AA visual-window footprint. Outside remains white/opaque, inside remains a real source-bound cover with.08 visual-estimate opacity. All other native faces and the original binary prefix remain; no solid or opaque mesh is hidden to expose a screen. Native VA/print-mask size, optical coefficients and combined-envelope internal layers remain unknown.",
+            "Actual outer glass contact maps geometrically to AA while every front part moves rigidly under inspection. This does not add firmware execution, touch-controller calibration or capability; the existing two USB/TF observation carrier IDs, positions and source observations remain unchanged. HiddenBOM/Boolean zero overlap is not claimed."
+          ]
+        },
+        "frozenModelEvidence": {
+          "commit": "277ecf6acacffcbc0b9c4e5a00f9b527fae8aab8",
+          "planPath": "docs/platform/evidence/seeed-sticky-display-20261203/change-plan.json",
+          "planSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+          "publicManifestPath": "docs/platform/evidence/seeed-sticky-display-20261203/public-evidence-manifest.json",
+          "publicManifestSha256": "7a7043b571f5c0fb85ef07f195df7b448c6d0774bafb402c5454002bceb1e917",
+          "numericPath": "docs/platform/evidence/seeed-sticky-display-20261203/numeric-validation.json.gz",
+          "numericSha256": "4b18e10ce20741d2a63356ea03f7b121178da2bcd39358fcef365621772e47b5",
+          "browserPath": "docs/platform/evidence/seeed-sticky-display-20261203/browser-validation.json.gz",
+          "browserSha256": "2ea24c53974d4f57ffa20447896d65e9b7cb2450aee56b7ae24c1fbd7eab48a1",
+          "runtimeSource": "<AIESP>/web",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+          },
+          "numericSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                86.4,
+                51.84
+              ],
+              "AApositionMm": [
+                0,
+                0,
+                3.6903591346740723
+              ],
+              "finiteScreenRays": 360,
+              "headOnRays": 72,
+              "headOnPhysicalCover": 0,
+              "headOnOpticallyTransmitted": 72,
+              "headOnContact": 0,
+              "obliqueRays": 288,
+              "obliqueOpticallyTransmitted": 288,
+              "obliqueBlocked": 0,
+              "obliqueUnknown": 0,
+              "readonlyPorts": 2,
+              "finitePortFrames": 12,
+              "finitePortClear": 12
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                86.4,
+                51.84
+              ],
+              "AApositionMm": [
+                -2.86,
+                0.01,
+                2.3403590741625
+              ],
+              "finiteScreenRays": 360,
+              "headOnRays": 72,
+              "headOnPhysicalCover": 72,
+              "headOnOpticallyTransmitted": 72,
+              "headOnContact": 72,
+              "obliqueRays": 288,
+              "obliqueOpticallyTransmitted": 192,
+              "obliqueBlocked": 96,
+              "obliqueUnknown": 0,
+              "readonlyPorts": 2,
+              "finitePortFrames": 12,
+              "finitePortClear": 12
+            }
+          ],
+          "browserSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                86.4,
+                51.84
+              ],
+              "AApositionMm": [
+                0,
+                0,
+                3.6903591346740723
+              ],
+              "finiteScreenRays": 360,
+              "headOnRays": 72,
+              "headOnPhysicalCover": 0,
+              "headOnOpticallyTransmitted": 72,
+              "headOnContact": 0,
+              "obliqueRays": 288,
+              "obliqueOpticallyTransmitted": 288,
+              "obliqueBlocked": 0,
+              "obliqueUnknown": 0,
+              "readonlyPorts": 2,
+              "finitePortFrames": 0,
+              "finitePortClear": 0
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                86.4,
+                51.84
+              ],
+              "AApositionMm": [
+                -2.86,
+                0.01,
+                2.3403590741625
+              ],
+              "finiteScreenRays": 360,
+              "headOnRays": 72,
+              "headOnPhysicalCover": 72,
+              "headOnOpticallyTransmitted": 72,
+              "headOnContact": 72,
+              "obliqueRays": 288,
+              "obliqueOpticallyTransmitted": 192,
+              "obliqueBlocked": 96,
+              "obliqueUnknown": 0,
+              "readonlyPorts": 2,
+              "finitePortFrames": 0,
+              "finitePortClear": 0
+            }
+          ],
+          "comparisonPath": "docs/platform/evidence/seeed-sticky-display-20261203/browser-numeric-comparison.json",
+          "comparisonSha256": "cf58260ef745e322c1809ca69035a5cc6293d30a255453ef3d48078f14a3d8aa",
+          "rawTriangleBoundaryDifferences": 8,
+          "rawHitArrayEqualityClaimed": false,
+          "captureBindingsPath": "docs/platform/evidence/seeed-sticky-display-20261203/capture-bindings.json",
+          "captureBindingsSha256": "53afb4b5a5989044c1ce79cdd40882fef331e24962566a3df43bf43387707cb0",
+          "ownCaptureBindings": [
+            {
+              "mode": "front",
+              "originalCapturePath": "browser/front.png",
+              "originalCaptureSha256": "a2b6073bf8adf0729d7ed42850d0e644e08a60214dd1fa708d77f4ef7d1a223e",
+              "bytes": 91752,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "side",
+              "originalCapturePath": "browser/side.png",
+              "originalCaptureSha256": "45651e563fd5505aef7167c5cfc36b20c668d94e7a63ac9abb5c9ade414490f2",
+              "bytes": 129061,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "oblique",
+              "originalCapturePath": "browser/oblique.png",
+              "originalCaptureSha256": "d69f4c29f49d64ac9666aea4cfe2daa5289041a0d9f60713da3f338ca348999a",
+              "bytes": 170859,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "top-edge",
+              "originalCapturePath": "browser/top-edge.png",
+              "originalCaptureSha256": "285bac5524902282f65f7953894ad5f5fecbbf824fc175fef89258a2eaa280c0",
+              "bytes": 89442,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "left-edge",
+              "originalCapturePath": "browser/left-edge.png",
+              "originalCaptureSha256": "16a79ed5569ec72c1858c4a6092ef245d8ab6987840d46f422df31269809e562",
+              "bytes": 81868,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "right-edge",
+              "originalCapturePath": "browser/right-edge.png",
+              "originalCaptureSha256": "c43770c362a2fbc772ca4f267415b894f158ba7389b6827ac1da3119148ad2af",
+              "bytes": 83759,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "bottom-edge",
+              "originalCapturePath": "browser/bottom-edge.png",
+              "originalCaptureSha256": "e56ac83e2a19d9f65fb3cd4b38ede9d612e5a6a4cd0245abff5ebadd0c416886",
+              "bytes": 85605,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            },
+            {
+              "mode": "expanded",
+              "originalCapturePath": "browser/expanded.png",
+              "originalCaptureSha256": "7bf8b291b5acbae508330db8575633a0fad516e6d74419ced727594d1eb6bc00",
+              "bytes": 147654,
+              "observedTitle": "seeed-reterminal-sticky native glass and under-glass AA review",
+              "beforeModelSha256": "4d3e0e175921264339edc8c04b6f19e65bdf8661f8ebe6d274096c1f742976a9",
+              "afterModelSha256": "1c60749daeab74942ce7902428a6ed82f7a059e7576a9087ec91f9857db2ed17",
+              "actualPlanSha256": "3f877cec883394dd6517c5a170d3ea4b0a501cfa3b6e0600d7fe39b3812e03ca",
+              "actuallyViewed": true,
+              "scope": "Actual WebGL direct manufacturer model under central runtime, synthetic800x480, no guest execution."
+            }
+          ],
+          "sourceQualificationPath": "docs/platform/evidence/seeed-sticky-display-20261203/source-qualification.json",
+          "sourceQualificationSha256": "59d16801530bf51a323217776533ee7073f983d61dd68e7a9fe84af7ea4038df",
+          "browserWasNotRerunForKnowledge": true,
+          "syntheticFrameOnly": true,
+          "browserFinitePortSearchClaimed": false
+        },
+        "AAregistrationIsCompatibleFamilyEstimate": true,
+        "unconditionalActualDepthRangeMm": null,
+        "hiddenFPCOrientationKnown": false,
+        "physicalVAOrPrintedMaskMeasured": false,
+        "privacyHandlingChanged": false,
+        "originalAndRetainedPhotoConflated": false,
+        "runtimeTouchChanged": false,
+        "visibleSourceBoundedDisplayReviewComplete": true,
+        "wholeProductMechanicalComplete": false,
+        "exactShippingPanelPNProven": false,
+        "actualPixelDepthMeasured": false,
+        "firmwareSupportAdded": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "official-cad",
+        "specs-mobile-1-png",
+        "sticky-hardware",
+        "panel-config",
+        "compatible-gdem0397-family-drawing",
+        "compatible-gdey0397-primary-product"
+      ],
+      "method": "自身native360玻璃与下部环、兼容家族AA/OD及同SKU照片共同支持有界注册。玻璃3.670359保留为实际first-hit，AA86.4×51.84@[-2.86,.01,2.340359]采用源下部rim加.02渲染偏置的估算；仅顶面材质分区并保留所有非顶面tri和原binary前缀。72正常光学/接触、96真实斜角遮挡、原USB/TF两口12有限画幅和8图见277固定证据，KG不重跑。原9事实/15来源/raw/runtime/UTC保留；新模型版本绑定替代当前artifact指向，原事实仍为历史前缀。",
+      "uncertainty": "兼容GDEM/GDEY家族不证明实际出货MPN；hiddenFPC、像素/胶、真实VA/印刷mask和光学系数未知。.08只是视觉估算；原壳7.601763与官网7.3差异保留。原WebP HTTPb7a与retained7afe分开，只linked原响应URL并绑定保留artifact/既有隐私收据，未重取原图、未伪造HTTP。既有runtime.touch权限不变，无guest/标定或完整隐藏层叠认证。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://www.seeedstudio.com/sticky/docs/en/device-guide/hardware-overview/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/docs/en/device-guide/hardware-overview/",
+      "fetchedAt": "2026-11-22T07:00:31Z",
+      "sha256": "c766015780d4a6ee563c21f63a997c582dd37d759099b9f2c31844d73cca2f40",
+      "bytes": 55073,
+      "mediaType": "text/html",
+      "archiveName": "d317f3e4109c7abf.html"
+    },
+    {
+      "id": "official-product",
+      "title": "Seeed Studio 精确商品入口",
+      "url": "https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html",
+      "kind": "official-product-page",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T07:00:30Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "launch-announcement",
+      "title": "官方发布公告（不是网页更新日期）",
+      "url": "https://www.seeedstudio.com/blog/2026/07/30/meey-reterminal-sticky-the-ai-powered-note-that-keeps-whta-matters-visible/",
+      "kind": "official-announcement",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/blog/2026/07/30/meey-reterminal-sticky-the-ai-powered-note-that-keeps-whta-matters-visible/",
+      "fetchedAt": "2026-11-22T07:00:28Z",
+      "sha256": "fc219b54360445c4067b9f3418852334c86c5b07e00075af443a6594fc6bd380",
+      "bytes": 215318,
+      "mediaType": "text/html",
+      "archiveName": "54a1de8a256c6eba.html"
+    },
+    {
+      "id": "official-model",
+      "title": "官方 CAD / 结构模型入口",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "linked"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交电子纸板配置",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/reTerminal_ePaper_Board_Configs.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/reTerminal_ePaper_Board_Configs.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "d7f1452eb1e0726da2331789e98a9556200a4755a5a010d378251ceb445c4c59",
+      "bytes": 4670,
+      "mediaType": "text/plain",
+      "archiveName": "29ec33851d04d71f.txt"
+    },
+    {
+      "id": "board-pins",
+      "title": "Seeed_GFX2 固定提交 GPIO 与供电定义",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/reTerminal_ePaper_Boards.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/reTerminal_ePaper_Boards.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "3c93f4fcf2a82979dab2996bbb6667b3ca8ff055b36d4c16867155932109e7b9",
+      "bytes": 1850,
+      "mediaType": "text/plain",
+      "archiveName": "15e039813e3dc814.txt"
+    },
+    {
+      "id": "panel-config",
+      "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050",
+      "bytes": 21298,
+      "mediaType": "text/plain",
+      "archiveName": "50ce12cf9fb7d65a.txt"
+    },
+    {
+      "id": "interaction-guide",
+      "title": "Sticky 官方触摸与按键说明",
+      "url": "https://www.seeedstudio.com/sticky/docs/en/device-guide/arduino-interaction/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/docs/en/device-guide/arduino-interaction/",
+      "fetchedAt": "2026-11-22T07:00:31Z",
+      "sha256": "3675e3d100dbbe4ce6ada58a6690bdac99eeca69dbd8ec86bbf393f0f6a024b1",
+      "bytes": 344101,
+      "mediaType": "text/html",
+      "archiveName": "5dbac3331039810f.html"
+    },
+    {
+      "id": "factory-source-1",
+      "title": "官方 Sticky 原厂安装器",
+      "url": "https://www.seeedstudio.com/sticky/playground/official-firmware/",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/playground/official-firmware/",
+      "fetchedAt": "2026-11-22T07:00:31Z",
+      "sha256": "2eb506673292d9e2102cf14a152a361edcf15eef2a9edd587b349bd2639c8a4d",
+      "bytes": 104060,
+      "mediaType": "text/html",
+      "archiveName": "4089d20d993bacef.html"
+    },
+    {
+      "id": "factory-source-2",
+      "title": "官方版本与完整布局",
+      "url": "https://www.seeedstudio.com/sticky/firmware/sticky-factory/1.2.0/manifest.json",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/firmware/sticky-factory/1.2.0/manifest.json",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "1ba64333c724ceacde1ad28ab34a295b8bc5c40fc5faa08ccccfe7ca2c32dfd4",
+      "bytes": 619,
+      "mediaType": "application/json",
+      "archiveName": "33f609058ad5c244.json"
+    },
+    {
+      "id": "factory-image",
+      "title": "已下载并校验的官方完整镜像",
+      "url": "https://www.seeedstudio.com/sticky/firmware/sticky-factory/1.2.0/reterminal_sticky_1_2_0.bin?sha256=5cd55031ddee26cf32ed9e01dd89ed8d820bdbfe752d0140b136177fab26a2a2",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/firmware/sticky-factory/1.2.0/reterminal_sticky_1_2_0.bin?sha256=5cd55031ddee26cf32ed9e01dd89ed8d820bdbfe752d0140b136177fab26a2a2",
+      "fetchedAt": "2026-11-22T07:04:11Z",
+      "sha256": "5cd55031ddee26cf32ed9e01dd89ed8d820bdbfe752d0140b136177fab26a2a2",
+      "bytes": 33292288,
+      "mediaType": "application/octet-stream",
+      "archiveName": "810cde7d4cfb9e7a.txt"
+    },
+    {
+      "id": "uiflow1-guide",
+      "title": "M5Stack UIFlow1 官方设备入口",
+      "url": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "fetchedAt": "2026-11-22T07:05:10Z",
+      "sha256": "813a40fedd984c50e71f2039c033453be3ffd2d71514ba257a6dbccf6d6950ae",
+      "bytes": 267692,
+      "mediaType": "text/html",
+      "archiveName": "46a04534dcc20b0a.html"
+    },
+    {
+      "id": "uiflow2-source",
+      "title": "UIFlow2 固定提交官方项目说明",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "1c10ad4b5d86789a4eb5e8c87b7c499ac670fbfdcbfcc17dae736ea69a2ed4a9",
+      "bytes": 3777,
+      "mediaType": "text/plain",
+      "archiveName": "c70f132f0306edb1.txt"
+    },
+    {
+      "id": "uiflow2-xiao-board",
+      "title": "UIFlow2 基础 XIAO ESP32-S3 目标（不是整机屏幕适配）",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "68d76df90144f2f5d86b13b19a177723472ac52be5d8c279757edb9bb732b183",
+      "bytes": 336,
+      "mediaType": "text/plain",
+      "archiveName": "2f8b229988ce9bcc.json"
+    },
+    {
+      "id": "xiaozhi-board-inventory",
+      "title": "小智固定提交板型目录（逐型号调查范围）",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
+      "kind": "upstream-source-code",
+      "status": "linked"
+    },
+    {
+      "id": "official-cad",
+      "title": "Sticky retained source receipt: official-cad",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.828161Z",
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "bytes": 27407586,
+      "archiveName": "seeed-reterminal-sticky-official-cad-19d0d37e4771.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "mediaType": "application/octet-stream",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "reference-overview-png",
+      "title": "Sticky retained source receipt: reference-overview-png",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/img/developer_docs/Hardware_Diagram.png",
+      "kind": "manufacturer-hardware-diagram",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T07:01:15.859063Z",
+      "sha256": "196a5bc8dc03da5646ad00dd36d14d4f9ecfba7a98804183d9dc44b1d169af2e",
+      "bytes": 1084329,
+      "archiveName": "seeed-reterminal-sticky-reference-overview-png-196a5bc8dc03.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/img/developer_docs/Hardware_Diagram.png",
+      "mediaType": "image/png",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "official-specification",
+      "title": "Sticky retained source receipt: official-specification",
+      "url": "https://www.seeedstudio.com/sticky/docs/en/device-guide/hardware-overview/",
+      "kind": "manufacturer-specification",
+      "status": "linked",
+      "notes": "Explicit model linked-source record retained; no new fetched receipt invented."
+    },
+    {
+      "id": "specs-panel-webp",
+      "title": "Original Sticky photograph URL, retained artifact bound separately",
+      "url": "https://www.seeedstudio.com/sticky/specs-panel.webp",
+      "kind": "manufacturer-original-photo-reference",
+      "status": "linked",
+      "notes": "Historical model HTTP responseb7a is distinct from actual sanitized artifact7afe. This KB links the original URL only; no original-body archive or fetched receipt is invented for retained bytes. Old transformation and original model receipt remain; current fact binds the actual retained artifact separately."
+    },
+    {
+      "id": "specs-mobile-1-png",
+      "title": "Sticky retained source receipt: specs-mobile-1-png",
+      "url": "https://www.seeedstudio.com/sticky/specs-mobile-1.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T07:20:02.528423Z",
+      "sha256": "34605bc0439b4082a9fa822966ba8e263afe68cba620929db7b82ec241e2bb1c",
+      "bytes": 2302765,
+      "archiveName": "seeed-reterminal-sticky-specs-mobile-1-png-34605bc0439b.png",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/specs-mobile-1.png",
+      "mediaType": "image/png",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "specs-mobile-2-png",
+      "title": "Sticky retained source receipt: specs-mobile-2-png",
+      "url": "https://www.seeedstudio.com/sticky/specs-mobile-2.png",
+      "kind": "manufacturer-marketing-graphic",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T07:20:07.048247Z",
+      "sha256": "7200c599c83cadaeeef89a78e715d877fa4eb596ecbd4c1324f47ee2af2df94e",
+      "bytes": 555853,
+      "archiveName": "seeed-reterminal-sticky-specs-mobile-2-png-7200c599c83c.png",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/specs-mobile-2.png",
+      "mediaType": "image/png",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "sticky-hardware",
+      "title": "Sticky retained source receipt: sticky-hardware",
+      "url": "https://www.seeedstudio.com/sticky/docs/en/device-guide/hardware-overview/",
+      "kind": "manufacturer-hardware-documentation",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:54:49Z",
+      "sha256": "4438c1c9298e39684f337c227ac8260acb84d378917d6f83ade9e5f16d868153",
+      "bytes": 55073,
+      "archiveName": "seeed-reterminal-sticky-sticky-hardware-4438c1c9298e.html",
+      "resolvedUrl": "https://www.seeedstudio.com/sticky/docs/en/device-guide/hardware-overview/",
+      "mediaType": "text/html; charset=UTF-8",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "compatible-gdem0397-family-drawing",
+      "title": "Sticky retained source receipt: compatible-gdem0397-family-drawing",
+      "url": "https://ecksteinimg.de/Photo/GD03026/GDEM0397T81P.pdf?_t=1768267934",
+      "kind": "manufacturer-authored-drawing-mirror",
+      "status": "fetched",
+      "fetchedAt": "2026-12-02T20:59:04.401008Z",
+      "sha256": "22838ba9fb717445a424871802e9bba81db1b5eea230e483057334ae7a8bc785",
+      "bytes": 3304164,
+      "archiveName": "seeed-reterminal-sticky-compatible-gdem0397-family-drawing-22838ba9fb71.pdf",
+      "resolvedUrl": "https://ecksteinimg.de/Photo/GD03026/GDEM0397T81P.pdf?_t=1768267934",
+      "mediaType": "application/pdf",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "compatible-gdey0397-primary-product",
+      "title": "Sticky retained source receipt: compatible-gdey0397-primary-product",
+      "url": "https://www.good-display.com/product/613.html",
+      "kind": "manufacturer-compatible-family-product",
+      "status": "linked",
+      "notes": "Explicit model linked-source record retained; no new fetched receipt invented."
+    }
+  ],
+  "assets": [
+    {
+      "id": "official-cad",
+      "sourceId": "official-model",
+      "role": "manufacturer-cad",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "localUrl": "./assets/seeed-reterminal-sticky/model.json"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "hardware-revision",
+      "label": "用户实物的 PCB / 生产版次",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "不将当前官方文档版次当作用户实物的版次。"
+    },
+    {
+      "id": "uiflow1",
+      "label": "此精确整机的官方 UIFlow1 适配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow1-guide"
+      ],
+      "notes": "已检查 UIFlow1 官方设备入口和 Seeed 官方设备文档；未定位此精确整机目标。不是断言上游永不支持。"
+    },
+    {
+      "id": "uiflow2",
+      "label": "此精确整机的官方 UIFlow2 适配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow2-source",
+        "uiflow2-xiao-board"
+      ],
+      "notes": "固定 UIFlow2 提交中有基础 XIAO ESP32-S3 目标；未找到本机屏幕、引脚和容量的完整整机适配，不能继承基础板兼容性。"
+    },
+    {
+      "id": "xiaozhi",
+      "label": "此精确整机的小智固件映射",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "xiaozhi-board-inventory"
+      ],
+      "notes": "已检查固定小智板型目录及本机官方文档；未确认此精确屏幕整机目标，不借用同 MCU 的其它板型。"
+    },
+    {
+      "id": "complete-runtime",
+      "label": "完整模拟与实机兼容性",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "产品目录中的 partial / unavailable 描述当前板级实现。来源、模型与镜像校验不等于完整执行验证。"
+    }
+  ],
+  "collectionNotes": [
+    "按官方公告日期优先近期带屏设备；未知日期排在已查证公告之后。",
+    "所有 fetched 记录来自实际 HTTP 原文，含最终 URL、UTC、字节数和 SHA-256；linked / failed 不伪造下载收据。",
+    "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
+    "模型加载器 type 为 manufacturer-cad；实际模型依据为 manufacturer-cad，细节与误差见模型 provenance。",
+    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。",
+    "官方屏幕存在 SSD1677 / SSD2677 量产差异，模型只承诺数字显示命令子集。",
+    "物理设备带 GT911 触摸；当前运行配置未启用触摸输入。",
+    "追加277当前模型玻璃下AA/真实cover几何接触/2只读口绑定；原raw/facts/sourceUTC/runtime/unknown全前缀保留。兼容家族/隐藏层未知、原/保留图身份差异及原透明估算/三角边界负例保留，无新HTTP或firmware权限。"
+  ]
+}

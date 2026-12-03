@@ -1,0 +1,125 @@
+[
+  {
+    "id": "source-stp",
+    "file": "source.stp",
+    "url": "https://files.seeedstudio.com/wiki/SenseCAP_Indicator/Indicator_3D.stp",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SenseCAP_Indicator/Indicator_3D.stp",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:53:51.570457Z",
+    "mediaType": "application/octet-stream",
+    "bytes": 16735586,
+    "sha256": "541b98caac9b29c13bc67503b27b3ef198089ec69a329db2aed611c547aaf3d3",
+    "kind": "manufacturer-cad",
+    "sharedAssetProductId": "seeed-sensecap-indicator"
+  },
+  {
+    "id": "reference-1-png",
+    "file": "reference-1.png",
+    "url": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_1.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_1.png",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T07:00:22.546207Z",
+    "mediaType": "image/png",
+    "bytes": 2957579,
+    "sha256": "41f29a789a8a038e0c0832d3d40a11c2e743d95bd72e547a1b073e4c4ad2b25d",
+    "kind": "product-photo",
+    "sharedAssetProductId": "seeed-sensecap-indicator"
+  },
+  {
+    "id": "reference-2-png",
+    "file": "reference-2.png",
+    "url": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_2.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_2.png",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T07:00:22.542158Z",
+    "mediaType": "image/png",
+    "bytes": 2462299,
+    "sha256": "4dd95df8cb40b0ca177e7a8beb7e6e194ae6c35bb38b3d1e2d030b714b6468ee",
+    "kind": "product-photo",
+    "sharedAssetProductId": "seeed-sensecap-indicator"
+  },
+  {
+    "id": "official-specification",
+    "status": "linked",
+    "url": "https://wiki.seeedstudio.com/Sensor/SenseCAP/SenseCAP_Indicator/Get_started_with_SenseCAP_Indicator/",
+    "kind": "manufacturer-specification",
+    "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+  },
+  {
+    "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993532.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/Bazaar/product_pdf/114993532.pdf",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T08:58:14.059407Z",
+    "bytes": 4065469,
+    "sha256": "7a56f247a567d87ddafc9f25707284f80dde2e98cc6b96c1938f43190a7cab86",
+    "mediaType": "application/pdf",
+    "id": "exact-sku-specification",
+    "file": "sku-specification.pdf",
+    "kind": "manufacturer-exact-SKU-specification",
+    "retained": {
+      "bytes": 1900577,
+      "sha256": "6f6d6a5cf3a03b0f2cba3385ae3564504efe21d14dd1a20cdec970771610d08b",
+      "transformation": "Extract original product PDF pages 1–3 without resampling images; omit unrelated document metadata. Original HTTP identity remains in parent fields.",
+      "sourcePagesOneBased": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "exact-sku-photo",
+    "file": "sku-reference.png",
+    "status": "extracted",
+    "kind": "manufacturer-exact-SKU-photo",
+    "sourceId": "exact-sku-specification",
+    "sourcePageOneBased": 1,
+    "sourcePdfImageXref": 18,
+    "mediaType": "image/png",
+    "bytes": 1694174,
+    "sha256": "9a163ccb41a5b0560cb7bc1d06cafa4f9f56a835ac80d464dccc88c30c76f07a",
+    "notes": "Original encoded hero photograph extracted from actual official product PDF; no separately fetched image URL is asserted."
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/Kconfig.projbuild",
+    "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/Kconfig.projbuild",
+    "status": "fetched",
+    "fetchedAt": "2026-12-02T18:32:11.152373Z",
+    "mediaType": "text/plain; charset=utf-8",
+    "bytes": 4739,
+    "sha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
+    "id": "indicator-gx-dx-pinned-sdk",
+    "file": "indicator-panel-choice.txt",
+    "kind": "manufacturer-source-code",
+    "notes": "Seeed pinned SDK GX/DX panel choice; not proof of exact shipped panel PN, lot or a DX panel bill of materials.",
+    "sharedAssetProductId": "seeed-sensecap-indicator"
+  },
+  {
+    "url": "https://www.shtdo.com/Admin/Others/DownloadsPage.aspx?nid=28&id=1282&ref=claproducts&pre=1&t=7ff1b273b0d448a3",
+    "resolvedUrl": "https://www.shtdo.com/Admin/Others/DownloadsPage.aspx?nid=28&id=1282&ref=claproducts&pre=1&t=7ff1b273b0d448a3",
+    "status": "fetched",
+    "fetchedAt": "2026-12-01T18:02:08.743733Z",
+    "mediaType": "application/pdf",
+    "bytes": 1311107,
+    "sha256": "df1f1c90bea36940dbb705684ea02dac359d81537b7304935696257a47a9b692",
+    "id": "tdo-gx-bare-panel-family",
+    "file": "tdo-TL040WVS14.pdf",
+    "kind": "manufacturer-drawing",
+    "notes": "TDO TL040WVS14-B1617A manufacturer drawing, compatible family only; not proof of exact shipped panel PN, lot or a DX panel bill of materials.",
+    "sharedAssetProductId": "seeed-sensecap-indicator"
+  },
+  {
+    "url": "https://www.panelook.com/upload/product/89418/202412277301.pdf",
+    "resolvedUrl": "https://www.panelook.com/upload/product/89418/202412277301.pdf",
+    "status": "fetched",
+    "fetchedAt": "2026-12-02T18:27:24.869079Z",
+    "mediaType": "application/pdf",
+    "bytes": 594036,
+    "sha256": "89fb1830b1c4db83364993a5a8ab5efe2250df553e24c80862f3b7d808091260",
+    "id": "tdo-gx-ctp-family-mirror",
+    "file": "tdo-TH040WVH11CT-manufacturer-mirror.pdf",
+    "kind": "manufacturer-drawing-mirror",
+    "notes": "TDO TH040WVH11CT manufacturer-authored drawing mirrored by Panelook, compatible family only; not proof of exact shipped panel PN, lot or a DX panel bill of materials.",
+    "sharedAssetProductId": "seeed-sensecap-indicator"
+  }
+]

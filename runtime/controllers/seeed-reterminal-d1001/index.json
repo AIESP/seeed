@@ -39,6 +39,60 @@
       "title": "官方固定 P4 原厂完整镜像",
       "url": "https://raw.githubusercontent.com/Seeed-Studio/reTerminal-D1001/5074d3b2f45626b261298e305aaf792036febc5a/firmware/reTerminal_D1001_esp32p4_factory_firmware_2025_12_17_01.bin",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "d1001-linked-by-body-bn-family",
+      "title": "D1001 qualified BY-label / BN-body dimensional family",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/GangJingXin_GJX080C13-31BY_Datasheet.pdf.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "d1001-current-official-wiki",
+      "title": "D1001 qualified official current specification",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/wiki-documents/docusaurus-version/sites/en/docs/Sensor/LCD_Displays/reTerminal_D10xx/getting_started_with_reterminal_D1001.md",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "official-cad",
+      "title": "D1001 source official-cad",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/D1001_asm.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "reference-2-webp",
+      "title": "D1001 source reference-2-webp",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/hardware.webp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "d1001-current-v1-board-archive",
+      "title": "D1001 source d1001-current-v1-board-archive",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "d1001-current-v1-board-pcb",
+      "title": "D1001 source d1001-current-v1-board-pcb",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "d1001-current-v1-board-mpcie-sch",
+      "title": "D1001 source d1001-current-v1-board-mpcie-sch",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "d1001-current-v1-board-wifi-sch",
+      "title": "D1001 V1.0 WiFi ESP32-C6 schematic (original archive member)",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "d1001-current-v1-board-power-sch",
+      "title": "D1001 V1.0 PowerManagement schematic (original archive member)",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {

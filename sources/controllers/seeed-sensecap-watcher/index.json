@@ -58,6 +58,36 @@
       "title": "Official exact commercial SKU datasheet",
       "url": "https://files.seeedstudio.com/Bazaar/product_pdf/113991275.pdf",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "watcher-compatible-ft01545-product",
+      "title": "Watcher bounded source: watcher-compatible-ft01545-product",
+      "url": "https://www.shengfenglcd.com/145-inch-circular-tft-display-412412-resolution-ips-tft-lcd-incell-touch-spi-interface",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "watcher-compatible-ft01545-drawing",
+      "title": "Watcher bounded source: watcher-compatible-ft01545-drawing",
+      "url": "https://www.shengfenglcd.com/storage/uploads/images/202409/25/1727245776_NHofauqnbU.png",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "watcher-pinned-official-bsp-c",
+      "title": "Watcher bounded source: watcher-pinned-official-bsp-c",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/sensecap-watcher.c",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "watcher-pinned-official-bsp-h",
+      "title": "Watcher bounded source: watcher-pinned-official-bsp-h",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/include/sensecap-watcher.h",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "watcher-pinned-hardware-overview",
+      "title": "Watcher bounded source: watcher-pinned-hardware-overview",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Documentation/Product_Overview/watcher_hardware_overview.md",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {

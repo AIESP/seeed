@@ -46,6 +46,24 @@
       "title": "Seeed_GFX2 固定提交 SenseCAP 板级定义",
       "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.h",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "indicator-gx-dx-pinned-sdk",
+      "title": "Seeed pinned SDK GX/DX panel choice",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/Kconfig.projbuild",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "tdo-gx-bare-panel-family",
+      "title": "TDO TL040WVS14-B1617A manufacturer drawing, compatible family only",
+      "url": "https://www.shtdo.com/Admin/Others/DownloadsPage.aspx?nid=28&id=1282&ref=claproducts&pre=1&t=7ff1b273b0d448a3",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "tdo-gx-ctp-family-mirror",
+      "title": "TDO TH040WVH11CT manufacturer-authored drawing mirrored by Panelook, compatible family only",
+      "url": "https://www.panelook.com/upload/product/89418/202412277301.pdf",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {

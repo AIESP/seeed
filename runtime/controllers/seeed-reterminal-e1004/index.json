@@ -69,6 +69,18 @@
       "title": "Official exact commercial SKU datasheet",
       "url": "https://files.seeedstudio.com/Bazaar/product_pdf/100064156.pdf",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "e1004-panel-datasheet",
+      "title": "Seeed T133A01 panel mechanical datasheet",
+      "url": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "e1004-official-panel-attribution",
+      "title": "Pinned Seeed SDK E1004 T133A01 attribution",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

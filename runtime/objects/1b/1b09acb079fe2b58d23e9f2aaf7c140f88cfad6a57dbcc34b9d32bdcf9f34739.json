@@ -1,0 +1,1612 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-sensecap-indicator-meshtastic",
+  "kind": "product",
+  "catalogId": "seeed-sensecap-indicator-meshtastic",
+  "title": "Seeed Studio SenseCAP Indicator for Meshtastic",
+  "summary": "Seeed Studio SenseCAP Indicator for Meshtastic；480×480 电容屏，ESP32-S3 + RP2040。采用独立 LoRa 板型；RP2040、传感器及物理射频仍未完整模拟。",
+  "summarySourceIds": [
+    "official-spec"
+  ],
+  "updatedAt": "2026-12-02T19:15:22.489538Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "manufacturer": "Seeed Studio",
+    "sku": "114993532",
+    "scope": "exact SKU or explicitly selected commercial kit configuration",
+    "family": {
+      "id": "seeed-sensecap",
+      "name": "Seeed Studio SenseCAP"
+    },
+    "releaseDateBasis": "unknown"
+  },
+  "facts": [
+    {
+      "id": "commercial-identity",
+      "label": "Independent commercial SKU",
+      "value": {
+        "sku": "114993532",
+        "edition": "Meshtastic"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-spec"
+      ]
+    },
+    {
+      "id": "processor",
+      "label": "主控与协处理器",
+      "value": {
+        "main": "ESP32-S3 + RP2040",
+        "coprocessor": "RP2040"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "flash-memory",
+      "label": "主控 Flash",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "容量单位 MB；不是协处理器 Flash。"
+    },
+    {
+      "id": "display",
+      "label": "显示与触摸规格",
+      "value": {
+        "width": 480,
+        "height": 480,
+        "diagonalInches": 3.95,
+        "type": "RGB capacitive touch LCD",
+        "interface": "RGB",
+        "touch": true
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "native-rgb-wiring",
+      "label": "原厂 RGB 与初始化总线",
+      "value": {
+        "dataGpios": [
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "pclk": 21,
+        "hsync": 16,
+        "vsync": 17,
+        "de": 18,
+        "backlight": 45,
+        "gxInit": {
+          "sclk": 41,
+          "mosi": 48,
+          "csExpanderBit": 4,
+          "resetExpanderBit": 5
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "indicator-bsp-v1",
+        "indicator-gx-init"
+      ]
+    },
+    {
+      "id": "native-input-wiring",
+      "label": "原厂输入线序与屏幕版本",
+      "value": {
+        "sda": 39,
+        "scl": 40,
+        "expanderAddress": 32,
+        "touchResetExpanderBit": 7,
+        "gxTouchAddress": 72,
+        "dxTouchAddress": 56,
+        "userButton": 38
+      },
+      "basis": "official",
+      "sourceIds": [
+        "indicator-bsp-v1",
+        "indicator-touch-v1"
+      ]
+    },
+    {
+      "id": "commercial-sku",
+      "label": "Exact commercial SKU",
+      "value": "114993532",
+      "basis": "official",
+      "sourceIds": [
+        "official-spec"
+      ]
+    },
+    {
+      "id": "meshtastic-commercial-edition",
+      "label": "Dedicated Meshtastic edition",
+      "value": {
+        "sku": "114993532",
+        "preinstalledFamily": "Meshtastic",
+        "lora": "SX1262, 862–930 MHz",
+        "documentedFactoryVersion": "2.5.11"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-spec",
+        "meshtastic-guide"
+      ],
+      "notes": "The official keyboard section explicitly names factory firmware v2.5.11. The exact build suffix/image hash and subsequent manufacturing batches are not established. The dedicated Meshtastic edition remains distinct from ordinary D1L."
+    },
+    {
+      "id": "meshtastic-recovery-layout",
+      "label": "Fixed matching-version upstream recovery layout",
+      "basis": "official",
+      "sourceIds": [
+        "meshtastic-guide",
+        "meshtastic-2511-archive"
+      ],
+      "value": {
+        "version": "2.5.11.8e2a3e5",
+        "documentedFactoryVersion": "2.5.11",
+        "shippingBuildHashKnown": false,
+        "archiveSha256": "62c02b3636e448e4d16e33488d5ec3a29fb0fca439d10a3bda2d649bde5f95d0",
+        "parts": [
+          {
+            "offset": "0x0",
+            "entry": "firmware-seeed-sensecap-indicator-2.5.11.8e2a3e5.bin",
+            "bytes": 1954816,
+            "sha256": "9e6843c1f1dd579612b6375795d7d6df8e6df4d1f3ec009efd055b0701caa89c",
+            "chipId": 9
+          },
+          {
+            "offset": "0x260000",
+            "entry": "bleota-s3.bin",
+            "bytes": 506704,
+            "sha256": "d39cf1588e8eea1400e5f6a390651df65b5a496fa77e1df7cceb8c24677cac73",
+            "chipId": 9
+          },
+          {
+            "offset": "0x300000",
+            "entry": "littlefs-2.5.11.8e2a3e5.bin",
+            "bytes": 1048576,
+            "sha256": "324f77089e9115219b10b3f8003995e0201e03d214385ae8093278164f051b43",
+            "chipId": null
+          }
+        ],
+        "partitions": [
+          {
+            "label": "nvs",
+            "type": 1,
+            "subtype": 2,
+            "offset": "0x9000",
+            "size": "0x5000"
+          },
+          {
+            "label": "otadata",
+            "type": 1,
+            "subtype": 0,
+            "offset": "0xe000",
+            "size": "0x2000"
+          },
+          {
+            "label": "app",
+            "type": 0,
+            "subtype": 16,
+            "offset": "0x10000",
+            "size": "0x250000",
+            "chipId": 9,
+            "appVersion": "esp-idf: v4.4.7 38eeba213a",
+            "projectName": "arduino-lib-builder",
+            "idfVersion": "v4.4.7-dirty"
+          },
+          {
+            "label": "flashApp",
+            "type": 0,
+            "subtype": 17,
+            "offset": "0x260000",
+            "size": "0xa0000"
+          },
+          {
+            "label": "spiffs",
+            "type": 1,
+            "subtype": 130,
+            "offset": "0x300000",
+            "size": "0x100000"
+          }
+        ]
+      },
+      "notes": "The actual app descriptor identifies Arduino ESP-IDF build metadata, not a Meshtastic application version. The 2.5.11.8e2a3e5 identity is established by the pinned official release and exact selected asset name; subsequent execution is reported separately. The generic install script omits this target in S3 detection; the actual S3 helper and partition map are used."
+    },
+    {
+      "id": "native-lora-wiring",
+      "label": "Official SX1262 digital routing",
+      "basis": "official",
+      "sourceIds": [
+        "indicator-radio-board",
+        "indicator-bsp-v1",
+        "meshtastic-2511-variant",
+        "hardware-variants"
+      ],
+      "value": {
+        "sck": 41,
+        "mosi": 48,
+        "miso": 47,
+        "expanderAddress": 32,
+        "csExpanderBit": 0,
+        "resetExpanderBit": 1,
+        "busyExpanderBit": 2,
+        "irqExpanderBit": 3,
+        "expanderInterruptGpio": 42,
+        "expanderInterruptPolarity": "active-low",
+        "firmwareInterruptEdge": "falling",
+        "rfSwitchControl": "SX126x DIO2"
+      },
+      "notes": "The Seeed native board driver and exact Meshtastic target agree on routing. These sources do not establish analog RF, antenna, power-rail fidelity or real mesh interoperability."
+    },
+    {
+      "id": "indicator-aa-va-cover-current-model-review-20261203",
+      "label": "Indicator有效区、窗口与真实前盖的当前模型绑定",
+      "value": {
+        "modelSha256": "54a605271fe070a5cd71968deaf961f212c7ce13f01ecd02f064f3598fe30077",
+        "geometrySha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+        "modelPlanSha256": "3961856656a5484f0eb21144a97f261feb394240bbe028da91901995d1f908aa",
+        "sourceManifestSha256": "c05004161ba7b1c45af38b9692cc6b6e6c7e17c5a844c6d28a40f2b5fce732fe",
+        "sourceArtifacts": [
+          {
+            "file": "model.json",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/model.json",
+            "sha256": "54a605271fe070a5cd71968deaf961f212c7ce13f01ecd02f064f3598fe30077",
+            "bytes": 34325,
+            "shared": false
+          },
+          {
+            "file": "sku-specification.pdf",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/sku-specification.pdf",
+            "sha256": "6f6d6a5cf3a03b0f2cba3385ae3564504efe21d14dd1a20cdec970771610d08b",
+            "bytes": 1900577,
+            "shared": false
+          },
+          {
+            "file": "sku-reference.png",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/sku-reference.png",
+            "sha256": "9a163ccb41a5b0560cb7bc1d06cafa4f9f56a835ac80d464dccc88c30c76f07a",
+            "bytes": 1694174,
+            "shared": false
+          },
+          {
+            "file": "geometry.bin",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/geometry.bin",
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256,
+            "shared": false
+          },
+          {
+            "file": "SOURCE-RIGHTS.txt",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/SOURCE-RIGHTS.txt",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648,
+            "shared": false
+          },
+          {
+            "file": "model-plan.json",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/model-plan.json",
+            "sha256": "3961856656a5484f0eb21144a97f261feb394240bbe028da91901995d1f908aa",
+            "bytes": 21243,
+            "shared": false
+          },
+          {
+            "file": "source-manifest.json",
+            "ownerProductId": "seeed-sensecap-indicator-meshtastic",
+            "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/source-manifest.json",
+            "sha256": "c05004161ba7b1c45af38b9692cc6b6e6c7e17c5a844c6d28a40f2b5fce732fe",
+            "bytes": 5888,
+            "shared": false
+          },
+          {
+            "file": "source.stp",
+            "ownerProductId": "seeed-sensecap-indicator",
+            "path": "web/platform/assets/seeed-sensecap-indicator/source.stp",
+            "sha256": "541b98caac9b29c13bc67503b27b3ef198089ec69a329db2aed611c547aaf3d3",
+            "bytes": 16735586,
+            "shared": true
+          },
+          {
+            "file": "reference-1.png",
+            "ownerProductId": "seeed-sensecap-indicator",
+            "path": "web/platform/assets/seeed-sensecap-indicator/reference-1.png",
+            "sha256": "41f29a789a8a038e0c0832d3d40a11c2e743d95bd72e547a1b073e4c4ad2b25d",
+            "bytes": 2957579,
+            "shared": true
+          },
+          {
+            "file": "reference-2.png",
+            "ownerProductId": "seeed-sensecap-indicator",
+            "path": "web/platform/assets/seeed-sensecap-indicator/reference-2.png",
+            "sha256": "4dd95df8cb40b0ca177e7a8beb7e6e194ae6c35bb38b3d1e2d030b714b6468ee",
+            "bytes": 2462299,
+            "shared": true
+          },
+          {
+            "file": "indicator-panel-choice.txt",
+            "ownerProductId": "seeed-sensecap-indicator",
+            "path": "web/platform/assets/seeed-sensecap-indicator/indicator-panel-choice.txt",
+            "sha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
+            "bytes": 4739,
+            "shared": true
+          },
+          {
+            "file": "tdo-TL040WVS14.pdf",
+            "ownerProductId": "seeed-sensecap-indicator",
+            "path": "web/platform/assets/seeed-sensecap-indicator/tdo-TL040WVS14.pdf",
+            "sha256": "df1f1c90bea36940dbb705684ea02dac359d81537b7304935696257a47a9b692",
+            "bytes": 1311107,
+            "shared": true
+          },
+          {
+            "file": "tdo-TH040WVH11CT-manufacturer-mirror.pdf",
+            "ownerProductId": "seeed-sensecap-indicator",
+            "path": "web/platform/assets/seeed-sensecap-indicator/tdo-TH040WVH11CT-manufacturer-mirror.pdf",
+            "sha256": "89fb1830b1c4db83364993a5a8ab5efe2250df553e24c80862f3b7d808091260",
+            "bytes": 594036,
+            "shared": true
+          }
+        ],
+        "observablePorts": [
+          {
+            "id": "usb-bottom",
+            "type": "USB-C",
+            "parentPart": "external-usb-bottom",
+            "positionMm": [
+              -0.004096450336064539,
+              -47.817146805897906,
+              2.2977908219687766
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "usb-rear",
+            "type": "USB-C",
+            "parentPart": "external-usb-rear",
+            "positionMm": [
+              6.507742126959926e-06,
+              -21.979997319353895,
+              -3.0593044211598137
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "grove-adc",
+            "type": "Grove",
+            "parentPart": "external-grove-adc",
+            "positionMm": [
+              17.963006498160166,
+              -22.782032405190193,
+              -4.792195714181041
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "grove-i2c",
+            "type": "Grove",
+            "parentPart": "external-grove-i2c",
+            "positionMm": [
+              -17.962993501839687,
+              -22.78203573690081,
+              -4.7921957141821885
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "micro-sd",
+            "type": "microSD",
+            "parentPart": "external-micro-sd",
+            "positionMm": [
+              26.872953739792838,
+              -45.080699867141895,
+              3.3610069932792586
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "readonly": true
+          }
+        ],
+        "screenPresentation": {
+          "bodySizeMm": [
+            92.138763,
+            96.075991,
+            18.715668
+          ],
+          "screen": {
+            "sizeMm": [
+              71.856,
+              70.176
+            ],
+            "positionMm": [
+              0,
+              -1,
+              8.20782
+            ],
+            "basis": "compatible-GX-family-AA-own-native-VA-and-LCD-opening-registration",
+            "sourceIds": [
+              "source-stp",
+              "reference-1-png",
+              "indicator-gx-dx-pinned-sdk",
+              "tdo-gx-bare-panel-family",
+              "tdo-gx-ctp-family-mirror"
+            ],
+            "notes": "Full480x480 framebuffer maps to full physical AA71.856x70.176mm. Native VA72.456x70.776 stays distinct; .300mm border each side. No crop or square-pixel physical-aspect assumption. LCD depth is a CAD-opening registration estimate, not a shipping optical-stack measurement."
+          },
+          "inspectionGroups": [
+            {
+              "id": "front-display",
+              "parts": [
+                "shell-front",
+                "top-button",
+                "display-frame",
+                "display-glass",
+                "lcd-active-surface",
+                "live-display",
+                "display-cover-native"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                46
+              ],
+              "sourceIds": [
+                "source-stp",
+                "exact-sku-specification"
+              ],
+              "notes": "The front bezel, screen and retained top button cap travel together."
+            },
+            {
+              "id": "pcba",
+              "parts": [
+                "pcb-variant-unknown",
+                "external-usb-bottom",
+                "external-usb-rear",
+                "external-grove-adc",
+                "external-grove-i2c",
+                "external-micro-sd"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                4
+              ],
+              "sourceIds": [
+                "source-stp",
+                "exact-sku-specification"
+              ],
+              "notes": "The independent UNKNOWN layer depicts the documented family PCB envelope for this SKU. Source-positioned external connector bodies move with the UNKNOWN board; internal variant circuitry remains absent."
+            },
+            {
+              "id": "rear-housing",
+              "parts": [
+                "shell-rear",
+                "stand"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -49
+              ],
+              "sourceIds": [
+                "source-stp",
+                "exact-sku-specification"
+              ],
+              "notes": "The rear enclosure and its deployed stand travel together."
+            }
+          ],
+          "displayContact": {
+            "id": "indicator-cover-contact",
+            "parentPart": "display-cover-native",
+            "sourceIds": [
+              "source-stp",
+              "reference-1-png",
+              "indicator-gx-dx-pinned-sdk",
+              "tdo-gx-bare-panel-family",
+              "tdo-gx-ctp-family-mirror"
+            ],
+            "basis": "source-planar-registration",
+            "contactFrame": {
+              "originMm": [
+                0,
+                -1,
+                9.15782
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ]
+            },
+            "activeRegion": {
+              "outlineMm": [
+                [
+                  -35.928,
+                  -35.088
+                ],
+                [
+                  35.928,
+                  -35.088
+                ],
+                [
+                  35.928,
+                  35.088
+                ],
+                [
+                  -35.928,
+                  35.088
+                ]
+              ],
+              "holesMm": []
+            },
+            "notes": "Real native front cover maps geometrically to the LCD AA through a .95mm parallel offset. Contact registration is not controller calibration, guest execution or a new permission. Existing touch capability is unchanged."
+          }
+        },
+        "sameSourceAssertions": {
+          "sourceReceipts": [
+            {
+              "modelSourceId": "source-stp",
+              "knowledgeSourceId": "source-stp",
+              "modelSourceRecordCanonicalSha256": "c4c78405617c0375cb8c6ee69565c6a5cb325f98862a0eb5e7510a2853a3758f",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-11-22T06:53:51.570457Z",
+              "knowledgeFetchedAt": "2026-11-22T06:53:51.570457Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-1-png",
+              "knowledgeSourceId": "reference-1-png",
+              "modelSourceRecordCanonicalSha256": "a483b327314f088a796492a0e4a5fd865ce9221b27857966ea5a6a458059a2dc",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-11-22T07:00:22.546207Z",
+              "knowledgeFetchedAt": "2026-11-22T07:00:22.546207Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-2-png",
+              "knowledgeSourceId": "reference-2-png",
+              "modelSourceRecordCanonicalSha256": "aed597f57f7a3f41d9eeb6b5c7d2c64ebc619ca1d8f9df2da6a957b17bd0b8a2",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-11-22T07:00:22.542158Z",
+              "knowledgeFetchedAt": "2026-11-22T07:00:22.542158Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "official-specification",
+              "knowledgeSourceId": "official-specification",
+              "modelSourceRecordCanonicalSha256": "5e9b499bbceb10e648c62f90a4b567f781cb04d29119e9acbcb5317d97fb1811",
+              "modelReceiptStatus": "linked"
+            },
+            {
+              "modelSourceId": "exact-sku-specification",
+              "knowledgeSourceId": "official-spec",
+              "modelSourceRecordCanonicalSha256": "12d15e4f31674cd5d863f1d8f910a27b90700b4bd38525a2063380e19ddb81a3",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-11-22T08:58:14.059407Z",
+              "knowledgeFetchedAt": "2026-11-22T08:58:14Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "indicator-gx-dx-pinned-sdk",
+              "knowledgeSourceId": "indicator-gx-dx-pinned-sdk",
+              "modelSourceRecordCanonicalSha256": "d9bb02e56b6e770dc2e62193227e526a55bbd20b104b17c80dfe09263dc8ebba",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-12-02T18:32:11.152373Z",
+              "knowledgeFetchedAt": "2026-12-02T18:32:11.152373Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "tdo-gx-bare-panel-family",
+              "knowledgeSourceId": "tdo-gx-bare-panel-family",
+              "modelSourceRecordCanonicalSha256": "cc5b91f1df11d909fd2ff19d98fa9293a83dce17a6c1bad3ad95371b77b63ba6",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-12-01T18:02:08.743733Z",
+              "knowledgeFetchedAt": "2026-12-01T18:02:08.743733Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "tdo-gx-ctp-family-mirror",
+              "knowledgeSourceId": "tdo-gx-ctp-family-mirror",
+              "modelSourceRecordCanonicalSha256": "bfe12039eb4dfe334fa9913cb0e66c78b6e96dd5c98fa411b9ef4004e4591cad",
+              "modelReceiptStatus": "fetched",
+              "modelFetchedAt": "2026-12-02T18:27:24.869079Z",
+              "knowledgeFetchedAt": "2026-12-02T18:27:24.869079Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "exact-sku-photo",
+              "knowledgeSourceId": "official-spec",
+              "modelSourceRecordCanonicalSha256": "acd3b26728300d43346f5bca7c1bafc871b122ab52f7c328d960bf69ffd9ed79",
+              "modelReceiptStatus": "extracted",
+              "parentModelSourceId": "exact-sku-specification",
+              "memberSha256": "9a163ccb41a5b0560cb7bc1d06cafa4f9f56a835ac80d464dccc88c30c76f07a",
+              "notIndependentImageHTTPFetch": true
+            }
+          ],
+          "historicalFactIds": [
+            "commercial-identity",
+            "processor",
+            "flash-memory",
+            "display",
+            "native-rgb-wiring",
+            "native-input-wiring",
+            "commercial-sku",
+            "meshtastic-commercial-edition",
+            "meshtastic-recovery-layout",
+            "native-lora-wiring"
+          ],
+          "oldFetchedTimesUnchanged": true,
+          "sameContentDifferentReceiptTimesNotConflated": true
+        },
+        "mechanicalReview": {
+          "scope": "Compatible GX-family visible AA/VA/actual masked cover repair, no native solid relocation",
+          "AAmm": [
+            71.856,
+            70.176
+          ],
+          "nativeVAMm": [
+            72.456,
+            70.776
+          ],
+          "LCDOpeningRepresentationZMm": 8.20782,
+          "nativeCoverFrontZMm": 9.15782,
+          "source55CoverSurfaceUnionAreaResidualMm2": 0.00028175940315122716,
+          "opacity": {
+            "value": 0.08,
+            "basis": "visual-estimate",
+            "measuredTransmission": false
+          },
+          "sourceFamilyThicknessDeltaMm": 0.1,
+          "nativeInwardVAAnnotationNormalCorrectedToActualCoverOutward": true,
+          "unmaskedTransparencyCandidateRejected": true,
+          "originalWrongTH021AndLaterHTMLErrorRetained": true,
+          "limits": [
+            "AA/VA qualification: 480x480 does not imply square physical pixels. The native72.456x70.776mm coplanar shell68 is a VA reference on the outer cover, not the LCD emissive plane. Compatible GX manufacturer family gives AA71.856x70.176mm (primary bare-panel drawing rounds71.86x70.18); VA72.45x70.776, TP84x84/.7cover/.25sensor. SDK defaultGX also permitsDX; this registration is not confirmation of shipped panelPN or allDX optical stacks.",
+            "Own CAD LCD opening plane is8.20782mm, .95mm behind the actual native outercover9.15782mm. This is a CAD-layer registration estimate for visible assembly, not measured physical pixel depth. Native envelope total2.95mm differs from family3.05mm, bareLCD2.0 vs1.92mm and OD deltas.032/.048mm; hidden adhesives, layer materials, exact shipping PN and stack thickness remainUNKNOWN. No native solid is moved.",
+            "Source55 cover surface is partitioned at native VA without relocation: outsideVA remains black/opaque and the native68 rectangle supplies the transmissive window; opacity.08 is only a visual estimate, not measured transmission. Source68 is a non-solid coplanar VA annotation duplicating source55 front cover; its original positions now supply the actual window surface, with winding/normals oriented outward to match real55 cover rather than the inward annotation, while the duplicate part of source55 is partitioned out. The native cover surface union and original sourceCAD remain preserved. The small inactive LCD border is an explicitly estimated flat visual backing at the CAD opening plane; it adds no physical thickness or hidden support.",
+            "Original TDO HDMI download link labeledTH040 returned an unrelatedTH021 circular-panel PDF; a later bare-panel token request returned an HTML error. Both remain negative evidence. The correct TH040 drawing is manufacturer-authored but mirror-hosted; compatible geometry is not a Seeed panelBOM identity claim."
+          ]
+        },
+        "frozenModelEvidence": {
+          "commit": "41c501f37542b603ce13781b884ca02792cf9abd",
+          "planPath": "docs/platform/evidence/seeed-indicator-aa-cover-20261203/change-plan.json",
+          "planSha256": "33dc818ea71abdf2c983d64b3c6264b18924c04e07f1e7332fca50a65d67c585",
+          "publicManifestPath": "docs/platform/evidence/seeed-indicator-aa-cover-20261203/public-evidence-manifest.json",
+          "publicManifestSha256": "3bde385808d9494555250e421658326230a443bc828a6333922fb2dd382e5571",
+          "numericPath": "docs/platform/evidence/seeed-indicator-aa-cover-20261203/numeric-validation.json.gz",
+          "numericSha256": "ae6446d0f3e4f881c4ffa1daa2c555ad8cd17dbca76ee4da6f2e9fdce83e9879",
+          "browserPath": "docs/platform/evidence/seeed-indicator-aa-cover-20261203/browser-validation.json.gz",
+          "browserSha256": "30507b2f6955171728e65db39bf511980ab0ced794ba63f4c72ffacc5bbc18b2",
+          "runtimeSource": "<AIESP>/web",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+          },
+          "numericSummary": [
+            {
+              "productId": "seeed-sensecap-indicator-meshtastic",
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                70.776,
+                70.776
+              ],
+              "AApositionMm": [
+                0,
+                -1,
+                9.17782
+              ],
+              "finiteScreenRays": 72,
+              "physicalFirstHitsOnCover": 0,
+              "opticalTransmission": 72,
+              "geometricContacts": 0,
+              "finitePortFrames": 30,
+              "finitePortClear": 30,
+              "readonlyAnchors": 5
+            },
+            {
+              "productId": "seeed-sensecap-indicator-meshtastic",
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                71.856,
+                70.176
+              ],
+              "AApositionMm": [
+                0,
+                -1,
+                8.20782
+              ],
+              "finiteScreenRays": 72,
+              "physicalFirstHitsOnCover": 72,
+              "opticalTransmission": 72,
+              "geometricContacts": 72,
+              "finitePortFrames": 30,
+              "finitePortClear": 30,
+              "readonlyAnchors": 5
+            }
+          ],
+          "browserSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                70.776,
+                70.776
+              ],
+              "AApositionMm": [
+                0,
+                -1,
+                9.17782
+              ],
+              "finiteScreenRays": 72,
+              "physicalFirstHitsOnCover": 0,
+              "opticalTransmission": 72,
+              "geometricContacts": 0,
+              "finitePortFrames": 0,
+              "finitePortClear": 0,
+              "readonlyAnchors": 5
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                71.856,
+                70.176
+              ],
+              "AApositionMm": [
+                0,
+                -1,
+                8.20782
+              ],
+              "finiteScreenRays": 72,
+              "physicalFirstHitsOnCover": 72,
+              "opticalTransmission": 72,
+              "geometricContacts": 72,
+              "finitePortFrames": 0,
+              "finitePortClear": 0,
+              "readonlyAnchors": 5
+            }
+          ],
+          "comparisonPath": "docs/platform/evidence/seeed-indicator-aa-cover-20261203/browser-numeric-comparison.json",
+          "comparisonSha256": "204ad4e1fab45982b3fb695129b416a24494ee8a6b1bd02ed4fd593bbcbc6f8f",
+          "captureBindingsPath": "docs/platform/evidence/seeed-indicator-aa-cover-20261203/capture-bindings.json",
+          "captureBindingsSha256": "259bbfe8f8aa17632f24df923ba75312ffb631bb08f683e3725b30b824813ce8",
+          "ownCaptureBindings": [
+            {
+              "productId": "seeed-sensecap-indicator-meshtastic",
+              "captureFile": "seeed-sensecap-indicator-meshtastic-expanded.png",
+              "captureSha256": "c1e6784b867e456522cb2903a2bd9d0c5d07754c4e2ec28b7070d375cc99f3d6",
+              "actualTitle": "seeed-sensecap-indicator-meshtastic AA and cover review",
+              "afterModelSha256": "54a605271fe070a5cd71968deaf961f212c7ce13f01ecd02f064f3598fe30077",
+              "reviewHtmlSha256": "6398f6802c22e998bddcddfda284f35fa70a5d9f92cc280280ad37ce19853ac2",
+              "runtimeHashes": {
+                "manufacturer-model.js": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+                "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+                "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+                "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+                "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+                "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+                "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+                "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+                "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+              }
+            },
+            {
+              "productId": "seeed-sensecap-indicator-meshtastic",
+              "captureFile": "seeed-sensecap-indicator-meshtastic-front.png",
+              "captureSha256": "94bc956829ad6a284e34fe7b48b6515fef293d7aa4d51b7a998f3b64607c5dc6",
+              "actualTitle": "seeed-sensecap-indicator-meshtastic AA and cover review",
+              "afterModelSha256": "54a605271fe070a5cd71968deaf961f212c7ce13f01ecd02f064f3598fe30077",
+              "reviewHtmlSha256": "6398f6802c22e998bddcddfda284f35fa70a5d9f92cc280280ad37ce19853ac2",
+              "runtimeHashes": {
+                "manufacturer-model.js": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+                "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+                "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+                "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+                "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+                "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+                "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+                "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+                "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+              }
+            }
+          ],
+          "browserWasNotRerunForKnowledge": true,
+          "syntheticFrameOnly": true
+        },
+        "visibleSourceBoundedDisplayReviewComplete": true,
+        "wholeProductMechanicalComplete": false,
+        "exactShippingPanelPNProven": false,
+        "actualPixelDepthMeasured": false,
+        "firmwareSupportAdded": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "source-stp",
+        "reference-1-png",
+        "reference-2-png",
+        "indicator-gx-dx-pinned-sdk",
+        "tdo-gx-bare-panel-family",
+        "tdo-gx-ctp-family-mirror"
+      ],
+      "method": "自身官方CAD实体55连续前盖、shell68窗口和LCD开口层独立核查；按兼容冠显GX家族区分AA71.856×70.176与VA72.456×70.776，画面置CAD开口层并保留真实前盖和黑色窗口外遮光面。源窗口外表面分区、内向参考面法线修正有明示，原binary前缀及其它实体/旧5口保持。实际每SKU72有限屏面样本、30端口画幅与浏览器前/展开/首款四边验证见固定41c501证据。来源和知识仅追加，无新KG浏览器、HTTP或固件声明。",
+      "uncertainty": "SDK同时支持GX/DX；兼容家族不是精确出货屏MPN。真实像素子层深度、原2.95与家族3.05mm厚差、胶层/光学系数、变体内部仍unknown；.08仅视觉透光估计。官网下载错TH021、后续HTML及整盖透光露支撑/参考面反向负例保留。不得把此可见关系修复说成整机隐藏层叠/工业插合/固件认证。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/Sensor/SenseCAP/SenseCAP_Indicator/Get_started_with_SenseCAP_Indicator/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/Sensor/SenseCAP/SenseCAP_Indicator/Get_started_with_SenseCAP_Indicator/",
+      "fetchedAt": "2026-11-22T06:54:06Z",
+      "sha256": "4d3ed4ece6d5a33cfbfa1fc0e7107b0c71e692bec675744277976d504e5855e3",
+      "bytes": 59782,
+      "mediaType": "text/html",
+      "archiveName": "1e3033839fd47940.html"
+    },
+    {
+      "id": "official-model",
+      "title": "官方 CAD / 结构模型入口",
+      "url": "https://files.seeedstudio.com/wiki/SenseCAP_Indicator/Indicator_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "linked"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交 SenseCAP 板级定义",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "8fa2940d8594ff143ddfbbc02403341fbc64d7e3bfe51d1bee7dc04ad0149e74",
+      "bytes": 3480,
+      "mediaType": "text/plain",
+      "archiveName": "ba85750325be08b2.txt"
+    },
+    {
+      "id": "board-implementation",
+      "title": "Seeed_GFX2 固定提交 SenseCAP 总线及 GPIO",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.cpp",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.cpp",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "bb169f55bbd9f4c101dafc8c350d367b2035a1d78c185b2a53189359f844d704",
+      "bytes": 12175,
+      "mediaType": "text/plain",
+      "archiveName": "2401511bb0a22f6f.txt"
+    },
+    {
+      "id": "variant-guide",
+      "title": "SenseCAP Indicator D1/D1S/D1L/D1Pro 版本边界",
+      "url": "https://wiki.seeedstudio.com/SenseCAP_Indicator_Native_Firmware/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/SenseCAP_Indicator_Native_Firmware/",
+      "fetchedAt": "2026-11-22T07:00:16Z",
+      "sha256": "aac11c2b6063032e7aaaf1e4baebb1eff4e0c4652e305d3be40718abae4209bf",
+      "bytes": 55646,
+      "mediaType": "text/html",
+      "archiveName": "991dec00dcad0859.html"
+    },
+    {
+      "id": "idf-spi-registers",
+      "title": "idf spi registers",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/spi_reg.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/spi_reg.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "3cf76a029a7aa3cd1f9eb694cec9d4c7478409e1f7e8d8912b7e1c0163136c20",
+      "bytes": 84925,
+      "mediaType": "text/plain",
+      "archiveName": "0544e7455f2ffd8d.txt"
+    },
+    {
+      "id": "idf-spi-hal",
+      "title": "idf spi hal",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/hal/esp32s3/include/hal/spi_ll.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/hal/esp32s3/include/hal/spi_ll.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "b6009b7cd5fc905b0b2fab58c4299050f9c1193d97ddc659681840774cf8c8fc",
+      "bytes": 41331,
+      "mediaType": "text/plain",
+      "archiveName": "45af5f5851132b60.txt"
+    },
+    {
+      "id": "idf-s3-signals-5",
+      "title": "idf s3 signals 5",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/gpio_sig_map.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/gpio_sig_map.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "eede7f33a5b4569dfbc828baf35c2827aacb935602110863e5839e19c5a5a8d9",
+      "bytes": 18749,
+      "mediaType": "text/plain",
+      "archiveName": "bf7cb71e437fb878.txt"
+    },
+    {
+      "id": "idf-s3-signals-4",
+      "title": "idf s3 signals 4",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v4.4.3/components/soc/esp32s3/include/soc/gpio_sig_map.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v4.4.3/components/soc/esp32s3/include/soc/gpio_sig_map.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "126e03e4fa7c3fe15c7d48c90e08785ae89a88513067b4c77b963705d4b828aa",
+      "bytes": 19088,
+      "mediaType": "text/plain",
+      "archiveName": "e719295b3472527b.txt"
+    },
+    {
+      "id": "indicator-bsp-current",
+      "title": "indicator bsp current",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/src/boards/sensecap_indicator_board.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/src/boards/sensecap_indicator_board.c",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "fe1b67a80a9d84baceb41dd62e8590986003922111f5e501feab061585a93d77",
+      "bytes": 9503,
+      "mediaType": "text/plain",
+      "archiveName": "778adcc7b2b50395.txt"
+    },
+    {
+      "id": "indicator-gx-init",
+      "title": "indicator gx init",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/src/boards/lcd_panel_config.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/src/boards/lcd_panel_config.c",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "e0db50a81b3e70c1adc10efffb0d4a4a6ad0ce0860304d77b4ffaf6e94d8a808",
+      "bytes": 27096,
+      "mediaType": "text/plain",
+      "archiveName": "45a28da5b56f92ff.txt"
+    },
+    {
+      "id": "indicator-touch-current",
+      "title": "indicator touch current",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/i2c_devices/touch_panel/ft5x06.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/i2c_devices/touch_panel/ft5x06.c",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "d21410f4c12cc8d9be65c274566752affdf31df880c0f171c7314085ca2b19de",
+      "bytes": 4882,
+      "mediaType": "text/plain",
+      "archiveName": "b86fe796430d16ff.txt"
+    },
+    {
+      "id": "indicator-touch-dispatch",
+      "title": "indicator touch dispatch",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/src/indev/indev_tp.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/src/indev/indev_tp.c",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "129d50865b290db05e738f5e37358692f46eacd6b08f2ced54d0a672e26ec5fe",
+      "bytes": 4831,
+      "mediaType": "text/plain",
+      "archiveName": "9be64234b0d625a0.txt"
+    },
+    {
+      "id": "indicator-config-current",
+      "title": "indicator config current",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/examples/indicator_basis/sdkconfig.defaults",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/examples/indicator_basis/sdkconfig.defaults",
+      "fetchedAt": "2026-11-22T07:21:40Z",
+      "sha256": "b0bd68852d669247e34320e00f7b03d7423a86656b24712379a4ecaf5208060a",
+      "bytes": 2038,
+      "mediaType": "text/plain",
+      "archiveName": "03a6ee9389d24055.txt"
+    },
+    {
+      "id": "indicator-bsp-v1",
+      "title": "indicator bsp v1",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/components/bsp/src/boards/sensecap_indicator_board.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/components/bsp/src/boards/sensecap_indicator_board.c",
+      "fetchedAt": "2026-11-22T07:46:35Z",
+      "sha256": "fe1b67a80a9d84baceb41dd62e8590986003922111f5e501feab061585a93d77",
+      "bytes": 9503,
+      "mediaType": "text/plain",
+      "archiveName": "1208c0c944c25f56.txt"
+    },
+    {
+      "id": "indicator-touch-v1",
+      "title": "indicator touch v1",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/components/i2c_devices/touch_panel/ft5x06.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/components/i2c_devices/touch_panel/ft5x06.c",
+      "fetchedAt": "2026-11-22T07:46:35Z",
+      "sha256": "d21410f4c12cc8d9be65c274566752affdf31df880c0f171c7314085ca2b19de",
+      "bytes": 4882,
+      "mediaType": "text/plain",
+      "archiveName": "634a61ceeb4369fc.txt"
+    },
+    {
+      "id": "indicator-config-v1",
+      "title": "indicator config v1",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/examples/terminal_demo/sdkconfig.defaults",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/examples/terminal_demo/sdkconfig.defaults",
+      "fetchedAt": "2026-11-22T07:46:35Z",
+      "sha256": "16957990502b64e15841f8714d3445b5c30a9c63b13d0898c5b8dd0b6d8f5db0",
+      "bytes": 61708,
+      "mediaType": "text/plain",
+      "archiveName": "f941266c990b7c5f.txt"
+    },
+    {
+      "id": "indicator-lvgl-v1",
+      "title": "indicator lvgl v1",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/examples/terminal_demo/main/lv_port.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/examples/terminal_demo/main/lv_port.c",
+      "fetchedAt": "2026-11-22T07:46:35Z",
+      "sha256": "d8594a5b6ddc84c5a25d65ad281b3e1c8108806beb8fbf2fb0ce62c797e8e6b3",
+      "bytes": 11183,
+      "mediaType": "text/plain",
+      "archiveName": "e60e80d248a4dadc.txt"
+    },
+    {
+      "id": "commercial-sku-spec",
+      "title": "Shared family base SKU datasheet (not this edition identity)",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993068.pdf",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/Bazaar/product_pdf/114993068.pdf",
+      "fetchedAt": "2026-11-22T08:58:09Z",
+      "sha256": "4d52d209b477ff8000f4601b89a8dc3e37e440c642d05cd0a716ace81d9a9b34",
+      "bytes": 3024248,
+      "mediaType": "application/pdf",
+      "archiveName": "scope-4e377275b3fa42a4.pdf"
+    },
+    {
+      "id": "official-spec",
+      "title": "Official exact commercial SKU datasheet",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993532.pdf",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/Bazaar/product_pdf/114993532.pdf",
+      "fetchedAt": "2026-11-22T08:58:14Z",
+      "sha256": "7a56f247a567d87ddafc9f25707284f80dde2e98cc6b96c1938f43190a7cab86",
+      "bytes": 4065469,
+      "mediaType": "application/pdf",
+      "archiveName": "scope-2126a383380a2113.pdf"
+    },
+    {
+      "id": "official-product",
+      "title": "Official exact storefront item",
+      "url": "https://www.seeedstudio.com/SenseCAP-Indicator-D1L-for-Meshtastic-p-6304.html",
+      "kind": "official-documentation",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T08:51:28Z",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "uiflow1-guide",
+      "title": "M5Stack UIFlow1 官方设备入口",
+      "url": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "fetchedAt": "2026-11-22T07:05:10Z",
+      "sha256": "813a40fedd984c50e71f2039c033453be3ffd2d71514ba257a6dbccf6d6950ae",
+      "bytes": 267692,
+      "mediaType": "text/html",
+      "archiveName": "46a04534dcc20b0a.html"
+    },
+    {
+      "id": "uiflow2-source",
+      "title": "UIFlow2 固定提交官方项目说明",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "1c10ad4b5d86789a4eb5e8c87b7c499ac670fbfdcbfcc17dae736ea69a2ed4a9",
+      "bytes": 3777,
+      "mediaType": "text/plain",
+      "archiveName": "c70f132f0306edb1.txt"
+    },
+    {
+      "id": "uiflow2-xiao-board",
+      "title": "UIFlow2 基础 XIAO ESP32-S3 目标（不是整机屏幕适配）",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "68d76df90144f2f5d86b13b19a177723472ac52be5d8c279757edb9bb732b183",
+      "bytes": 336,
+      "mediaType": "text/plain",
+      "archiveName": "2f8b229988ce9bcc.json"
+    },
+    {
+      "id": "xiaozhi-board-inventory",
+      "title": "小智固定提交板型目录（逐型号调查范围）",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
+      "kind": "upstream-source-code",
+      "status": "linked"
+    },
+    {
+      "id": "hardware-variants",
+      "title": "Official four-variant hardware manual",
+      "url": "https://files.seeedstudio.com/products/SenseCAP/SenseCAP_Indicator/SenseCAP%20Indicator%20User%20Manual_v2023.4.20.01.pdf",
+      "kind": "official-datasheet",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/products/SenseCAP/SenseCAP_Indicator/SenseCAP%20Indicator%20User%20Manual_v2023.4.20.01.pdf",
+      "fetchedAt": "2026-11-22T09:00:55Z",
+      "sha256": "877b400c8c804632826ab1c667f6b25c691e657399a842a33fc53448be3bbf9d",
+      "bytes": 3429374,
+      "mediaType": "application/pdf",
+      "archiveName": "scope-b75b276967da3f86.pdf"
+    },
+    {
+      "id": "native-family",
+      "title": "Official common native UI / factory family",
+      "url": "https://wiki.seeedstudio.com/SenseCAP_Indicator_Native_Firmware/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/SenseCAP_Indicator_Native_Firmware/",
+      "fetchedAt": "2026-11-22T09:00:54Z",
+      "sha256": "aac11c2b6063032e7aaaf1e4baebb1eff4e0c4652e305d3be40718abae4209bf",
+      "bytes": 55646,
+      "mediaType": "text/html",
+      "archiveName": "scope-991dec00dcad0859.txt"
+    },
+    {
+      "id": "meshtastic-guide",
+      "title": "Official dedicated Meshtastic SKU guide",
+      "url": "https://wiki.seeedstudio.com/sensecap_indicator_meshtastic/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/sensecap_indicator_meshtastic/",
+      "fetchedAt": "2026-11-22T08:58:27Z",
+      "sha256": "9ded1509530bf837e5117fc215d1416f7103857917f8be48ccb9161cd90dacae",
+      "bytes": 71471,
+      "mediaType": "text/html",
+      "archiveName": "scope-4ec93fa511c005b6.txt"
+    },
+    {
+      "id": "meshtastic-release",
+      "title": "Official Meshtastic release catalog",
+      "url": "https://github.com/meshtastic/firmware/releases/tag/v2.7.26.54e0d8d",
+      "kind": "upstream-release",
+      "status": "linked"
+    },
+    {
+      "id": "meshtastic-api-attempt",
+      "title": "Upstream release metadata request",
+      "url": "https://api.github.com/repos/meshtastic/firmware/releases/latest",
+      "kind": "upstream-release",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T09:00:02Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "flasher-source",
+      "title": "Official Meshtastic flasher source or target metadata request",
+      "kind": "official-source-code",
+      "url": "https://flasher.meshtastic.org/_nuxt/BxZc7BJN.js",
+      "status": "fetched",
+      "resolvedUrl": "https://flasher.meshtastic.org/_nuxt/BxZc7BJN.js",
+      "sha256": "42d03fe190c8307d1d02eea2c4965c1eaf234fe95b0fb8714072139f04640e47",
+      "bytes": 1608470,
+      "mediaType": "application/javascript",
+      "fetchedAt": "2026-11-22T09:06:36Z",
+      "archiveName": "scope-eb551b801fba347c.txt"
+    },
+    {
+      "id": "flasher-release-api",
+      "title": "Official Meshtastic flasher source or target metadata request",
+      "kind": "upstream-release",
+      "url": "https://api.meshtastic.org/github/firmware/list",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T09:07:18Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "meshtastic-target-manifest",
+      "title": "Official Meshtastic flasher source or target metadata request",
+      "kind": "upstream-release",
+      "url": "https://release.meshtastic.org/2.7.26.54e0d8d/firmware-seeed-sensecap-indicator-2.7.26.54e0d8d.mt.json",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T09:07:27Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "meshtastic-2511-archive",
+      "title": "Original official Meshtastic ESP32-S3 release archive 2.5.11.8e2a3e5",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "url": "https://github.com/meshtastic/firmware/releases/download/v2.5.11.8e2a3e5/firmware-esp32s3-2.5.11.8e2a3e5.zip",
+      "resolvedUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/237647258/4d5e20b7-28e0-4574-a70d-6f0ab591c5e9",
+      "sha256": "62c02b3636e448e4d16e33488d5ec3a29fb0fca439d10a3bda2d649bde5f95d0",
+      "bytes": 62741576,
+      "mediaType": "application/octet-stream",
+      "redaction": "Temporary signed redirect query was not retained.",
+      "fetchedAt": "2026-11-22T09:28:13Z",
+      "archiveName": "scope-599ea4b66ecfa1c4.zip"
+    },
+    {
+      "id": "indicator-radio-board",
+      "title": "Official fixed Indicator SX126x board wiring",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/components/lora/sx126x_sensecap_board.c",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/ed94f161a51b2ed1077d7eb4b887ac9f0d45fdaf/components/lora/sx126x_sensecap_board.c",
+      "fetchedAt": "2026-11-22T10:01:17Z",
+      "sha256": "5856c30232d804514af089035828afbafa9239e6e1bc0feb988d6047625b9965",
+      "bytes": 11519,
+      "mediaType": "text/plain",
+      "archiveName": "scope-indicator-lora-sx126x_sensecap_board.c"
+    },
+    {
+      "id": "meshtastic-2511-variant",
+      "title": "Official Meshtastic fixed Indicator target wiring",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/meshtastic/firmware/v2.5.11.8e2a3e5/variants/seeed-sensecap-indicator/variant.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/meshtastic/firmware/v2.5.11.8e2a3e5/variants/seeed-sensecap-indicator/variant.h",
+      "fetchedAt": "2026-11-22T10:01:17Z",
+      "sha256": "37aff1a5c08419463295be8a1b585708bad61a992f7363f02e9548dbe29a34a9",
+      "bytes": 1626,
+      "mediaType": "text/plain",
+      "archiveName": "scope-indicator-lora-variant.h"
+    },
+    {
+      "id": "source-stp",
+      "url": "https://files.seeedstudio.com/wiki/SenseCAP_Indicator/Indicator_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "title": "Indicator source receipt: source-stp",
+      "fetchedAt": "2026-11-22T06:53:51.570457Z",
+      "sha256": "541b98caac9b29c13bc67503b27b3ef198089ec69a329db2aed611c547aaf3d3",
+      "bytes": 16735586,
+      "archiveName": "seeed-sensecap-indicator-source-stp-541b98caac9b.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SenseCAP_Indicator/Indicator_3D.stp",
+      "mediaType": "application/octet-stream",
+      "notes": " Same-byte archive alias of actual frozen model source receipt; no new HTTP request or timestamp."
+    },
+    {
+      "id": "reference-1-png",
+      "url": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_1.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "title": "Indicator source receipt: reference-1-png",
+      "fetchedAt": "2026-11-22T07:00:22.546207Z",
+      "sha256": "41f29a789a8a038e0c0832d3d40a11c2e743d95bd72e547a1b073e4c4ad2b25d",
+      "bytes": 2957579,
+      "archiveName": "seeed-sensecap-indicator-reference-1-png-41f29a789a8a.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_1.png",
+      "mediaType": "image/png",
+      "notes": " Same-byte archive alias of actual frozen model source receipt; no new HTTP request or timestamp."
+    },
+    {
+      "id": "reference-2-png",
+      "url": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_2.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "title": "Indicator source receipt: reference-2-png",
+      "fetchedAt": "2026-11-22T07:00:22.542158Z",
+      "sha256": "4dd95df8cb40b0ca177e7a8beb7e6e194ae6c35bb38b3d1e2d030b714b6468ee",
+      "bytes": 2462299,
+      "archiveName": "seeed-sensecap-indicator-reference-2-png-4dd95df8cb40.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_Indicator/SenseCAP_Indicator_2.png",
+      "mediaType": "image/png",
+      "notes": " Same-byte archive alias of actual frozen model source receipt; no new HTTP request or timestamp."
+    },
+    {
+      "id": "official-specification",
+      "url": "https://wiki.seeedstudio.com/Sensor/SenseCAP/SenseCAP_Indicator/Get_started_with_SenseCAP_Indicator/",
+      "kind": "manufacturer-specification",
+      "status": "linked",
+      "title": "Indicator source receipt: official-specification",
+      "notes": "Preserve model linked-source semantics, no separate fetched receipt invented."
+    },
+    {
+      "id": "indicator-gx-dx-pinned-sdk",
+      "url": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/Kconfig.projbuild",
+      "kind": "manufacturer-source-code",
+      "status": "fetched",
+      "title": "Indicator source receipt: indicator-gx-dx-pinned-sdk",
+      "fetchedAt": "2026-12-02T18:32:11.152373Z",
+      "sha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
+      "bytes": 4739,
+      "archiveName": "seeed-sensecap-indicator-indicator-gx-dx-pinned-sdk-c98d6e5506d4.txt",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Solution/SenseCAP_Indicator_ESP32/77edb8d2b9a92fc67965c1b2d4a838f0d09a1800/components/bsp/Kconfig.projbuild",
+      "mediaType": "text/plain; charset=utf-8",
+      "notes": "Seeed pinned SDK GX/DX panel choice; not proof of exact shipped panel PN, lot or a DX panel bill of materials. Same-byte archive alias of actual frozen model source receipt; no new HTTP request or timestamp."
+    },
+    {
+      "id": "tdo-gx-bare-panel-family",
+      "url": "https://www.shtdo.com/Admin/Others/DownloadsPage.aspx?nid=28&id=1282&ref=claproducts&pre=1&t=7ff1b273b0d448a3",
+      "kind": "manufacturer-drawing",
+      "status": "fetched",
+      "title": "Indicator source receipt: tdo-gx-bare-panel-family",
+      "fetchedAt": "2026-12-01T18:02:08.743733Z",
+      "sha256": "df1f1c90bea36940dbb705684ea02dac359d81537b7304935696257a47a9b692",
+      "bytes": 1311107,
+      "archiveName": "seeed-sensecap-indicator-tdo-gx-bare-panel-family-df1f1c90bea3.pdf",
+      "resolvedUrl": "https://www.shtdo.com/Admin/Others/DownloadsPage.aspx?nid=28&id=1282&ref=claproducts&pre=1&t=7ff1b273b0d448a3",
+      "mediaType": "application/pdf",
+      "notes": "TDO TL040WVS14-B1617A manufacturer drawing, compatible family only; not proof of exact shipped panel PN, lot or a DX panel bill of materials. Same-byte archive alias of actual frozen model source receipt; no new HTTP request or timestamp."
+    },
+    {
+      "id": "tdo-gx-ctp-family-mirror",
+      "url": "https://www.panelook.com/upload/product/89418/202412277301.pdf",
+      "kind": "manufacturer-drawing-mirror",
+      "status": "fetched",
+      "title": "Indicator source receipt: tdo-gx-ctp-family-mirror",
+      "fetchedAt": "2026-12-02T18:27:24.869079Z",
+      "sha256": "89fb1830b1c4db83364993a5a8ab5efe2250df553e24c80862f3b7d808091260",
+      "bytes": 594036,
+      "archiveName": "seeed-sensecap-indicator-tdo-gx-ctp-family-mirror-89fb1830b1c4.pdf",
+      "resolvedUrl": "https://www.panelook.com/upload/product/89418/202412277301.pdf",
+      "mediaType": "application/pdf",
+      "notes": "TDO TH040WVH11CT manufacturer-authored drawing mirrored by Panelook, compatible family only; not proof of exact shipped panel PN, lot or a DX panel bill of materials. Same-byte archive alias of actual frozen model source receipt; no new HTTP request or timestamp."
+    }
+  ],
+  "revisions": [],
+  "assets": [],
+  "unknowns": [
+    {
+      "id": "release-date",
+      "label": "Exact commercial announcement date",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "Not established. Neither source modification time nor a date-like SKU is used as a launch date."
+    },
+    {
+      "id": "hardware-revision",
+      "label": "User hardware manufacturing revision",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "Document/PCB revisions are source identities, not a claim about the user’s unit."
+    },
+    {
+      "id": "complete-runtime",
+      "label": "Complete emulation and real hardware compatibility",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "Partial bus models and individual firmware output tests are reported separately; no real hardware test was performed."
+    },
+    {
+      "id": "uiflow1",
+      "label": "UIFlow1 exact product build",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow1-guide"
+      ],
+      "notes": "Official UIFlow1 entry was checked; no exact SKU / screen configuration target was located. This is not a claim that future upstream support is impossible."
+    },
+    {
+      "id": "uiflow2",
+      "label": "UIFlow2 exact product build",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow2-source",
+        "uiflow2-xiao-board"
+      ],
+      "notes": "The base XIAO ESP32-S3 board does not establish compatibility with this exact peripheral set or selected panel."
+    },
+    {
+      "id": "xiaozhi",
+      "label": "XiaoZhi exact product build",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "xiaozhi-board-inventory"
+      ],
+      "notes": "The reviewed fixed board inventory did not establish this exact commercial edition or panel configuration. No same-MCU compatibility is inferred."
+    },
+    {
+      "id": "physical-psram",
+      "label": "Physical PSRAM capacity of exact SKU",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec",
+        "hardware-variants"
+      ],
+      "notes": "The simulator is configured with 8 MiB. Official evidence collected here states main Flash and RP2040 Flash but not a precise PSRAM value."
+    },
+    {
+      "id": "factory-build-image",
+      "label": "Exact factory binary and build suffix",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "meshtastic-guide",
+        "meshtastic-release"
+      ],
+      "notes": "The official guide establishes v2.5.11; no exact downloaded factory image/hash has yet been matched to that commercial edition."
+    },
+    {
+      "id": "radio-power-electrical",
+      "label": "Exact radio power and antenna electrical model",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "indicator-radio-board",
+        "indicator-bsp-v1"
+      ],
+      "notes": "No complete schematic was acquired. The empty board power callback is not proof of the physical absence of rail controls. The simulator uses an ideal USB-powered digital domain only."
+    }
+  ],
+  "collectionNotes": [
+    "Fetched sources identify actual original HTTP bodies with final URL, UTC, bytes and SHA-256. Linked/failed sources do not invent body receipts.",
+    "A pinned firmware image and a source-based model do not establish complete runtime or physical-hardware validation.",
+    "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates.",
+    "The 3D model uses the evidenced family exterior CAD. Its variant-specific internal sensor/LoRa BOM is not established by that CAD, so the interior board envelope is explicitly UNKNOWN rather than copied as a verified populated assembly.",
+    "追加41c501同型号当前AA/VA/真实盖面绑定；原facts/rawassets/sources/UTC/runtime/unknown原样，旧来源实际抓取与同字节别名分开，不新增固件支持。"
+  ]
+}

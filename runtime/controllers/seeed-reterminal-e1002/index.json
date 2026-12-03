@@ -63,6 +63,18 @@
       "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
       "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "e1002-panel-datasheet",
+      "title": "GoodDisplay GDEP073E01 manufacturer mechanical drawing/table",
+      "url": "https://v4.cecdn.yun300.cn/100001_1909185148/GDEP073E01-1.0.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "e1002-official-panel-attribution",
+      "title": "Pinned Seeed SDK explicitly maps E1002 to GDEP073E01",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

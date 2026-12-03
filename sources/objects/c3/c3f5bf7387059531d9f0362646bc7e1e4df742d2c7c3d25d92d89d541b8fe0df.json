@@ -1,0 +1,757 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-reterminal-e1004",
+  "method": "photo-dimension-reconstruction",
+  "matrixRows": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "assemblyNotes": "E1004 enclosure remains a dimensioned photo reconstruction; only the exact ST-TF-003J connector is transferred from official same-part native CAD. No complete manufacturer E1004 assembly or other productPCB is claimed.",
+  "sources": [
+    {
+      "id": "reference-front-jpeg",
+      "file": "reference-front.jpeg",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:53:55.284206Z",
+      "mediaType": "image/jpeg",
+      "bytes": 200032,
+      "sha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+      "kind": "product-photo"
+    },
+    {
+      "id": "reference-overview-png",
+      "file": "reference-overview.png",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:53:55.544786Z",
+      "mediaType": "image/png",
+      "bytes": 3393457,
+      "sha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+      "kind": "product-photo"
+    },
+    {
+      "id": "official-specification",
+      "status": "linked",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "kind": "manufacturer-specification",
+      "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+    },
+    {
+      "id": "official-rtc-teardown",
+      "status": "fetched",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+      "fetchedAt": "2026-11-23T12:47:02.589424Z",
+      "mediaType": "video/mp4",
+      "bytes": 48404612,
+      "sha256": "0b76129a40e269b4cbcbce328d277b33df02f1bb11ea63630d038a081bab83e1",
+      "kind": "manufacturer-assembly-video",
+      "notes": "At 12.90 seconds the lifted access cover shows the USB opening and the underlying board assembly. The fetched original identifies the observation. The video is hosted by Seeed."
+    },
+    {
+      "id": "official-e1004-schematic",
+      "status": "fetched",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+      "kind": "manufacturer-schematic",
+      "notes": "Page6 J3 ST-FH-254-0148-2*4P identifies the single exposed2x4 header. Page7 ST-TF-003J identifies a separate internal TF socket; its direction is not inferred from this schematic.",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+      "bytes": 2420878,
+      "sha256": "a3e2666b18fb10cc61fd0e05d2bc1d0870ec56bfc928ff192db78f1aa9e5d104",
+      "mediaType": "application/pdf",
+      "fetchedAt": "2026-12-01T17:10:44.497863+00:00"
+    },
+    {
+      "id": "tf-native-cad",
+      "file": "source.stp",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.828161Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 27407586,
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "kind": "manufacturer-cad",
+      "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+      "sharedAssetProductId": "seeed-reterminal-sticky",
+      "notes": "Transfer only named ST-TF-003J_1_1 native component323, matching E1004 schematic ST-TF-003J. Whole PCB/housing/other SKU geometry not used."
+    },
+    {
+      "id": "official-e1004-sd-replacement-video",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+      "bytes": 15069537,
+      "sha256": "d4eb5e6faa8d932fd91a33ee7d04adf574ff57ec149cda9dc9f1ad0530ecbb26",
+      "mediaType": "video/mp4",
+      "fetchedAt": "2026-12-01T17:28:47.748996+00:00"
+    },
+    {
+      "id": "official-e1004-current-wiki",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "bytes": 96529,
+      "sha256": "e2b7ad994649bbba72dfd68b33ec8dec08ab30f8a748c0443c8570ea5c09023b",
+      "mediaType": "text/html; charset=utf-8",
+      "fetchedAt": "2026-12-01T17:29:28.526253+00:00",
+      "notes": "Wiki calls expansion headerJ2 while V1.0 schematic calls same partJ3. Dedicated replacement video explicitly shows internalTF access after cover removal. Original raw HTML held task-output only."
+    },
+    {
+      "file": "t133a01.pdf",
+      "url": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+      "fetchedAt": "2026-12-02T20:19:48.235415Z",
+      "bytes": 8817470,
+      "sha256": "492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca",
+      "mediaType": "application/pdf",
+      "id": "e1004-panel-datasheet",
+      "status": "fetched",
+      "kind": "manufacturer-panel-datasheet",
+      "notes": "Actual Seeed source receipt. T133A01 family nominal dimensions/attribution, not a production-lot or exact shipped revision certificate. Original acquisition time retained; SDK body is reused from the fixed dda15 stage without a new request."
+    },
+    {
+      "file": "seeed-gxepd2-readme.md",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "fetchedAt": "2026-12-01T18:25:48.761271Z",
+      "bytes": 39285,
+      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+      "mediaType": "text/plain; charset=utf-8",
+      "id": "e1004-official-panel-attribution",
+      "status": "fetched",
+      "kind": "manufacturer-source-code",
+      "notes": "Actual Seeed source receipt. T133A01 family nominal dimensions/attribution, not a production-lot or exact shipped revision certificate. Original acquisition time retained; SDK body is reused from the fixed dda15 stage without a new request."
+    }
+  ],
+  "parts": [
+    {
+      "name": "outer-frame",
+      "color": "#262a27",
+      "role": "shell",
+      "geometry": {
+        "shape": "ring",
+        "outerSizeMm": [
+          311,
+          376
+        ],
+        "innerSizeMm": [
+          295,
+          360
+        ],
+        "zRangeMm": [
+          -20,
+          20
+        ],
+        "frontInsetMm": 0.8
+      },
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ]
+    },
+    {
+      "name": "white-mat",
+      "color": "#eceee7",
+      "role": "glass",
+      "geometry": {
+        "shape": "ring",
+        "outerSizeMm": [
+          295,
+          360
+        ],
+        "innerSizeMm": [
+          202.692,
+          270.256
+        ],
+        "innerCenterOffsetMm": [
+          0,
+          6
+        ],
+        "zRangeMm": [
+          16.5,
+          18.5
+        ]
+      },
+      "basis": "explicit-estimate",
+      "sourceIds": [
+        "official-specification"
+      ]
+    },
+    {
+      "name": "rear-panel",
+      "color": "#343935",
+      "role": "shell",
+      "geometry": {
+        "shape": "source-photo-plate-with-apertures",
+        "sizeMm": [
+          295,
+          360,
+          2
+        ],
+        "centerMm": [
+          0,
+          0,
+          -16.5
+        ],
+        "apertures": [
+          {
+            "id": "rear-board-access",
+            "centerMm": [
+              77,
+              0
+            ],
+            "sizeMm": [
+              80,
+              156
+            ],
+            "basis": "same-SKU-video-confirms-opening;size-estimated-to-fit-existingUNKNOWN70x150board-and-retain-four-fastenerlands"
+          }
+        ]
+      },
+      "basis": "same-SKU-photo-and-teardown-explicit-dimension-estimate",
+      "sourceIds": [
+        "reference-overview-png",
+        "official-rtc-teardown"
+      ]
+    },
+    {
+      "name": "electronics-cover",
+      "color": "#292e2a",
+      "role": "shell",
+      "geometry": {
+        "shape": "source-photo-plate-with-apertures",
+        "sizeMm": [
+          95,
+          180,
+          3
+        ],
+        "centerMm": [
+          77,
+          0,
+          -18.5
+        ],
+        "apertures": [
+          {
+            "id": "USB-case-aperture",
+            "centerMm": [
+              77,
+              -73
+            ],
+            "sizeMm": [
+              10,
+              4.6
+            ],
+            "basis": "existing-derived-USB-location-and-stock-envelope-plus-explicit-estimated-clearance"
+          },
+          {
+            "id": "J3-case-aperture",
+            "centerMm": [
+              45,
+              -21.5
+            ],
+            "sizeMm": [
+              6.4,
+              11.4
+            ],
+            "basis": "stock2.54mm2x4-housing-plus-photo-estimated-clearance"
+          }
+        ]
+      },
+      "basis": "same-SKU-photo-and-teardown-explicit-dimension-estimate",
+      "sourceIds": [
+        "reference-overview-png",
+        "official-rtc-teardown"
+      ]
+    },
+    {
+      "name": "tf-socket-native-ST-TF-003J",
+      "role": "component",
+      "geometry": {
+        "shape": "same-part-native-CAD",
+        "sourceComponent": 323,
+        "sourceMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            70.9720406216906
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            -85.23287199999999
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -17.74406491150284
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "basis": "exact-ST-TF-003J-component-and-same-SKU-video-position-estimate",
+      "sourceIds": [
+        "tf-native-cad",
+        "official-e1004-schematic",
+        "official-e1004-sd-replacement-video"
+      ]
+    }
+  ],
+  "derivedParts": [
+    {
+      "id": "pcb-unknown",
+      "kind": "pcb-placeholder",
+      "color": "#7f9180",
+      "geometry": {
+        "sizeMm": [
+          70,
+          150,
+          1.6
+        ],
+        "centerMm": [
+          77,
+          0,
+          -12.9
+        ],
+        "labelSide": "both"
+      },
+      "basis": "estimated-UNKNOWN",
+      "notes": "The teardown locates the board under the removable electronics cover. Width, height, thickness and seating depth are explicitly estimated. The substrate reaches the vertical USB-C seating plane.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-rtc-teardown"
+      ]
+    },
+    {
+      "id": "rear-fastener-34-84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          34,
+          84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-fastener-120-84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          120,
+          84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-fastener-34--84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          34,
+          -84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-fastener-120--84",
+      "kind": "cylinder",
+      "color": "#676e66",
+      "geometry": {
+        "radiusMm": 1.6,
+        "depthMm": 0.5,
+        "centerMm": [
+          120,
+          -84,
+          -20.2
+        ]
+      },
+      "basis": "photo-estimate",
+      "notes": "Visible fastener head approximation only; no thread, diameter or mounting-hole measurement.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png"
+      ]
+    },
+    {
+      "id": "rear-usb-c-visual",
+      "kind": "connector-visual",
+      "connectorType": "USB-C",
+      "allowConnections": false,
+      "geometry": {
+        "centerMm": [
+          77,
+          -73,
+          -20.2
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ],
+        "depthMm": 6.5
+      },
+      "basis": "photo-estimate",
+      "notes": "The exterior mating plane retains its existing photo-estimated location. The schematic and access-cover video support a vertical board receptacle. The simplified visual sleeve uses an estimated 6.5 mm seating depth.",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-rtc-teardown",
+        "official-e1004-schematic"
+      ],
+      "housingVariant": "recessed"
+    },
+    {
+      "id": "rear-expansion-j3",
+      "kind": "connector-visual",
+      "connectorType": "2.54mm-female-header",
+      "allowConnections": false,
+      "geometry": {
+        "centerMm": [
+          45,
+          -21.5,
+          -20.2
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ],
+        "rows": 4,
+        "cols": 2,
+        "pitchMm": 2.54,
+        "widthMm": 5.48,
+        "heightMm": 10.3,
+        "depthMm": 6.5
+      },
+      "basis": "same-SKU-photo-explicit-position-and-depth-estimate-with-schematic-part-identity",
+      "notes": "Single J3 ST-FH-254-0148-2*4P female header identified on official schematic and same-SKU rear photograph. Adjacent white8-square graphic is a pin map, not a second connector. Pitch2.54 follows connector part family; housing/depth and coordinates are visual estimates, position review bound±5mm. No pin1 or mating certification. Source-label crosswalk: current Wiki calls this same eight-hole headerJ2; V1.0 schematicp6 calls itJ3. Keep one physical carrier and stable expansion-j3 ID. The V1.0 schematic J2=60P FPC fact is version-scoped.",
+      "sourceIds": [
+        "reference-overview-png",
+        "official-rtc-teardown",
+        "official-e1004-schematic"
+      ]
+    },
+    {
+      "id": "display-backing",
+      "kind": "box",
+      "role": "component",
+      "color": "#dfe5da",
+      "geometry": {
+        "sizeMm": [
+          208.8,
+          284.7,
+          0.85
+        ],
+        "centerMm": [
+          0,
+          1.85,
+          16.075
+        ]
+      },
+      "basis": "manufacturer-drawing-envelope-with-photo-estimated-assembly-seat",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-specification",
+        "e1004-panel-datasheet",
+        "e1004-official-panel-attribution"
+      ],
+      "assemblyEstimate": {
+        "panelFrontNominalMm": 16.5,
+        "actualPanelFrontMeasured": false,
+        "unconditionalActualDepthRangeMm": null,
+        "depthBasis": "existing-photo-reconstruction-front-mat-back-contact-estimate",
+        "AAcenterYMm": 6,
+        "centerBasis": "existing-official-overview-photo-estimate-retained-not-calibrated-photogrammetry",
+        "opticalPixelSublayerMeasured": false,
+        "frontMatThicknessEstimateMm": 2,
+        "renderBiasMm": 0.02
+      },
+      "notes": "T133A01 nominal OD208.8x284.7x.85. Drawing has3mm symmetric transverse AA margins and3mm upper/11.3mm lower longitudinal margins after portrait registration; retain existing AA centreY6, so OD centreY1.85. Front16.5 contacts the estimated white-mat back; actual E1004 adhesive/pixel/seat depth is unknown. Replaces the old AA-plus1mm,2mm-thick estimated backing, never a second panel."
+    }
+  ],
+  "dimensions": {
+    "width": 311,
+    "height": 376,
+    "depth": 40,
+    "unit": "mm",
+    "basis": "official-envelope-with-photo-estimated-details",
+    "scope": "Published portrait enclosure envelope."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      311,
+      376,
+      40
+    ],
+    "screen": {
+      "sizeMm": [
+        202.8,
+        270.4
+      ],
+      "positionMm": [
+        0,
+        6,
+        16.52
+      ],
+      "basis": "T133A01-manufacturer-AA-with-photo-estimated-front-mat-back-seat",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-specification",
+        "e1004-panel-datasheet",
+        "e1004-official-panel-attribution"
+      ],
+      "notes": "Full1200x1600 AA202.8x270.4 from Seeed T133A01 drawing replaces rounded13.3-inch diagonal estimate202.692x270.256. CentreY6 and estimated mat/window remain from same-SKU overview reconstruction; photographs are not calibrated depth measurements. Plane follows panel nominal front16.5 plus.02 rendering bias, below mat front18.5. Actual internal pixel/glue depth unknown. Original estimated window202.692x270.256 is independent from physicalAA, so its nominal tiny edge crop and true oblique occlusion remain; do not resize physicalAA to force all rays clear."
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-display",
+        "parts": [
+          "outer-frame",
+          "white-mat",
+          "display-backing",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          150
+        ],
+        "sourceIds": [
+          "reference-front-jpeg",
+          "reference-overview-png",
+          "official-specification"
+        ],
+        "notes": "Photo-estimated outer frame and mat carry the manufacturer-drawn nominal panel and AA rigidly. The panel front contacts the estimated mat back, rather than a screen floating at mat front. Real frame/window occlusion is retained; no measured whole-stack depth claim."
+      },
+      {
+        "id": "pcba",
+        "parts": [
+          "pcb-unknown",
+          "rear-usb-c-visual",
+          "rear-expansion-j3",
+          "tf-socket-native-ST-TF-003J"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          7
+        ],
+        "sourceIds": [
+          "official-rtc-teardown",
+          "official-e1004-schematic"
+        ],
+        "notes": "The estimated PCB and its upright USB-C receptacle retain their common seating geometry. The manufacturer video shows the access cover opening over the board. The restored TF socket is rigid with this same board carrier; cover removal is required for physical card access."
+      },
+      {
+        "id": "rear-housing",
+        "parts": [
+          "rear-panel"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -125
+        ],
+        "sourceIds": [
+          "reference-front-jpeg",
+          "reference-overview-png",
+          "official-specification",
+          "official-rtc-teardown"
+        ],
+        "notes": "The modeled rear panel travels with its electronics access cover and visible fastener heads."
+      },
+      {
+        "id": "access-cover",
+        "parts": [
+          "electronics-cover",
+          "rear-fastener-34-84",
+          "rear-fastener-120-84",
+          "rear-fastener-34--84",
+          "rear-fastener-120--84"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -65
+        ],
+        "sourceIds": [
+          "official-rtc-teardown",
+          "reference-overview-png"
+        ],
+        "notes": "Same-SKU video shows the screwed electronics access cover removable above the board. Declared inspection viewing offset only; fixed rear panel is a separate carrier, not falsely filled across the board opening."
+      }
+    ]
+  },
+  "referencePhotos": [
+    {
+      "file": "reference-front.jpeg",
+      "sourceId": "reference-front-jpeg",
+      "sourceSha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+      "view": "official-reference"
+    },
+    {
+      "file": "reference-overview.png",
+      "sourceId": "reference-overview-png",
+      "sourceSha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+      "view": "official-multiple-views"
+    }
+  ],
+  "omittedComponents": [
+    {
+      "name": "former-photo-estimated-display-backing",
+      "reason": "Replaced by source-drawn nominal T133A01 envelope; original geometry bytes remain unchanged and are not rendered twice.",
+      "originalPart": {
+        "name": "display-backing",
+        "color": "#dfe5da",
+        "role": "glass",
+        "basis": "explicit-estimate",
+        "sourceIds": [
+          "official-specification"
+        ],
+        "sourceFile": null,
+        "sourceComponents": [],
+        "byteOffset": 10656,
+        "vertexCount": 36,
+        "boundsMm": [
+          [
+            -102.34600067138672,
+            -130.1280059814453,
+            14.5
+          ],
+          [
+            102.34600067138672,
+            142.1280059814453,
+            16.5
+          ]
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
+    "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
+    "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
+    "No official full E1004 assembly CAD model was found in the consulted official resources. This is a dimensioned photo reconstruction, not manufacturer CAD.",
+    "Outer311×376×40mm envelope follows published dimensions. Frame width, bevel, mat, rear electronics cover, fasteners and port placement are estimates from two official views.",
+    "Internal PCB and mechanical attachments are unknown; no hidden circuitry, mounting holes or threads are invented.",
+    "The official photos show different perspective and apparent proportions; no orthographic camera calibration, side-view measurement or manufacturing-fit claim is made.",
+    "Restored J3 and rear service/USB apertures follow same-SKU photograph and manufacturer video. Existing enclosure dimensions/board placement are still photo estimates; J3 coordinate review bound±5mm and stock housing/depth are explicit estimates. Exact AA, microSD XY/seating/lip calibration, hidden support shape, pin1/mating and optical details remain unresolved.",
+    "Internal TF restored from same-part ST-TF-003J native CAD with same-SKU replacement-video registration; requires real access-cover removal. Exact E1004 board shape/supports, seating Z and XY remain estimated. No whole Sticky PCB transfer, calibrated lip/contact/pin1, mating, electrical or firmware certification.",
+    "T133A01 source AA202.8x270.4 and OD208.8x284.7x.85 replace diagonal-derived AA and old estimated backing. PDF header versionA1 and mechanical titleT133A01-A2(2E6) are distinct original labels; family attribution does not certify exact shipped revision or internal sublayers.",
+    "Outer frame311x376x40, white mat/window, centreY6 and front16.5 seat remain photo reconstruction estimates, not manufacturer CAD or calibrated photogrammetry. Actual pixel, adhesive, cover/film arrangement and unconditional depth tolerance remain unknown. The.02mm render bias is not physical layer thickness.",
+    "Original white-mat aperture202.692x270.256 is an estimated physical opening independent from AA202.8x270.4. Nominal aperture crops.054mm each horizontal side and.072mm each vertical side before oblique parallax; retain real mask occlusion rather than changing AA or hiding the mat. No transparent cover is invented.",
+    "All native binary bytes and other modeled parts, controls, three observation anchors and service conditions remain unchanged. TF is blocked with its real access cover closed; physical service access requires removing that cover. Stable expansion-j3 remains the single8-hole entity also calledJ2 in the Wiki, not a second connector. No firmware or electrical permission added."
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        400
+      ],
+      "span": 507.6
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -400
+      ],
+      "span": 507.6
+    },
+    "side": {
+      "position": [
+        400,
+        0,
+        0
+      ],
+      "span": 507.6
+    }
+  },
+  "dimensionChecks": [
+    {
+      "quantity": "outer width/height/depth",
+      "constructedMm": [
+        311,
+        376,
+        40
+      ],
+      "independentOfficialMm": [
+        311,
+        376,
+        40
+      ],
+      "sourceId": "official-specification",
+      "deltaMm": [
+        0,
+        0,
+        0
+      ],
+      "status": "construction-input-only",
+      "notes": "Using published dimensions as construction input is not independent validation of the photo-derived geometry."
+    }
+  ]
+}

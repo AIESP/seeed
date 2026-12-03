@@ -1,0 +1,117 @@
+[
+  {
+    "id": "reference-front-jpeg",
+    "file": "reference-front.jpeg",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:53:55.284206Z",
+    "mediaType": "image/jpeg",
+    "bytes": 200032,
+    "sha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+    "kind": "product-photo"
+  },
+  {
+    "id": "reference-overview-png",
+    "file": "reference-overview.png",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:53:55.544786Z",
+    "mediaType": "image/png",
+    "bytes": 3393457,
+    "sha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+    "kind": "product-photo"
+  },
+  {
+    "id": "official-specification",
+    "status": "linked",
+    "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+    "kind": "manufacturer-specification",
+    "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+  },
+  {
+    "id": "official-rtc-teardown",
+    "status": "fetched",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+    "fetchedAt": "2026-11-23T12:47:02.589424Z",
+    "mediaType": "video/mp4",
+    "bytes": 48404612,
+    "sha256": "0b76129a40e269b4cbcbce328d277b33df02f1bb11ea63630d038a081bab83e1",
+    "kind": "manufacturer-assembly-video",
+    "notes": "At 12.90 seconds the lifted access cover shows the USB opening and the underlying board assembly. The fetched original identifies the observation. The video is hosted by Seeed."
+  },
+  {
+    "id": "official-e1004-schematic",
+    "status": "fetched",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+    "kind": "manufacturer-schematic",
+    "notes": "Page6 J3 ST-FH-254-0148-2*4P identifies the single exposed2x4 header. Page7 ST-TF-003J identifies a separate internal TF socket; its direction is not inferred from this schematic.",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+    "bytes": 2420878,
+    "sha256": "a3e2666b18fb10cc61fd0e05d2bc1d0870ec56bfc928ff192db78f1aa9e5d104",
+    "mediaType": "application/pdf",
+    "fetchedAt": "2026-12-01T17:10:44.497863+00:00"
+  },
+  {
+    "id": "tf-native-cad",
+    "file": "source.stp",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:52:19.828161Z",
+    "mediaType": "application/octet-stream",
+    "bytes": 27407586,
+    "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+    "kind": "manufacturer-cad",
+    "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+    "sharedAssetProductId": "seeed-reterminal-sticky",
+    "notes": "Transfer only named ST-TF-003J_1_1 native component323, matching E1004 schematic ST-TF-003J. Whole PCB/housing/other SKU geometry not used."
+  },
+  {
+    "id": "official-e1004-sd-replacement-video",
+    "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+    "bytes": 15069537,
+    "sha256": "d4eb5e6faa8d932fd91a33ee7d04adf574ff57ec149cda9dc9f1ad0530ecbb26",
+    "mediaType": "video/mp4",
+    "fetchedAt": "2026-12-01T17:28:47.748996+00:00"
+  },
+  {
+    "id": "official-e1004-current-wiki",
+    "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+    "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+    "bytes": 96529,
+    "sha256": "e2b7ad994649bbba72dfd68b33ec8dec08ab30f8a748c0443c8570ea5c09023b",
+    "mediaType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01T17:29:28.526253+00:00",
+    "notes": "Wiki calls expansion headerJ2 while V1.0 schematic calls same partJ3. Dedicated replacement video explicitly shows internalTF access after cover removal. Original raw HTML held task-output only."
+  },
+  {
+    "file": "t133a01.pdf",
+    "url": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+    "fetchedAt": "2026-12-02T20:19:48.235415Z",
+    "bytes": 8817470,
+    "sha256": "492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca",
+    "mediaType": "application/pdf",
+    "id": "e1004-panel-datasheet",
+    "status": "fetched",
+    "kind": "manufacturer-panel-datasheet",
+    "notes": "Actual Seeed source receipt. T133A01 family nominal dimensions/attribution, not a production-lot or exact shipped revision certificate. Original acquisition time retained; SDK body is reused from the fixed dda15 stage without a new request."
+  },
+  {
+    "file": "seeed-gxepd2-readme.md",
+    "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+    "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+    "fetchedAt": "2026-12-01T18:25:48.761271Z",
+    "bytes": 39285,
+    "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+    "mediaType": "text/plain; charset=utf-8",
+    "id": "e1004-official-panel-attribution",
+    "status": "fetched",
+    "kind": "manufacturer-source-code",
+    "notes": "Actual Seeed source receipt. T133A01 family nominal dimensions/attribution, not a production-lot or exact shipped revision certificate. Original acquisition time retained; SDK body is reused from the fixed dda15 stage without a new request."
+  }
+]

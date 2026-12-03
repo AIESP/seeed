@@ -57,6 +57,24 @@
       "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
       "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "sticky-panel-choice-pinned-sdk",
+      "title": "Sticky compatible family reference: sticky-panel-choice-pinned-sdk",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "compatible-gdem0397-family-drawing",
+      "title": "Sticky compatible family reference: compatible-gdem0397-family-drawing",
+      "url": "https://ecksteinimg.de/Photo/GD03026/GDEM0397T81P.pdf?_t=1768267934",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "compatible-gdey0397-primary-product",
+      "title": "Sticky compatible family reference: compatible-gdey0397-primary-product",
+      "url": "https://www.good-display.com/product/613.html",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {

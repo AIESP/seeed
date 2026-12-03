@@ -204,13 +204,32 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/model-plan.json",
-      "sha256": "06001cb19e18dac633f1b7c8781b05b12e5d39827e6bf00ddd8d7768addecfa1",
-      "bytes": 9515,
+      "sha256": "9aa5ca3a9cd9b21664686aba54056064314d31a3bdf605d4e420b8c0c30e9e48",
+      "bytes": 42193,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-reterminal-d1001/model-plan.json"
-      }
+        "path": "objects/9a/9aa5ca3a9cd9b21664686aba54056064314d31a3bdf605d4e420b8c0c30e9e48.json"
+      },
+      "migrationSource": {
+        "sha256": "06001cb19e18dac633f1b7c8781b05b12e5d39827e6bf00ddd8d7768addecfa1",
+        "bytes": 9515,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "9aa5ca3a9cd9b21664686aba54056064314d31a3bdf605d4e420b8c0c30e9e48",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/source.stp",
@@ -262,13 +281,32 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1002/model-plan.json",
-      "sha256": "a66699c68b0aa45d2de2b4b6bce6d5e426a927b4780b044353445cebb18a3d33",
-      "bytes": 12826,
+      "sha256": "0b0983f8427250a1854b8d653021ba37b08650e05654d328b1e0bba35977aa93",
+      "bytes": 18909,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-reterminal-e1002/model-plan.json"
-      }
+        "path": "objects/0b/0b0983f8427250a1854b8d653021ba37b08650e05654d328b1e0bba35977aa93.json"
+      },
+      "migrationSource": {
+        "sha256": "a66699c68b0aa45d2de2b4b6bce6d5e426a927b4780b044353445cebb18a3d33",
+        "bytes": 12826,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-e1002"
+          ],
+          "finalPayloadSha256": "0b0983f8427250a1854b8d653021ba37b08650e05654d328b1e0bba35977aa93",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1002/source.stp",
@@ -302,12 +340,12 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-e1004/model-plan.json",
-      "sha256": "c4e867dfa8f99670047180e5af3ecb2d93c7219342f016c8c3331b49b65c931a",
-      "bytes": 20672,
+      "sha256": "c3f5bf7387059531d9f0362646bc7e1e4df742d2c7c3d25d92d89d541b8fe0df",
+      "bytes": 26333,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-reterminal-e1004/model-plan.json"
+        "path": "objects/c3/c3f5bf7387059531d9f0362646bc7e1e4df742d2c7c3d25d92d89d541b8fe0df.json"
       },
       "migrationSource": {
         "sha256": "b327f130576fce3974dc6bf0abbaef41dc2b344365f2155dacc48acfcf2da7ef",
@@ -325,18 +363,49 @@
           },
           "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
           "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        },
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-e1004"
+          ],
+          "finalPayloadSha256": "c3f5bf7387059531d9f0362646bc7e1e4df742d2c7c3d25d92d89d541b8fe0df",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-sticky/model-plan.json",
-      "sha256": "6e4e8db29c086c4c077dfbcadf218edaa2a5b6f74e8e1e69bee26bb87c3f649a",
-      "bytes": 47411,
+      "sha256": "b61d13a210601030124a8664e43316d5845a9cc2ce3273b10b6803b704182ff5",
+      "bytes": 54738,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-reterminal-sticky/model-plan.json"
-      }
+        "path": "objects/b6/b61d13a210601030124a8664e43316d5845a9cc2ce3273b10b6803b704182ff5.json"
+      },
+      "migrationSource": {
+        "sha256": "6e4e8db29c086c4c077dfbcadf218edaa2a5b6f74e8e1e69bee26bb87c3f649a",
+        "bytes": 47411,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-sticky"
+          ],
+          "finalPayloadSha256": "b61d13a210601030124a8664e43316d5845a9cc2ce3273b10b6803b704182ff5",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-sticky/reference-overview.png",
@@ -380,13 +449,32 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1l/model-plan.json",
-      "sha256": "a483d771354d2bae8b6a6e3c7838a0c1f737e7234ed6d1af245c841e643a6d2c",
-      "bytes": 13242,
+      "sha256": "8fea1dff83755cf395d13f05918f97e904f42dca775edf88c45edc675bfb5f75",
+      "bytes": 21061,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-indicator-d1l/model-plan.json"
-      }
+        "path": "objects/8f/8fea1dff83755cf395d13f05918f97e904f42dca775edf88c45edc675bfb5f75.json"
+      },
+      "migrationSource": {
+        "sha256": "a483d771354d2bae8b6a6e3c7838a0c1f737e7234ed6d1af245c841e643a6d2c",
+        "bytes": 13242,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator-d1l"
+          ],
+          "finalPayloadSha256": "8fea1dff83755cf395d13f05918f97e904f42dca775edf88c45edc675bfb5f75",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1l/sku-specification.pdf",
@@ -400,13 +488,32 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/model-plan.json",
-      "sha256": "13595e6a17b54db4187df0df06073204f4fd4dd9e521119eb973ab571dfee1f0",
-      "bytes": 13472,
+      "sha256": "58aa5b398df6b245da06dcfc3328039977b9aae7f74070cef0d1400bf01f5461",
+      "bytes": 21291,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-indicator-d1pro/model-plan.json"
-      }
+        "path": "objects/58/58aa5b398df6b245da06dcfc3328039977b9aae7f74070cef0d1400bf01f5461.json"
+      },
+      "migrationSource": {
+        "sha256": "13595e6a17b54db4187df0df06073204f4fd4dd9e521119eb973ab571dfee1f0",
+        "bytes": 13472,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator-d1pro"
+          ],
+          "finalPayloadSha256": "58aa5b398df6b245da06dcfc3328039977b9aae7f74070cef0d1400bf01f5461",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1pro/sku-specification.pdf",
@@ -420,13 +527,32 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1s/model-plan.json",
-      "sha256": "89fdbdafbd01a08da7a0e95ea7d25e202f21c12a9a6b86475e7abedcfe563aae",
-      "bytes": 13468,
+      "sha256": "14de8dadd2f66910c1ea6310249ac0ec61f984abf472580f12c6dbeb457cadc4",
+      "bytes": 21287,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-indicator-d1s/model-plan.json"
-      }
+        "path": "objects/14/14de8dadd2f66910c1ea6310249ac0ec61f984abf472580f12c6dbeb457cadc4.json"
+      },
+      "migrationSource": {
+        "sha256": "89fdbdafbd01a08da7a0e95ea7d25e202f21c12a9a6b86475e7abedcfe563aae",
+        "bytes": 13468,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator-d1s"
+          ],
+          "finalPayloadSha256": "14de8dadd2f66910c1ea6310249ac0ec61f984abf472580f12c6dbeb457cadc4",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-d1s/sku-specification.pdf",
@@ -440,13 +566,32 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/model-plan.json",
-      "sha256": "3936358aa86b3e8d1d40227340273b74b14f82e90387c9739620e3b68fe5cf70",
-      "bytes": 13424,
+      "sha256": "3961856656a5484f0eb21144a97f261feb394240bbe028da91901995d1f908aa",
+      "bytes": 21243,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-indicator-meshtastic/model-plan.json"
-      }
+        "path": "objects/39/3961856656a5484f0eb21144a97f261feb394240bbe028da91901995d1f908aa.json"
+      },
+      "migrationSource": {
+        "sha256": "3936358aa86b3e8d1d40227340273b74b14f82e90387c9739620e3b68fe5cf70",
+        "bytes": 13424,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator-meshtastic"
+          ],
+          "finalPayloadSha256": "3961856656a5484f0eb21144a97f261feb394240bbe028da91901995d1f908aa",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator-meshtastic/sku-specification.pdf",
@@ -460,13 +605,32 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator/model-plan.json",
-      "sha256": "c9b521b6a798f027797839f99e99a01c549880a1b4c6375fc947af6356a5a6e8",
-      "bytes": 9081,
+      "sha256": "394c593b1e81266c7860fcaaeecc37a43c549c2265dd6c3e79c54f19d0538a2a",
+      "bytes": 16509,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-indicator/model-plan.json"
-      }
+        "path": "objects/39/394c593b1e81266c7860fcaaeecc37a43c549c2265dd6c3e79c54f19d0538a2a.json"
+      },
+      "migrationSource": {
+        "sha256": "c9b521b6a798f027797839f99e99a01c549880a1b4c6375fc947af6356a5a6e8",
+        "bytes": 9081,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator"
+          ],
+          "finalPayloadSha256": "394c593b1e81266c7860fcaaeecc37a43c549c2265dd6c3e79c54f19d0538a2a",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-sensecap-indicator/source.stp",
@@ -480,12 +644,12 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model-plan.json",
-      "sha256": "4a09e846d30c0e23f1b830b8213061405834af543b068da8dd8209570a2c6dc8",
-      "bytes": 22713,
+      "sha256": "4ce4663cc8f308be95a670e3c7f4830c980932745896ca1175a12f008f62a8ea",
+      "bytes": 100097,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-watcher-w1-a/model-plan.json"
+        "path": "objects/4c/4ce4663cc8f308be95a670e3c7f4830c980932745896ca1175a12f008f62a8ea.json"
       },
       "migrationSource": {
         "sha256": "a5e026155d783d6591258b406c896cc4a4d4ced1e02d2eb298769271e0524607",
@@ -498,6 +662,18 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher-w1-a"
+          ],
+          "finalPayloadSha256": "4ce4663cc8f308be95a670e3c7f4830c980932745896ca1175a12f008f62a8ea",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -513,12 +689,12 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher-xiaozhi/model-plan.json",
-      "sha256": "74078d599b3d1b8d6a12b8132f7fa72c9714d2b028f8eb92f9e2a8106f4853b3",
-      "bytes": 21936,
+      "sha256": "b59e35a93b4a54cd6f84f9cd4d616451094f87092fb2c58f570626e51bd0f093",
+      "bytes": 99326,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-watcher-xiaozhi/model-plan.json"
+        "path": "objects/b5/b59e35a93b4a54cd6f84f9cd4d616451094f87092fb2c58f570626e51bd0f093.json"
       },
       "migrationSource": {
         "sha256": "7429e96de8d99bd70cf8dc2d02694eedd3600b1d1778ea0288ef383018ae6257",
@@ -531,6 +707,18 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher-xiaozhi"
+          ],
+          "finalPayloadSha256": "b59e35a93b4a54cd6f84f9cd4d616451094f87092fb2c58f570626e51bd0f093",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -546,12 +734,12 @@
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/model-plan.json",
-      "sha256": "46f48068ab2763aeb44412049f991dd3c4c14a0508708b974e8cd8d775babdb3",
-      "bytes": 20860,
+      "sha256": "99a9b6a2cab6373b70a4bf6803fbe0b96717bc1d3575d7473722ca3800552092",
+      "bytes": 96494,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-sensecap-watcher/model-plan.json"
+        "path": "objects/99/99a9b6a2cab6373b70a4bf6803fbe0b96717bc1d3575d7473722ca3800552092.json"
       },
       "migrationSource": {
         "sha256": "b66d68d8c9ba77672eb6246b314545251c7c585557984672d85fde318e816550",
@@ -564,6 +752,18 @@
           "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
           "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
           "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher"
+          ],
+          "finalPayloadSha256": "99a9b6a2cab6373b70a4bf6803fbe0b96717bc1d3575d7473722ca3800552092",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -1618,12 +1818,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-114/model-plan.json",
-      "sha256": "9667fc3b1d61b90fa5f1020bff914aaf997913d23fc7100bd06743f99d919242",
-      "bytes": 50448,
+      "sha256": "ad83d6e48a245a4594a2569216b80b495cb5d8851c69fd624c6d4858af82f0a6",
+      "bytes": 70411,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/96/9667fc3b1d61b90fa5f1020bff914aaf997913d23fc7100bd06743f99d919242.json"
+        "path": "objects/ad/ad83d6e48a245a4594a2569216b80b495cb5d8851c69fd624c6d4858af82f0a6.json"
       },
       "migrationSource": {
         "sha256": "6346f38ce89c26f521cd70c9402f16dbe1b656b9df850b053354de749ed10083",
@@ -1647,6 +1847,18 @@
             "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
           ],
           "firmwareAndElectricalPermissionsChanged": false
+        },
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-xiao-ips-114"
+          ],
+          "finalPayloadSha256": "ad83d6e48a245a4594a2569216b80b495cb5d8851c69fd624c6d4858af82f0a6",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -1777,12 +1989,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-ips-147/model-plan.json",
-      "sha256": "3bb6ecae669dd09c84a8cc9e00092d5952bf238722fe2f1f8deabde934d1d746",
-      "bytes": 76670,
+      "sha256": "5dd17425aec6048cbe0de917e06f6638194b774c8f24fe12013b14680ca2da35",
+      "bytes": 86960,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/3b/3bb6ecae669dd09c84a8cc9e00092d5952bf238722fe2f1f8deabde934d1d746.json"
+        "path": "objects/5d/5dd17425aec6048cbe0de917e06f6638194b774c8f24fe12013b14680ca2da35.json"
       },
       "migrationSource": {
         "sha256": "0970a979e8e4f1f5531771b7d8ae87777f142c6a24b1821d6d5f101ae35a9a29",
@@ -1825,6 +2037,18 @@
           "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
           "newFirmwareOrElectricalPermissions": false,
           "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        },
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-xiao-ips-147"
+          ],
+          "finalPayloadSha256": "5dd17425aec6048cbe0de917e06f6638194b774c8f24fe12013b14680ca2da35",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -1945,6 +2169,406 @@
         "module": "seeed-sources",
         "path": "objects/5d/5d10bf75e3f37016f693af46bf81805cb45d0c543558c814971a8c7264bff0a6.kicad_pcb"
       }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator/tdo-TL040WVS14.pdf",
+      "addedAfterImport": true,
+      "sha256": "df1f1c90bea36940dbb705684ea02dac359d81537b7304935696257a47a9b692",
+      "bytes": 1311107,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator"
+          ],
+          "finalPayloadSha256": "df1f1c90bea36940dbb705684ea02dac359d81537b7304935696257a47a9b692",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/df/df1f1c90bea36940dbb705684ea02dac359d81537b7304935696257a47a9b692.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-indicator/tdo-TH040WVH11CT-manufacturer-mirror.pdf",
+      "addedAfterImport": true,
+      "sha256": "89fb1830b1c4db83364993a5a8ab5efe2250df553e24c80862f3b7d808091260",
+      "bytes": 594036,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator"
+          ],
+          "finalPayloadSha256": "89fb1830b1c4db83364993a5a8ab5efe2250df553e24c80862f3b7d808091260",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/89/89fb1830b1c4db83364993a5a8ab5efe2250df553e24c80862f3b7d808091260.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1002/gdep073e01.pdf",
+      "addedAfterImport": true,
+      "sha256": "205d39d249dbeb4e60c54e2dfb8e712b3b01aab8c97bd9f4f1f83cd699985470",
+      "bytes": 4188164,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-e1002"
+          ],
+          "finalPayloadSha256": "205d39d249dbeb4e60c54e2dfb8e712b3b01aab8c97bd9f4f1f83cd699985470",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/20/205d39d249dbeb4e60c54e2dfb8e712b3b01aab8c97bd9f4f1f83cd699985470.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1004/t133a01.pdf",
+      "addedAfterImport": true,
+      "sha256": "492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca",
+      "bytes": 8817470,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-e1004"
+          ],
+          "finalPayloadSha256": "492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/49/492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/seeed-panel-config.h",
+      "addedAfterImport": true,
+      "sha256": "d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050",
+      "bytes": 21298,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-sticky"
+          ],
+          "finalPayloadSha256": "d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d1/d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050.h"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-sticky/gdem0397t81p-mirror.pdf",
+      "addedAfterImport": true,
+      "sha256": "22838ba9fb717445a424871802e9bba81db1b5eea230e483057334ae7a8bc785",
+      "bytes": 3304164,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-sticky"
+          ],
+          "finalPayloadSha256": "22838ba9fb717445a424871802e9bba81db1b5eea230e483057334ae7a8bc785",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/22/22838ba9fb717445a424871802e9bba81db1b5eea230e483057334ae7a8bc785.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/family-product.html",
+      "addedAfterImport": true,
+      "sha256": "77c8710e050cef757aadb88efd8fc0ccc908e01d2d8079992c82d7219c23ae38",
+      "bytes": 206786,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher"
+          ],
+          "finalPayloadSha256": "77c8710e050cef757aadb88efd8fc0ccc908e01d2d8079992c82d7219c23ae38",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/77/77c8710e050cef757aadb88efd8fc0ccc908e01d2d8079992c82d7219c23ae38.html"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/family-drawing.png",
+      "addedAfterImport": true,
+      "sha256": "e18de6a848123e9d2d542f2d14a42a1bb57990d73fcc366a04e309e9b4197092",
+      "bytes": 176560,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher"
+          ],
+          "finalPayloadSha256": "e18de6a848123e9d2d542f2d14a42a1bb57990d73fcc366a04e309e9b4197092",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/e1/e18de6a848123e9d2d542f2d14a42a1bb57990d73fcc366a04e309e9b4197092.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/official-bsp.c",
+      "addedAfterImport": true,
+      "sha256": "863ddc65720174d08090d2fd93ffab6f9b830e1281cf908c01862f3335f3e0fe",
+      "bytes": 41435,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher"
+          ],
+          "finalPayloadSha256": "863ddc65720174d08090d2fd93ffab6f9b830e1281cf908c01862f3335f3e0fe",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/86/863ddc65720174d08090d2fd93ffab6f9b830e1281cf908c01862f3335f3e0fe.c"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/official-bsp.h",
+      "addedAfterImport": true,
+      "sha256": "339cb0b5e54e5a6ed0ef24a092c5536c11b5d40c19e7d8a4ecc11cd2b9addfd5",
+      "bytes": 20813,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher"
+          ],
+          "finalPayloadSha256": "339cb0b5e54e5a6ed0ef24a092c5536c11b5d40c19e7d8a4ecc11cd2b9addfd5",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/33/339cb0b5e54e5a6ed0ef24a092c5536c11b5d40c19e7d8a4ecc11cd2b9addfd5.h"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-compatible-bn-family.pdf",
+      "addedAfterImport": true,
+      "sha256": "cb683e65002515d3d19bc07d1cbac6eb26a85375850a2c4690027b40f40a236a",
+      "bytes": 5619890,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "cb683e65002515d3d19bc07d1cbac6eb26a85375850a2c4690027b40f40a236a",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/cb/cb683e65002515d3d19bc07d1cbac6eb26a85375850a2c4690027b40f40a236a.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1.zip",
+      "addedAfterImport": true,
+      "sha256": "16f08ce0f9ced726c8964ed8e5320e16e64d113ce17008dbb56c05474c95d3c3",
+      "bytes": 6284892,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "16f08ce0f9ced726c8964ed8e5320e16e64d113ce17008dbb56c05474c95d3c3",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/16/16f08ce0f9ced726c8964ed8e5320e16e64d113ce17008dbb56c05474c95d3c3.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1.kicad_pcb",
+      "addedAfterImport": true,
+      "sha256": "603c8c1abdcf21b22e38d2f53f06d977d659351bb0f5174d2fecbee58e672564",
+      "bytes": 8197745,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "603c8c1abdcf21b22e38d2f53f06d977d659351bb0f5174d2fecbee58e672564",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/60/603c8c1abdcf21b22e38d2f53f06d977d659351bb0f5174d2fecbee58e672564.kicad_pcb"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1-mpcie-lora.kicad_sch",
+      "addedAfterImport": true,
+      "sha256": "7c33839cdd193c1e5ba4277093283dc742b9fc1b6953c941d00aa5d650629bbe",
+      "bytes": 306452,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "7c33839cdd193c1e5ba4277093283dc742b9fc1b6953c941d00aa5d650629bbe",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/7c/7c33839cdd193c1e5ba4277093283dc742b9fc1b6953c941d00aa5d650629bbe.kicad_sch"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1-wifi-c6.kicad_sch",
+      "addedAfterImport": true,
+      "sha256": "d22fccd2a9e40fc64c4ace76d027630aaaa703fbb58d4dacb38ee1cf4569eafe",
+      "bytes": 452847,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "d22fccd2a9e40fc64c4ace76d027630aaaa703fbb58d4dacb38ee1cf4569eafe",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/d2/d22fccd2a9e40fc64c4ace76d027630aaaa703fbb58d4dacb38ee1cf4569eafe.kicad_sch"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1-power-management.kicad_sch",
+      "addedAfterImport": true,
+      "sha256": "fa87bd97dc7439759a3ee47c211bf5ee4d7ef05f23825289011fd5d2046a4e31",
+      "bytes": 972766,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "fa87bd97dc7439759a3ee47c211bf5ee4d7ef05f23825289011fd5d2046a4e31",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/fa/fa87bd97dc7439759a3ee47c211bf5ee4d7ef05f23825289011fd5d2046a4e31.kicad_sch"
+      }
     }
   ],
   "dependencies": [
@@ -1968,8 +2592,8 @@
     },
     {
       "path": "controllers/seeed-reterminal-d1001/index.json",
-      "sha256": "4381da6c128d8c612f571ae8de224a1c9f6c0ee61dfed8507193b47591659216",
-      "bytes": 1592
+      "sha256": "872485f3c22f6d9958cc1fd4a63593b79bfdab3eb68bcefd2d345045629cf4a8",
+      "bytes": 4044
     },
     {
       "path": "controllers/seeed-reterminal-e1001/index.json",
@@ -1978,8 +2602,8 @@
     },
     {
       "path": "controllers/seeed-reterminal-e1002/index.json",
-      "sha256": "4819e0fde5f4960dbe5f95769385db9608f609ede018450cf26a75692f39d06c",
-      "bytes": 2698
+      "sha256": "c9f554e9a8f3d2f14aa7f2f6df73b812fd61d4fbc5fe6b9240545d499ef2b0e3",
+      "bytes": 3232
     },
     {
       "path": "controllers/seeed-reterminal-e1003/index.json",
@@ -1988,53 +2612,53 @@
     },
     {
       "path": "controllers/seeed-reterminal-e1004/index.json",
-      "sha256": "4c10aca684b7b8826bf5e64b0515e759e191c611fbe8e1493e86772f2ff383d6",
-      "bytes": 2907
+      "sha256": "b2d2629076ac734804780a69ffa53c28610789e9619cf0ca8925959b6ac9cd0a",
+      "bytes": 3453
     },
     {
       "path": "controllers/seeed-reterminal-sticky/index.json",
-      "sha256": "31a7356e03c15b5d01912cda8116eb8cba9832125d51dcc98f8bb19dc795146e",
-      "bytes": 2378
+      "sha256": "90b5e7898fec574e1abb24aeca0ca35d9ee0d86511f9887fef835c92902b9ec2",
+      "bytes": 3225
     },
     {
       "path": "controllers/seeed-sensecap-indicator-d1l/index.json",
-      "sha256": "ceaad31ab15a89aa56800559be35f399c4a3b0b5e83996e3b73a079052363330",
-      "bytes": 2165
+      "sha256": "fef811feb65a70d4f6312b65647c26e72c2fd3523c5860f24db28ee7a2ce6060",
+      "bytes": 3040
     },
     {
       "path": "controllers/seeed-sensecap-indicator-d1pro/index.json",
-      "sha256": "a4b7f3217980f65b4ea66607b13816be73410b80e9c8535fd80ec19567cefa7a",
-      "bytes": 2184
+      "sha256": "65bafdd8f4410c9066381f12147fcee8e919d5ede0e27405a4cf9f2e05d7fbe8",
+      "bytes": 3059
     },
     {
       "path": "controllers/seeed-sensecap-indicator-d1s/index.json",
-      "sha256": "6b13de5c888c5dc75c7577ca0c2725e9f87f08429fc12bdd792c2e6d9bc7d065",
-      "bytes": 1856
+      "sha256": "d767c46a3db2b2bfbb808a8c7541fb0b6c79d118d8574fd813aa9700e02995d5",
+      "bytes": 2731
     },
     {
       "path": "controllers/seeed-sensecap-indicator-meshtastic/index.json",
-      "sha256": "8b6c49bf5a8434f1decfaf9b71f8717f8b85839eec1563d618caecc468c40e97",
-      "bytes": 2215
+      "sha256": "39687edf885ad672988ba7e03cc4c985c8d9e753d338126c165f6a4c34110d9b",
+      "bytes": 3090
     },
     {
       "path": "controllers/seeed-sensecap-indicator/index.json",
-      "sha256": "8e748cce16eee045396ed283635c557263752cf21e9ce8b5e515fc0d7b2224a3",
-      "bytes": 2333
+      "sha256": "cd2b258b61e5e27e9e630b6317c4364698102dc6510dab6c1bcea4ee5c1b8157",
+      "bytes": 3208
     },
     {
       "path": "controllers/seeed-sensecap-watcher-w1-a/index.json",
-      "sha256": "f66963ee444db6ee6d134f281fa2b90214827ed178567200420cae9591430726",
-      "bytes": 1757
+      "sha256": "014ab7951272375063f6252952b95423dbdd8664886424a3291030c529d3c656",
+      "bytes": 3412
     },
     {
       "path": "controllers/seeed-sensecap-watcher-xiaozhi/index.json",
-      "sha256": "133fb6a8c893e4834e399de50694e9a90409c7172707c61963a51a2d0aa05150",
-      "bytes": 1770
+      "sha256": "5e989d0b8ef36bd757984dbabae56664a55c18516f793f8d2cb8d4b8246e6229",
+      "bytes": 3425
     },
     {
       "path": "controllers/seeed-sensecap-watcher/index.json",
-      "sha256": "da9a898652420552fab54fb451cfcdd35d1bc0ba5cbc36d63a9e3fb99106ebc9",
-      "bytes": 2339
+      "sha256": "070ac886611192d10536ad986ff55ce5251413ed5ae9340483f1c751a8338a0c",
+      "bytes": 3959
     },
     {
       "path": "controllers/seeed-trmnl-75-diy/index.json",
@@ -2245,6 +2869,11 @@
       "path": "shared/source-archives-round14-four-role.json",
       "sha256": "df96d79983ca566e0b6811aafd6c1ef0fcef9b85e402952b970b33cb8dd9c49e",
       "bytes": 9349
+    },
+    {
+      "path": "shared/source-archives-round16-37-role.json",
+      "sha256": "b619454e0b9346af476680299c0f10f141f04203f5e4d412ec3b190ec2fbebbf",
+      "bytes": 608796
     }
   ]
 }

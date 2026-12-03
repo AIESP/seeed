@@ -1,0 +1,3054 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-sensecap-watcher-w1-a",
+  "kind": "product",
+  "catalogId": "seeed-sensecap-watcher-w1-a",
+  "title": "Seeed Studio SenseCAP Watcher W1-A · Clear / AI Vision",
+  "summary": "Seeed Studio SenseCAP Watcher W1-A · Clear / AI Vision；412×412 触摸屏，ESP32-S3 + Himax HX6538。明确区分外壳/软件商业版次，显示与数字输入为部分适配。",
+  "summarySourceIds": [
+    "official-spec"
+  ],
+  "updatedAt": "2026-12-02T22:52:24.257144Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "manufacturer": "Seeed Studio",
+    "sku": "113991315",
+    "scope": "exact SKU or explicitly selected commercial kit configuration",
+    "family": {
+      "id": "seeed-sensecap",
+      "name": "Seeed Studio SenseCAP"
+    },
+    "releaseDateBasis": "unknown"
+  },
+  "facts": [
+    {
+      "id": "commercial-identity",
+      "label": "Independent commercial SKU",
+      "value": {
+        "sku": "113991315",
+        "edition": "clear"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-spec"
+      ]
+    },
+    {
+      "id": "processor",
+      "label": "主控与协处理器",
+      "value": {
+        "main": "ESP32-S3 + Himax HX6538",
+        "coprocessor": "Himax HX6538"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "flash-memory",
+      "label": "主控 Flash",
+      "value": 32,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "容量单位 MB；不是协处理器 Flash。"
+    },
+    {
+      "id": "psram-memory",
+      "label": "主控 PSRAM",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "未查证容量保留未知，不按芯片系列猜测。"
+    },
+    {
+      "id": "display",
+      "label": "显示与触摸规格",
+      "value": {
+        "width": 412,
+        "height": 412,
+        "diagonalInches": 1.45,
+        "type": "LCD",
+        "interface": "QSPI",
+        "touch": true
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "电池容量",
+      "value": 400,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "单位 mAh；续航取决于实际工作负载。"
+    },
+    {
+      "id": "native-display-wiring",
+      "label": "原厂显示总线",
+      "value": {
+        "controller": "SPD2010",
+        "cs": 45,
+        "sclk": 7,
+        "io0": 9,
+        "io1": 1,
+        "io2": 14,
+        "io3": 13,
+        "backlight": 8,
+        "power": {
+          "controller": "PCA9535",
+          "bit": 9
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "watcher-bsp-header",
+        "watcher-bsp-source"
+      ]
+    },
+    {
+      "id": "native-input-wiring",
+      "label": "原厂输入总线",
+      "value": {
+        "touch": {
+          "controller": "SPD2010",
+          "address": 83,
+          "sda": 39,
+          "scl": 38,
+          "irqExpanderBit": 5
+        },
+        "encoder": {
+          "a": 41,
+          "b": 42,
+          "pressExpanderBit": 3
+        },
+        "expander": {
+          "address": 33,
+          "sda": 47,
+          "scl": 48,
+          "irq": 2
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "watcher-bsp-header",
+        "watcher-bsp-source",
+        "spd2010-touch-header"
+      ]
+    },
+    {
+      "id": "native-rtc-wiring",
+      "label": "RTC 地址与线序",
+      "value": {
+        "controller": "PCF8563",
+        "address": 81,
+        "sda": 47,
+        "scl": 48
+      },
+      "basis": "official",
+      "sourceIds": [
+        "watcher-bsp-header",
+        "watcher-bsp-source",
+        "pcf8563-datasheet"
+      ]
+    },
+    {
+      "id": "native-battery-adc",
+      "label": "电池 ADC 与分压算法",
+      "value": {
+        "gpio": 3,
+        "adcChannel": 2,
+        "attenuationDb": 2.5,
+        "supplyExpanderBit": 15,
+        "firmwareBatteryMultiplier": "82 / 20"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "watcher-bsp-header",
+        "watcher-bsp-source"
+      ]
+    },
+    {
+      "id": "commercial-sku",
+      "label": "Exact commercial SKU",
+      "value": "113991315",
+      "basis": "official",
+      "sourceIds": [
+        "official-spec"
+      ]
+    },
+    {
+      "id": "commercial-edition-boundary",
+      "label": "Watcher edition boundary",
+      "value": {
+        "edition": "clear",
+        "sameAiVisionFirmwareAsW1B": true,
+        "xiaozhiEdition": false
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "W1-A is the clear AI Vision edition. The XiaoZhi commercial SKU has a separately audited software image; names or same MCU do not merge their firmware identities."
+    },
+    {
+      "id": "round04-derived-model-mechanical-review",
+      "label": "派生模型产物绑定与本轮机械检查范围",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-sensecap-watcher-w1-a/model.json",
+        "geometryUrl": "./assets/seeed-sensecap-watcher-w1-a/geometry.bin",
+        "modelSha256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+        "geometrySha256": "3bdbeebd19fc6597b8935b2b507f36825a912a9137076c9fa2fa3f3c13a1eeea",
+        "mechanicalReview": {
+          "scope": "visible-touch-front-plane-only-not-full-optical-stack",
+          "basis": "frozen-source-comparison-and-actual-artifact-hashes",
+          "frozenCommits": [
+            "ca71becf",
+            "12028bc2"
+          ],
+          "sourceIds": [
+            "round04-watcher-native-cad"
+          ],
+          "factsUsed": {
+            "nativeTouchFrontMm": 9.1,
+            "framebufferFrontMm": 9.12,
+            "renderOffsetMm": 0.02,
+            "nativeInternalLCDFrontMm": 8,
+            "nominalDiameterMm": 36.83,
+            "exactAAMeasured": false,
+            "assembledStrictTargetHits": 562,
+            "assembledRays": 612,
+            "behindTargetSupportsNotOccluders": 50,
+            "assembledTrueFrontOccluders": 0,
+            "expandedTrueFrontOccluderRays": 404
+          },
+          "primarySourceCheck": {
+            "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+            "sha256": "c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e",
+            "sourceComponent": 28,
+            "frontFace": 28
+          },
+          "evidence": [
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-source-registration.json",
+              "sha256": "30011001d6115051c14f35fb99aebfdc784b98e38958c3dc38b74d54bf8065fe"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-negative-unbounded-ray.json",
+              "sha256": "24388d4d2dddc46d049e34d7830f5f7b396ef1b58be908b537b3c69997bb5463"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-node-checks.json.gz",
+              "sha256": "55059d6f70e5294db85a0b2ba063329401537159f75646d5d05fecefd0a80e55"
+            },
+            {
+              "path": "docs/platform/evidence/seeed-watcher-screen-depth-20261202/watcher-browser-checks.json.gz",
+              "sha256": "1a8465758eb9f010e92070bd89b55f189603875ae1bc0591e5b66cf43859ea12"
+            }
+          ],
+          "limits": [
+            "562/612严格目标命中之外50个后方支撑命中保守未确认，不改epsilon判clear",
+            "Chrome法向66/68与Node68/68边界差异保留",
+            "展开404条真实前壳遮挡保留",
+            "精确AA、光学折射、支撑和商业SKU隐藏版次差异仍未知"
+          ],
+          "status": "partial-subtask-source-checked-whole-assembly-unverified"
+        }
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "round04-watcher-native-cad",
+        "round04-native-cad-fetched"
+      ],
+      "method": "按已冻结证据逐项比较原厂CAD/机械图与实际framebuffer承载面；复用原数值、Node与真实WebGL验收结果，并对当前已采用model.json及geometry.bin实际字节计算SHA-256。此条是派生模型检查事实，原始下载信息另存sources，原始asset条目恢复不变。",
+      "uncertainty": "仅限mechanicalReview.scope与limits所列的显示面子任务；绘制偏移不是制造公差，未知后层/支撑/精确AA及商业SKU隐藏版次差异继续保持未知，不新增固件或电气认证。",
+      "notes": "原unknown/collectionNotes中提到的mechanicalReview现由本事实value.mechanicalReview承载；不再附于原厂raw asset。"
+    },
+    {
+      "id": "watcher-w1a-native-tp-under-aa-current-model-review-20261203",
+      "label": "Watcher W1-A原生玻璃下有效区、估算圆窗及当前观察口",
+      "value": {
+        "modelSha256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+        "geometrySha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+        "modelPlanSha256": "4ce4663cc8f308be95a670e3c7f4830c980932745896ca1175a12f008f62a8ea",
+        "sourceManifestSha256": "91a7430845f2046776e6af9527edc98ba0b136a312a297b7c1265bb15a951159",
+        "buildCheckCompanionSha256": "55e5b2a1b776b77d335c6327de26e8dbceb1a6d6ca95666b6fffc62c2a1b78dc",
+        "sourceArtifacts": [
+          {
+            "file": "model.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model.json",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+            "bytes": 68515
+          },
+          {
+            "file": "sku-specification.pdf",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/sku-specification.pdf",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "01080e5e875489802d5658f24bd4763da6545394c5f15c932bb31602422769f8",
+            "bytes": 349421
+          },
+          {
+            "file": "sku-reference.jpeg",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/sku-reference.jpeg",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "047725f8b78fa34d10ada6f399ffb9a21410a882b99d66fa8decb87f644f2217",
+            "bytes": 139339
+          },
+          {
+            "file": "geometry.bin",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/geometry.bin",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936
+          },
+          {
+            "file": "SOURCE-RIGHTS.txt",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/SOURCE-RIGHTS.txt",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648
+          },
+          {
+            "file": "model-plan.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/model-plan.json",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "4ce4663cc8f308be95a670e3c7f4830c980932745896ca1175a12f008f62a8ea",
+            "bytes": 100097
+          },
+          {
+            "file": "source-manifest.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/source-manifest.json",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "91a7430845f2046776e6af9527edc98ba0b136a312a297b7c1265bb15a951159",
+            "bytes": 13148
+          },
+          {
+            "file": "build-check.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher-w1-a/build-check.json",
+            "ownerProductId": "seeed-sensecap-watcher-w1-a",
+            "sha256": "55e5b2a1b776b77d335c6327de26e8dbceb1a6d6ca95666b6fffc62c2a1b78dc",
+            "bytes": 14988
+          },
+          {
+            "file": "source.stp",
+            "path": "web/platform/assets/seeed-sensecap-watcher/source.stp",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e",
+            "bytes": 49950481
+          },
+          {
+            "file": "reference-1.jpg",
+            "path": "web/platform/assets/seeed-sensecap-watcher/reference-1.jpg",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "64e4244bbd9b71a91b423d84b5217801d8b51dde53ca8021f54ed63f60f82669",
+            "bytes": 86817
+          },
+          {
+            "file": "reference-2.png",
+            "path": "web/platform/assets/seeed-sensecap-watcher/reference-2.png",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "500a680b81ca1c53d4d71d49c34b38161ff2e21f3b1eacc1c45d440574cf6642",
+            "bytes": 497848
+          },
+          {
+            "file": "reference-3.png",
+            "path": "web/platform/assets/seeed-sensecap-watcher/reference-3.png",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "fcf19e2fb0203b2f5b2d4a5bbcad2f6031ecafb7104fefac75658c8a347fd17b",
+            "bytes": 610429
+          },
+          {
+            "file": "cad-source-commit.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher/cad-source-commit.json",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "a65ca26ab6fa1538067ebbdabc74bb7fd6df3e68eb4a6df17e56fb500aa81f0d",
+            "bytes": 1653
+          },
+          {
+            "file": "cad-source-blob.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher/cad-source-blob.json",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "cae4fd83bcba3a5e3d3ae2d805bccb750aef36218ee802ab4d810d1bccd00596",
+            "bytes": 1277
+          },
+          {
+            "file": "sku-material-facts.json",
+            "path": "web/platform/assets/seeed-sensecap-watcher/sku-material-facts.json",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "67436010919011ced66a0e1766b1e1df54773f04c99e86f3ccc74804dff274ab",
+            "bytes": 625
+          },
+          {
+            "file": "family-product.html",
+            "path": "web/platform/assets/seeed-sensecap-watcher/family-product.html",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "77c8710e050cef757aadb88efd8fc0ccc908e01d2d8079992c82d7219c23ae38",
+            "bytes": 206786
+          },
+          {
+            "file": "family-drawing.png",
+            "path": "web/platform/assets/seeed-sensecap-watcher/family-drawing.png",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "e18de6a848123e9d2d542f2d14a42a1bb57990d73fcc366a04e309e9b4197092",
+            "bytes": 176560
+          },
+          {
+            "file": "official-bsp.c",
+            "path": "web/platform/assets/seeed-sensecap-watcher/official-bsp.c",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "863ddc65720174d08090d2fd93ffab6f9b830e1281cf908c01862f3335f3e0fe",
+            "bytes": 41435
+          },
+          {
+            "file": "official-bsp.h",
+            "path": "web/platform/assets/seeed-sensecap-watcher/official-bsp.h",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "339cb0b5e54e5a6ed0ef24a092c5536c11b5d40c19e7d8a4ecc11cd2b9addfd5",
+            "bytes": 20813
+          },
+          {
+            "file": "hardware-overview.md",
+            "path": "web/platform/assets/seeed-sensecap-watcher/hardware-overview.md",
+            "ownerProductId": "seeed-sensecap-watcher",
+            "sha256": "9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519",
+            "bytes": 15832
+          }
+        ],
+        "observablePorts": [
+          {
+            "id": "usb-bottom",
+            "type": "USB-C",
+            "parentPart": "board-ports-and-encoder",
+            "positionMm": [
+              -4.440892098500626e-16,
+              -32.52509744466476,
+              0.4199999999999995
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "usb-rear-power",
+            "type": "USB-C",
+            "parentPart": "board-ports-and-encoder",
+            "positionMm": [
+              24.0000000000015,
+              -2.525000000000057,
+              -8.402597193376918
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "micro-sd",
+            "type": "microSD",
+            "parentPart": "board-ports-and-encoder",
+            "positionMm": [
+              -29.54819526415296,
+              -7.8278740738786885,
+              3.7221612887954985
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "grove",
+            "type": "Grove",
+            "parentPart": "board-ports-and-encoder",
+            "positionMm": [
+              -0.3000000000000007,
+              12.025000000000002,
+              -6.100000100000001
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "reference-2-png"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "expansion-2x4",
+            "type": "2.54mm-female-header",
+            "parentPart": "board-ports-and-encoder",
+            "positionMm": [
+              -12.600000000005508,
+              12.875,
+              -7.400000100000178
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "manufacturer-CAD-component-envelope-and-official-port-view",
+            "notes": "Body extremum locates a draft mouth center; lip offset, pin1 and insertion remain uncalibrated. Whole connector remains rigid with its actual board carrier.",
+            "modelSourceIds": [
+              "source-stp",
+              "reference-2-png"
+            ],
+            "sourceIds": [
+              "round04-native-cad-fetched",
+              "reference-2-png"
+            ],
+            "readonly": true
+          }
+        ],
+        "screenPresentation": {
+          "bodySizeMm": [
+            65,
+            68.953492,
+            20.2
+          ],
+          "screen": {
+            "shape": "circle",
+            "sizeMm": [
+              36.96,
+              36.96
+            ],
+            "positionMm": [
+              0,
+              -2.525,
+              8.02
+            ],
+            "basis": "own-native-LCM-front-compatible-family-AA-registration-estimate",
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png",
+              "exact-sku-specification",
+              "exact-sku-photo",
+              "watcher-compatible-ft01545-product",
+              "watcher-compatible-ft01545-drawing",
+              "watcher-pinned-official-bsp-c",
+              "watcher-pinned-official-bsp-h",
+              "watcher-pinned-hardware-overview"
+            ],
+            "notes": "Own native29 LCM front8.0 plus.02 render bias, actual TP front9.1 unchanged. FamilyFT-01545 AA36.96/VA37.3/lensOD48.7 and nativeLCM OD39.364x41.5282/TP48.7 support qualified centred registration. Exact shipped MPN, true pixel/glue plane and print mask unknown; nativeLCM1.70 versus family1.58+/-0.10 is retained. Previous9.12 external optical projection is historical; no visible external screen proxy."
+          },
+          "inspectionGroups": [
+            {
+              "id": "front-housing",
+              "parts": [
+                "shell-front",
+                "camera-lens",
+                "front-insert",
+                "microphone-window",
+                "card-slot-door",
+                "speaker"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                62
+              ],
+              "sourceIds": [
+                "source-stp"
+              ],
+              "notes": "The 1-UP shell carries the camera window, front inserts and card-slot door. The speaker follows the front inner wall where it seats."
+            },
+            {
+              "id": "display-and-camera",
+              "parts": [
+                "display-bezel",
+                "lcd-panel",
+                "live-display",
+                "camera-module",
+                "camera-carrier",
+                "touch-window-native"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                30
+              ],
+              "sourceIds": [
+                "source-stp"
+              ],
+              "notes": "The native display and camera modules share a viewing layer behind the front housing. The live display follows the LCD."
+            },
+            {
+              "id": "main-board",
+              "parts": [
+                "pcb-main",
+                "board-ports-and-encoder",
+                "wheel"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                10
+              ],
+              "sourceIds": [
+                "source-stp"
+              ],
+              "notes": "The 01-PCBA-ASM source keeps both USB-C ports, microSD socket, Grove, expansion header and encoder with the board. The wheel stays on the encoder."
+            },
+            {
+              "id": "battery",
+              "parts": [
+                "battery"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -10
+              ],
+              "sourceIds": [
+                "source-stp"
+              ],
+              "notes": "The native 5-BATTERY-1 pack occupies its own viewing layer behind the board."
+            },
+            {
+              "id": "rear-housing",
+              "parts": [
+                "shell-rear",
+                "rear-inserts",
+                "stand-arm",
+                "stand-base"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -32
+              ],
+              "sourceIds": [
+                "source-stp"
+              ],
+              "notes": "The 1-DOWN cover and its inserts travel with the assembled mounting stand."
+            }
+          ],
+          "displayContact": {
+            "id": "seeed-sensecap-watcher-w1-a-real-touch-cover-contact",
+            "parentPart": "touch-window-native",
+            "sourceIds": [
+              "source-stp",
+              "reference-2-png",
+              "exact-sku-specification",
+              "exact-sku-photo",
+              "watcher-compatible-ft01545-product",
+              "watcher-compatible-ft01545-drawing",
+              "watcher-pinned-official-bsp-c",
+              "watcher-pinned-official-bsp-h",
+              "watcher-pinned-hardware-overview"
+            ],
+            "basis": "source-planar-registration",
+            "contactFrame": {
+              "originMm": [
+                0,
+                -2.525,
+                9.100000381469727
+              ],
+              "normal": [
+                0,
+                0,
+                1
+              ],
+              "u": [
+                1,
+                0,
+                0
+              ]
+            },
+            "activeRegion": {
+              "outlineMm": [
+                [
+                  18.48,
+                  0.0
+                ],
+                [
+                  18.474434169505855,
+                  0.4535219031034191
+                ],
+                [
+                  18.457740030671587,
+                  0.9067706215706849
+                ],
+                [
+                  18.429927639422196,
+                  1.359473135321854
+                ],
+                [
+                  18.3910137489022,
+                  1.81135675329028
+                ],
+                [
+                  18.341021799384162,
+                  2.2621492776815155
+                ],
+                [
+                  18.279981904149153,
+                  2.7115791679350854
+                ],
+                [
+                  18.207930831347635,
+                  3.1593757042903667
+                ],
+                [
+                  18.1249119818517,
+                  3.60526915085805
+                ],
+                [
+                  18.03097536311201,
+                  4.048990918098954
+                ],
+                [
+                  17.926177559035175,
+                  4.490273724612316
+                ],
+                [
+                  17.810581695899728,
+                  4.928851758136122
+                ],
+                [
+                  17.68425740433122,
+                  5.364460835662464
+                ],
+                [
+                  17.54728077735932,
+                  5.796838562571516
+                ],
+                [
+                  17.399734324582226,
+                  6.2257244906882265
+                ],
+                [
+                  17.241706922465976,
+                  6.650860275166581
+                ],
+                [
+                  17.07329376080858,
+                  7.071989830106859
+                ],
+                [
+                  16.89459628540125,
+                  7.488859482812213
+                ],
+                [
+                  16.705722136921235,
+                  7.901218126591613
+                ],
+                [
+                  16.506785086093124,
+                  8.30881737201713
+                ],
+                [
+                  16.297904965157603,
+                  8.711411696544436
+                ],
+                [
+                  16.079207595688988,
+                  9.10875859240641
+                ],
+                [
+                  15.850824712805029,
+                  9.500618712690736
+                ],
+                [
+                  15.612893885814588,
+                  9.886756015513555
+                ],
+                [
+                  15.365558435351037,
+                  10.266937906202248
+                ],
+                [
+                  15.108967347041267,
+                  10.640935377401782
+                ],
+                [
+                  14.84327518176232,
+                  11.008523147020169
+                ],
+                [
+                  14.568641982539683,
+                  11.369479793929983
+                ],
+                [
+                  14.28523317814338,
+                  11.723587891344168
+                ],
+                [
+                  13.993219483439836,
+                  12.070634137785795
+                ],
+                [
+                  13.692776796559647,
+                  12.410409485572899
+                ],
+                [
+                  13.384086092943111,
+                  12.742709266740995
+                ],
+                [
+                  13.0673333163274,
+                  13.067333316327398
+                ],
+                [
+                  12.742709266740997,
+                  13.38408609294311
+                ],
+                [
+                  12.410409485572899,
+                  13.692776796559645
+                ],
+                [
+                  12.070634137785797,
+                  13.993219483439834
+                ],
+                [
+                  11.723587891344168,
+                  14.28523317814338
+                ],
+                [
+                  11.369479793929983,
+                  14.568641982539683
+                ],
+                [
+                  11.00852314702017,
+                  14.843275181762317
+                ],
+                [
+                  10.640935377401782,
+                  15.108967347041267
+                ],
+                [
+                  10.26693790620225,
+                  15.365558435351037
+                ],
+                [
+                  9.886756015513559,
+                  15.612893885814586
+                ],
+                [
+                  9.500618712690736,
+                  15.850824712805029
+                ],
+                [
+                  9.10875859240641,
+                  16.079207595688985
+                ],
+                [
+                  8.71141169654444,
+                  16.2979049651576
+                ],
+                [
+                  8.30881737201713,
+                  16.506785086093124
+                ],
+                [
+                  7.9012181265916155,
+                  16.705722136921235
+                ],
+                [
+                  7.488859482812213,
+                  16.89459628540125
+                ],
+                [
+                  7.07198983010686,
+                  17.07329376080858
+                ],
+                [
+                  6.6508602751665835,
+                  17.241706922465973
+                ],
+                [
+                  6.2257244906882265,
+                  17.399734324582226
+                ],
+                [
+                  5.796838562571517,
+                  17.54728077735932
+                ],
+                [
+                  5.364460835662464,
+                  17.68425740433122
+                ],
+                [
+                  4.928851758136123,
+                  17.810581695899728
+                ],
+                [
+                  4.490273724612319,
+                  17.926177559035175
+                ],
+                [
+                  4.048990918098953,
+                  18.03097536311201
+                ],
+                [
+                  3.6052691508580517,
+                  18.1249119818517
+                ],
+                [
+                  3.159375704290369,
+                  18.207930831347635
+                ],
+                [
+                  2.7115791679350854,
+                  18.279981904149153
+                ],
+                [
+                  2.262149277681517,
+                  18.341021799384162
+                ],
+                [
+                  1.811356753290283,
+                  18.391013748902196
+                ],
+                [
+                  1.3594731353218545,
+                  18.429927639422196
+                ],
+                [
+                  0.906770621570687,
+                  18.457740030671587
+                ],
+                [
+                  0.45352190310341867,
+                  18.474434169505855
+                ],
+                [
+                  1.1315736424121543e-15,
+                  18.48
+                ],
+                [
+                  -0.4535219031034164,
+                  18.474434169505855
+                ],
+                [
+                  -0.9067706215706848,
+                  18.457740030671587
+                ],
+                [
+                  -1.3594731353218523,
+                  18.429927639422196
+                ],
+                [
+                  -1.8113567532902808,
+                  18.3910137489022
+                ],
+                [
+                  -2.2621492776815146,
+                  18.341021799384162
+                ],
+                [
+                  -2.711579167935083,
+                  18.279981904149153
+                ],
+                [
+                  -3.159375704290367,
+                  18.207930831347635
+                ],
+                [
+                  -3.605269150858049,
+                  18.1249119818517
+                ],
+                [
+                  -4.048990918098951,
+                  18.03097536311201
+                ],
+                [
+                  -4.490273724612316,
+                  17.926177559035175
+                ],
+                [
+                  -4.928851758136121,
+                  17.810581695899728
+                ],
+                [
+                  -5.364460835662461,
+                  17.684257404331223
+                ],
+                [
+                  -5.796838562571513,
+                  17.54728077735932
+                ],
+                [
+                  -6.225724490688225,
+                  17.399734324582226
+                ],
+                [
+                  -6.650860275166582,
+                  17.241706922465973
+                ],
+                [
+                  -7.071989830106858,
+                  17.07329376080858
+                ],
+                [
+                  -7.48885948281221,
+                  16.89459628540125
+                ],
+                [
+                  -7.901218126591609,
+                  16.705722136921235
+                ],
+                [
+                  -8.308817372017133,
+                  16.506785086093124
+                ],
+                [
+                  -8.711411696544438,
+                  16.297904965157603
+                ],
+                [
+                  -9.108758592406408,
+                  16.079207595688988
+                ],
+                [
+                  -9.500618712690736,
+                  15.850824712805029
+                ],
+                [
+                  -9.886756015513553,
+                  15.61289388581459
+                ],
+                [
+                  -10.266937906202244,
+                  15.365558435351039
+                ],
+                [
+                  -10.640935377401782,
+                  15.108967347041267
+                ],
+                [
+                  -11.008523147020169,
+                  14.84327518176232
+                ],
+                [
+                  -11.369479793929983,
+                  14.568641982539685
+                ],
+                [
+                  -11.723587891344167,
+                  14.285233178143383
+                ],
+                [
+                  -12.07063413778579,
+                  13.99321948343984
+                ],
+                [
+                  -12.4104094855729,
+                  13.692776796559645
+                ],
+                [
+                  -12.742709266740997,
+                  13.38408609294311
+                ],
+                [
+                  -13.067333316327398,
+                  13.0673333163274
+                ],
+                [
+                  -13.384086092943106,
+                  12.742709266740999
+                ],
+                [
+                  -13.69277679655964,
+                  12.410409485572902
+                ],
+                [
+                  -13.993219483439836,
+                  12.070634137785795
+                ],
+                [
+                  -14.28523317814338,
+                  11.723587891344168
+                ],
+                [
+                  -14.568641982539683,
+                  11.369479793929987
+                ],
+                [
+                  -14.843275181762317,
+                  11.00852314702017
+                ],
+                [
+                  -15.108967347041265,
+                  10.640935377401783
+                ],
+                [
+                  -15.365558435351039,
+                  10.266937906202248
+                ],
+                [
+                  -15.612893885814588,
+                  9.886756015513555
+                ],
+                [
+                  -15.850824712805027,
+                  9.500618712690738
+                ],
+                [
+                  -16.079207595688985,
+                  9.108758592406412
+                ],
+                [
+                  -16.2979049651576,
+                  8.71141169654444
+                ],
+                [
+                  -16.50678508609312,
+                  8.308817372017135
+                ],
+                [
+                  -16.705722136921235,
+                  7.901218126591612
+                ],
+                [
+                  -16.89459628540125,
+                  7.488859482812214
+                ],
+                [
+                  -17.07329376080858,
+                  7.071989830106862
+                ],
+                [
+                  -17.241706922465973,
+                  6.650860275166584
+                ],
+                [
+                  -17.399734324582223,
+                  6.225724490688232
+                ],
+                [
+                  -17.54728077735932,
+                  5.796838562571513
+                ],
+                [
+                  -17.68425740433122,
+                  5.364460835662465
+                ],
+                [
+                  -17.810581695899728,
+                  4.9288517581361235
+                ],
+                [
+                  -17.926177559035175,
+                  4.49027372461232
+                ],
+                [
+                  -18.030975363112006,
+                  4.0489909180989585
+                ],
+                [
+                  -18.1249119818517,
+                  3.605269150858057
+                ],
+                [
+                  -18.207930831347635,
+                  3.1593757042903667
+                ],
+                [
+                  -18.279981904149153,
+                  2.7115791679350862
+                ],
+                [
+                  -18.341021799384162,
+                  2.262149277681518
+                ],
+                [
+                  -18.391013748902196,
+                  1.8113567532902841
+                ],
+                [
+                  -18.429927639422196,
+                  1.3594731353218596
+                ],
+                [
+                  -18.457740030671587,
+                  0.906770621570684
+                ],
+                [
+                  -18.474434169505855,
+                  0.4535219031034198
+                ],
+                [
+                  -18.48,
+                  2.2631472848243086e-15
+                ],
+                [
+                  -18.474434169505855,
+                  -0.4535219031034152
+                ],
+                [
+                  -18.457740030671587,
+                  -0.9067706215706796
+                ],
+                [
+                  -18.429927639422196,
+                  -1.3594731353218554
+                ],
+                [
+                  -18.3910137489022,
+                  -1.8113567532902797
+                ],
+                [
+                  -18.341021799384162,
+                  -2.2621492776815137
+                ],
+                [
+                  -18.279981904149153,
+                  -2.7115791679350822
+                ],
+                [
+                  -18.207930831347635,
+                  -3.159375704290362
+                ],
+                [
+                  -18.1249119818517,
+                  -3.605269150858052
+                ],
+                [
+                  -18.03097536311201,
+                  -4.048990918098954
+                ],
+                [
+                  -17.926177559035175,
+                  -4.490273724612315
+                ],
+                [
+                  -17.81058169589973,
+                  -4.92885175813612
+                ],
+                [
+                  -17.684257404331223,
+                  -5.3644608356624595
+                ],
+                [
+                  -17.54728077735932,
+                  -5.7968385625715095
+                ],
+                [
+                  -17.399734324582226,
+                  -6.2257244906882265
+                ],
+                [
+                  -17.241706922465976,
+                  -6.650860275166581
+                ],
+                [
+                  -17.073293760808582,
+                  -7.071989830106857
+                ],
+                [
+                  -16.89459628540125,
+                  -7.488859482812209
+                ],
+                [
+                  -16.705722136921235,
+                  -7.901218126591608
+                ],
+                [
+                  -16.506785086093124,
+                  -8.308817372017131
+                ],
+                [
+                  -16.297904965157603,
+                  -8.711411696544436
+                ],
+                [
+                  -16.079207595688988,
+                  -9.108758592406407
+                ],
+                [
+                  -15.85082471280503,
+                  -9.500618712690734
+                ],
+                [
+                  -15.61289388581459,
+                  -9.886756015513551
+                ],
+                [
+                  -15.36555843535104,
+                  -10.266937906202244
+                ],
+                [
+                  -15.108967347041267,
+                  -10.640935377401782
+                ],
+                [
+                  -14.84327518176232,
+                  -11.008523147020167
+                ],
+                [
+                  -14.568641982539685,
+                  -11.369479793929981
+                ],
+                [
+                  -14.285233178143383,
+                  -11.723587891344165
+                ],
+                [
+                  -13.99321948343984,
+                  -12.07063413778579
+                ],
+                [
+                  -13.692776796559645,
+                  -12.4104094855729
+                ],
+                [
+                  -13.384086092943111,
+                  -12.742709266740995
+                ],
+                [
+                  -13.067333316327401,
+                  -13.067333316327398
+                ],
+                [
+                  -12.742709266740999,
+                  -13.384086092943106
+                ],
+                [
+                  -12.410409485572906,
+                  -13.69277679655964
+                ],
+                [
+                  -12.0706341377858,
+                  -13.99321948343983
+                ],
+                [
+                  -11.723587891344176,
+                  -14.285233178143374
+                ],
+                [
+                  -11.369479793929992,
+                  -14.568641982539678
+                ],
+                [
+                  -11.008523147020165,
+                  -14.843275181762321
+                ],
+                [
+                  -10.64093537740178,
+                  -15.10896734704127
+                ],
+                [
+                  -10.266937906202248,
+                  -15.365558435351037
+                ],
+                [
+                  -9.886756015513559,
+                  -15.612893885814586
+                ],
+                [
+                  -9.500618712690738,
+                  -15.850824712805027
+                ],
+                [
+                  -9.108758592406412,
+                  -16.079207595688985
+                ],
+                [
+                  -8.711411696544442,
+                  -16.2979049651576
+                ],
+                [
+                  -8.308817372017137,
+                  -16.50678508609312
+                ],
+                [
+                  -7.90121812659162,
+                  -16.705722136921228
+                ],
+                [
+                  -7.488859482812222,
+                  -16.894596285401242
+                ],
+                [
+                  -7.07198983010687,
+                  -17.073293760808575
+                ],
+                [
+                  -6.650860275166578,
+                  -17.241706922465976
+                ],
+                [
+                  -6.225724490688225,
+                  -17.399734324582226
+                ],
+                [
+                  -5.796838562571514,
+                  -17.54728077735932
+                ],
+                [
+                  -5.364460835662466,
+                  -17.68425740433122
+                ],
+                [
+                  -4.928851758136125,
+                  -17.810581695899728
+                ],
+                [
+                  -4.490273724612321,
+                  -17.926177559035175
+                ],
+                [
+                  -4.048990918098959,
+                  -18.030975363112006
+                ],
+                [
+                  -3.605269150858058,
+                  -18.124911981851696
+                ],
+                [
+                  -3.159375704290375,
+                  -18.207930831347632
+                ],
+                [
+                  -2.7115791679350956,
+                  -18.279981904149153
+                ],
+                [
+                  -2.262149277681511,
+                  -18.341021799384162
+                ],
+                [
+                  -1.8113567532902772,
+                  -18.3910137489022
+                ],
+                [
+                  -1.3594731353218528,
+                  -18.429927639422196
+                ],
+                [
+                  -0.9067706215706852,
+                  -18.457740030671587
+                ],
+                [
+                  -0.45352190310342094,
+                  -18.474434169505855
+                ],
+                [
+                  -3.3947209272364628e-15,
+                  -18.48
+                ],
+                [
+                  0.45352190310341417,
+                  -18.474434169505855
+                ],
+                [
+                  0.9067706215706784,
+                  -18.457740030671587
+                ],
+                [
+                  1.3594731353218459,
+                  -18.429927639422196
+                ],
+                [
+                  1.8113567532902706,
+                  -18.3910137489022
+                ],
+                [
+                  2.2621492776815044,
+                  -18.341021799384162
+                ],
+                [
+                  2.711579167935089,
+                  -18.279981904149153
+                ],
+                [
+                  3.1593757042903685,
+                  -18.207930831347635
+                ],
+                [
+                  3.605269150858051,
+                  -18.1249119818517
+                ],
+                [
+                  4.048990918098953,
+                  -18.03097536311201
+                ],
+                [
+                  4.490273724612314,
+                  -17.926177559035175
+                ],
+                [
+                  4.928851758136119,
+                  -17.81058169589973
+                ],
+                [
+                  5.364460835662459,
+                  -17.684257404331223
+                ],
+                [
+                  5.796838562571508,
+                  -17.54728077735932
+                ],
+                [
+                  6.2257244906882185,
+                  -17.399734324582226
+                ],
+                [
+                  6.650860275166571,
+                  -17.24170692246598
+                ],
+                [
+                  7.0719898301068636,
+                  -17.07329376080858
+                ],
+                [
+                  7.488859482812216,
+                  -16.894596285401246
+                ],
+                [
+                  7.901218126591614,
+                  -16.705722136921235
+                ],
+                [
+                  8.30881737201713,
+                  -16.506785086093124
+                ],
+                [
+                  8.711411696544436,
+                  -16.297904965157603
+                ],
+                [
+                  9.108758592406407,
+                  -16.079207595688988
+                ],
+                [
+                  9.500618712690734,
+                  -15.85082471280503
+                ],
+                [
+                  9.886756015513551,
+                  -15.61289388581459
+                ],
+                [
+                  10.266937906202243,
+                  -15.36555843535104
+                ],
+                [
+                  10.640935377401775,
+                  -15.108967347041272
+                ],
+                [
+                  11.00852314702016,
+                  -14.843275181762325
+                ],
+                [
+                  11.369479793929989,
+                  -14.568641982539681
+                ],
+                [
+                  11.72358789134417,
+                  -14.285233178143377
+                ],
+                [
+                  12.070634137785795,
+                  -13.993219483439836
+                ],
+                [
+                  12.4104094855729,
+                  -13.692776796559645
+                ],
+                [
+                  12.742709266740995,
+                  -13.384086092943111
+                ],
+                [
+                  13.067333316327396,
+                  -13.067333316327401
+                ],
+                [
+                  13.384086092943104,
+                  -12.742709266741002
+                ],
+                [
+                  13.692776796559638,
+                  -12.410409485572906
+                ],
+                [
+                  13.993219483439828,
+                  -12.0706341377858
+                ],
+                [
+                  14.285233178143374,
+                  -11.723587891344177
+                ],
+                [
+                  14.568641982539678,
+                  -11.369479793929994
+                ],
+                [
+                  14.843275181762321,
+                  -11.008523147020167
+                ],
+                [
+                  15.108967347041267,
+                  -10.64093537740178
+                ],
+                [
+                  15.365558435351037,
+                  -10.266937906202248
+                ],
+                [
+                  15.612893885814586,
+                  -9.886756015513559
+                ],
+                [
+                  15.850824712805027,
+                  -9.500618712690741
+                ],
+                [
+                  16.079207595688985,
+                  -9.108758592406414
+                ],
+                [
+                  16.2979049651576,
+                  -8.711411696544443
+                ],
+                [
+                  16.50678508609312,
+                  -8.308817372017137
+                ],
+                [
+                  16.705722136921228,
+                  -7.901218126591622
+                ],
+                [
+                  16.894596285401242,
+                  -7.488859482812223
+                ],
+                [
+                  17.073293760808575,
+                  -7.071989830106871
+                ],
+                [
+                  17.241706922465976,
+                  -6.650860275166579
+                ],
+                [
+                  17.399734324582226,
+                  -6.225724490688226
+                ],
+                [
+                  17.54728077735932,
+                  -5.796838562571516
+                ],
+                [
+                  17.68425740433122,
+                  -5.3644608356624675
+                ],
+                [
+                  17.810581695899728,
+                  -4.928851758136126
+                ],
+                [
+                  17.926177559035175,
+                  -4.490273724612322
+                ],
+                [
+                  18.030975363112006,
+                  -4.04899091809896
+                ],
+                [
+                  18.124911981851696,
+                  -3.6052691508580588
+                ],
+                [
+                  18.207930831347632,
+                  -3.159375704290377
+                ],
+                [
+                  18.279981904149153,
+                  -2.711579167935097
+                ],
+                [
+                  18.341021799384162,
+                  -2.2621492776815124
+                ],
+                [
+                  18.3910137489022,
+                  -1.8113567532902781
+                ],
+                [
+                  18.429927639422196,
+                  -1.3594731353218539
+                ],
+                [
+                  18.457740030671587,
+                  -0.9067706215706863
+                ],
+                [
+                  18.474434169505855,
+                  -0.45352190310342205
+                ]
+              ],
+              "holesMm": []
+            },
+            "notes": "Geometric real TP-front to full AA registration, not controller calibration, guest execution or new runtime touch permission. Estimated centred familyAA footprint; hidden optical stack unknown."
+          }
+        },
+        "sameSourceAssertions": {
+          "sourceReceipts": [
+            {
+              "modelSourceId": "source-stp",
+              "knowledgeSourceId": "round04-native-cad-fetched",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "8627f2d5b68897bb5804a33dd0e4bed5e4136d6c6b8a8fde8f9f5235d09c5d6c",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-11-22T06:53:50.457126Z",
+              "knowledgeFetchedAt": "2026-11-22T06:53:50.457126Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-1-jpg",
+              "knowledgeSourceId": "reference-1-jpg",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "355560dbd1bea73a8d5d91154781fa7e89c08bcd9c0756bbe4e13a6c64d386c7",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-11-22T07:00:18.087456Z",
+              "knowledgeFetchedAt": "2026-11-22T07:00:18.087456Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-2-png",
+              "knowledgeSourceId": "reference-2-png",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "172ac76709793265bccd566dcaeae55642a0c6829ca95766157e75d8d795afec",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-11-22T07:00:18.180478Z",
+              "knowledgeFetchedAt": "2026-11-22T07:00:18.180478Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-3-png",
+              "knowledgeSourceId": "reference-3-png",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "5d468d63837800e4beeb7dc90597c72064f3ee0a2d89158fbc1b2beecbc6ca28",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-11-22T07:00:22.460719Z",
+              "knowledgeFetchedAt": "2026-11-22T07:00:22.460719Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "official-specification",
+              "knowledgeSourceId": "official-specification",
+              "modelReceiptStatus": "linked",
+              "modelSourceRecordCanonicalSha256": "a5caf5eaf748d5a3735b908af97884292470bd1ca0f0e0a1e9ba96308d35ce87",
+              "projection": "linked"
+            },
+            {
+              "modelSourceId": "cad-source-commit",
+              "knowledgeSourceId": "cad-source-commit",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "9e3ba62d48f1d789c0fcafdb616ab15395bd97a495317e2752129e5db1e46031",
+              "projection": "retained-original-linked-only",
+              "originalHTTPResponseSha256": "7f20d2c36bc018ad18c3f33679d2eb10b71d410c9f0637f34ccc61891419fc6c",
+              "retainedArtifactSha256": "a65ca26ab6fa1538067ebbdabc74bb7fd6df3e68eb4a6df17e56fb500aa81f0d",
+              "sameBytesArchiveClaimed": false,
+              "transformationIndependentlyReexecuted": false
+            },
+            {
+              "modelSourceId": "cad-source-blob",
+              "knowledgeSourceId": "cad-source-blob",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "831262c21ef1dba9539d54f52b219f51393bd0d3d37a022ce62f3491b0862b2b",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-11-22T07:19:22.770792Z",
+              "knowledgeFetchedAt": "2026-11-22T07:19:22.770792Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "exact-sku-specification",
+              "knowledgeSourceId": "exact-sku-specification",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "78c2b2096d7997cbd8a7b828748cd15bb99f651513e0762b2f1fa5295012b5fb",
+              "projection": "retained-original-linked-only",
+              "originalHTTPResponseSha256": "b9167bd07f70e644abd876268d1dafca9fd679c0969e02c4c93c26c081fa08ad",
+              "retainedArtifactSha256": "01080e5e875489802d5658f24bd4763da6545394c5f15c932bb31602422769f8",
+              "sameBytesArchiveClaimed": false,
+              "transformationIndependentlyReexecuted": false
+            },
+            {
+              "modelSourceId": "exact-sku-photo",
+              "knowledgeSourceId": "exact-sku-specification",
+              "modelReceiptStatus": "extracted",
+              "modelSourceRecordCanonicalSha256": "379141ca92ac33ef4473978e9650dd1c64bc5054f6af817ce22405dab08e27ce",
+              "projection": "extracted-image-parent-linked-only",
+              "extractedArtifactSha256": "047725f8b78fa34d10ada6f399ffb9a21410a882b99d66fa8decb87f644f2217",
+              "parentOriginalHTTPResponseSha256": "b9167bd07f70e644abd876268d1dafca9fd679c0969e02c4c93c26c081fa08ad",
+              "parentRetainedArtifactSha256": "01080e5e875489802d5658f24bd4763da6545394c5f15c932bb31602422769f8",
+              "independentImageHTTPClaimed": false,
+              "sourceExtractionIndependentlyRerun": false
+            },
+            {
+              "modelSourceId": "official-watcher-selection",
+              "knowledgeSourceId": "official-watcher-selection",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "c963d29604ee50d01a3c59702628a1c33f5d771e9334ddb7aaa924cd2bb649fd",
+              "projection": "unavailable-original-body-linked-only",
+              "originalHTTPResponseSha256": "f871385f2dd7156ebbe7536263e3f5a75c68f9c9314c6401a0e913d0c98907ec",
+              "rawBodyAvailable": false,
+              "newHTTPAcquisitionClaimed": false
+            },
+            {
+              "modelSourceId": "watcher-material-facts",
+              "knowledgeSourceId": "official-watcher-selection",
+              "modelReceiptStatus": "derived",
+              "modelSourceRecordCanonicalSha256": "25ab36246e41fa63f8161ead16d02498b99034bb7741cc5549abdfdeb59e0fa2",
+              "projection": "derived-local-artifact-linked-only",
+              "derivedArtifactSha256": "67436010919011ced66a0e1766b1e1df54773f04c99e86f3ccc74804dff274ab",
+              "newHTTPAcquisitionClaimed": false
+            },
+            {
+              "modelSourceId": "watcher-compatible-ft01545-product",
+              "knowledgeSourceId": "watcher-compatible-ft01545-product",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "9a1ab25ca8d803cff3cf65165552bb072895eb1836602d6241c8205c6c5c76db",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-12-02T22:02:00.886739Z",
+              "knowledgeFetchedAt": "2026-12-02T22:02:00.886739Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "watcher-compatible-ft01545-drawing",
+              "knowledgeSourceId": "watcher-compatible-ft01545-drawing",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "fa835095073dc0c025ad2a52712e78c375278632b697fd939adf7f8c51452aca",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-12-02T22:02:35.051565Z",
+              "knowledgeFetchedAt": "2026-12-02T22:02:35.051565Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "watcher-pinned-official-bsp-c",
+              "knowledgeSourceId": "watcher-bsp-source",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "be2601e6d25c3ac3c3b1d8b3c7ee8af30038d7a06fa4e9471591cd24146b4462",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-12-02T22:03:27.108368Z",
+              "knowledgeFetchedAt": "2026-11-22T07:21:32Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "watcher-pinned-official-bsp-h",
+              "knowledgeSourceId": "watcher-bsp-header",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "1699714841e43ea7d021b35e8c413c7529d4dab7416f7772f9feeedb03a74e77",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-12-02T22:03:27.604756Z",
+              "knowledgeFetchedAt": "2026-11-22T07:21:32Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "watcher-pinned-hardware-overview",
+              "knowledgeSourceId": "watcher-pinned-hardware-overview",
+              "modelReceiptStatus": "fetched",
+              "modelSourceRecordCanonicalSha256": "410dcc14d0229625f10b28e4a32e13bb26a653d95612bf2ab45f5eda71b43525",
+              "projection": "fetched",
+              "modelFetchedAt": "2026-12-02T22:03:28.083918Z",
+              "knowledgeFetchedAt": "2026-12-02T22:03:28.083918Z",
+              "sameDownloadEventClaimed": true
+            }
+          ],
+          "oldFetchedTimesUnchanged": true,
+          "differentAcquisitionEventsNotConflated": true,
+          "historicalFactIds": [
+            "commercial-identity",
+            "processor",
+            "flash-memory",
+            "psram-memory",
+            "display",
+            "battery",
+            "native-display-wiring",
+            "native-input-wiring",
+            "native-rtc-wiring",
+            "native-battery-adc",
+            "commercial-sku",
+            "commercial-edition-boundary",
+            "round04-derived-model-mechanical-review"
+          ]
+        },
+        "mechanicalReview": {
+          "AAmm": 36.96,
+          "VAmm": 37.3,
+          "AApositionMm": [
+            0,
+            -2.525,
+            8.02
+          ],
+          "nativeTPFrontMm": 9.1,
+          "nativeLCMFrontMm": 8.0,
+          "renderBiasMm": 0.02,
+          "legacyClearCaseOpacity": {
+            "value": 0.45,
+            "basis": "legacy-visual-estimate",
+            "measured": false
+          },
+          "centredAAAndVAEstimate": true,
+          "nativeLCMThicknessMm": 1.7,
+          "familyLCMThicknessMm": 1.58,
+          "familyThicknessToleranceMm": 0.1,
+          "unconditionalActualPixelDepthRangeMm": null,
+          "opticalOpacity": {
+            "value": 0.08,
+            "basis": "visual-estimate",
+            "measured": false
+          },
+          "nativeSourceAssemblyDiagnostic": {
+            "rows": [
+              {
+                "sourceComponents": [
+                  28,
+                  29
+                ],
+                "minimumDistanceMm": 0.0,
+                "sourceEnvelopeCommonVolumeMm3": 3.764866084731221,
+                "sourceShapesUnchanged": true,
+                "commonBoundsMm": [
+                  [
+                    -7.0000001,
+                    -24.277431429529475,
+                    6.2999998999999995
+                  ],
+                  [
+                    7.000000100000001,
+                    -23.873237148569988,
+                    8.0000001
+                  ]
+                ],
+                "sourceIntersectionSolids": [
+                  {
+                    "boundsMm": [
+                      [
+                        -7.0000001,
+                        -24.277431429529475,
+                        6.2999998999999995
+                      ],
+                      [
+                        7.000000100000001,
+                        -23.873237148569988,
+                        8.0000001
+                      ]
+                    ],
+                    "volumeMm3": 3.764866084731221
+                  }
+                ]
+              },
+              {
+                "sourceComponents": [
+                  21,
+                  28
+                ],
+                "minimumDistanceMm": 0.0,
+                "sourceEnvelopeCommonVolumeMm3": 3.7834047671951674,
+                "sourceShapesUnchanged": true,
+                "commonBoundsMm": [
+                  [
+                    16.222209176173724,
+                    -15.525000099999993,
+                    6.049999899999989
+                  ],
+                  [
+                    24.689057103414257,
+                    -10.524999899999989,
+                    6.200000000000136
+                  ]
+                ],
+                "sourceIntersectionSolids": [
+                  {
+                    "boundsMm": [
+                      [
+                        16.222209176173724,
+                        -15.525000099999993,
+                        6.049999899999989
+                      ],
+                      [
+                        24.689057103414257,
+                        -10.524999899999989,
+                        6.200000000000136
+                      ]
+                    ],
+                    "volumeMm3": 3.7834047671951674
+                  }
+                ]
+              },
+              {
+                "sourceComponents": [
+                  21,
+                  29
+                ],
+                "minimumDistanceMm": 0.21667000234527564,
+                "sourceEnvelopeCommonVolumeMm3": 0.0,
+                "sourceShapesUnchanged": true
+              }
+            ],
+            "qualification": "Exact original native TP28/LCM29/front-shell21 source envelopes. Positive source overlaps3.764866/3.783405mm3 retained; listed solid bounds distinguish source FPC/seat envelopes from image projection. No mechanical zero-overlap/actual glue/BOM certificate or AA movement to erase these volumes."
+          },
+          "allNonTopNativeTrianglesAndBinaryPrefixExact": true,
+          "surfaceUnionAreaResidualMm2": 0.0,
+          "limits": [
+            "AA36.96 and VA37.30+/-0.15 come from a compatible FT-01545 dimensional family, not proof of exact Seeed stock MPN. Own native TPOD48.7 and LCMod39.364x41.5282 support registration, but native LCM1.70mm differs from family1.58+/-0.10; hidden version/glue/pixel depth remains unknown.",
+            "LCD image8.02 uses original native LCMfront8.0 plus.02 render bias. Real TPfront9.1/back8.0, black mask/outside and every non-top source triangle stay. Nonzero.08 opacity only visual estimate; true transmission/refraction not modeled. VA256-edge partition preserves native plane coverage within Float32 rounding.",
+            "Original sourcefront92 omitted duplicate remains historically omitted; no restored protective film theory. Old562/612 behind-target support and actual expanded shell occlusion are negative/history, not claimed repaired by tolerance or hidden geometry.",
+            "This exact seeed-sensecap-watcher-w1-a SKU113991315 title/hero retained source is used only for visible clear-case identity. Shared Watcher native geometry and compatibleFT-01545 AA/VA do not certify hidden shipped module/revision. Original transparent housing.opacity.45 is a legacy visual estimate, not measured optical transmission; no housing geometry/material/visibility change.",
+            "Expanded physical first-hit, declared optical path and actual raster contribution are independent. WhiteW1B expanded40 no-raster-contribution count must not be inherited for a clear case. Preserve all original source bodies, extracted photo identity, metadata-retention distinction and firmware/runtime capabilities."
+          ]
+        },
+        "frozenModelEvidence": {
+          "commit": "85e0787013043cccc240fb565d095d6e2bbaf18a",
+          "planPath": "docs/platform/evidence/seeed-watcher-w1a-under-glass-20261203/change-plan.json",
+          "planSha256": "6baf715f9e65def763a7e0ec24e4c50ae79c55a2441963a8984415d18c0b4cfa",
+          "publicManifestPath": "docs/platform/evidence/seeed-watcher-w1a-under-glass-20261203/public-evidence-manifest.json",
+          "publicManifestSha256": "99fbf3801788c03e5fab46bf67e995d4e016a6127f9a49ec8b6deb38747c7b5c",
+          "numericSha256": "b44181716ca325b55f69a84a246a427c5827633f8b13026a0b473e3e13d87294",
+          "browserSha256": "1be27d367fa74826310c97d314bfd5d937d51ebfca8fff565ff25dbe3d1771e1",
+          "comparisonSha256": "3d196c90ad48afbdc68e8d3bcdf57d9fae52d4bbeb39c546a01148c82283c455",
+          "sourceQualificationSha256": "d637997656e51e6cb0b39f3eb49c3758984a894b9b1f883987b40ab8f34135c9",
+          "captureBindingsSha256": "f2168f777b5f56bd37331797e4eefdeb5c96d72807f13e2873db85e6a2a2a7c0",
+          "sourceRegistrationSha256": "6ab51df321c45fa2070b687874dfcbcd4872d7161528d19599780a86978c352a",
+          "runtimeSource": "<AIESP>/web",
+          "runtimeHashes": {
+            "manufacturer-model.js": "551951ff27ecbddb048f0d68cd5c6d73d7b1ef640a2bcbff31d43d491a399894",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+          },
+          "numericSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                36.83,
+                36.83
+              ],
+              "AApositionMm": [
+                0,
+                -2.525,
+                9.12
+              ],
+              "finiteScreenRays": 520,
+              "headOnRays": 104,
+              "headOnPhysicalCover": 0,
+              "headOnOpticallyTransmitted": 62,
+              "headOnContact": 0,
+              "obliqueRays": 416,
+              "obliqueOpticallyTransmitted": 216,
+              "obliqueBlocked": 0,
+              "obliqueUnknown": 200,
+              "readonlyPorts": 5,
+              "finitePortFrames": 30,
+              "finitePortClear": 30,
+              "assembledHeadOnRays": 52,
+              "assembledHeadOnPhysicalCover": 0,
+              "assembledHeadOnTransmitted": 50,
+              "assembledHeadOnOpticalUnknown": 2,
+              "expandedHeadOnPhysicalShellAhead": 40,
+              "expandedHeadOnRealShellBlocked": 0
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                36.96,
+                36.96
+              ],
+              "AApositionMm": [
+                0,
+                -2.525,
+                8.02
+              ],
+              "finiteScreenRays": 520,
+              "headOnRays": 104,
+              "headOnPhysicalCover": 64,
+              "headOnOpticallyTransmitted": 64,
+              "headOnContact": 64,
+              "obliqueRays": 416,
+              "obliqueOpticallyTransmitted": 217,
+              "obliqueBlocked": 47,
+              "obliqueUnknown": 152,
+              "readonlyPorts": 5,
+              "finitePortFrames": 30,
+              "finitePortClear": 30,
+              "assembledHeadOnRays": 52,
+              "assembledHeadOnPhysicalCover": 52,
+              "assembledHeadOnTransmitted": 52,
+              "assembledHeadOnOpticalUnknown": 0,
+              "expandedHeadOnPhysicalShellAhead": 40,
+              "expandedHeadOnRealShellBlocked": 0
+            }
+          ],
+          "browserSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                36.83,
+                36.83
+              ],
+              "AApositionMm": [
+                0,
+                -2.525,
+                9.12
+              ],
+              "finiteScreenRays": 520,
+              "headOnRays": 104,
+              "headOnPhysicalCover": 0,
+              "headOnOpticallyTransmitted": 60,
+              "headOnContact": 0,
+              "obliqueRays": 416,
+              "obliqueOpticallyTransmitted": 211,
+              "obliqueBlocked": 0,
+              "obliqueUnknown": 205,
+              "readonlyPorts": 5,
+              "finitePortFrames": 0,
+              "finitePortClear": 0,
+              "assembledHeadOnRays": 52,
+              "assembledHeadOnPhysicalCover": 0,
+              "assembledHeadOnTransmitted": 48,
+              "assembledHeadOnOpticalUnknown": 4,
+              "expandedHeadOnPhysicalShellAhead": 40,
+              "expandedHeadOnRealShellBlocked": 0
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                36.96,
+                36.96
+              ],
+              "AApositionMm": [
+                0,
+                -2.525,
+                8.02
+              ],
+              "finiteScreenRays": 520,
+              "headOnRays": 104,
+              "headOnPhysicalCover": 64,
+              "headOnOpticallyTransmitted": 62,
+              "headOnContact": 64,
+              "obliqueRays": 416,
+              "obliqueOpticallyTransmitted": 215,
+              "obliqueBlocked": 50,
+              "obliqueUnknown": 151,
+              "readonlyPorts": 5,
+              "finitePortFrames": 0,
+              "finitePortClear": 0,
+              "assembledHeadOnRays": 52,
+              "assembledHeadOnPhysicalCover": 52,
+              "assembledHeadOnTransmitted": 50,
+              "assembledHeadOnOpticalUnknown": 2,
+              "expandedHeadOnPhysicalShellAhead": 40,
+              "expandedHeadOnRealShellBlocked": 0
+            }
+          ],
+          "actualOpticalGPU": [
+            {
+              "poses": 8,
+              "samples": 104,
+              "assembledSamples": 52,
+              "assembledActualFramebufferContributions": 52,
+              "expandedSamples": 52,
+              "expandedActualFramebufferContributions": 52,
+              "expandedNoFramebufferContribution": 0
+            },
+            {
+              "poses": 8,
+              "samples": 104,
+              "assembledSamples": 52,
+              "assembledActualFramebufferContributions": 52,
+              "expandedSamples": 52,
+              "expandedActualFramebufferContributions": 52,
+              "expandedNoFramebufferContribution": 0
+            }
+          ],
+          "ownCaptures": [
+            {
+              "mode": "front",
+              "privateCapturePath": "w1a-browser/front.png",
+              "originalCaptureSHA256": "d8fc6a9607b3b7473ebdf2b2f614b94df5e435db806897b9d5b5e709d48cbe00",
+              "bytes": 135462,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "oblique",
+              "privateCapturePath": "w1a-browser/oblique.png",
+              "originalCaptureSHA256": "52960fbce626ea24547f580c0dea99c4879f5d6213991fa4d1300d0fc40ce14c",
+              "bytes": 174999,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "side",
+              "privateCapturePath": "w1a-browser/side.png",
+              "originalCaptureSHA256": "e5ea61036062c492eb20b1385af5e824d88d325e8f4f9f2f2dc369cd9d206a97",
+              "bytes": 149934,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "top-edge",
+              "privateCapturePath": "w1a-browser/top-edge.png",
+              "originalCaptureSHA256": "20473d43774194c4e8e9f480251dcd1782304bc647001baacb80e99a93026034",
+              "bytes": 120270,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "left-edge",
+              "privateCapturePath": "w1a-browser/left-edge.png",
+              "originalCaptureSHA256": "7b9edf29bd948ff466640440edd6a07b44a88f13376abfb7ea56b9aa40dd5de6",
+              "bytes": 109813,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "right-edge",
+              "privateCapturePath": "w1a-browser/right-edge.png",
+              "originalCaptureSHA256": "4cad4bad3495841c1bba29194996d8c4502e56c3e476413f76bd9ac7f8afd73d",
+              "bytes": 107078,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "bottom-edge",
+              "privateCapturePath": "w1a-browser/bottom-edge.png",
+              "originalCaptureSHA256": "56fac80f1e56713499d3f20b80915e93fbd8f004607507025fc6b83bb59cf77d",
+              "bytes": 113824,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            },
+            {
+              "mode": "expanded",
+              "privateCapturePath": "w1a-browser/expanded.png",
+              "originalCaptureSHA256": "989f9ca8a6e98086a6dc3d19bc031f3976704128f960e6834181b1e182711a68",
+              "bytes": 162643,
+              "actualTitle": "seeed-sensecap-watcher-w1-a native glass and under-glass AA review",
+              "beforeModelSHA256": "b7f3c8786cdbadc4e62f38d6d80b8e5298b09f1fd87b142eff777adfdffe0e56",
+              "afterModelSHA256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+              "actuallyVisuallyReviewed": true,
+              "scope": "Actual model renderer with synthetic412²; not ordinary configured SceneView or guest"
+            }
+          ],
+          "rawOpticalEqualityClaimed": false,
+          "actualGPUModelSha256": "bf53d98167029f4e5b8d2cd51ed7f0a2d47ef30863393947fd66a6fdf69665ce",
+          "browserRerunForKnowledge": false,
+          "syntheticFrameOnly": true,
+          "configuredSceneViewOrGuestNewlyTested": false,
+          "finitePortSearchBrowserClaimed": false,
+          "clearCaseOpacityLegacyEstimate": 0.45,
+          "expandedWhiteRoleRasterCountsInherited": false
+        },
+        "visibleSourceBoundedReviewComplete": true,
+        "wholeProductMechanicalComplete": false,
+        "exactShippingPanelPNProven": false,
+        "actualPixelGlueDepthMeasured": false,
+        "AAandVAregistrationAreFamilyEstimates": true,
+        "rawOpticalUnknownsRetained": true,
+        "runtimeTouchChanged": false,
+        "firmwareSupportAdded": false,
+        "originalHTTPAndRetainedMetadataConflated": false,
+        "newOriginalHTTPRetrievalClaimed": false,
+        "retainedPDFHeroCurrentRecheck": {
+          "checkedAt": "2026-12-02T22:52:01.801257Z",
+          "actualRetainedPDFSHA256": "01080e5e875489802d5658f24bd4763da6545394c5f15c932bb31602422769f8",
+          "actualEncodedHeroSHA256": "047725f8b78fa34d10ada6f399ffb9a21410a882b99d66fa8decb87f644f2217",
+          "sameBytesExtractedFromCurrentRetainedPDF": true,
+          "matchingRetainedExtractFiles": [
+            {
+              "file": "image-003.jpg",
+              "sha256": "047725f8b78fa34d10ada6f399ffb9a21410a882b99d66fa8decb87f644f2217",
+              "bytes": 139339
+            },
+            {
+              "file": "image-002.jpg",
+              "sha256": "047725f8b78fa34d10ada6f399ffb9a21410a882b99d66fa8decb87f644f2217",
+              "bytes": 139339
+            }
+          ],
+          "scope": "Current retained3page PDF/image only; original fullHTTP PDF not fetched/reprocessed and historical original extraction clock/xref not independently rerun. No optical/BOM/mating certification."
+        }
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "round04-native-cad-fetched",
+        "reference-2-png",
+        "exact-sku-specification",
+        "watcher-compatible-ft01545-product",
+        "watcher-compatible-ft01545-drawing",
+        "watcher-bsp-source",
+        "watcher-bsp-header",
+        "watcher-pinned-hardware-overview"
+      ],
+      "method": "自身nativeTP28/LCM29/壳21与厂家兼容尺寸家族共同注册AA36.96@Z8.02和真实TP9.1/VA37.3，完整非顶面tri和原binary前缀保留。固定85e实测Node/实际WebGL及208GPU贡献点；当前7own+12shared+buildcheck/5只读口逐SHA/字段绑定，旧事实/source/UTC/raw/runtime/unknown作为历史前缀原样。",
+      "uncertainty": "FT-01545仅兼容家族，不认证出货PN/像素胶/真实mask。LCM1.7与1.58±.1差异、源边缘交叠3.764866/3.783405保留；.08仅视觉估算。CPU/浏览器圆fan target-not-reached仍UNKNOWN，展开40物理先碰壳/undeclared-transparency UNKNOWN保留，GPU52/52有贡献；不能继承白壳40无贡献，无全角clear/触控标定/guest新支持。原GitHub/PDF的HTTP与保留文件、PDF内提取hero、无现存body旧网页收据、derived本地facts均独立linked父来源投影，不伪造原件/下载/处理证明。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/watcher_hardware_overview/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/watcher_hardware_overview/",
+      "fetchedAt": "2026-11-22T06:54:11Z",
+      "sha256": "42897eceaff2a4761aaf9285e9467a191558fa9e942e9d49a8a68944cb2d8cef",
+      "bytes": 76288,
+      "mediaType": "text/html",
+      "archiveName": "cc1a250dae11eeb9.html"
+    },
+    {
+      "id": "official-model",
+      "title": "官方 CAD / 结构模型入口",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/main/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "kind": "manufacturer-cad",
+      "status": "linked"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交 SenseCAP 板级定义",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "8fa2940d8594ff143ddfbbc02403341fbc64d7e3bfe51d1bee7dc04ad0149e74",
+      "bytes": 3480,
+      "mediaType": "text/plain",
+      "archiveName": "ba85750325be08b2.txt"
+    },
+    {
+      "id": "board-implementation",
+      "title": "Seeed_GFX2 固定提交 SenseCAP 总线及 GPIO",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.cpp",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/SenseCAP_Products.cpp",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "bb169f55bbd9f4c101dafc8c350d367b2035a1d78c185b2a53189359f844d704",
+      "bytes": 12175,
+      "mediaType": "text/plain",
+      "archiveName": "2401511bb0a22f6f.txt"
+    },
+    {
+      "id": "xiaozhi-family-target",
+      "title": "小智 Watcher 家族目标；须服从 W1-B 商品版次限定",
+      "url": "https://raw.githubusercontent.com/78/xiaozhi-esp32/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards/sensecap-watcher/README_en.md",
+      "kind": "upstream-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/78/xiaozhi-esp32/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards/sensecap-watcher/README_en.md",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "3e185e44b2322dd14c84779f784953c17c1b1c4f21c880a8c93b75538b2cd19a",
+      "bytes": 1713,
+      "mediaType": "text/plain",
+      "archiveName": "6d1c0e926004bd4d.txt"
+    },
+    {
+      "id": "idf-spi-registers",
+      "title": "idf spi registers",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/spi_reg.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/spi_reg.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "3cf76a029a7aa3cd1f9eb694cec9d4c7478409e1f7e8d8912b7e1c0163136c20",
+      "bytes": 84925,
+      "mediaType": "text/plain",
+      "archiveName": "0544e7455f2ffd8d.txt"
+    },
+    {
+      "id": "idf-spi-hal",
+      "title": "idf spi hal",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/hal/esp32s3/include/hal/spi_ll.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/hal/esp32s3/include/hal/spi_ll.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "b6009b7cd5fc905b0b2fab58c4299050f9c1193d97ddc659681840774cf8c8fc",
+      "bytes": 41331,
+      "mediaType": "text/plain",
+      "archiveName": "45af5f5851132b60.txt"
+    },
+    {
+      "id": "idf-s3-signals-5",
+      "title": "idf s3 signals 5",
+      "url": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/gpio_sig_map.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-idf/v5.2.1/components/soc/esp32s3/include/soc/gpio_sig_map.h",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "eede7f33a5b4569dfbc828baf35c2827aacb935602110863e5839e19c5a5a8d9",
+      "bytes": 18749,
+      "mediaType": "text/plain",
+      "archiveName": "bf7cb71e437fb878.txt"
+    },
+    {
+      "id": "watcher-bsp-header",
+      "title": "watcher bsp header",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/include/sensecap-watcher.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/include/sensecap-watcher.h",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "339cb0b5e54e5a6ed0ef24a092c5536c11b5d40c19e7d8a4ecc11cd2b9addfd5",
+      "bytes": 20813,
+      "mediaType": "text/plain",
+      "archiveName": "a21f90524b771e73.txt"
+    },
+    {
+      "id": "watcher-bsp-source",
+      "title": "watcher bsp source",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/sensecap-watcher.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/sensecap-watcher.c",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "863ddc65720174d08090d2fd93ffab6f9b830e1281cf908c01862f3335f3e0fe",
+      "bytes": 41435,
+      "mediaType": "text/plain",
+      "archiveName": "c5a217e700ebe27f.txt"
+    },
+    {
+      "id": "watcher-dependencies",
+      "title": "watcher dependencies",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/idf_component.yml",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/components/sensecap-watcher/idf_component.yml",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "be3a6ec653883b52b259309b318775d1ab6852a8d5bf527ba819b726a593b354",
+      "bytes": 697,
+      "mediaType": "text/plain",
+      "archiveName": "557b0deea5c55297.txt"
+    },
+    {
+      "id": "watcher-config",
+      "title": "watcher config",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/examples/factory_firmware/sdkconfig.defaults",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/SenseCAP-Watcher-Firmware/8e37f7ccd3d836bb99f483e0f6e74e8252406644/examples/factory_firmware/sdkconfig.defaults",
+      "fetchedAt": "2026-11-22T07:21:32Z",
+      "sha256": "f67b91350534660aef7cbb6f9da6b46d372641989ebb38f67abf9e62bd6c9665",
+      "bytes": 2998,
+      "mediaType": "text/plain",
+      "archiveName": "49d75edf824b1896.txt"
+    },
+    {
+      "id": "spd2010-lcd",
+      "title": "spd2010 lcd",
+      "url": "https://raw.githubusercontent.com/espressif/esp-iot-solution/f721a40c032f6168844fe3bd321bc182e2593348/components/display/lcd/esp_lcd_spd2010/esp_lcd_spd2010.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-iot-solution/f721a40c032f6168844fe3bd321bc182e2593348/components/display/lcd/esp_lcd_spd2010/esp_lcd_spd2010.c",
+      "fetchedAt": "2026-11-22T07:21:40Z",
+      "sha256": "96abc66d799b4afc195e375ac3b75b957a24fc16c5e15948c0d1f0c77bdf9536",
+      "bytes": 29274,
+      "mediaType": "text/plain",
+      "archiveName": "342b947e7bf5fc9d.txt"
+    },
+    {
+      "id": "spd2010-touch",
+      "title": "spd2010 touch",
+      "url": "https://raw.githubusercontent.com/espressif/esp-iot-solution/f721a40c032f6168844fe3bd321bc182e2593348/components/display/lcd_touch/esp_lcd_touch_spd2010/esp_lcd_touch_spd2010.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-iot-solution/f721a40c032f6168844fe3bd321bc182e2593348/components/display/lcd_touch/esp_lcd_touch_spd2010/esp_lcd_touch_spd2010.c",
+      "fetchedAt": "2026-11-22T07:21:40Z",
+      "sha256": "5ac57428dbef4282e636d4ea60bed162d49602fad111e0582ff1d07b53f1ab8f",
+      "bytes": 17456,
+      "mediaType": "text/plain",
+      "archiveName": "a323cb3201ab4446.txt"
+    },
+    {
+      "id": "spd2010-touch-header",
+      "title": "spd2010 touch header",
+      "url": "https://raw.githubusercontent.com/espressif/esp-iot-solution/f721a40c032f6168844fe3bd321bc182e2593348/components/display/lcd_touch/esp_lcd_touch_spd2010/include/esp_lcd_touch_spd2010.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-iot-solution/f721a40c032f6168844fe3bd321bc182e2593348/components/display/lcd_touch/esp_lcd_touch_spd2010/include/esp_lcd_touch_spd2010.h",
+      "fetchedAt": "2026-11-22T07:21:40Z",
+      "sha256": "61e5105782b128d1d10df1a41c3ada842724c4ac4ed00f40a90c5da76279d62f",
+      "bytes": 1570,
+      "mediaType": "text/plain",
+      "archiveName": "deb15d1060c57224.txt"
+    },
+    {
+      "id": "codec-i2c-address",
+      "title": "codec i2c address",
+      "url": "https://raw.githubusercontent.com/espressif/esp-adf/8d74459b090ed19df061c81a2f90b7755cea69d9/components/esp_codec_dev/platform/audio_codec_ctrl_i2c.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-adf/8d74459b090ed19df061c81a2f90b7755cea69d9/components/esp_codec_dev/platform/audio_codec_ctrl_i2c.c",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "89d1340f040d03743808ba924f9e21ae671ac6208f1f08783ed25b281eb5d838",
+      "bytes": 7694,
+      "mediaType": "text/plain",
+      "archiveName": "40eccff2872d8af3.txt"
+    },
+    {
+      "id": "es8311-register-init",
+      "title": "es8311 register init",
+      "url": "https://raw.githubusercontent.com/espressif/esp-adf/8d74459b090ed19df061c81a2f90b7755cea69d9/components/esp_codec_dev/device/es8311/es8311.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-adf/8d74459b090ed19df061c81a2f90b7755cea69d9/components/esp_codec_dev/device/es8311/es8311.c",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "0da6374b8b3bb1dea81b2d2077c2f95683bfb39077086e162f5a1bc98749ca67",
+      "bytes": 29265,
+      "mediaType": "text/plain",
+      "archiveName": "f44db11ffd129b6c.txt"
+    },
+    {
+      "id": "es7243e-register-init",
+      "title": "es7243e register init",
+      "url": "https://raw.githubusercontent.com/espressif/esp-adf/8d74459b090ed19df061c81a2f90b7755cea69d9/components/esp_codec_dev/device/es7243e/es7243e.c",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-adf/8d74459b090ed19df061c81a2f90b7755cea69d9/components/esp_codec_dev/device/es7243e/es7243e.c",
+      "fetchedAt": "2026-11-22T07:35:23Z",
+      "sha256": "ab7b7e10e89efbe400033ef2fe036f223d38e7ea568c9d51db4c999a24dde675",
+      "bytes": 9063,
+      "mediaType": "text/plain",
+      "archiveName": "9c88e2c95c4fce6a.txt"
+    },
+    {
+      "id": "pcf8563-datasheet",
+      "title": "pcf8563 datasheet",
+      "url": "https://www.nxp.com/docs/en/data-sheet/PCF8563.pdf",
+      "kind": "official-datasheet",
+      "status": "fetched",
+      "resolvedUrl": "https://www.nxp.com/docs/en/data-sheet/PCF8563.pdf",
+      "fetchedAt": "2026-11-22T07:47:11Z",
+      "sha256": "2ed5d1b0a1051d0e81399417c4ff0ced0658fa36e13c0487670f9cb6dfb4f1d4",
+      "bytes": 601986,
+      "mediaType": "application/pdf",
+      "archiveName": "2a7d917a149f71c8.txt"
+    },
+    {
+      "id": "commercial-sku-spec",
+      "title": "Shared family base SKU datasheet (not this edition identity)",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/113991275.pdf",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/Bazaar/product_pdf/113991275.pdf",
+      "fetchedAt": "2026-11-22T08:58:09Z",
+      "sha256": "57b83bcd921baed7204b67b5d34895e97eca27c2dd36cce29af058adce69559c",
+      "bytes": 1308548,
+      "mediaType": "application/pdf",
+      "archiveName": "scope-6b5d3871d57ea0be.pdf"
+    },
+    {
+      "id": "official-spec",
+      "title": "Official exact commercial SKU datasheet",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/113991315.pdf",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/Bazaar/product_pdf/113991315.pdf",
+      "fetchedAt": "2026-11-22T08:58:08Z",
+      "sha256": "b9167bd07f70e644abd876268d1dafca9fd679c0969e02c4c93c26c081fa08ad",
+      "bytes": 1573573,
+      "mediaType": "application/pdf",
+      "archiveName": "scope-38167bf72b0e6eef.pdf"
+    },
+    {
+      "id": "official-product",
+      "title": "Official exact storefront item",
+      "url": "https://www.seeedstudio.com/SenseCAP-Watcher-W1-A-p-5979.html",
+      "kind": "official-documentation",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T08:51:18Z",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "uiflow1-guide",
+      "title": "M5Stack UIFlow1 官方设备入口",
+      "url": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "fetchedAt": "2026-11-22T07:05:10Z",
+      "sha256": "813a40fedd984c50e71f2039c033453be3ffd2d71514ba257a6dbccf6d6950ae",
+      "bytes": 267692,
+      "mediaType": "text/html",
+      "archiveName": "46a04534dcc20b0a.html"
+    },
+    {
+      "id": "uiflow2-source",
+      "title": "UIFlow2 固定提交官方项目说明",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "1c10ad4b5d86789a4eb5e8c87b7c499ac670fbfdcbfcc17dae736ea69a2ed4a9",
+      "bytes": 3777,
+      "mediaType": "text/plain",
+      "archiveName": "c70f132f0306edb1.txt"
+    },
+    {
+      "id": "uiflow2-xiao-board",
+      "title": "UIFlow2 基础 XIAO ESP32-S3 目标（不是整机屏幕适配）",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "68d76df90144f2f5d86b13b19a177723472ac52be5d8c279757edb9bb732b183",
+      "bytes": 336,
+      "mediaType": "text/plain",
+      "archiveName": "2f8b229988ce9bcc.json"
+    },
+    {
+      "id": "xiaozhi-board-inventory",
+      "title": "小智固定提交板型目录（逐型号调查范围）",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
+      "kind": "upstream-source-code",
+      "status": "linked"
+    },
+    {
+      "id": "factory-source-1",
+      "title": "官方原厂恢复与分区地址",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/README.md",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/README.md",
+      "fetchedAt": "2026-11-22T07:03:07Z",
+      "sha256": "33bae4ef6f4df1e9508531f06c6a5fc93dee40dcdc063a4c2e0477b9b8a6f24a",
+      "bytes": 5337,
+      "mediaType": "text/plain",
+      "archiveName": "19a2997de1273b9f.txt"
+    },
+    {
+      "id": "factory-segment-1",
+      "title": "已校验的官方固件分段 1",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/bootloader/bootloader.bin",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/bootloader/bootloader.bin",
+      "fetchedAt": "2026-11-22T07:03:02Z",
+      "sha256": "20e027296feb6e2b07212c50dbd86437925b41644a2e195ffafe38a4db3bf31a",
+      "bytes": 22992,
+      "mediaType": "application/octet-stream",
+      "archiveName": "5106643a21c6d943.bin"
+    },
+    {
+      "id": "factory-segment-2",
+      "title": "已校验的官方固件分段 2",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/partition_table/partition-table.bin",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/partition_table/partition-table.bin",
+      "fetchedAt": "2026-11-22T07:03:02Z",
+      "sha256": "48e7911c26bd38efb5e2fd809dec70c47cebbc61665c9f5074ccb77c73e30afb",
+      "bytes": 3072,
+      "mediaType": "application/octet-stream",
+      "archiveName": "c51dcd9ecf1ac108.bin"
+    },
+    {
+      "id": "factory-segment-3",
+      "title": "已校验的官方固件分段 3",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/ota_data_initial.bin",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/ota_data_initial.bin",
+      "fetchedAt": "2026-11-22T07:03:02Z",
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f",
+      "bytes": 8192,
+      "mediaType": "application/octet-stream",
+      "archiveName": "e9c0adb640526926.bin"
+    },
+    {
+      "id": "factory-segment-4",
+      "title": "已校验的官方固件分段 4",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/factory_firmware.bin",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/factory_firmware.bin",
+      "fetchedAt": "2026-11-22T07:03:02Z",
+      "sha256": "520526ff477e64db859040f332ac43b2950a51ba6415c185140d2872354ad29f",
+      "bytes": 7447904,
+      "mediaType": "application/octet-stream",
+      "archiveName": "ffdec84b05106086.bin"
+    },
+    {
+      "id": "factory-segment-5",
+      "title": "已校验的官方固件分段 5",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/srmodels/srmodels.bin",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/srmodels/srmodels.bin",
+      "fetchedAt": "2026-11-22T07:03:07Z",
+      "sha256": "9f3d842748d8c413024870de4eefb4a793782d9b1cca3e2f80723daa1aa85b46",
+      "bytes": 291168,
+      "mediaType": "application/octet-stream",
+      "archiveName": "08215633aaf29163.bin"
+    },
+    {
+      "id": "factory-segment-6",
+      "title": "已校验的官方固件分段 6",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/storage.bin",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/3ca69aefa8441f57d38993a39df714048633d032/Firmware/ESP32/V1.1.7/storage.bin",
+      "fetchedAt": "2026-11-22T07:03:07Z",
+      "sha256": "b9035feb8e50eb10ed90041df592c560123108d88ed4f6a755dec6ecad62eb3e",
+      "bytes": 6225920,
+      "mediaType": "application/octet-stream",
+      "archiveName": "aa392d9bd78b8935.bin"
+    },
+    {
+      "id": "round04-watcher-native-cad",
+      "title": "Watcher原生触控前层CAD（固定源提交，三款共享几何范围）",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "kind": "manufacturer-cad",
+      "status": "linked",
+      "notes": "原始CAD下载散列/提交收据在model.json provenance；这里链接固定来源，不复制原CAD，不证明三个商业SKU隐藏内部版次完全相同。"
+    },
+    {
+      "id": "round04-native-cad-fetched",
+      "title": "本轮测量使用的原厂CAD实际下载收据",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/main/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/main/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:53:50.457126Z",
+      "sha256": "c123f49ee20133c77394214cce417cd8ea0fd76afec69f1bcfe7c85948e87c3e",
+      "bytes": 49950481,
+      "archiveName": "source.stp",
+      "mediaType": "text/plain; charset=utf-8",
+      "notes": "保留原始取得URL、时间与文件散列；archiveName是现有原文文件名。派生模型JSON与geometry散列仅位于独立事实值，不冒充原厂原文散列。",
+      "revision": {
+        "commit": "0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273",
+        "gitBlobSha1": "708241d7ad4e29663ec0363e1305f2d633a72fea",
+        "note": "本地CAD原文已核Git blob；固定定位 https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp"
+      }
+    },
+    {
+      "id": "reference-1-jpg",
+      "title": "Watcher source projection: reference-1-jpg",
+      "url": "https://files.seeedstudio.com/wiki/watcher_getting_started/hardware_overview.jpg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/watcher_getting_started/hardware_overview.jpg",
+      "fetchedAt": "2026-11-22T07:00:18.087456Z",
+      "sha256": "64e4244bbd9b71a91b423d84b5217801d8b51dde53ca8021f54ed63f60f82669",
+      "bytes": 86817,
+      "mediaType": "image/jpeg",
+      "archiveName": "seeed-sensecap-watcher-w1-a-reference-1-jpg-64e4244bbd9b.jpg",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    },
+    {
+      "id": "reference-2-png",
+      "title": "Watcher source projection: reference-2-png",
+      "url": "https://files.seeedstudio.com/wiki/watcher_getting_started/hardware-1.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/watcher_getting_started/hardware-1.png",
+      "fetchedAt": "2026-11-22T07:00:18.180478Z",
+      "sha256": "500a680b81ca1c53d4d71d49c34b38161ff2e21f3b1eacc1c45d440574cf6642",
+      "bytes": 497848,
+      "mediaType": "image/png",
+      "archiveName": "seeed-sensecap-watcher-w1-a-reference-2-png-500a680b81ca.png",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    },
+    {
+      "id": "reference-3-png",
+      "title": "Watcher source projection: reference-3-png",
+      "url": "https://files.seeedstudio.com/wiki/watcher_getting_started/hardware-2.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/watcher_getting_started/hardware-2.png",
+      "fetchedAt": "2026-11-22T07:00:22.460719Z",
+      "sha256": "fcf19e2fb0203b2f5b2d4a5bbcad2f6031ecafb7104fefac75658c8a347fd17b",
+      "bytes": 610429,
+      "mediaType": "image/png",
+      "archiveName": "seeed-sensecap-watcher-w1-a-reference-3-png-fcf19e2fb020.png",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    },
+    {
+      "id": "official-specification",
+      "title": "Watcher source projection: official-specification",
+      "url": "https://www.seeedstudio.com/SenseCAP-Watcher-W1-B-p-5980.html",
+      "kind": "manufacturer-specification",
+      "status": "linked",
+      "notes": "Original retained/derived/unavailable body projection is linked only. Exact frozen model/source artifact and original receipt are bound separately in the fact; no HTTP body, fetchedAt or archiveName invented. Primary original URL does not certify an exact shipped part."
+    },
+    {
+      "id": "cad-source-commit",
+      "title": "Watcher source projection: cad-source-commit",
+      "url": "https://api.github.com/repos/Seeed-Studio/OSHW-SenseCAP-Watcher/commits?path=Hardware%2FSenseCAP_Watcher-3D-Shell_v1.stp&per_page=1",
+      "kind": "manufacturer-source-metadata",
+      "status": "linked",
+      "notes": "Original retained/derived/unavailable body projection is linked only. Exact frozen model/source artifact and original receipt are bound separately in the fact; no HTTP body, fetchedAt or archiveName invented. Primary original URL does not certify an exact shipped part."
+    },
+    {
+      "id": "cad-source-blob",
+      "title": "Watcher source projection: cad-source-blob",
+      "url": "https://api.github.com/repos/Seeed-Studio/OSHW-SenseCAP-Watcher/contents/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp?ref=0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273",
+      "kind": "manufacturer-source-metadata",
+      "status": "fetched",
+      "resolvedUrl": "https://api.github.com/repos/Seeed-Studio/OSHW-SenseCAP-Watcher/contents/Hardware/SenseCAP_Watcher-3D-Shell_v1.stp?ref=0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273",
+      "fetchedAt": "2026-11-22T07:19:22.770792Z",
+      "sha256": "cae4fd83bcba3a5e3d3ae2d805bccb750aef36218ee802ab4d810d1bccd00596",
+      "bytes": 1277,
+      "mediaType": "application/json; charset=utf-8",
+      "archiveName": "seeed-sensecap-watcher-w1-a-cad-source-blob-cae4fd83bcba.json",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    },
+    {
+      "id": "exact-sku-specification",
+      "title": "Watcher source projection: exact-sku-specification",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/113991315.pdf",
+      "kind": "manufacturer-exact-SKU-specification",
+      "status": "linked",
+      "notes": "Original retained/derived/unavailable body projection is linked only. Exact frozen model/source artifact and original receipt are bound separately in the fact; no HTTP body, fetchedAt or archiveName invented. Primary original URL does not certify an exact shipped part."
+    },
+    {
+      "id": "official-watcher-selection",
+      "title": "Watcher source projection: official-watcher-selection",
+      "url": "https://www.seeed.cc/product/sensecap-watcher-the-physical-ai-agent-for-smarter-spaces",
+      "kind": "manufacturer-family-SKU-selection",
+      "status": "linked",
+      "notes": "Original retained/derived/unavailable body projection is linked only. Exact frozen model/source artifact and original receipt are bound separately in the fact; no HTTP body, fetchedAt or archiveName invented. Primary original URL does not certify an exact shipped part."
+    },
+    {
+      "id": "watcher-compatible-ft01545-product",
+      "title": "Watcher source projection: watcher-compatible-ft01545-product",
+      "url": "https://www.shengfenglcd.com/145-inch-circular-tft-display-412412-resolution-ips-tft-lcd-incell-touch-spi-interface",
+      "kind": "manufacturer-compatible-family-product",
+      "status": "fetched",
+      "resolvedUrl": "https://www.shengfenglcd.com/145-inch-circular-tft-display-412412-resolution-ips-tft-lcd-incell-touch-spi-interface",
+      "fetchedAt": "2026-12-02T22:02:00.886739Z",
+      "sha256": "77c8710e050cef757aadb88efd8fc0ccc908e01d2d8079992c82d7219c23ae38",
+      "bytes": 206786,
+      "mediaType": "text/html; charset=UTF-8",
+      "archiveName": "seeed-sensecap-watcher-w1-a-watcher-compatible-ft01545-product-77c8710e050c.html",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    },
+    {
+      "id": "watcher-compatible-ft01545-drawing",
+      "title": "Watcher source projection: watcher-compatible-ft01545-drawing",
+      "url": "https://www.shengfenglcd.com/storage/uploads/images/202409/25/1727245776_NHofauqnbU.png",
+      "kind": "manufacturer-compatible-family-drawing",
+      "status": "fetched",
+      "resolvedUrl": "https://www.shengfenglcd.com/storage/uploads/images/202409/25/1727245776_NHofauqnbU.png",
+      "fetchedAt": "2026-12-02T22:02:35.051565Z",
+      "sha256": "e18de6a848123e9d2d542f2d14a42a1bb57990d73fcc366a04e309e9b4197092",
+      "bytes": 176560,
+      "mediaType": "image/png",
+      "archiveName": "seeed-sensecap-watcher-w1-a-watcher-compatible-ft01545-drawing-e18de6a84812.png",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    },
+    {
+      "id": "watcher-pinned-hardware-overview",
+      "title": "Watcher source projection: watcher-pinned-hardware-overview",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Documentation/Product_Overview/watcher_hardware_overview.md",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/OSHW-SenseCAP-Watcher/0dbd7ac5a0bedb2de51fdb7bb2064a9001e9d273/Documentation/Product_Overview/watcher_hardware_overview.md",
+      "fetchedAt": "2026-12-02T22:03:28.083918Z",
+      "sha256": "9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519",
+      "bytes": 15832,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "seeed-sensecap-watcher-w1-a-watcher-pinned-hardware-overview-9427f0449441.md",
+      "notes": "Same-byte alias of existing fixed acquisition; no new HTTP or backfilled original time."
+    }
+  ],
+  "revisions": [],
+  "assets": [],
+  "unknowns": [
+    {
+      "id": "release-date",
+      "label": "Exact commercial announcement date",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "Not established. Neither source modification time nor a date-like SKU is used as a launch date."
+    },
+    {
+      "id": "hardware-revision",
+      "label": "User hardware manufacturing revision",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "Document/PCB revisions are source identities, not a claim about the user’s unit."
+    },
+    {
+      "id": "complete-runtime",
+      "label": "Complete emulation and real hardware compatibility",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-spec"
+      ],
+      "notes": "Partial bus models and individual firmware output tests are reported separately; no real hardware test was performed."
+    },
+    {
+      "id": "uiflow1",
+      "label": "UIFlow1 exact product build",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow1-guide"
+      ],
+      "notes": "Official UIFlow1 entry was checked; no exact SKU / screen configuration target was located. This is not a claim that future upstream support is impossible."
+    },
+    {
+      "id": "uiflow2",
+      "label": "UIFlow2 exact product build",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow2-source",
+        "uiflow2-xiao-board"
+      ],
+      "notes": "The base XIAO ESP32-S3 board does not establish compatibility with this exact peripheral set or selected panel."
+    },
+    {
+      "id": "xiaozhi",
+      "label": "XiaoZhi exact product build",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "xiaozhi-board-inventory"
+      ],
+      "notes": "The reviewed fixed board inventory did not establish this exact commercial edition or panel configuration. No same-MCU compatibility is inferred."
+    },
+    {
+      "id": "mechanical-assembly-completion",
+      "label": "完整装配、层叠与机械配合精校",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "round04-watcher-native-cad"
+      ],
+      "notes": "本轮仅将可见图像贴合原生触控前面9.10+0.02mm，内部LCD前面8.0mm未移；精确AA/折射未知。严格射线的50个后方支撑不是前挡，展开仍保留404条真实前壳遮挡；共享几何不认证SKU内部完全相同。 具体未完成范围见资产mechanicalReview.limits。"
+    }
+  ],
+  "collectionNotes": [
+    "Fetched sources identify actual original HTTP bodies with final URL, UTC, bytes and SHA-256. Linked/failed sources do not invent body receipts.",
+    "A pinned firmware image and a source-based model do not establish complete runtime or physical-hardware validation.",
+    "Published chronology is used only when an announcement is found; document update dates and dates embedded in SKUs are not release dates.",
+    "本轮仅将可见图像贴合原生触控前面9.10+0.02mm，内部LCD前面8.0mm未移；精确AA/折射未知。严格射线的50个后方支撑不是前挡，展开仍保留404条真实前壳遮挡；共享几何不认证SKU内部完全相同。",
+    "修正知识元数据归属：原厂assets恢复材料仓库基线原条目；实际派生模型哈希与机械限定完整移入fact round04-derived-model-mechanical-review，不改变旧事实、来源、未知项或运行结论。",
+    "追加85e当前W1-A玻璃下AA/估算VA与20实际资产/5RO口绑定；原13facts35sources/raw/runtime/unknown/UTC前缀保留。兼容家族/源交叠/真实展开遮挡及光学UNKNOWN不升级；旧原HTTP/retained/derived/无body来源分开投影。"
+  ]
+}

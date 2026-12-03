@@ -1,0 +1,148 @@
+{
+  "productId": "seeed-reterminal-e1004",
+  "modelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+  "geometrySha256": "a7cbcc88e84ea5019b951a7dcd5b5030a243b8be1a802f62b1c9386f02864259",
+  "geometryBytes": 4932288,
+  "scope": "Current exact asset bindings and original binary finiteness; original export report preserved as history, not recertified for the new derived panel.",
+  "allOriginalBinaryFloatsFinite": 1233072,
+  "currentReadonlyAnchorCount": 3,
+  "currentAAmm": [
+    202.8,
+    270.4
+  ],
+  "historicalBuildCheck": {
+    "productId": "seeed-reterminal-e1004",
+    "modelSha256": "bd150400c035750a4ea29e693955bbb57b41c76e428f79e137f45c4e187f6b80",
+    "geometrySha256": "dfba35513afa9f4d777a833cb359b57f318e7d9096bd729d1afc932df0d9b5c9",
+    "geometryBytes": 7200,
+    "exportChecks": [
+      {
+        "part": "outer-frame",
+        "maxFloat32ExportErrorMm": 3.0517578011313162e-06,
+        "toleranceMm": 0.05,
+        "pass": true
+      },
+      {
+        "part": "white-mat",
+        "maxFloat32ExportErrorMm": 5.981445326597168e-06,
+        "toleranceMm": 0.05,
+        "pass": true
+      },
+      {
+        "part": "rear-panel",
+        "maxFloat32ExportErrorMm": 0.0,
+        "toleranceMm": 0.05,
+        "pass": true
+      },
+      {
+        "part": "electronics-cover",
+        "maxFloat32ExportErrorMm": 0.0,
+        "toleranceMm": 0.05,
+        "pass": true
+      },
+      {
+        "part": "display-backing",
+        "maxFloat32ExportErrorMm": 5.981445326597168e-06,
+        "toleranceMm": 0.05,
+        "pass": true
+      }
+    ],
+    "sourceInventory": [
+      {
+        "sourceFile": null,
+        "component": null,
+        "triangles": 32,
+        "part": "outer-frame"
+      },
+      {
+        "sourceFile": null,
+        "component": null,
+        "triangles": 32,
+        "part": "white-mat"
+      },
+      {
+        "sourceFile": null,
+        "component": null,
+        "triangles": 12,
+        "part": "rear-panel"
+      },
+      {
+        "sourceFile": null,
+        "component": null,
+        "triangles": 12,
+        "part": "electronics-cover"
+      },
+      {
+        "sourceFile": null,
+        "component": null,
+        "triangles": 12,
+        "part": "display-backing"
+      }
+    ],
+    "exportedBoundsMm": [
+      [
+        -155.5,
+        -188.0,
+        -20.0
+      ],
+      [
+        155.5,
+        188.0,
+        20.0
+      ]
+    ],
+    "exportedExtentsMm": [
+      311.0,
+      376.0,
+      40.0
+    ],
+    "dimensionChecks": [
+      {
+        "quantity": "outer width/height/depth",
+        "constructedMm": [
+          311,
+          376,
+          40
+        ],
+        "independentOfficialMm": [
+          311,
+          376,
+          40
+        ],
+        "sourceId": "official-specification",
+        "deltaMm": [
+          0,
+          0,
+          0
+        ],
+        "status": "construction-input-only",
+        "notes": "Using published dimensions as construction input is not independent validation of the photo-derived geometry."
+      }
+    ],
+    "verification": {
+      "sourceScale": "not-applicable-procedural-estimate",
+      "float32Conversion": "passed",
+      "photoOverlay": "not-measured",
+      "hardwareFit": "not-tested",
+      "firmware": "outside-model-check"
+    },
+    "limitations": [
+      "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
+      "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
+      "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
+      "No official CAD model was found in the consulted official resources. This is a dimensioned photo reconstruction, not manufacturer CAD.",
+      "Outer311×376×40mm envelope follows published dimensions. Frame width, bevel, mat, rear electronics cover, fasteners and port placement are estimates from two official views.",
+      "Internal PCB and mechanical attachments are unknown; no hidden circuitry, mounting holes or threads are invented.",
+      "The official photos show different perspective and apparent proportions; no orthographic camera calibration, side-view measurement or manufacturing-fit claim is made."
+    ]
+  },
+  "historicalBuildCheckSha256": "9176e465c5cdea765ec4eab6b2db2458c0f8183f9d641c255d54ed1034ba9cac",
+  "actualHiddenSeatOrPixelMeasured": false,
+  "hardwareFitOrFirmwareTestAdded": false,
+  "limitations": [
+    "T133A01 source AA202.8x270.4 and OD208.8x284.7x.85 replace diagonal-derived AA and old estimated backing. PDF header versionA1 and mechanical titleT133A01-A2(2E6) are distinct original labels; family attribution does not certify exact shipped revision or internal sublayers.",
+    "Outer frame311x376x40, white mat/window, centreY6 and front16.5 seat remain photo reconstruction estimates, not manufacturer CAD or calibrated photogrammetry. Actual pixel, adhesive, cover/film arrangement and unconditional depth tolerance remain unknown. The.02mm render bias is not physical layer thickness.",
+    "Original white-mat aperture202.692x270.256 is an estimated physical opening independent from AA202.8x270.4. Nominal aperture crops.054mm each horizontal side and.072mm each vertical side before oblique parallax; retain real mask occlusion rather than changing AA or hiding the mat. No transparent cover is invented.",
+    "All native binary bytes and other modeled parts, controls, three observation anchors and service conditions remain unchanged. TF is blocked with its real access cover closed; physical service access requires removing that cover. Stable expansion-j3 remains the single8-hole entity also calledJ2 in the Wiki, not a second connector. No firmware or electrical permission added."
+  ]
+}

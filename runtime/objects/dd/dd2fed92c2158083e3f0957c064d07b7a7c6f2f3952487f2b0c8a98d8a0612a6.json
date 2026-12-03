@@ -1,0 +1,1493 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-reterminal-e1004",
+  "kind": "product",
+  "catalogId": "seeed-reterminal-e1004",
+  "title": "Seeed Studio reTerminal E1004",
+  "summary": "ESP32S3；13.3 英寸 1200×1600 E Ink Spectra 6。已建立部分板级显示与输入适配。",
+  "summarySourceIds": [
+    "official-wiki"
+  ],
+  "updatedAt": "2026-12-02T20:47:21.230399Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "manufacturer": "Seeed Studio",
+    "sku": "100064156",
+    "family": {
+      "id": "seeed-reterminal",
+      "name": "Seeed Studio reTerminal"
+    },
+    "scope": "exact catalog model / commercial edition",
+    "releaseDateBasis": "official-announcement"
+  },
+  "facts": [
+    {
+      "id": "processor",
+      "label": "主控与协处理器",
+      "value": {
+        "main": "ESP32S3"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ]
+    },
+    {
+      "id": "flash-memory",
+      "label": "主控 Flash",
+      "value": 32,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "容量单位 MB；不是协处理器 Flash。"
+    },
+    {
+      "id": "psram-memory",
+      "label": "主控 PSRAM",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "未查证容量保留未知，不按芯片系列猜测。"
+    },
+    {
+      "id": "display",
+      "label": "显示与触摸规格",
+      "value": {
+        "width": 1200,
+        "height": 1600,
+        "diagonalInches": 13.3,
+        "type": "E Ink Spectra 6",
+        "colors": 6,
+        "interface": "dual-CS SPI",
+        "touch": false
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki",
+        "panel-config"
+      ]
+    },
+    {
+      "id": "display-controller",
+      "label": "屏幕控制器 / 面板",
+      "value": {
+        "driver": "T133A01"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "panel-config"
+      ]
+    },
+    {
+      "id": "product-envelope",
+      "label": "官方外形尺寸",
+      "value": {
+        "width": 311,
+        "height": 376,
+        "depth": 40
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "Wiki lists376x311x40; portrait axes interpreted."
+    },
+    {
+      "id": "battery",
+      "label": "电池容量",
+      "value": 5000,
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "单位 mAh；续航取决于实际工作负载。"
+    },
+    {
+      "id": "pins",
+      "label": "已查证的板载信号 / GPIO",
+      "value": {
+        "display": {
+          "cs": 10,
+          "secondCs": 2,
+          "dc": 11,
+          "rst": 38,
+          "busy": 13,
+          "enable": 12,
+          "mosi": 9,
+          "miso": 8,
+          "sck": 7
+        },
+        "sd": {
+          "cs": 14,
+          "detect": 15,
+          "enable": 16
+        },
+        "buttons": {
+          "key0": 3,
+          "key1": 4,
+          "key2": 5
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki",
+        "board-config",
+        "board-pins",
+        "factory-board-pins"
+      ],
+      "notes": "GPIO 是 ESP32 原生编号；XIAO D 编号已按官方 variant 映射。"
+    },
+    {
+      "id": "announcement-date",
+      "label": "官方发布公告日期",
+      "value": {
+        "date": "2026-02-05",
+        "precision": "day"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "launch-announcement"
+      ],
+      "notes": "用于本批优先级排序；公告日不等于每个地区的首发销售日，也不是 Wiki 最后更新日期。"
+    },
+    {
+      "id": "commercial-sku",
+      "label": "Exact commercial SKU",
+      "value": "100064156",
+      "basis": "official",
+      "sourceIds": [
+        "commercial-sku-spec"
+      ]
+    },
+    {
+      "id": "round05-derived-model-mechanical-review",
+      "label": "后续派生模型绑定及已验证机械子任务",
+      "value": {
+        "artifactRole": "locally-derived-preview-model-not-manufacturer-raw-CAD",
+        "modelUrl": "./assets/seeed-reterminal-e1004/model.json",
+        "geometryUrl": "./assets/seeed-reterminal-e1004/geometry.bin",
+        "modelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+        "geometrySha256": "a7cbcc88e84ea5019b951a7dcd5b5030a243b8be1a802f62b1c9386f02864259",
+        "modelPlanSha256": "c4e867dfa8f99670047180e5af3ecb2d93c7219342f016c8c3331b49b65c931a",
+        "sourceManifestSha256": "ab82f3f4b1383fb66d1129ee04122c43da338bc73868707c58a08cc7fe6cb90b",
+        "frozenModelEvidence": {
+          "planPath": "docs/platform/evidence/seeed-e1004-internal-tf-20261202/tf-change-plan.json",
+          "planSha256": "1cf31333155b8e957b20a92db1bf08b1e8870037b727bd7b2d38fc571db131e5"
+        },
+        "mechanicalReview": {
+          "scope": "Estimated E1004 case/service openings and observed8hole expansion socket; exactsame-part nativeTF only",
+          "labelCrosswalk": {
+            "stableModelAnchorId": "expansion-j3",
+            "stableCarrierId": "rear-expansion-j3",
+            "currentWikiLabel": "J2",
+            "V1_0SchematicLabel": "J3",
+            "samePhysicalEntity": true,
+            "schematicV1_0J2": "60PFPC version-scoped, not allJ2/connectors"
+          },
+          "TFsourcePart": "ST-TF-003J_1_1",
+          "TFsourceComponent": 323,
+          "TFNativeToEstimatedBoardMatrixRows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              70.9720406216906
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              -85.23287199999999
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              -17.74406491150284
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "TFbodyBoundsMm": [
+            [
+              41.0,
+              -54.525001525878906,
+              -15.6850004196167
+            ],
+            [
+              55.99958038330078,
+              -38.474998474121094,
+              -13.234999656677246
+            ]
+          ],
+          "TFobservedMouthMm": [
+            40.999999378309404,
+            -46.49999999999999,
+            -14.459999985664838
+          ],
+          "TFnormal": [
+            -1,
+            0,
+            0
+          ],
+          "serviceVisibility": {
+            "closedCoverClear": 0,
+            "actualRemovableCoverOffClear": 6,
+            "viewports": 6,
+            "requiresRealCoverAndFastenersRemoval": true
+          },
+          "positionReviewBoundMm": 5,
+          "nativeConnectorNotScaled": true,
+          "otherStickyPCBOrAssemblyTransferred": false,
+          "limitations": [
+            "FullE1004CADmissing, case/UNKNOWNboard/support/depth/aperture locations photoestimates",
+            "Bodyextremum is observationcentre, no preciselycalibratedlip/pin1/mating claim",
+            "Keep closedcover occlusion; notdefaultclosedvisible",
+            "NoTFguestbus/electric/firmware support added"
+          ],
+          "sourceIds": [
+            "round05-e1004-tf-video",
+            "round05-tf-same-part-cad",
+            "round05-e1004-schematic",
+            "round05-e1004-current-wiki"
+          ]
+        },
+        "wholeProductMechanicalComplete": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "round05-e1004-tf-video",
+        "round05-tf-same-part-cad",
+        "round05-e1004-schematic",
+        "round05-e1004-current-wiki"
+      ],
+      "method": "读取冻结厂家CAD/PCB/同SKU照片或视频及既有数字/实际WebGL报告；本条绑定精确after资产SHA，仅记录已通过的机械子任务。保持原raw assets/facts/sources/unknown/runtime不变，不把派生模型当厂家原文。",
+      "uncertainty": "E1004外壳、母座及UNKNOWN板/TF摆位仍为同SKU照片视频约束估算（±5mm）；只有同料号TF原生CAD几何未缩放。标签J2/J3为同一实体，不新增第二口。拆真实盖后才可观察TF，闭盖遮挡保留。"
+    },
+    {
+      "id": "e1004-t133a01-mat-seat-current-model-review-20261203",
+      "label": "E1004厂家AA、估算框口承载面与当前观察口绑定",
+      "value": {
+        "modelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+        "geometrySha256": "a7cbcc88e84ea5019b951a7dcd5b5030a243b8be1a802f62b1c9386f02864259",
+        "modelPlanSha256": "c3f5bf7387059531d9f0362646bc7e1e4df742d2c7c3d25d92d89d541b8fe0df",
+        "sourceManifestSha256": "9a1cb8c6390eb209d4380dbd014c1e3d735167a3d752f43fd6ba2670f54f9f04",
+        "buildCheckCompanionSha256": "a6945ae95d7237b9f1f2823786e472a2e46fefa17911993e2c7bb1bdb2275edf",
+        "sourceArtifacts": [
+          {
+            "file": "model.json",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/model.json",
+            "sha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+            "bytes": 29236,
+            "shared": false
+          },
+          {
+            "file": "reference-front.jpeg",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/reference-front.jpeg",
+            "sha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+            "bytes": 200032,
+            "shared": false
+          },
+          {
+            "file": "reference-overview.png",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/reference-overview.png",
+            "sha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+            "bytes": 3393457,
+            "shared": false
+          },
+          {
+            "file": "geometry.bin",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/geometry.bin",
+            "sha256": "a7cbcc88e84ea5019b951a7dcd5b5030a243b8be1a802f62b1c9386f02864259",
+            "bytes": 4932288,
+            "shared": false
+          },
+          {
+            "file": "SOURCE-RIGHTS.txt",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/SOURCE-RIGHTS.txt",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648,
+            "shared": false
+          },
+          {
+            "file": "model-plan.json",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/model-plan.json",
+            "sha256": "c3f5bf7387059531d9f0362646bc7e1e4df742d2c7c3d25d92d89d541b8fe0df",
+            "bytes": 26333,
+            "shared": false
+          },
+          {
+            "file": "source-manifest.json",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/source-manifest.json",
+            "sha256": "9a1cb8c6390eb209d4380dbd014c1e3d735167a3d752f43fd6ba2670f54f9f04",
+            "bytes": 6348,
+            "shared": false
+          },
+          {
+            "file": "t133a01.pdf",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/t133a01.pdf",
+            "sha256": "492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca",
+            "bytes": 8817470,
+            "shared": false
+          },
+          {
+            "file": "seeed-gxepd2-readme.md",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/seeed-gxepd2-readme.md",
+            "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+            "bytes": 39285,
+            "shared": false
+          },
+          {
+            "file": "build-check.json",
+            "ownerProductId": "seeed-reterminal-e1004",
+            "path": "web/platform/assets/seeed-reterminal-e1004/build-check.json",
+            "sha256": "a6945ae95d7237b9f1f2823786e472a2e46fefa17911993e2c7bb1bdb2275edf",
+            "bytes": 5892,
+            "shared": false
+          }
+        ],
+        "observablePorts": [
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "rear-usb-c-visual",
+            "positionMm": [
+              0,
+              0,
+              0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "existing-photo-estimated-mouth-parent-local",
+            "notes": "Origin of existing upright rear USB visual. Parent carries its 180-degree Y rotation, so local +Z points outward toward model -Z. No duplicate socket geometry.",
+            "modelSourceIds": [
+              "reference-front-jpeg",
+              "reference-overview-png",
+              "official-rtc-teardown"
+            ],
+            "sourceIds": [
+              "reference-front-jpeg",
+              "reference-overview-png",
+              "official-rtc-teardown"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "expansion-j3",
+            "type": "8-pin-header",
+            "parentPart": "rear-expansion-j3",
+            "positionMm": [
+              0,
+              0,
+              0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false,
+            "basis": "same-SKU-physical-J3-observation-photo-estimate",
+            "notes": "Origin of actual restored single J3 visual, with local+Z along outward model−Z. Actual helper supplies40 bore observation samples. Coordinates/housing depth are estimated; no duplicate socket, pin1 or connection certification. Wiki J2 and V1.0 SCH J3 identify this same physical header; stable ID retained, no second connector.",
+            "modelSourceIds": [
+              "reference-overview-png",
+              "official-rtc-teardown",
+              "official-e1004-schematic"
+            ],
+            "sourceIds": [
+              "reference-overview-png",
+              "official-rtc-teardown",
+              "round05-e1004-schematic"
+            ],
+            "readonly": true
+          },
+          {
+            "id": "micro-sd",
+            "type": "microSD",
+            "parentPart": "tf-socket-native-ST-TF-003J",
+            "positionMm": [
+              40.999999378309404,
+              -46.49999999999999,
+              -14.459999985664838
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false,
+            "basis": "same-part-CAD-body-mouth-extremum-registered-to-same-SKU-removal-video",
+            "notes": "Dedicated E1004 replacement video shows the card removed/inserted from photograph+X, outward model−X. Requires removing the actual electronics cover. The carrier is the restored exact ST-TF-003J native body; root coordinates use existingUNKNOWN board/photo registration (±5mm). Body extremum is not a calibrated contact/lip plane, pin1 or mating proof. Native CAD has no runtime bore focus samples; use actual center fallback, do not invent9 points.",
+            "modelSourceIds": [
+              "tf-native-cad",
+              "official-e1004-schematic",
+              "official-e1004-sd-replacement-video"
+            ],
+            "sourceIds": [
+              "round05-tf-same-part-cad",
+              "round05-e1004-schematic",
+              "round05-e1004-tf-video"
+            ],
+            "readonly": true
+          }
+        ],
+        "screenPresentation": {
+          "bodySizeMm": [
+            311,
+            376,
+            40
+          ],
+          "screen": {
+            "sizeMm": [
+              202.8,
+              270.4
+            ],
+            "positionMm": [
+              0,
+              6,
+              16.52
+            ],
+            "basis": "T133A01-manufacturer-AA-with-photo-estimated-front-mat-back-seat",
+            "sourceIds": [
+              "reference-front-jpeg",
+              "reference-overview-png",
+              "official-specification",
+              "e1004-panel-datasheet",
+              "e1004-official-panel-attribution"
+            ],
+            "notes": "Full1200x1600 AA202.8x270.4 from Seeed T133A01 drawing replaces rounded13.3-inch diagonal estimate202.692x270.256. CentreY6 and estimated mat/window remain from same-SKU overview reconstruction; photographs are not calibrated depth measurements. Plane follows panel nominal front16.5 plus.02 rendering bias, below mat front18.5. Actual internal pixel/glue depth unknown. Original estimated window202.692x270.256 is independent from physicalAA, so its nominal tiny edge crop and true oblique occlusion remain; do not resize physicalAA to force all rays clear."
+          },
+          "inspectionGroups": [
+            {
+              "id": "front-display",
+              "parts": [
+                "outer-frame",
+                "white-mat",
+                "display-backing",
+                "live-display"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                150
+              ],
+              "sourceIds": [
+                "reference-front-jpeg",
+                "reference-overview-png",
+                "official-specification"
+              ],
+              "notes": "Photo-estimated outer frame and mat carry the manufacturer-drawn nominal panel and AA rigidly. The panel front contacts the estimated mat back, rather than a screen floating at mat front. Real frame/window occlusion is retained; no measured whole-stack depth claim."
+            },
+            {
+              "id": "pcba",
+              "parts": [
+                "pcb-unknown",
+                "rear-usb-c-visual",
+                "rear-expansion-j3",
+                "tf-socket-native-ST-TF-003J"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                7
+              ],
+              "sourceIds": [
+                "official-rtc-teardown",
+                "official-e1004-schematic"
+              ],
+              "notes": "The estimated PCB and its upright USB-C receptacle retain their common seating geometry. The manufacturer video shows the access cover opening over the board. The restored TF socket is rigid with this same board carrier; cover removal is required for physical card access."
+            },
+            {
+              "id": "rear-housing",
+              "parts": [
+                "rear-panel"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -125
+              ],
+              "sourceIds": [
+                "reference-front-jpeg",
+                "reference-overview-png",
+                "official-specification",
+                "official-rtc-teardown"
+              ],
+              "notes": "The modeled rear panel travels with its electronics access cover and visible fastener heads."
+            },
+            {
+              "id": "access-cover",
+              "parts": [
+                "electronics-cover",
+                "rear-fastener-34-84",
+                "rear-fastener-120-84",
+                "rear-fastener-34--84",
+                "rear-fastener-120--84"
+              ],
+              "offsetMm": [
+                0,
+                0,
+                -65
+              ],
+              "sourceIds": [
+                "official-rtc-teardown",
+                "reference-overview-png"
+              ],
+              "notes": "Same-SKU video shows the screwed electronics access cover removable above the board. Declared inspection viewing offset only; fixed rear panel is a separate carrier, not falsely filled across the board opening."
+            }
+          ]
+        },
+        "sameSourceAssertions": {
+          "sourceReceipts": [
+            {
+              "modelSourceId": "reference-front-jpeg",
+              "knowledgeSourceId": "reference-front-jpeg",
+              "modelSourceRecordCanonicalSha256": "adae6e17adcd6401e71cb2389a0e9a78743f4b70fee063810228dbbe448c9484",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T06:53:55.284206Z",
+              "knowledgeFetchedAt": "2026-11-22T06:53:55.284206Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "reference-overview-png",
+              "knowledgeSourceId": "reference-overview-png",
+              "modelSourceRecordCanonicalSha256": "dc82ac3cb152571b86df4c26ede194cc8073f6963ab7bff93903188a0172c4ba",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T06:53:55.544786Z",
+              "knowledgeFetchedAt": "2026-11-22T06:53:55.544786Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "official-specification",
+              "knowledgeSourceId": "official-specification",
+              "modelSourceRecordCanonicalSha256": "d47843953f0366c4ed40f759cfa1af07e95305aa6f40367718774252eb2ab140",
+              "modelReceiptStatus": "linked",
+              "modelStatusFieldPresent": true
+            },
+            {
+              "modelSourceId": "official-rtc-teardown",
+              "knowledgeSourceId": "official-rtc-teardown",
+              "modelSourceRecordCanonicalSha256": "c0645b05b2478bd51ecc6abbde89c029646794d55ee47351c5722730a3d052a5",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-23T12:47:02.589424Z",
+              "knowledgeFetchedAt": "2026-12-01T17:10:43.193067Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "official-e1004-schematic",
+              "knowledgeSourceId": "round05-e1004-schematic",
+              "modelSourceRecordCanonicalSha256": "99ad84eb864e66f812f391f6c7e40c9ed8dfa68f7a3004a6a9f77a7da9292479",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-12-01T17:10:44.497863+00:00",
+              "knowledgeFetchedAt": "2026-12-01T17:10:44.497863Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "tf-native-cad",
+              "knowledgeSourceId": "round05-tf-same-part-cad",
+              "modelSourceRecordCanonicalSha256": "245caccbeffc660ea3ec3ebf04d8eb7941bb50ee8ee0760d418872e0ee65931c",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "knowledgeFetchedAt": "2026-11-22T06:52:19.828161Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "official-e1004-sd-replacement-video",
+              "knowledgeSourceId": "round05-e1004-tf-video",
+              "modelSourceRecordCanonicalSha256": "8a5fee5ed3156848660ca6f67b2582d7990f826b9f07a501e31b9f6ab11867a4",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": false,
+              "modelFetchedAt": "2026-12-01T17:28:47.748996+00:00",
+              "knowledgeFetchedAt": "2026-12-01T17:28:47.748996Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "official-e1004-current-wiki",
+              "knowledgeSourceId": "round05-e1004-current-wiki",
+              "modelSourceRecordCanonicalSha256": "bb10b09827860fc782cdb9b0da478f41543cd72ecb800a20d846e7c6c09bae2e",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": false,
+              "modelFetchedAt": "2026-12-01T17:29:28.526253+00:00",
+              "knowledgeFetchedAt": "2026-12-01T17:29:28.526253Z",
+              "sameDownloadEventClaimed": false
+            },
+            {
+              "modelSourceId": "e1004-panel-datasheet",
+              "knowledgeSourceId": "e1004-panel-datasheet",
+              "modelSourceRecordCanonicalSha256": "d0e09eec262513c70faa9b3d69a0fbc2ed1ab14a9c52f664050d1842c2e348c4",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-12-02T20:19:48.235415Z",
+              "knowledgeFetchedAt": "2026-12-02T20:19:48.235415Z",
+              "sameDownloadEventClaimed": true
+            },
+            {
+              "modelSourceId": "e1004-official-panel-attribution",
+              "knowledgeSourceId": "e1004-official-panel-attribution",
+              "modelSourceRecordCanonicalSha256": "a189eb2640d00317c52a1ccc549e2c3600e69028227c1109f9cdfcd91c85ef3b",
+              "modelReceiptStatus": "fetched",
+              "modelStatusFieldPresent": true,
+              "modelFetchedAt": "2026-12-01T18:25:48.761271Z",
+              "knowledgeFetchedAt": "2026-12-01T18:25:48.761271Z",
+              "sameDownloadEventClaimed": true
+            }
+          ],
+          "historicalFactIds": [
+            "processor",
+            "flash-memory",
+            "psram-memory",
+            "display",
+            "display-controller",
+            "product-envelope",
+            "battery",
+            "pins",
+            "announcement-date",
+            "commercial-sku",
+            "round05-derived-model-mechanical-review"
+          ],
+          "oldFetchedTimesUnchanged": true,
+          "sameContentDifferentReceiptTimesNotConflated": true,
+          "missingStatusInTwoOldModelReceiptsNotRewritten": true
+        },
+        "mechanicalReview": {
+          "AAmm": [
+            202.8,
+            270.4
+          ],
+          "nativeWindowIsAbsentPhotoEstimateUsed": true,
+          "retainedEstimatedMatWindowMm": [
+            202.692,
+            270.256
+          ],
+          "nominalPanelODmm": [
+            208.8,
+            284.7,
+            0.85
+          ],
+          "depthEstimate": {
+            "panelFrontNominalMm": 16.5,
+            "actualPanelFrontMeasured": false,
+            "unconditionalActualDepthRangeMm": null,
+            "depthBasis": "existing-photo-reconstruction-front-mat-back-contact-estimate",
+            "AAcenterYMm": 6,
+            "centerBasis": "existing-official-overview-photo-estimate-retained-not-calibrated-photogrammetry",
+            "opticalPixelSublayerMeasured": false,
+            "frontMatThicknessEstimateMm": 2,
+            "renderBiasMm": 0.02
+          },
+          "oldPaneAboveOwnBackingMm": 2.02,
+          "currentRenderBiasMm": 0.02,
+          "conditionalContactAreaMm2": 4666.62806032518,
+          "physicalWindowMetrologyClaimed": false,
+          "limits": [
+            "T133A01 source AA202.8x270.4 and OD208.8x284.7x.85 replace diagonal-derived AA and old estimated backing. PDF header versionA1 and mechanical titleT133A01-A2(2E6) are distinct original labels; family attribution does not certify exact shipped revision or internal sublayers.",
+            "Outer frame311x376x40, white mat/window, centreY6 and front16.5 seat remain photo reconstruction estimates, not manufacturer CAD or calibrated photogrammetry. Actual pixel, adhesive, cover/film arrangement and unconditional depth tolerance remain unknown. The.02mm render bias is not physical layer thickness.",
+            "Original white-mat aperture202.692x270.256 is an estimated physical opening independent from AA202.8x270.4. Nominal aperture crops.054mm each horizontal side and.072mm each vertical side before oblique parallax; retain real mask occlusion rather than changing AA or hiding the mat. No transparent cover is invented.",
+            "All native binary bytes and other modeled parts, controls, three observation anchors and service conditions remain unchanged. TF is blocked with its real access cover closed; physical service access requires removing that cover. Stable expansion-j3 remains the single8-hole entity also calledJ2 in the Wiki, not a second connector. No firmware or electrical permission added."
+          ],
+          "closedTF": [
+            0,
+            6
+          ],
+          "serviceTFOnlyRealCoverTranslated": [
+            6,
+            6
+          ],
+          "sourceLabelCrosswalk": "Stable expansion-j3 is the same8-hole physical entity calledJ2 in the Wiki andJ3 in V1.0 SCH; no extra port.",
+          "FPCOrientation": "Hidden actual FPC route unknown; lower11.3mm inactive envelope margin is a chosen assembly estimate."
+        },
+        "frozenModelEvidence": {
+          "commit": "c6b30707af588c6a50ed32675d8140dc685d33e8",
+          "planPath": "docs/platform/evidence/seeed-e1004-panel-20261203/change-plan.json",
+          "planSha256": "219c97f0130ae85e488e2d04492c3db47ac8b554df6698833aecf3587eca08de",
+          "publicManifestPath": "docs/platform/evidence/seeed-e1004-panel-20261203/public-evidence-manifest.json",
+          "publicManifestSha256": "34b9fcef5edfa5d10293bf45a461d61fdbce06905bc4b16ec6a4f0c5a3f086c3",
+          "numericPath": "docs/platform/evidence/seeed-e1004-panel-20261203/numeric-validation.json.gz",
+          "numericSha256": "b272851937c92a2a2346767d804e132f017deb29d473bf6b9b10b4ad0fef7437",
+          "browserPath": "docs/platform/evidence/seeed-e1004-panel-20261203/browser-validation.json.gz",
+          "browserSha256": "3b9bb366f43489c1a6be8ff52fcdb4a65b597efdb46d2bc0c1cc5d4e919193fc",
+          "runtimeSource": "<AIESP>/web",
+          "runtimeSourceHashes": {
+            "manufacturer-model.js": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+            "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+            "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+          },
+          "numericSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                202.692,
+                270.256
+              ],
+              "AApositionMm": [
+                0,
+                6,
+                18.52
+              ],
+              "normalFiniteRays": 72,
+              "normalFramebufferHits": 72,
+              "obliqueFiniteRays": 288,
+              "obliqueFramebufferHits": 288,
+              "obliqueRealFrameBlocked": 0,
+              "actualPanelBoundsMm": [
+                [
+                  -102.34600067138672,
+                  -130.1280059814453,
+                  14.5
+                ],
+                [
+                  102.34600067138672,
+                  142.1280059814453,
+                  16.5
+                ]
+              ],
+              "inputRegionRays": 0,
+              "inputRegionHits": 0,
+              "readonlyPorts": 3,
+              "finitePortFrames": 24,
+              "finitePortClear": 18
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                202.8,
+                270.4
+              ],
+              "AApositionMm": [
+                0,
+                6,
+                16.52
+              ],
+              "normalFiniteRays": 72,
+              "normalFramebufferHits": 72,
+              "obliqueFiniteRays": 288,
+              "obliqueFramebufferHits": 192,
+              "obliqueRealFrameBlocked": 96,
+              "actualPanelBoundsMm": [
+                [
+                  -104.4000015258789,
+                  -140.50000610351563,
+                  15.64999998807907
+                ],
+                [
+                  104.4000015258789,
+                  144.20000610351562,
+                  16.50000001192093
+                ]
+              ],
+              "inputRegionRays": 0,
+              "inputRegionHits": 0,
+              "readonlyPorts": 3,
+              "finitePortFrames": 24,
+              "finitePortClear": 18
+            }
+          ],
+          "browserSummary": [
+            {
+              "state": "before",
+              "after": false,
+              "AAmm": [
+                202.692,
+                270.256
+              ],
+              "AApositionMm": [
+                0,
+                6,
+                18.52
+              ],
+              "normalFiniteRays": 72,
+              "normalFramebufferHits": 72,
+              "obliqueFiniteRays": 288,
+              "obliqueFramebufferHits": 288,
+              "obliqueRealFrameBlocked": 0,
+              "actualPanelBoundsMm": [
+                [
+                  -102.34600067138672,
+                  -130.1280059814453,
+                  14.5
+                ],
+                [
+                  102.34600067138672,
+                  142.1280059814453,
+                  16.5
+                ]
+              ],
+              "inputRegionRays": 0,
+              "inputRegionHits": 0,
+              "readonlyPorts": 3,
+              "finitePortFrames": 0,
+              "finitePortClear": 0
+            },
+            {
+              "state": "after",
+              "after": true,
+              "AAmm": [
+                202.8,
+                270.4
+              ],
+              "AApositionMm": [
+                0,
+                6,
+                16.52
+              ],
+              "normalFiniteRays": 72,
+              "normalFramebufferHits": 72,
+              "obliqueFiniteRays": 288,
+              "obliqueFramebufferHits": 192,
+              "obliqueRealFrameBlocked": 96,
+              "actualPanelBoundsMm": [
+                [
+                  -104.4000015258789,
+                  -140.50000610351563,
+                  15.64999998807907
+                ],
+                [
+                  104.4000015258789,
+                  144.20000610351562,
+                  16.50000001192093
+                ]
+              ],
+              "inputRegionRays": 0,
+              "inputRegionHits": 0,
+              "readonlyPorts": 3,
+              "finitePortFrames": 0,
+              "finitePortClear": 0
+            }
+          ],
+          "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+          "bookkeepingQualificationPath": "docs/platform/evidence/seeed-e1004-panel-20261203/validation-plan-binding-qualification.json",
+          "bookkeepingQualificationSha256": "56b8fcf149cb2eef1f33784926ec30d5830f292c47aa8a4dfadf694e05c1e27e",
+          "captureBindingsPath": "docs/platform/evidence/seeed-e1004-panel-20261203/capture-bindings.json",
+          "captureBindingsSha256": "63f5a7c563b6471e9520d94349f967cf05e9fe2570a8ee282bd09bd40a7e6d1e",
+          "ownCaptureBindings": [
+            {
+              "mode": "front",
+              "originalCapturePath": "browser/front.png",
+              "originalCaptureSha256": "cbb341646df15e93ed4d660fa07314598134fe0f97b61a10f0a8af3e7d8ab143",
+              "bytes": 89926,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "side",
+              "originalCapturePath": "browser/side.png",
+              "originalCaptureSha256": "4ba5a9402da5c8d2eba0aedf83cc453e6c8daefda1836959987b15816fa99d35",
+              "bytes": 121640,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "oblique",
+              "originalCapturePath": "browser/oblique.png",
+              "originalCaptureSha256": "1d7a94af1a3bd7f7e0b320c99c3a684188289002f93c03ba2ce853531620e66e",
+              "bytes": 150935,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "top-edge",
+              "originalCapturePath": "browser/top-edge.png",
+              "originalCaptureSha256": "0780e9e863b83a30c43166d6fadedc589d41a26f8944f402bb32d09d0e85eb8f",
+              "bytes": 80192,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "left-edge",
+              "originalCapturePath": "browser/left-edge.png",
+              "originalCaptureSha256": "f17b1c24683c6bcaf6675fb01da016bd2c9b8931cea0ba7d2a02cb9854b161f7",
+              "bytes": 76589,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "right-edge",
+              "originalCapturePath": "browser/right-edge.png",
+              "originalCaptureSha256": "7d31127fbd1af66dfc84cf70133bd0bacd5c6642cd80b05648f8cbf03762fff1",
+              "bytes": 76616,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "bottom-edge",
+              "originalCapturePath": "browser/bottom-edge.png",
+              "originalCaptureSha256": "09f5dc3603274b334ef2726db6ef7052c6a20e40af4b07a9328e0cf15c5e897f",
+              "bytes": 79645,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            },
+            {
+              "mode": "expanded",
+              "originalCapturePath": "browser/expanded.png",
+              "originalCaptureSha256": "bc185dbbed546d400a02e507949823b7bc4107d898f7f1f865969fb912d53fd5",
+              "bytes": 158005,
+              "observedTitle": "seeed-reterminal-e1004 nominal color panel review",
+              "beforeModelSha256": "2326baa33ddc02c370de21f0d53a7d1c749eb7d2cd9eb7c374dbd45f601dfd59",
+              "afterModelSha256": "1cd1bd2c2a68a5a2b5a17042678e377990defc487062cad1bc84cf67ff00fe06",
+              "executedPlanSha256": "41328be08173516ef69f90c0783e8565c3984a517ae6d2601a52bfbcaf172039",
+              "actuallyViewed": true,
+              "notes": "Synthetic1200x1600 texture, direct actual model runtime; no guest, no UI scene execution."
+            }
+          ],
+          "sourceQualificationPath": "docs/platform/evidence/seeed-e1004-panel-20261203/source-qualification.json",
+          "sourceQualificationSha256": "15942098f5f96d1dc29897d7100cedc97e4f812d0f3ec9258ed50f84e9f44076",
+          "browserWasNotRerunForKnowledge": true,
+          "syntheticFrameOnly": true,
+          "browserFinitePortSearchClaimed": false
+        },
+        "photoSeatIsEstimate": true,
+        "unconditionalActualDepthRangeMm": null,
+        "hiddenFPCOrientationKnown": false,
+        "closedTFVisible": false,
+        "serviceTFRequiresActualCoverRemoval": true,
+        "visibleSourceBoundedDisplayReviewComplete": true,
+        "wholeProductMechanicalComplete": false,
+        "exactShippingPanelPNProven": false,
+        "actualPixelDepthMeasured": false,
+        "firmwareSupportAdded": false
+      },
+      "basis": "official",
+      "sourceIds": [
+        "reference-front-jpeg",
+        "reference-overview-png",
+        "official-specification",
+        "official-rtc-teardown",
+        "round05-e1004-schematic",
+        "round05-tf-same-part-cad",
+        "round05-e1004-tf-video",
+        "round05-e1004-current-wiki",
+        "e1004-panel-datasheet",
+        "e1004-official-panel-attribution"
+      ],
+      "method": "Seeed固定SDK映射T133A01，官方图纸AA202.8×270.4及OD208.8×284.7×.85；替换旧对角推算尺寸和背板。AA贴近照片重建承载面16.5+.02渲染偏置，原白mat/窗口和所有其他零件、原binary及3只读口保留。实际8图、72正向与96斜角真实mat挡、USB/J3各6/6及TF闭盖0/6/真盖移开6/6见固定c6证据；知识不重跑浏览器。新增当前事实绑定supersede旧派生事实的模型版本指向，原11事实/来源/UTC全文仍为历史前缀，不擦除旧IO事实。",
+      "uncertainty": "16.5座深、中心Y6及mat/窗口均照片估算，无条件实际深度范围、胶/像素层及隐FPC朝向UNKNOWN。名义小于1像素的窗口总裁边不是实测窗口精度；FPC下侧是选定包络方向，不认证出货装配。PDF页眉A1/图纸A2原文保留；不认证精确shipping修订、全层堆、插合或固件。RTC同SHA原model旧Nov23与实际Dec01归档分别保留，不把同内容称同次下载。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-wiki",
+      "title": "Seeed Studio 官方设备文档",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "fetchedAt": "2026-11-22T06:54:11Z",
+      "sha256": "e66f02db81912c59e0c50897c7d94a5c5ac8785c87f312cd0e407f6c7e9c4375",
+      "bytes": 96529,
+      "mediaType": "text/html",
+      "archiveName": "9f019317d60fdce2.html"
+    },
+    {
+      "id": "official-product",
+      "title": "Seeed Studio 精确商品入口",
+      "url": "https://www.seeedstudio.com/reTerminal-E1004-p-6692.html",
+      "kind": "official-product-page",
+      "status": "failed",
+      "attemptedAt": "2026-11-22T07:00:26Z",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "launch-announcement",
+      "title": "官方发布公告（不是网页更新日期）",
+      "url": "https://www.seeedstudio.com/blog/2026/02/05/more-decor-than-device-reterminal-e1004-an-epaper-photo-frame/",
+      "kind": "official-announcement",
+      "status": "fetched",
+      "resolvedUrl": "https://www.seeedstudio.com/blog/2026/02/05/more-decor-than-device-reterminal-e1004-an-epaper-photo-frame/",
+      "fetchedAt": "2026-11-22T07:00:23Z",
+      "sha256": "ca96eea91240b917ad04beaa6e969212c3a982531b740b8135b2d8acc1babccb",
+      "bytes": 213831,
+      "mediaType": "text/html",
+      "archiveName": "d95512679b19fee4.html"
+    },
+    {
+      "id": "board-config",
+      "title": "Seeed_GFX2 固定提交电子纸板配置",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/reTerminal_ePaper_Board_Configs.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/configs/reTerminal_ePaper_Board_Configs.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "d7f1452eb1e0726da2331789e98a9556200a4755a5a010d378251ceb445c4c59",
+      "bytes": 4670,
+      "mediaType": "text/plain",
+      "archiveName": "29ec33851d04d71f.txt"
+    },
+    {
+      "id": "board-pins",
+      "title": "Seeed_GFX2 固定提交 GPIO 与供电定义",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/reTerminal_ePaper_Boards.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/board/boards/reTerminal_ePaper_Boards.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "3c93f4fcf2a82979dab2996bbb6667b3ca8ff055b36d4c16867155932109e7b9",
+      "bytes": 1850,
+      "mediaType": "text/plain",
+      "archiveName": "15e039813e3dc814.txt"
+    },
+    {
+      "id": "factory-board-pins",
+      "title": "官方 SenseCraft HMI 精确板型 GPIO",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/examples/official/SenseCraft_HMI/src/boards/reterminal_e1004/config.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/examples/official/SenseCraft_HMI/src/boards/reterminal_e1004/config.h",
+      "fetchedAt": "2026-11-22T07:00:10Z",
+      "sha256": "aca843627da9f21e963fdcfb904a40e65282e905ee4a7da988c70c39b4734405",
+      "bytes": 3413,
+      "mediaType": "text/plain",
+      "archiveName": "7ebefbc4d1d8b87d.txt"
+    },
+    {
+      "id": "button-actions",
+      "title": "官方 Key0/1/2 刷新与翻页语义",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/examples/official/SenseCraft_HMI/src/APP/app_input.cpp",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/examples/official/SenseCraft_HMI/src/APP/app_input.cpp",
+      "fetchedAt": "2026-11-22T07:00:10Z",
+      "sha256": "6338516a85c4810e5e0720ab10fbeb5d34a94cafcc61256eca8f2083dbc17775",
+      "bytes": 6352,
+      "mediaType": "text/plain",
+      "archiveName": "09925edd580b6385.txt"
+    },
+    {
+      "id": "panel-config",
+      "title": "Seeed_GFX2 固定提交屏幕控制器与几何",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/Seeed_GFX2/556df7cb0b4a097d9b81026a26fd5511f9c934d6/src/panel/configs/Seeed_Panel_Configs.h",
+      "fetchedAt": "2026-11-22T07:00:15Z",
+      "sha256": "d161ff28e31499b730f9a5ea64d42aea5f16330f3315bf216a48b926f6b74050",
+      "bytes": 21298,
+      "mediaType": "text/plain",
+      "archiveName": "50ce12cf9fb7d65a.txt"
+    },
+    {
+      "id": "factory-source-1",
+      "title": "官方设备指南",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "fetchedAt": "2026-11-22T06:54:11Z",
+      "sha256": "e66f02db81912c59e0c50897c7d94a5c5ac8785c87f312cd0e407f6c7e9c4375",
+      "bytes": 96529,
+      "mediaType": "text/html",
+      "archiveName": "9f019317d60fdce2.html"
+    },
+    {
+      "id": "factory-source-2",
+      "title": "官方生产固件分类与目标",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/web/js/firmwares.js",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/OSHW-reTerminal-Series-E-D/8e03627d41f63b4133e606cb25c5c81b9d251494/web/js/firmwares.js",
+      "fetchedAt": "2026-11-22T07:00:10Z",
+      "sha256": "c05d4972906a33a178943adb4c98e32ef2fe36982ad245a4fe371a176370a676",
+      "bytes": 115584,
+      "mediaType": "text/plain",
+      "archiveName": "2c6905bc5d415c7d.txt"
+    },
+    {
+      "id": "factory-source-3",
+      "title": "官方分段清单",
+      "url": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/manifest.json",
+      "kind": "official-firmware-source",
+      "status": "fetched",
+      "resolvedUrl": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/manifest.json",
+      "fetchedAt": "2026-11-22T07:04:10Z",
+      "sha256": "24a621cf7625a143f4f6d44f37a88173579ae6cfb1063d7d0c59d4733e8deef6",
+      "bytes": 693,
+      "mediaType": "application/json",
+      "archiveName": "eba8e32e459a7e15.json"
+    },
+    {
+      "id": "factory-segment-1",
+      "title": "已校验的官方固件分段 1",
+      "url": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/SenseCraft_HMI_E1004.ino.bootloader.bin?sha256=b0c79256d59079a4",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/SenseCraft_HMI_E1004.ino.bootloader.bin?sha256=b0c79256d59079a4",
+      "fetchedAt": "2026-11-22T07:05:15Z",
+      "sha256": "b0c79256d59079a42e8728b134b2c70c088631258ef17b288e9e0f8b80f86e09",
+      "bytes": 15104,
+      "mediaType": "application/octet-stream",
+      "archiveName": "15db896bdff6c847.txt"
+    },
+    {
+      "id": "factory-segment-2",
+      "title": "已校验的官方固件分段 2",
+      "url": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/SenseCraft_HMI_E1004.ino.partitions.bin?sha256=43f004707ad238b6",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/SenseCraft_HMI_E1004.ino.partitions.bin?sha256=43f004707ad238b6",
+      "fetchedAt": "2026-11-22T07:05:15Z",
+      "sha256": "43f004707ad238b67531a5128cef3c3738f9362ba3ebc3bde163329c539ffd93",
+      "bytes": 3072,
+      "mediaType": "application/octet-stream",
+      "archiveName": "7e3093bd559f2219.txt"
+    },
+    {
+      "id": "factory-segment-3",
+      "title": "已校验的官方固件分段 3",
+      "url": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/boot_app0.bin?sha256=f94c5d786a7a8fab",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/boot_app0.bin?sha256=f94c5d786a7a8fab",
+      "fetchedAt": "2026-11-22T07:05:15Z",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+      "bytes": 8192,
+      "mediaType": "application/octet-stream",
+      "archiveName": "21bbd27620606a03.txt"
+    },
+    {
+      "id": "factory-segment-4",
+      "title": "已校验的官方固件分段 4",
+      "url": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/SenseCraft_HMI_E1004.ino.bin?sha256=817c278efb5801a2",
+      "kind": "official-firmware-image",
+      "status": "fetched",
+      "resolvedUrl": "https://seeed-projects.github.io/OSHW-reTerminal-Series-E-D/firmware/SenseCraft_HMI_E1004/1.1.5/SenseCraft_HMI_E1004.ino.bin?sha256=817c278efb5801a2",
+      "fetchedAt": "2026-11-22T07:05:19Z",
+      "sha256": "817c278efb5801a22e2b903e4377ed53bb5ab608f4a7d32abd02b6ac6e95ff12",
+      "bytes": 2837056,
+      "mediaType": "application/octet-stream",
+      "archiveName": "b1b8815ce314e1e2.txt"
+    },
+    {
+      "id": "uiflow1-guide",
+      "title": "M5Stack UIFlow1 官方设备入口",
+      "url": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.m5stack.com/en/uiflow/uiflow_web",
+      "fetchedAt": "2026-11-22T07:05:10Z",
+      "sha256": "813a40fedd984c50e71f2039c033453be3ffd2d71514ba257a6dbccf6d6950ae",
+      "bytes": 267692,
+      "mediaType": "text/html",
+      "archiveName": "46a04534dcc20b0a.html"
+    },
+    {
+      "id": "uiflow2-source",
+      "title": "UIFlow2 固定提交官方项目说明",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/README.md",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "1c10ad4b5d86789a4eb5e8c87b7c499ac670fbfdcbfcc17dae736ea69a2ed4a9",
+      "bytes": 3777,
+      "mediaType": "text/plain",
+      "archiveName": "c70f132f0306edb1.txt"
+    },
+    {
+      "id": "uiflow2-xiao-board",
+      "title": "UIFlow2 基础 XIAO ESP32-S3 目标（不是整机屏幕适配）",
+      "url": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "kind": "official-source-code",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/m5stack/uiflow-micropython/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6/third-party/boards/SEEED_STUDIO_XIAO_ESP32S3/board.json",
+      "fetchedAt": "2026-11-22T07:02:58Z",
+      "sha256": "68d76df90144f2f5d86b13b19a177723472ac52be5d8c279757edb9bb732b183",
+      "bytes": 336,
+      "mediaType": "text/plain",
+      "archiveName": "2f8b229988ce9bcc.json"
+    },
+    {
+      "id": "xiaozhi-board-inventory",
+      "title": "小智固定提交板型目录（逐型号调查范围）",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards",
+      "kind": "upstream-source-code",
+      "status": "linked"
+    },
+    {
+      "id": "commercial-sku-spec",
+      "title": "Official exact commercial SKU datasheet",
+      "url": "https://files.seeedstudio.com/Bazaar/product_pdf/100064156.pdf",
+      "kind": "official-documentation",
+      "status": "fetched",
+      "resolvedUrl": "https://files.seeedstudio.com/Bazaar/product_pdf/100064156.pdf",
+      "fetchedAt": "2026-11-22T09:07:26Z",
+      "sha256": "f21f66b80c338e3086bdeed5f1a6ed44de5b2c61ad36dcdfe3369a746c501f9f",
+      "bytes": 1052195,
+      "mediaType": "application/pdf",
+      "archiveName": "scope-49ba9a043164795c.pdf"
+    },
+    {
+      "id": "round05-e1004-tf-video",
+      "title": "E1004实际拆盖换TF官方视频",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/214.mp4",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:28:47.748996Z",
+      "sha256": "d4eb5e6faa8d932fd91a33ee7d04adf574ff57ec149cda9dc9f1ad0530ecbb26",
+      "bytes": 15069537,
+      "mediaType": "video/mp4",
+      "archiveName": "round05-e1004-tf-video-d4eb5e6faa8d.mp4",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-tf-same-part-cad",
+      "title": "仅转用同料号ST-TF-003J厂家原生零件",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:19.828161Z",
+      "sha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+      "bytes": 27407586,
+      "mediaType": "application/octet-stream",
+      "archiveName": "round05-tf-same-part-cad-19d0d37e4771.stp",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-e1004-schematic",
+      "title": "E1004V1.0厂家原理图实体料号及标签",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:10:44.497863Z",
+      "sha256": "a3e2666b18fb10cc61fd0e05d2bc1d0870ec56bfc928ff192db78f1aa9e5d104",
+      "bytes": 2420878,
+      "mediaType": "application/pdf",
+      "archiveName": "round05-e1004-schematic-a3e2666b18fb.pdf",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "round05-e1004-current-wiki",
+      "title": "E1004Wiki扩展母座J2命名的实际收据",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "resolvedUrl": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:29:28.526253Z",
+      "sha256": "e2b7ad994649bbba72dfd68b33ec8dec08ab30f8a748c0443c8570ea5c09023b",
+      "bytes": 96529,
+      "mediaType": "text/html; charset=utf-8",
+      "archiveName": "round05-e1004-current-wiki-e2b7ad994649.html",
+      "notes": "继承实际取得收据，UTC精度保留。archiveName是本次已创建并逐字校验的本地只读原文别名，不冒充服务器下载文件名；未重新编造抓取时间。派生产物SHA仅位于独立fact.value。"
+    },
+    {
+      "id": "reference-front-jpeg",
+      "title": "E1004 retained source receipt: reference-front-jpeg",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:53:55.284206Z",
+      "sha256": "aaa9bbefd17ccfe74bd86684f4048f11c8118d5084daaefd385d6d3338b4398a",
+      "bytes": 200032,
+      "archiveName": "seeed-reterminal-e1004-reference-front-jpeg-aaa9bbefd17c.jpeg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg",
+      "mediaType": "image/jpeg",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "reference-overview-png",
+      "title": "E1004 retained source receipt: reference-overview-png",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+      "kind": "product-photo",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:53:55.544786Z",
+      "sha256": "095a99c2468816a13f32cc0f8946d8dd68bcba8e2ca7eb8b26e469655b58aa8b",
+      "bytes": 3393457,
+      "archiveName": "seeed-reterminal-e1004-reference-overview-png-095a99c24688.png",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png",
+      "mediaType": "image/png",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "official-specification",
+      "title": "E1004 retained source receipt: official-specification",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/",
+      "kind": "manufacturer-specification",
+      "status": "linked",
+      "notes": "Explicit model linked-source record retained; no new fetched receipt invented."
+    },
+    {
+      "id": "official-rtc-teardown",
+      "title": "E1004 retained source receipt: official-rtc-teardown",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+      "kind": "manufacturer-assembly-video",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:10:43.193067Z",
+      "sha256": "0b76129a40e269b4cbcbce328d277b33df02f1bb11ea63630d038a081bab83e1",
+      "bytes": 48404612,
+      "archiveName": "seeed-reterminal-e1004-official-rtc-teardown-0b76129a40e2.mp4",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/rtc_1004.mp4",
+      "mediaType": "video/mp4",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "e1004-panel-datasheet",
+      "title": "E1004 retained source receipt: e1004-panel-datasheet",
+      "url": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+      "kind": "manufacturer-panel-datasheet",
+      "status": "fetched",
+      "fetchedAt": "2026-12-02T20:19:48.235415Z",
+      "sha256": "492065cca324fe4c9906429b937f9e285162b3ff117ac2c7f700f1efe81bb9ca",
+      "bytes": 8817470,
+      "archiveName": "seeed-reterminal-e1004-e1004-panel-datasheet-492065cca324.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/Other_Display/1330-E6-epaper/13.3_E6_eInk_Display_module_Datasheet.pdf",
+      "mediaType": "application/pdf",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    },
+    {
+      "id": "e1004-official-panel-attribution",
+      "title": "E1004 retained source receipt: e1004-official-panel-attribution",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "kind": "manufacturer-source-code",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T18:25:48.761271Z",
+      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+      "bytes": 39285,
+      "archiveName": "seeed-reterminal-e1004-e1004-official-panel-attribution-6bc9c8a5f22e.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Projects/Seeed_GxEPD2/1100ea37c16b910fd79152f4250c13d802b9c20b/README.md",
+      "mediaType": "text/plain; charset=utf-8",
+      "notes": "Same-byte alias of a fixed actual source acquisition, no new HTTP. Old model receipt acquisition may differ; do not conflate events."
+    }
+  ],
+  "assets": [],
+  "unknowns": [
+    {
+      "id": "hardware-revision",
+      "label": "用户实物的 PCB / 生产版次",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "不将当前官方文档版次当作用户实物的版次。"
+    },
+    {
+      "id": "uiflow1",
+      "label": "此精确整机的官方 UIFlow1 适配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow1-guide"
+      ],
+      "notes": "已检查 UIFlow1 官方设备入口和 Seeed 官方设备文档；未定位此精确整机目标。不是断言上游永不支持。"
+    },
+    {
+      "id": "uiflow2",
+      "label": "此精确整机的官方 UIFlow2 适配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "uiflow2-source",
+        "uiflow2-xiao-board"
+      ],
+      "notes": "固定 UIFlow2 提交中有基础 XIAO ESP32-S3 目标；未找到本机屏幕、引脚和容量的完整整机适配，不能继承基础板兼容性。"
+    },
+    {
+      "id": "xiaozhi",
+      "label": "此精确整机的小智固件映射",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "xiaozhi-board-inventory"
+      ],
+      "notes": "已检查固定小智板型目录及本机官方文档；未确认此精确屏幕整机目标，不借用同 MCU 的其它板型。"
+    },
+    {
+      "id": "complete-runtime",
+      "label": "完整模拟与实机兼容性",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-wiki"
+      ],
+      "notes": "产品目录中的 partial / unavailable 描述当前板级实现。来源、模型与镜像校验不等于完整执行验证。"
+    }
+  ],
+  "collectionNotes": [
+    "按官方公告日期优先近期带屏设备；未知日期排在已查证公告之后。",
+    "所有 fetched 记录来自实际 HTTP 原文，含最终 URL、UTC、字节数和 SHA-256；linked / failed 不伪造下载收据。",
+    "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
+    "模型加载器 type 为 manufacturer-cad；实际模型依据为 photo-dimension，细节与误差见模型 provenance。",
+    "板级显示与输入路径为部分实现；联网、音频、传感器、电源管理和全部存储功能尚未完整验证。",
+    "未定位官方 3D CAD；当前外观模型依据官方照片与公布尺寸重建，内部结构不作制造精度承诺。",
+    "补入独立fact round05-derived-model-mechanical-review，仅记录冻结模型SHA和明确子任务范围；原raw资产、旧事实/来源/未知与运行状态完整保留，非整机机械或固件完成。",
+    "追加c6当前模型有界屏壳/只读口事实；原模型版次事实保留历史，所有raw assets/facts/sourceUTC/runtime/unknown原样。深度/FPC未知、闭盖TF遮挡和实际拆盖服务条件保留。"
+  ]
+}
