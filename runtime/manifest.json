@@ -184,12 +184,12 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/build-check.json",
-      "sha256": "c778d24029c887cf1254f1e97341f0cc9fc517f7c6acecb33dfa9cb8bae08082",
-      "bytes": 28197,
+      "sha256": "7357af8dd00a8a6c72acbb2758209f143dda9c6d18ddcfc762048f1f50e270e9",
+      "bytes": 38032,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/c7/c778d24029c887cf1254f1e97341f0cc9fc517f7c6acecb33dfa9cb8bae08082.json"
+        "path": "objects/73/7357af8dd00a8a6c72acbb2758209f143dda9c6d18ddcfc762048f1f50e270e9.json"
       },
       "migrationSource": {
         "sha256": "8b1b644d6372079423e28e2727bff8b6b43f177a452af885cc57ef7bddce27b7",
@@ -208,17 +208,27 @@
           "finalPayloadSha256": "c778d24029c887cf1254f1e97341f0cc9fc517f7c6acecb33dfa9cb8bae08082",
           "historicalStages": "role-stage-order.json in frozen402",
           "newFetchOrRuntimeCertification": false
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/geometry.bin",
-      "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
-      "bytes": 10026000,
+      "sha256": "0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201",
+      "bytes": 13722624,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/f3/f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec.bin"
+        "path": "objects/0b/0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201.bin"
       },
       "migrationSource": {
         "sha256": "d01b7c8ed2d9ddea83a048edd74dccae67f10a571169f18c1e7d3ef264d12436",
@@ -237,17 +247,27 @@
           "finalPayloadSha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
           "historicalStages": "role-stage-order.json in frozen402",
           "newFetchOrRuntimeCertification": false
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/model.json",
-      "sha256": "1689fb21025fea4cc85ba93aee9b7aa3d909b0651aabeaaa885d9c9fb9481912",
-      "bytes": 66166,
+      "sha256": "c1fa86acae38c76d8f53a38e6aa2d3b8320079a9d83fb231aa5c7191924184ee",
+      "bytes": 113061,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/16/1689fb21025fea4cc85ba93aee9b7aa3d909b0651aabeaaa885d9c9fb9481912.json"
+        "path": "objects/c1/c1fa86acae38c76d8f53a38e6aa2d3b8320079a9d83fb231aa5c7191924184ee.json"
       },
       "migrationSource": {
         "sha256": "b0897e844a96d1b8c52a0fe804a34f4ba51870419b9cafd5e74210673110acf3",
@@ -271,6 +291,16 @@
           ],
           "finalPayloadSha256": "1689fb21025fea4cc85ba93aee9b7aa3d909b0651aabeaaa885d9c9fb9481912",
           "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
           "newFetchOrRuntimeCertification": false
         }
       ]
@@ -317,12 +347,12 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/source-manifest.json",
-      "sha256": "3460400cbaabccdb341f29ec561a9caf582d5c2b8e6cf2dc84a14f1e1f75b3ce",
-      "bytes": 7201,
+      "sha256": "279a68848038bbc322b954b701dc6edb4924233e017dbff82cecf76b56d643a0",
+      "bytes": 9382,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/34/3460400cbaabccdb341f29ec561a9caf582d5c2b8e6cf2dc84a14f1e1f75b3ce.json"
+        "path": "objects/27/279a68848038bbc322b954b701dc6edb4924233e017dbff82cecf76b56d643a0.json"
       },
       "migrationSource": {
         "sha256": "84667986593213c82b8f8767046d1b18ae2f2b1730d83cdd3cff4342ad4361ca",
@@ -340,6 +370,16 @@
           ],
           "finalPayloadSha256": "3460400cbaabccdb341f29ec561a9caf582d5c2b8e6cf2dc84a14f1e1f75b3ce",
           "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
           "newFetchOrRuntimeCertification": false
         }
       ]
@@ -3101,22 +3141,39 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/build-check.json",
-      "sha256": "b549563898d563ab5b56ce118c14ace99f7858af287a3ac8dd3b26d093a32023",
-      "bytes": 44194,
+      "sha256": "97ac2b437d4d1551b6f0497319e67774165ca53e6a8dbe6d7a94c6d09c49b213",
+      "bytes": 50120,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "models/seeed-xiao-epaper-ee04-p0154-mono/build-check.json"
-      }
+        "path": "objects/97/97ac2b437d4d1551b6f0497319e67774165ca53e6a8dbe6d7a94c6d09c49b213.json"
+      },
+      "migrationSource": {
+        "sha256": "b549563898d563ab5b56ce118c14ace99f7858af287a3ac8dd3b26d093a32023",
+        "bytes": 44194,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee04-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/geometry.bin",
-      "sha256": "c64e62cabf96fa9dd8a50bdab52355105f39aa9dc797ecc4a43934660021f9f0",
-      "bytes": 6224256,
+      "sha256": "54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408",
+      "bytes": 6247872,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/c6/c64e62cabf96fa9dd8a50bdab52355105f39aa9dc797ecc4a43934660021f9f0.bin"
+        "path": "objects/54/54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408.bin"
       },
       "migrationSource": {
         "sha256": "59ee4bb9919158cd8e204769ef281e85c38a104e83f5a1367fbb9372c57ab0d8",
@@ -3135,17 +3192,27 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee04-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/model.json",
-      "sha256": "f9498aa8b3e33886308c05e2957f1049132c43dacb47dc7b1da4d6cce072988d",
-      "bytes": 244472,
+      "sha256": "d8e74422049e9b4376b10ee7e6ec9761744f49f64d387e9b71cd8f9e37ea4426",
+      "bytes": 256045,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "models/seeed-xiao-epaper-ee04-p0154-mono/model.json"
+        "path": "objects/d8/d8e74422049e9b4376b10ee7e6ec9761744f49f64d387e9b71cd8f9e37ea4426.json"
       },
       "migrationSource": {
         "sha256": "b34083638616fb67057f5957760ae8a00b6a491c01dd22b1c65121ed89179eeb",
@@ -3164,6 +3231,16 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee04-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -4675,22 +4752,39 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/build-check.json",
-      "sha256": "51a9ed021cb2ebe9dc6662ce60f3449410dbc7c840acadf588c638e704e886f1",
-      "bytes": 24954,
+      "sha256": "63d6cd1ed209641aedb05cb775980edc49f1c224bdd00c4e6f97ca89b0d13447",
+      "bytes": 29136,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "models/seeed-xiao-epaper-ee05-p0154-mono/build-check.json"
-      }
+        "path": "objects/63/63d6cd1ed209641aedb05cb775980edc49f1c224bdd00c4e6f97ca89b0d13447.json"
+      },
+      "migrationSource": {
+        "sha256": "51a9ed021cb2ebe9dc6662ce60f3449410dbc7c840acadf588c638e704e886f1",
+        "bytes": 24954,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee05-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/geometry.bin",
-      "sha256": "5b70ca4f07ac520d13f6fdbd0a1483da0539254c618708e1b3f944d43a4eac59",
-      "bytes": 6559344,
+      "sha256": "85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8",
+      "bytes": 6582960,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/5b/5b70ca4f07ac520d13f6fdbd0a1483da0539254c618708e1b3f944d43a4eac59.bin"
+        "path": "objects/85/85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8.bin"
       },
       "migrationSource": {
         "sha256": "8c148d6f916296b0aa282729bfb85579a9771c8d86886a4cfbdee786940f80b1",
@@ -4720,17 +4814,27 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee05-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/model.json",
-      "sha256": "4427ab92d422e6e9f9893ed4c2373074b3b9710faff3003b26fcfcd958609325",
-      "bytes": 186794,
+      "sha256": "f5e3dd5b6a1786b95a83473f60880c80b10464ec80ae59692217d2485c7ec895",
+      "bytes": 198396,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "models/seeed-xiao-epaper-ee05-p0154-mono/model.json"
+        "path": "objects/f5/f5e3dd5b6a1786b95a83473f60880c80b10464ec80ae59692217d2485c7ec895.json"
       },
       "migrationSource": {
         "sha256": "04d620dda87c5ddffc33d959e278a98df3678687a0f6714974d17548bc3f4513",
@@ -4760,6 +4864,16 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee05-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -7166,12 +7280,12 @@
     },
     {
       "path": "web/platform/knowledge/seeed-reterminal-d1001.json",
-      "sha256": "4f4be6e37184ff0753bba6a9855f976273f517049efd92465b594ea75a2bdecf",
-      "bytes": 497869,
+      "sha256": "6e3a88ea99f70fd9e98f8a2e868b8be94137ec973fb48d7cef90c2d0c0cbc9c4",
+      "bytes": 876160,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/4f/4f4be6e37184ff0753bba6a9855f976273f517049efd92465b594ea75a2bdecf.json"
+        "path": "objects/6e/6e3a88ea99f70fd9e98f8a2e868b8be94137ec973fb48d7cef90c2d0c0cbc9c4.json"
       },
       "migrationSource": {
         "sha256": "8fbac71fe6bd706f06d6ba18177de0ccab9bbd0f5d9a21d78a2a5b74edc1f271",
@@ -7189,6 +7303,16 @@
           ],
           "finalPayloadSha256": "4f4be6e37184ff0753bba6a9855f976273f517049efd92465b594ea75a2bdecf",
           "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
           "newFetchOrRuntimeCertification": false
         }
       ]
@@ -7706,12 +7830,12 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee04-p0154-mono.json",
-      "sha256": "92f477d79fdaea83b0f45abd4428e257539faa46d73dd1d993721b8841512903",
-      "bytes": 222048,
+      "sha256": "c765ca69e51a715b2b310ac0872f441c876e7e947ddd4d3bfcfa79e8ad628517",
+      "bytes": 352531,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "knowledge/seeed-xiao-epaper-ee04-p0154-mono.json"
+        "path": "objects/c7/c765ca69e51a715b2b310ac0872f441c876e7e947ddd4d3bfcfa79e8ad628517.json"
       },
       "migrationSource": {
         "sha256": "80144935ffd56b068b01f5e7879964b81f9129fdd89789d3499545e05ef8b46e",
@@ -7724,6 +7848,16 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee04-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -8005,12 +8139,12 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee05-p0154-mono.json",
-      "sha256": "34f6f71152b85ef764ce0264287990161feeb3e7541ebb92192752b651293c42",
-      "bytes": 168252,
+      "sha256": "05f6cb174d2b9a0657716f80095064eb223f90cd82bf4abc930aed83834a1a0b",
+      "bytes": 324251,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "knowledge/seeed-xiao-epaper-ee05-p0154-mono.json"
+        "path": "objects/05/05f6cb174d2b9a0657716f80095064eb223f90cd82bf4abc930aed83834a1a0b.json"
       },
       "migrationSource": {
         "sha256": "0ff523dc5cb85c1262712adec2d2d8a4220c625edeea6fc3a87da1ff04f6a035",
@@ -8033,6 +8167,16 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee05-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -8727,8 +8871,8 @@
     },
     {
       "path": "controllers/seeed-reterminal-d1001/index.json",
-      "sha256": "872485f3c22f6d9958cc1fd4a63593b79bfdab3eb68bcefd2d345045629cf4a8",
-      "bytes": 4044
+      "sha256": "dfb5fbc1280573b56f799c85cd16ee9ba86d3793ff1466851ceb2df6a5a7ef78",
+      "bytes": 4932
     },
     {
       "path": "controllers/seeed-reterminal-e1001/index.json",
@@ -8827,8 +8971,8 @@
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee04-p0154-mono/index.json",
-      "sha256": "483acef50ce248b8b973f6d3bc90fa63172e5db361a5281c956c257e9b938210",
-      "bytes": 1774
+      "sha256": "a09f9e29a8a506b8665555153b44a41feefe6b63359532d76f39d830a47e948f",
+      "bytes": 11429
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee04-p0213-flex/index.json",
@@ -8892,8 +9036,8 @@
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee05-p0154-mono/index.json",
-      "sha256": "e00693f696ab5272713c606f512cb99976a5ded94cf009c66a37625e8c8fb681",
-      "bytes": 1776
+      "sha256": "330208ce408c7db3149ff03ffa05ff01e623dc717d9a768086c9daf76a827172",
+      "bytes": 9125
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee05-p0213-flex/index.json",

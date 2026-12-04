@@ -1,0 +1,1490 @@
+{
+  "schemaVersion": "1",
+  "id": "seeed-reterminal-d1001",
+  "method": "manufacturer-cad",
+  "matrixRows": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      12.1
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "assemblyNotes": "Original manufacturer assembly coordinates are retained with only the declared rigid presentation transform. Omitted source alternatives/duplicates and all estimated additions are explicitly listed.",
+  "sources": [
+    {
+      "id": "official-cad",
+      "file": "source.stp",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/D1001_asm.stp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/D1001_asm.stp",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T06:52:24.511636Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 5180014,
+      "sha256": "af75efae0454027c1deb021e5cfdc5095602a8269e8a1da9763b9e10c5fe18df",
+      "kind": "manufacturer-cad",
+      "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained."
+    },
+    {
+      "id": "reference-1-jpg",
+      "file": "reference-1.jpg",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/1-reTeriminal-D1001.jpg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/1-reTeriminal-D1001.jpg",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T07:00:08.724865Z",
+      "mediaType": "image/jpeg",
+      "bytes": 740415,
+      "sha256": "74d5cad0a8acabd0d1fbf9af60cd63cc5e24cfd93919fb6d8fbae332b5f221f9",
+      "kind": "product-photo"
+    },
+    {
+      "id": "reference-2-webp",
+      "file": "reference-2.webp",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/hardware.webp",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/hardware.webp",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T07:00:08.443564Z",
+      "mediaType": "image/webp",
+      "bytes": 61852,
+      "sha256": "6bb3fbc1c444495446af6ea1d2320b155e0d4347c3005e8e234867a3feaf34d6",
+      "kind": "product-photo"
+    },
+    {
+      "id": "official-specification",
+      "status": "linked",
+      "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_d1001/",
+      "kind": "manufacturer-specification",
+      "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+    },
+    {
+      "id": "d1001-linked-by-body-bn-family",
+      "file": "d1001-compatible-bn-family.pdf",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/GangJingXin_GJX080C13-31BY_Datasheet.pdf.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/GangJingXin_GJX080C13-31BY_Datasheet.pdf.pdf",
+      "status": "fetched",
+      "fetchedAt": "2026-12-01T17:06:52.717939Z",
+      "sha256": "cb683e65002515d3d19bc07d1cbac6eb26a85375850a2c4690027b40f40a236a",
+      "bytes": 5619890,
+      "mediaType": "application/pdf",
+      "kind": "manufacturer-authored-compatible-family-drawing",
+      "notes": "BY filename/wiki label conflicts with BN PDF body; BN used only as compatible dimensional family corroborated by native LCM OD and real mask window. Retained PDF acquisition is historical, not a new download. No stock BY/BN identity or exact hidden optical material asserted."
+    },
+    {
+      "id": "d1001-current-official-wiki",
+      "file": "d1001-current-wiki.md",
+      "url": "https://raw.githubusercontent.com/Seeed-Studio/wiki-documents/docusaurus-version/sites/en/docs/Sensor/LCD_Displays/reTerminal_D10xx/getting_started_with_reterminal_D1001.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Seeed-Studio/wiki-documents/docusaurus-version/sites/en/docs/Sensor/LCD_Displays/reTerminal_D10xx/getting_started_with_reterminal_D1001.md",
+      "status": "fetched",
+      "fetchedAt": "2026-12-02T23:21:25.919850Z",
+      "sha256": "214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8",
+      "bytes": 12714,
+      "mediaType": "text/plain; charset=utf-8",
+      "kind": "manufacturer-documentation",
+      "notes": "BY filename/wiki label conflicts with BN PDF body; BN used only as compatible dimensional family corroborated by native LCM OD and real mask window. Retained PDF acquisition is historical, not a new download. No stock BY/BN identity or exact hidden optical material asserted."
+    },
+    {
+      "id": "d1001-current-v1-board-archive",
+      "file": "d1001-board-v1.zip",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "status": "fetched",
+      "fetchedAt": "2026-12-02T23:47:18.665259Z",
+      "sha256": "16f08ce0f9ced726c8964ed8e5320e16e64d113ce17008dbb56c05474c95d3c3",
+      "bytes": 6284892,
+      "mediaType": "application/zip",
+      "kind": "manufacturer-design-archive",
+      "notes": "Same-SKU current official V1.0 SCH/PCB archive. Documented assembly population, not certification of every shipped batch. No separate license file in retained archive member list; manufacturer rights retained."
+    },
+    {
+      "id": "d1001-current-v1-board-pcb",
+      "file": "d1001-board-v1.kicad_pcb",
+      "status": "extracted",
+      "sourceId": "d1001-current-v1-board-archive",
+      "archiveMember": "reTerminal D1001 main board V1.0 SCH & PCB_260715/reTerminal D1001.kicad_pcb",
+      "sha256": "603c8c1abdcf21b22e38d2f53f06d977d659351bb0f5174d2fecbee58e672564",
+      "bytes": 8197745,
+      "kind": "manufacturer-pcb-layout",
+      "notes": "Exact original archive member; no separate HTTP acquisition/fetchedAt invented. Source U19 dnp agrees in PCB and SCH. Native/PCB envelope registration residual.043763mm retained; no blanket revision/shipping equality."
+    },
+    {
+      "id": "d1001-current-v1-board-mpcie-sch",
+      "file": "d1001-board-v1-mpcie-lora.kicad_sch",
+      "status": "extracted",
+      "sourceId": "d1001-current-v1-board-archive",
+      "archiveMember": "reTerminal D1001 main board V1.0 SCH & PCB_260715/mPCIE_Lora.kicad_sch",
+      "sha256": "7c33839cdd193c1e5ba4277093283dc742b9fc1b6953c941d00aa5d650629bbe",
+      "bytes": 306452,
+      "kind": "manufacturer-schematic",
+      "notes": "Exact original archive member; no separate HTTP acquisition/fetchedAt invented. Source U19 dnp agrees in PCB and SCH. Native/PCB envelope registration residual.043763mm retained; no blanket revision/shipping equality."
+    },
+    {
+      "id": "d1001-current-v1-board-wifi-sch",
+      "file": "d1001-board-v1-wifi-c6.kicad_sch",
+      "status": "extracted",
+      "sourceId": "d1001-current-v1-board-archive",
+      "archiveMember": "reTerminal D1001 main board V1.0 SCH & PCB_260715/WiFi_ESP32-C6.kicad_sch",
+      "sha256": "d22fccd2a9e40fc64c4ace76d027630aaaa703fbb58d4dacb38ee1cf4569eafe",
+      "bytes": 452847,
+      "kind": "manufacturer-schematic",
+      "notes": "Exact original existingV1.0 archive member; J5 dnp=yes/on_board=yes. No independent HTTP/fetchedAt/archiveName invented; documented design, not all shipping batches."
+    },
+    {
+      "id": "d1001-current-v1-board-power-sch",
+      "file": "d1001-board-v1-power-management.kicad_sch",
+      "status": "extracted",
+      "sourceId": "d1001-current-v1-board-archive",
+      "archiveMember": "reTerminal D1001 main board V1.0 SCH & PCB_260715/PowerManagement.kicad_sch",
+      "sha256": "fa87bd97dc7439759a3ee47c211bf5ee4d7ef05f23825289011fd5d2046a4e31",
+      "bytes": 972766,
+      "kind": "manufacturer-schematic",
+      "notes": "Exact original existingV1.0 ZIP PowerManagement member; J7dnp=no/on_board=yes andPH-3A-WT documented design. No separate HTTP/fetchedAt or all-shipping-batch certification."
+    },
+    {
+      "id": "d1001-current-v1-board-audio-sch",
+      "file": "d1001-board-v1-audio.kicad_sch",
+      "status": "extracted",
+      "sourceId": "d1001-current-v1-board-archive",
+      "archiveMember": "reTerminal D1001 main board V1.0 SCH & PCB_260715/Audio.kicad_sch",
+      "sha256": "35dc9922c6fb20fedbbc90bd90b603883dd8650b8e1ff80444c775408a2ad2d9",
+      "bytes": 516116,
+      "kind": "manufacturer-schematic",
+      "notes": "Exact original existingD1001 V1.0 ZIP member; J6 1.25-2A-WT/SiTuoZhan documented design, no separate HTTP/time or shipping identity certification."
+    },
+    {
+      "id": "microphone-125-family-candidate-cax",
+      "file": "microphone-125-family-candidate.pdf",
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/6f7a4b9ebf409b4de00af570122b7cf6.pdf?productCode=C722596",
+      "resolvedUrl": "https://datasheet.lcsc.com/datasheet/pdf/6f7a4b9ebf409b4de00af570122b7cf6.pdf?productCode=C722596",
+      "status": "fetched",
+      "fetchedAt": "2026-12-03T03:47:19.045465Z",
+      "sha256": "7bb56f276fb66c4157ede3e80e59cd9f706609584ed8974454c640a60a3bee03",
+      "bytes": 243343,
+      "mediaType": "application/pdf",
+      "kind": "candidate-family-specification-via-distributor",
+      "notes": "Explicit family candidate only: web listingCAX1.25-2A-WT, actualPDF coverA2001 anddrawing1.25T-2-nP-WT; ownPCB supplierSiTuoZhan. Do not certify same manufacturer/shippingPN. Source family3.5height supports a nominal estimate with+-1mm uncertainty versus nearby native coarse4.5, not exact stock profile."
+    }
+  ],
+  "parts": [
+    {
+      "file": "source.stp",
+      "components": [
+        0
+      ],
+      "name": "green-key",
+      "color": "#8cbf43",
+      "role": "button"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        1
+      ],
+      "name": "shell-rear",
+      "color": "#d9ded4",
+      "role": "shell"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        7,
+        8,
+        11,
+        20,
+        21,
+        22,
+        23,
+        39,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        55,
+        59,
+        60,
+        61
+      ],
+      "name": "front-panel-hardware",
+      "color": "#848b87",
+      "role": "component"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        28,
+        34,
+        35,
+        43,
+        52
+      ],
+      "name": "pcba-hardware",
+      "color": "#848b87",
+      "role": "component"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        2,
+        54,
+        56,
+        57,
+        58
+      ],
+      "name": "rear-mounting-hardware",
+      "color": "#848b87",
+      "role": "component"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        3
+      ],
+      "name": "shell-front",
+      "color": "#e4e8df",
+      "role": "shell"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        4
+      ],
+      "name": "antenna-cover",
+      "color": "#dce3d7",
+      "role": "shell"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        5
+      ],
+      "name": "display-support",
+      "color": "#f0f0e9",
+      "role": "component"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        6
+      ],
+      "name": "camera-trim",
+      "color": "#222a29",
+      "role": "component"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        9
+      ],
+      "name": "display-panel",
+      "color": "#151c1b",
+      "role": "glass"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        10
+      ],
+      "name": "display-frame",
+      "color": "#252d2b",
+      "role": "glass"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        12
+      ],
+      "name": "front-cover",
+      "color": "#171f1d",
+      "role": "glass",
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "official-cad",
+          "reference-1-jpg",
+          "d1001-linked-by-body-bn-family",
+          "d1001-current-official-wiki"
+        ],
+        "notes": "Same-SKU photograph shows the full display through the assembled front window. This declares a qualitative rendering interpretation of the original native front-path envelope only; precise hidden sheet material/layer identity and 37/42 interpenetration are unresolved. Opacity.08 is a nonzero visual estimate, not measured transmission/refraction.",
+        "rendering": {
+          "opacity": 0.08,
+          "basis": "visual-estimate"
+        }
+      }
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        13
+      ],
+      "name": "pcb-main",
+      "color": "#354939",
+      "role": "pcb",
+      "basis": "nativePCB13-with-five-actual-source-J5-bores",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-wifi-sch"
+      ],
+      "notes": "J5 is documented DNP in both ownV1.0 PCB and exact WiFi_ESP32-C6 SCH, so no populated header is invented. Five source2.54mm-pitch pads have1.0mm drill,1.651mm copperOD (pad1square/othersround). Original nativePCB13 was solid at all5 drill centres, front/mid/back ON/IN/ON. Replace only current active PCB13 with the same original native board plus5 exact source-sized cylinder cuts; source/nativeXY outer registration retains prior.043763mm residual qualification, not certified per-hole registration. Removed volume6.28318530718mm3 equals5*pi*.5^2*1.6; after all centres are genuine through voids, not painted dots. Original binary/nativeboard triangles remain source history and every other old active part/AA/anchor is exact. Add actualsource copper annuli on both faces with.002mm outward visual bias and existing generic polygonOffset0/-4; no assumed plated barrel/copper-stack thickness or electrical pin map. This sourceV1.0 unpopulated5hole observation area does not certify every batch, debug transport, mating/header installation or firmware. Inherited37/42 optical envelope intersection and production screen slope offset artifact remain separate unknown/pending; no LCD/cover move or occluder hide.",
+      "sourceModification": {
+        "sourceReference": "J5",
+        "fiveSourceDrillMm": 1.0,
+        "originalCADFile": "source.stp",
+        "nativeComponent": 13,
+        "originalBinaryPrefixRetained": true
+      }
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        38
+      ],
+      "name": "front-cover-film",
+      "color": "#161d1a",
+      "role": "glass"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        53
+      ],
+      "name": "stand",
+      "color": "#d2d8cf",
+      "role": "shell"
+    },
+    {
+      "name": "native-front-sheet-37",
+      "role": "glass",
+      "color": "#dce2df",
+      "sourceIds": [
+        "official-cad",
+        "reference-1-jpg",
+        "d1001-linked-by-body-bn-family",
+        "d1001-current-official-wiki"
+      ],
+      "basis": "exact-original-native-byte-carrier-qualitative-front-optical-path",
+      "notes": "Original retained component reassigned from the mixed hardware batch, with every original vertex/normal/placement unchanged. This is not a certified separate physical glass sheet or stock BOM. Both original native37/42 envelopes remain and intersect10538.077552mm3; do not interpret transparency as a mechanical repair of that hidden overlap.",
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "official-cad",
+          "reference-1-jpg",
+          "d1001-linked-by-body-bn-family",
+          "d1001-current-official-wiki"
+        ],
+        "notes": "Same-SKU photograph shows the full display through the assembled front window. This declares a qualitative rendering interpretation of the original native front-path envelope only; precise hidden sheet material/layer identity and 37/42 interpenetration are unresolved. Opacity.08 is a nonzero visual estimate, not measured transmission/refraction.",
+        "rendering": {
+          "opacity": 0.08,
+          "basis": "visual-estimate"
+        }
+      },
+      "file": "source.stp",
+      "components": [
+        37
+      ],
+      "geometry": {
+        "shape": "exact-original-byte-carrier",
+        "originalByteOffset": 779184,
+        "originalVertexCount": 36
+      }
+    },
+    {
+      "name": "native-front-sheet-42",
+      "role": "glass",
+      "color": "#dce2df",
+      "sourceIds": [
+        "official-cad",
+        "reference-1-jpg",
+        "d1001-linked-by-body-bn-family",
+        "d1001-current-official-wiki"
+      ],
+      "basis": "exact-original-native-byte-carrier-qualitative-front-optical-path",
+      "notes": "Original retained component reassigned from the mixed hardware batch, with every original vertex/normal/placement unchanged. This is not a certified separate physical glass sheet or stock BOM. Both original native37/42 envelopes remain and intersect10538.077552mm3; do not interpret transparency as a mechanical repair of that hidden overlap.",
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "official-cad",
+          "reference-1-jpg",
+          "d1001-linked-by-body-bn-family",
+          "d1001-current-official-wiki"
+        ],
+        "notes": "Same-SKU photograph shows the full display through the assembled front window. This declares a qualitative rendering interpretation of the original native front-path envelope only; precise hidden sheet material/layer identity and 37/42 interpenetration are unresolved. Opacity.08 is a nonzero visual estimate, not measured transmission/refraction.",
+        "rendering": {
+          "opacity": 0.08,
+          "basis": "visual-estimate"
+        }
+      },
+      "file": "source.stp",
+      "components": [
+        42
+      ],
+      "geometry": {
+        "shape": "exact-original-byte-carrier",
+        "originalByteOffset": 1000656,
+        "originalVertexCount": 228
+      }
+    },
+    {
+      "name": "lora-stamp-pads-source-copper",
+      "material": {
+        "polygonOffset": {
+          "factor": 0,
+          "units": -4
+        }
+      },
+      "role": "component",
+      "color": "#c5a35c",
+      "sourcePCBReference": "U19",
+      "sourcePCBValue": "Wio-LR1121 (DNP)",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "basis": "sameSKU-PCB-and-SCH-DNP-source-copper-outlines-on-native-board-plane",
+      "notes": "Current same-SKU V1.0 PCB U19 attr smd,dnp and SCH dnp yes independently define the footprint unpopulated. Original native31 17x12 module corresponds to this footprint within.043763mm after outer-envelope registration; it remains original source/reference bytes, not default documented population. Restore actual27 PCB roundrect copper outlines with original centres/angles and.002mm outward render bias from native13front0. Source F.Cu thickness.035 is recorded but no whole PCB/copper/resin stack reconstruction asserted. Existing generic material polygonOffset factor0/units-4 is a display-only coplanar copper annotation treatment; no mesh coordinates, depthWrite, opacity or physical ray tolerance changes. This is a solder-pad observation area, not an installed LoRa module, electrical pin map or firmware feature. Source population is version-scoped, not every shipping batch.",
+      "file": "d1001-board-v1.kicad_pcb",
+      "geometry": {
+        "shape": "actual-source-PCB-roundrect-copper-outlines",
+        "sourcePCBReference": "U19",
+        "sourcePCBtoNativeXY": {
+          "matrixRows": [
+            [
+              -1.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              -1.0
+            ]
+          ],
+          "translationMm": [
+            160.310929,
+            103.273763
+          ],
+          "basis": "Native13 and sourcePCB outer envelope exact127x110.5,180degree XY orientation independently agrees USB/SIM/speaker/own overview; unmeasured full revision registration, not pin metrology.",
+          "outlineClosureGapMm": 1.100000000064938e-05,
+          "unmodeledInternalOutlineCurves": 8
+        },
+        "nativeBoardPlaneMm": 0,
+        "renderBiasMm": 0.002,
+        "sourceCopperThicknessMm": 0.035,
+        "sourceCopperThicknessRenderedAsSolid": false,
+        "quarterArcSegments": 8
+      }
+    },
+    {
+      "name": "minipcie-u21-recess-faces-estimate",
+      "role": "component",
+      "color": "#353a37",
+      "sourcePCBReference": "U21",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "basis": "estimated-reconstructed-cavity-surface-material-partition",
+      "notes": "Add the missing U21 host socket from this exact D1001 V1.0 PCB/SCH: ST-PC-002/SUNGTECH is the documented design value, SCH dnp no/on_board yes, not verified shipping PN or all-batch population. Own PCB Description gives nominal29.9x9.08x4.0mm; its54 SMT+2NPTH pads and sameSKU manufacturer rear overview establish XY region and approach toward native-Y. Source PCB/native127x110.5 outer registration is retained, prior U19 residual up to.043763mm; socket XY seating is estimated within.5mm. Whole56.4x30.01 F.Fab includes card/retainer area and is not a solid module. Own CAD62 solids have0 nominal-body intersection and no socket body here; the design archive references an unbundled MINI_PCIE.step and has no3D member, so this is a nominal/photo reconstruction. Two real geometric recesses have visual-estimate4mm depth,1.2mm height centredZ-2 and.9mm endwalls;3.2mm key approximates the source terminal-row gap. Two actual estimated cavity back faces are partitioned into a dark visual material, with every generated face retained exactly once; colour is illustrative, not measured optical material. Lip/slot/depth/contacts/mating tolerance remain unknown, not exact component drawing metrology. No optional LTE card, contact pin/electrical/firmware or physical insertion support is added. Existing geometry, AA9.92/full compatible source AA and cover remain exact; inherited37/42 hidden envelope overlap and shared screen slope-depth-offset diagnostic remain unresolved separately. Closed housing obstruction is retained; exploded inspection is not a verified disassembly procedure.",
+      "file": "d1001-board-v1.kicad_pcb",
+      "geometry": {
+        "kind": "same-estimated-body-two-cavity-back-faces-material-partition",
+        "duplicateFaces": false
+      }
+    },
+    {
+      "name": "minipcie-u21-host-socket-estimate",
+      "role": "component",
+      "color": "#dddcd0",
+      "sourcePCBReference": "U21",
+      "sourcePCBValue": "ST-PC-002 (documented design)",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "basis": "ownPCB-nominal-dimensions-and-layout-sameSKU-overview-qualified-reconstruction",
+      "notes": "Add the missing U21 host socket from this exact D1001 V1.0 PCB/SCH: ST-PC-002/SUNGTECH is the documented design value, SCH dnp no/on_board yes, not verified shipping PN or all-batch population. Own PCB Description gives nominal29.9x9.08x4.0mm; its54 SMT+2NPTH pads and sameSKU manufacturer rear overview establish XY region and approach toward native-Y. Source PCB/native127x110.5 outer registration is retained, prior U19 residual up to.043763mm; socket XY seating is estimated within.5mm. Whole56.4x30.01 F.Fab includes card/retainer area and is not a solid module. Own CAD62 solids have0 nominal-body intersection and no socket body here; the design archive references an unbundled MINI_PCIE.step and has no3D member, so this is a nominal/photo reconstruction. Two real geometric recesses have visual-estimate4mm depth,1.2mm height centredZ-2 and.9mm endwalls;3.2mm key approximates the source terminal-row gap. Two actual estimated cavity back faces are partitioned into a dark visual material, with every generated face retained exactly once; colour is illustrative, not measured optical material. Lip/slot/depth/contacts/mating tolerance remain unknown, not exact component drawing metrology. No optional LTE card, contact pin/electrical/firmware or physical insertion support is added. Existing geometry, AA9.92/full compatible source AA and cover remain exact; inherited37/42 hidden envelope overlap and shared screen slope-depth-offset diagnostic remain unresolved separately. Closed housing obstruction is retained; exploded inspection is not a verified disassembly procedure.",
+      "file": "d1001-board-v1.kicad_pcb",
+      "geometry": {
+        "nominalBodyBoundsMm": [
+          [
+            29.610928999999988,
+            24.02376300000001,
+            -4.0
+          ],
+          [
+            59.51092899999999,
+            33.10376300000001,
+            0.0
+          ]
+        ],
+        "estimatedApertureBoundsMm": [
+          [
+            [
+              30.510928999999987,
+              24.02376300000001,
+              -2.6
+            ],
+            [
+              38.96092899999999,
+              28.02376300000001,
+              -1.4
+            ]
+          ],
+          [
+            [
+              42.160928999999996,
+              24.02376300000001,
+              -2.6
+            ],
+            [
+              58.61092899999999,
+              28.02376300000001,
+              -1.4
+            ]
+          ]
+        ],
+        "estimatedKeyWidthMm": 3.2,
+        "openingDepthMm": 4,
+        "openingHeightMm": 1.2,
+        "estimatedPlacementUncertaintyMm": 0.5,
+        "exactMatingProfileKnown": false
+      }
+    },
+    {
+      "name": "debug-j5-dnp-source-copper",
+      "role": "component",
+      "color": "#c5a35c",
+      "material": {
+        "polygonOffset": {
+          "factor": 0,
+          "units": -4
+        }
+      },
+      "sourcePCBReference": "J5",
+      "sourcePCBValue": "Header1x5 2.54 (DNP)",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-wifi-sch"
+      ],
+      "basis": "sameSKU-PCB-SCH-DNP-source-annuli-and-real-board-bores",
+      "notes": "J5 is documented DNP in both ownV1.0 PCB and exact WiFi_ESP32-C6 SCH, so no populated header is invented. Five source2.54mm-pitch pads have1.0mm drill,1.651mm copperOD (pad1square/othersround). Original nativePCB13 was solid at all5 drill centres, front/mid/back ON/IN/ON. Replace only current active PCB13 with the same original native board plus5 exact source-sized cylinder cuts; source/nativeXY outer registration retains prior.043763mm residual qualification, not certified per-hole registration. Removed volume6.28318530718mm3 equals5*pi*.5^2*1.6; after all centres are genuine through voids, not painted dots. Original binary/nativeboard triangles remain source history and every other old active part/AA/anchor is exact. Add actualsource copper annuli on both faces with.002mm outward visual bias and existing generic polygonOffset0/-4; no assumed plated barrel/copper-stack thickness or electrical pin map. This sourceV1.0 unpopulated5hole observation area does not certify every batch, debug transport, mating/header installation or firmware. Inherited37/42 optical envelope intersection and production screen slope offset artifact remain separate unknown/pending; no LCD/cover move or occluder hide.",
+      "file": "d1001-board-v1.kicad_pcb",
+      "geometry": {
+        "kind": "actual-source5pad-annuli-on-two-faces",
+        "sourceDrillMm": 1.0,
+        "sourcePadODmm": 1.651,
+        "renderPlanesMm": [
+          -0.002,
+          1.602
+        ],
+        "physicalPlatingThicknessKnown": false
+      }
+    },
+    {
+      "name": "battery-j7-native-socket",
+      "role": "component",
+      "color": "#dfddd2",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-power-sch"
+      ],
+      "basis": "original-nativeCAD32-cavity-and-byte-exact-source-face-rim-observation",
+      "notes": "Attribute the already-present original nativeCAD32 battery socket as its own carrier, with the exact84 original packed vertices/normals kept once and all other original current geometry/AA/6anchors unchanged. Source cavity already exists: native32 face4 has outer+inner source wires, inner opening6.73242435189x3.30871805498mm atX-25.56175359232 toward-X; native face center isOUT while8actual rim samples are face-IN (inside trimmed face), not invented9point fallback. OwnV1 PCB/SCH J7 PH-3A-WT dnp=no/on_board=yes and sameSKU overview identify the region; F.Fab/native outer box residual.44056740768mm is retained, not snapped or promoted to measured shipping fit. Source design manufacturer is思拓展, not a certified JST shipping MPN. Original native body geometry is authority for the observed rim; no extra duplicate housing, hidden contacts, plating or slot reconstructed. Natural/white illustrative body colour follows ownPCBDescription, not an optical measurement. This is readonly observation only: no electrical pins, battery guest transport, mating/insertion or firmware change. Real housing obstruction and rigid exploded inspection are separate conditions, not a verified hardware service procedure. Inherited hidden37/42 envelope intersection/unknown optics and production screen slope-depth artifact are retained, no LCD/cover move or occluder hide.",
+      "file": "source.stp",
+      "components": [
+        32
+      ],
+      "geometry": {
+        "kind": "original-export-packed-block-retained-verbatim",
+        "originalBlockSha256": "ab722e27a13baead6bf090920c09cc97168078f059ec59004105322cc2d407be",
+        "nativeComponent": 32,
+        "nativeFaceIndex": 4
+      }
+    },
+    {
+      "name": "microphone-j6-qualified-body",
+      "role": "component",
+      "color": "#dfddd2",
+      "sourcePCBReference": "J6",
+      "sourcePCBValue": "1.25-2A-WT (documenteddesign, candidatefamily qualified)",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-audio-sch",
+        "microphone-125-family-candidate-cax"
+      ],
+      "basis": "ownPCB-J6-visible-region-qualified-family-nominal-reconstruction",
+      "notes": "Current ownD1001 V1.0 PCB/SCH place J6 1.25-2A-WT/SiTuoZhan at registered F.FabXY[22.985977,-.663829]..[26.585977,3.936171], source2signal lands1.25pitch at rear+X and90D descriptor infer wire approach-X. Nearby sourceCAD33 is a36vertex closed coarse box atX20..23.5526 rather than currentFabX22.986..26.586, no semanticMPN label; preserve its original byte history as nearby coarse-reference/association-version difference, not a claim every shipped CADbatch wrong. Render the documented currentPCB microphone interface region with explicit nominal visible body/cavities, retaining every other current old active triangle/AA/7anchor unchanged. Body3.6x4.6XY follows ownFab; family nominal height3.5+-1mm is an estimate against native coarse4.5 and candidatePDF3.5. CandidatePDF was listedCAX1.25-2A-WT but coverA2001/drawing1.25T-2-nP-WT, while ownsource supplierSiTuoZhan: no exact manufacturer/shippingPN transfer. Two .95wide/1.8high/2.2deep recesses, darkback material and profile+- .5mm are visual estimates, not precision mating/contact/channel metrology. No unknown contacts or optional electrical hardware rebuilt. Source currentPCB position uncertainty.5mm, outer-outline registration prior.043763mm difference retained; no snap-as-exact claim. This is readonly observation only, no electricalpins/audio guest/mating/firmware support; keep actual battery/reference/housing occluders and all source-native/production screen optical unknowns. No LCD/cover move or fixed product camera.",
+      "file": "d1001-board-v1.kicad_pcb",
+      "geometry": {
+        "nominalBodyBoundsMm": [
+          [
+            22.98597699999999,
+            -0.6638289999999927,
+            -3.5
+          ],
+          [
+            26.585976999999986,
+            3.9361710000000016,
+            0.0
+          ]
+        ],
+        "estimatedSlotsMm": [
+          [
+            [
+              22.98597699999999,
+              0.5361710000000045,
+              -2.65
+            ],
+            [
+              25.18597699999999,
+              1.4861710000000046,
+              -0.85
+            ]
+          ],
+          [
+            [
+              22.98597699999999,
+              1.7861710000000044,
+              -2.65
+            ],
+            [
+              25.18597699999999,
+              2.7361710000000046,
+              -0.85
+            ]
+          ]
+        ],
+        "profile": {
+          "twoChannels": 2,
+          "channelWidthMm": 0.95,
+          "channelHeightMm": 1.8,
+          "channelDepthMm": 2.2,
+          "channelCenterZmm": -1.75,
+          "XYRegistrationUncertaintyMm": 0.5,
+          "cavityProfileUncertaintyMm": 0.5,
+          "channelYCentersMm": [
+            1.0111710000000045,
+            2.2611710000000045
+          ],
+          "scope": "Source currentPCB region and90D orientation govern; candidatefamily height/profile illustration is explicitly approximate, no exact supplier/MPN/mating/stock assertion."
+        },
+        "candidateShippingIdentityProven": false
+      }
+    },
+    {
+      "name": "microphone-j6-recess-back-faces",
+      "role": "component",
+      "color": "#353a37",
+      "sourcePCBReference": "J6",
+      "sourcePCBValue": "1.25-2A-WT (documenteddesign, candidatefamily qualified)",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-audio-sch",
+        "microphone-125-family-candidate-cax"
+      ],
+      "basis": "same-estimated-body-two-cavity-back-faces-material-partition",
+      "notes": "Current ownD1001 V1.0 PCB/SCH place J6 1.25-2A-WT/SiTuoZhan at registered F.FabXY[22.985977,-.663829]..[26.585977,3.936171], source2signal lands1.25pitch at rear+X and90D descriptor infer wire approach-X. Nearby sourceCAD33 is a36vertex closed coarse box atX20..23.5526 rather than currentFabX22.986..26.586, no semanticMPN label; preserve its original byte history as nearby coarse-reference/association-version difference, not a claim every shipped CADbatch wrong. Render the documented currentPCB microphone interface region with explicit nominal visible body/cavities, retaining every other current old active triangle/AA/7anchor unchanged. Body3.6x4.6XY follows ownFab; family nominal height3.5+-1mm is an estimate against native coarse4.5 and candidatePDF3.5. CandidatePDF was listedCAX1.25-2A-WT but coverA2001/drawing1.25T-2-nP-WT, while ownsource supplierSiTuoZhan: no exact manufacturer/shippingPN transfer. Two .95wide/1.8high/2.2deep recesses, darkback material and profile+- .5mm are visual estimates, not precision mating/contact/channel metrology. No unknown contacts or optional electrical hardware rebuilt. Source currentPCB position uncertainty.5mm, outer-outline registration prior.043763mm difference retained; no snap-as-exact claim. This is readonly observation only, no electricalpins/audio guest/mating/firmware support; keep actual battery/reference/housing occluders and all source-native/production screen optical unknowns. No LCD/cover move or fixed product camera.",
+      "file": "d1001-board-v1.kicad_pcb",
+      "geometry": {
+        "nominalBodyBoundsMm": [
+          [
+            22.98597699999999,
+            -0.6638289999999927,
+            -3.5
+          ],
+          [
+            26.585976999999986,
+            3.9361710000000016,
+            0.0
+          ]
+        ],
+        "estimatedSlotsMm": [
+          [
+            [
+              22.98597699999999,
+              0.5361710000000045,
+              -2.65
+            ],
+            [
+              25.18597699999999,
+              1.4861710000000046,
+              -0.85
+            ]
+          ],
+          [
+            [
+              22.98597699999999,
+              1.7861710000000044,
+              -2.65
+            ],
+            [
+              25.18597699999999,
+              2.7361710000000046,
+              -0.85
+            ]
+          ]
+        ],
+        "profile": {
+          "twoChannels": 2,
+          "channelWidthMm": 0.95,
+          "channelHeightMm": 1.8,
+          "channelDepthMm": 2.2,
+          "channelCenterZmm": -1.75,
+          "XYRegistrationUncertaintyMm": 0.5,
+          "cavityProfileUncertaintyMm": 0.5,
+          "channelYCentersMm": [
+            1.0111710000000045,
+            2.2611710000000045
+          ],
+          "scope": "Source currentPCB region and90D orientation govern; candidatefamily height/profile illustration is explicitly approximate, no exact supplier/MPN/mating/stock assertion."
+        },
+        "candidateShippingIdentityProven": false
+      }
+    },
+    {
+      "name": "camera-fpc-native-slot-body",
+      "role": "component",
+      "color": "#848b87",
+      "sourceComponents": [
+        24
+      ],
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-coupled-flex-slot-clearance-estimate",
+      "notes": "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            -47.5,
+            42.08,
+            -2.0
+          ],
+          [
+            -36.0,
+            45.58,
+            0.0
+          ]
+        ],
+        "sourceCoupledFlex": 23,
+        "estimatedSlotBoundsMm": [
+          [
+            -46.15,
+            42.98,
+            -0.6000000000009805
+          ],
+          [
+            -37.449999999999996,
+            45.589999999999996,
+            -0.19999999999845527
+          ]
+        ],
+        "profileClearanceMm": 0.1
+      }
+    },
+    {
+      "name": "camera-fpc-slot-back-face",
+      "role": "component",
+      "color": "#353a37",
+      "sourceComponents": [
+        24
+      ],
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-coupled-flex-slot-clearance-estimate",
+      "notes": "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            -47.5,
+            42.08,
+            -2.0
+          ],
+          [
+            -36.0,
+            45.58,
+            0.0
+          ]
+        ],
+        "sourceCoupledFlex": 23,
+        "estimatedSlotBoundsMm": [
+          [
+            -46.15,
+            42.98,
+            -0.6000000000009805
+          ],
+          [
+            -37.449999999999996,
+            45.589999999999996,
+            -0.19999999999845527
+          ]
+        ],
+        "profileClearanceMm": 0.1
+      }
+    },
+    {
+      "name": "lcd-fpc-native-slot-body",
+      "role": "component",
+      "color": "#848b87",
+      "sourceComponents": [
+        29
+      ],
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-coupled-flex-slot-clearance-estimate",
+      "notes": "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            -54.0,
+            -33.05,
+            -2.0
+          ],
+          [
+            -50.5,
+            -21.55,
+            0.0
+          ]
+        ],
+        "sourceCoupledFlex": 40,
+        "estimatedSlotBoundsMm": [
+          [
+            -54.01,
+            -32.21,
+            -1.3867484850200005
+          ],
+          [
+            -51.38895876944,
+            -22.409999999999997,
+            -0.9867484850200011
+          ]
+        ],
+        "profileClearanceMm": 0.1
+      }
+    },
+    {
+      "name": "lcd-fpc-slot-back-face",
+      "role": "component",
+      "color": "#353a37",
+      "sourceComponents": [
+        29
+      ],
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-coupled-flex-slot-clearance-estimate",
+      "notes": "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            -54.0,
+            -33.05,
+            -2.0
+          ],
+          [
+            -50.5,
+            -21.55,
+            0.0
+          ]
+        ],
+        "sourceCoupledFlex": 40,
+        "estimatedSlotBoundsMm": [
+          [
+            -54.01,
+            -32.21,
+            -1.3867484850200005
+          ],
+          [
+            -51.38895876944,
+            -22.409999999999997,
+            -0.9867484850200011
+          ]
+        ],
+        "profileClearanceMm": 0.1
+      }
+    },
+    {
+      "name": "touch-fpc-native-slot-body",
+      "role": "component",
+      "color": "#848b87",
+      "sourceComponents": [
+        30
+      ],
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-coupled-flex-slot-clearance-estimate",
+      "notes": "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            -54.0,
+            -20.55,
+            -2.0
+          ],
+          [
+            -48.0,
+            -13.25,
+            0.0
+          ]
+        ],
+        "sourceCoupledFlex": 41,
+        "estimatedSlotBoundsMm": [
+          [
+            -54.01,
+            -18.745646321113203,
+            -0.7000000000009852
+          ],
+          [
+            -49.848390504208844,
+            -15.0499999613507,
+            -0.39999999999987035
+          ]
+        ],
+        "profileClearanceMm": 0.1
+      }
+    },
+    {
+      "name": "touch-fpc-slot-back-face",
+      "role": "component",
+      "color": "#353a37",
+      "sourceComponents": [
+        30
+      ],
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-coupled-flex-slot-clearance-estimate",
+      "notes": "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            -54.0,
+            -20.55,
+            -2.0
+          ],
+          [
+            -48.0,
+            -13.25,
+            0.0
+          ]
+        ],
+        "sourceCoupledFlex": 41,
+        "estimatedSlotBoundsMm": [
+          [
+            -54.01,
+            -18.745646321113203,
+            -0.7000000000009852
+          ],
+          [
+            -49.848390504208844,
+            -15.0499999613507,
+            -0.39999999999987035
+          ]
+        ],
+        "profileClearanceMm": 0.1
+      }
+    },
+    {
+      "name": "sim-card-slot-native-slot-body",
+      "role": "component",
+      "color": "#848b87",
+      "sourceComponents": [
+        36
+      ],
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-PCB-layout-SIM-cavity-estimate",
+      "notes": "Same D1001 native36 provides exact13.5x12.3x1.5 coarse outer envelope and assembly pose. OwnPCB/SCH J4 ST-SIM-SP132/SUNGTECH describes self-eject NanoSIM holder, dnp=no/on_board=yes. Seven ownsource solder tails lie at native-X rear; opposite+X end is at PCB edge and sameSKUhardware.webp labels4G SIM Card Slot. Approach+X is source-layout inference, not measured factory mouth precision. Keep native body pose/envelope and all other old active triangles/11anchors/fullAA/cover/mask/contact. Replace only the coarse closed box with a local nominal cavity width9.2+-.5, height.9+-.2, depth10+-1mm; cavity centre follows own seven contact solder-land Yrange, actual card profile/latch/spring/contact shapes/shipping supplier or population remain unknown. Original36vertex coarse block stays in immutable binary history. Do not add an insertedSIM or optionalLTEcard, pins/electrical guest/firmware/mating support. Native36/F.Fab/source-version differences remain qualified; no exact allshippingMPN certification. Existing housing/battery occluders and rigid inspection grouping stay; no hidden meshes, fixed product camera, LCD move or optical/production screen slope artifact claim.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            49.8,
+            36.0,
+            -1.5
+          ],
+          [
+            63.3,
+            48.3,
+            0.0
+          ]
+        ],
+        "estimatedSlotBoundsMm": [
+          [
+            53.3,
+            38.713763,
+            -1.2
+          ],
+          [
+            63.309999999999995,
+            47.913763,
+            -0.3
+          ]
+        ],
+        "profileEstimateUncertaintyMm": [
+          0.5,
+          0.2,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "sim-card-slot-slot-back-face",
+      "role": "component",
+      "color": "#353a37",
+      "sourceComponents": [
+        36
+      ],
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "basis": "same-SKU-native-coarse-envelope-and-PCB-layout-SIM-cavity-estimate",
+      "notes": "Same D1001 native36 provides exact13.5x12.3x1.5 coarse outer envelope and assembly pose. OwnPCB/SCH J4 ST-SIM-SP132/SUNGTECH describes self-eject NanoSIM holder, dnp=no/on_board=yes. Seven ownsource solder tails lie at native-X rear; opposite+X end is at PCB edge and sameSKUhardware.webp labels4G SIM Card Slot. Approach+X is source-layout inference, not measured factory mouth precision. Keep native body pose/envelope and all other old active triangles/11anchors/fullAA/cover/mask/contact. Replace only the coarse closed box with a local nominal cavity width9.2+-.5, height.9+-.2, depth10+-1mm; cavity centre follows own seven contact solder-land Yrange, actual card profile/latch/spring/contact shapes/shipping supplier or population remain unknown. Original36vertex coarse block stays in immutable binary history. Do not add an insertedSIM or optionalLTEcard, pins/electrical guest/firmware/mating support. Native36/F.Fab/source-version differences remain qualified; no exact allshippingMPN certification. Existing housing/battery occluders and rigid inspection grouping stay; no hidden meshes, fixed product camera, LCD move or optical/production screen slope artifact claim.",
+      "file": "source.stp",
+      "geometry": {
+        "originalNativeBodyBoundsMm": [
+          [
+            49.8,
+            36.0,
+            -1.5
+          ],
+          [
+            63.3,
+            48.3,
+            0.0
+          ]
+        ],
+        "estimatedSlotBoundsMm": [
+          [
+            53.3,
+            38.713763,
+            -1.2
+          ],
+          [
+            63.309999999999995,
+            47.913763,
+            -0.3
+          ]
+        ],
+        "profileEstimateUncertaintyMm": [
+          0.5,
+          0.2,
+          1.0
+        ]
+      }
+    }
+  ],
+  "derivedParts": [],
+  "dimensions": {
+    "width": 201.4,
+    "height": 136.4,
+    "depth": 25.6,
+    "unit": "mm",
+    "basis": "cad-measurement",
+    "scope": "Device body; deployed stand, optional cables and auxiliary hit areas are excluded."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      201.4,
+      136.4,
+      25.6
+    ],
+    "screen": {
+      "sizeMm": [
+        107.64,
+        172.224
+      ],
+      "positionMm": [
+        0.458,
+        -0.01,
+        9.92
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "basis": "qualified-BN-family-AA-on-own-native-LCM-front-registration-estimate",
+      "sourceIds": [
+        "official-cad",
+        "reference-1-jpg",
+        "d1001-linked-by-body-bn-family",
+        "d1001-current-official-wiki"
+      ],
+      "notes": "Full800x1280 AA107.64x172.224 comes from the linked PDF BN body, used only as a compatible family: native10 OD184.1x114.6 matches its drawing and native38 true window172.224018x107.644639 corroborates size. Drawing AA long/short margins3.34/3.49 with native tail-to-X/Y orientation estimate give centre[.458,-.01]. Native LCM front9.9+.02 render bias is a representation estimate, not measured pixel/glue depth. The actual mask remains centred[.488019,0], so its~.030mm left/.00768mm lower edge crop is retained. Old107.2x171.52@12.52 external projection is historical, not actual AA metrology. BY/BN shipping identity is unverified."
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-display",
+        "parts": [
+          "shell-front",
+          "display-support",
+          "camera-trim",
+          "display-panel",
+          "display-frame",
+          "front-cover",
+          "front-cover-film",
+          "live-display",
+          "front-panel-hardware",
+          "native-front-sheet-37",
+          "native-front-sheet-42"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          92
+        ],
+        "sourceIds": [
+          "official-cad"
+        ],
+        "notes": "The front housing, display support, panel films and upper camera and sensor assembly follow their native seating surfaces. The retained folded display tails travel with the panel."
+      },
+      {
+        "id": "pcba",
+        "parts": [
+          "pcb-main",
+          "pcba-hardware",
+          "lora-stamp-pads-source-copper",
+          "minipcie-u21-host-socket-estimate",
+          "minipcie-u21-recess-faces-estimate",
+          "debug-j5-dnp-source-copper",
+          "battery-j7-native-socket",
+          "microphone-j6-qualified-body",
+          "microphone-j6-recess-back-faces",
+          "camera-fpc-native-slot-body",
+          "camera-fpc-slot-back-face",
+          "lcd-fpc-native-slot-body",
+          "lcd-fpc-slot-back-face",
+          "touch-fpc-native-slot-body",
+          "touch-fpc-slot-back-face",
+          "sim-card-slot-native-slot-body",
+          "sim-card-slot-slot-back-face"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          8
+        ],
+        "sourceIds": [
+          "official-cad"
+        ],
+        "notes": "The populated main PCB, its sockets and their retained mating bodies travel as one layer. The original PCB and connector coordinates are preserved."
+      },
+      {
+        "id": "rear-housing",
+        "parts": [
+          "shell-rear",
+          "antenna-cover",
+          "green-key",
+          "stand",
+          "rear-mounting-hardware"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -95
+        ],
+        "sourceIds": [
+          "official-cad"
+        ],
+        "notes": "The rear housing retains its antenna cover, stand, mounting pieces and the green cap seated in its top opening."
+      }
+    ],
+    "displayContact": {
+      "id": "d1001-real-front-cover-contact",
+      "parentPart": "front-cover",
+      "sourceIds": [
+        "official-cad",
+        "reference-1-jpg",
+        "d1001-linked-by-body-bn-family",
+        "d1001-current-official-wiki"
+      ],
+      "basis": "source-planar-registration",
+      "contactFrame": {
+        "originMm": [
+          0.458,
+          -0.01,
+          12.5
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "u": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "activeRegion": {
+        "outlineMm": [
+          [
+            -53.82,
+            -86.112
+          ],
+          [
+            53.82,
+            -86.112
+          ],
+          [
+            53.82,
+            86.112
+          ],
+          [
+            -53.82,
+            86.112
+          ]
+        ],
+        "holesMm": []
+      },
+      "notes": "Actual native12 front to full compatible-AA geometric mapping. Real mask occlusion remains; no rescaling pixels to the opening, no controller calibration or new guest touch capability."
+    }
+  },
+  "referencePhotos": [
+    {
+      "file": "reference-1.jpg",
+      "sourceId": "reference-1-jpg",
+      "sourceSha256": "74d5cad0a8acabd0d1fbf9af60cd63cc5e24cfd93919fb6d8fbae332b5f221f9",
+      "view": "official-reference"
+    },
+    {
+      "file": "reference-2.webp",
+      "sourceId": "reference-2-webp",
+      "sourceSha256": "6bb3fbc1c444495446af6ea1d2320b155e0d4347c3005e8e234867a3feaf34d6",
+      "view": "official-multiple-views"
+    }
+  ],
+  "omittedComponents": [
+    {
+      "file": "source.stp",
+      "components": [
+        31
+      ],
+      "reason": "Current documented mainboardV1.0 U19 DNP in both exactPCB/SCH; retain optional native module as source reference, not default installed population.",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "retainedOriginalGeometryPrefix": true,
+      "oldModuleVertexCount": 11244,
+      "oldModuleBlockSha256": "e8d77f1f5e2842a2caf3d6293f8d59dd9306f8b9bcc8eaee9ee332407dd71398"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        33
+      ],
+      "reason": "Nearby coarse six-face reference does not resolve current ownPCB J6 placement/cavity; replace only this candidate region with qualified currentPCB visible reconstruction, retain originalsource bytes/semantic-association and version uncertainty.",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-audio-sch",
+        "microphone-125-family-candidate-cax"
+      ],
+      "retainedOriginalGeometryPrefix": true,
+      "oldCoarseBlockSha256": "06578a2076affc7af576b09a609b93c5132804cb1d7ac5913a6e75aaa402416e"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        24
+      ],
+      "reason": "Original coarse six-face box refined locally into estimated entry slot around unchanged same-source native flex. Preserve original byte history and exact outer envelope; no factory latch/contact claim.",
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "retainedOriginalGeometryPrefix": true,
+      "oldCoarseBlockSha256": "ee92a028670cda6e21e98a2500abf14cc2344f85039fe3987e8292076c4388e6"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        29
+      ],
+      "reason": "Original coarse six-face box refined locally into estimated entry slot around unchanged same-source native flex. Preserve original byte history and exact outer envelope; no factory latch/contact claim.",
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "retainedOriginalGeometryPrefix": true,
+      "oldCoarseBlockSha256": "1e5dfc9cdbadd189ef0570e500cc79ac9e199ba3681aa074068209caaf65b37f"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        30
+      ],
+      "reason": "Original coarse six-face box refined locally into estimated entry slot around unchanged same-source native flex. Preserve original byte history and exact outer envelope; no factory latch/contact claim.",
+      "sourceIds": [
+        "official-cad",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-lcd-cam-sch"
+      ],
+      "retainedOriginalGeometryPrefix": true,
+      "oldCoarseBlockSha256": "82b1ffc7488a9e14e7460dc9719c32baa8cd1c4d1a7ac4ed5b01fb4e91d6a2b2"
+    },
+    {
+      "file": "source.stp",
+      "components": [
+        36
+      ],
+      "reason": "Original native36 coarse six-face box refined into estimated SIM entry cavity from own documented layout direction. Preserve byte history and exact outer envelope, no inserted card or factory latch/contact claim.",
+      "sourceIds": [
+        "official-cad",
+        "reference-2-webp",
+        "d1001-current-v1-board-archive",
+        "d1001-current-v1-board-pcb",
+        "d1001-current-v1-board-mpcie-sch"
+      ],
+      "retainedOriginalGeometryPrefix": true,
+      "oldCoarseBlockSha256": "b2eaee73a9fa8eace9984eb8885c4c0a579469addfb4dd4de217dedaf55dd49d"
+    }
+  ],
+  "limitations": [
+    "Manufacturer geometry is a debugging preview; no mechanical fit or hardware firmware validation is implied.",
+    "No calibrated three-view photo overlay has been measured; retained official photos support inspection, not a manufacturing-tolerance pass.",
+    "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
+    "D1001 stand is deployed in the source; its103.14mm source-Y reach is not the device body depth.",
+    "Body dimensions are native CAD measurement, not a separately verified manufacturer drawing tolerance.",
+    "The official resource filename/wiki label says GJX080C13-31BY; the retained PDF cover/table/drawing says31BN. Earlier no-transfer negative is preserved. BN AA is now explicitly a compatible-family registration estimate because native LCM OD and real mask window independently corroborate its dimensions; no shipment MPN/version equality asserted.",
+    "Native10 OD184.1x114.6 matches family drawing, but native full frame depth2.96 differs from BN2.60+/-0.20. Original simplified native9 face171.6x107.2 is not redefined as true AA. Actual pixel/adhesive plane, hidden material identities and build tolerances remain unknown.",
+    "Historical85e optical-surface scope: Native37/42 source envelopes remain at their original positions and intersect10538.077552430092mm3. Qualitative source-bound transparency is a visible-path rendering estimate, not a structural resolution or proof of two distinct physical glass layers. No solid/triangle is hidden, moved, resized or deleted. Current U19DNP layer supersedes active rendering of optional module31 only; all original bytes remain as reference and every other active native triangle stays exact.",
+    "Full compatibleAA107.64x172.224@estimated[.458,-.01,9.92] stays below actual native12 front12.5; actual opaque native38 mask and its small asymmetric crop remain. .02 render bias and .08 opacity are visual estimates, not measured optical coefficients or glue thickness.",
+    "All three original observation ports, parent carriers, positions/directions and readonly capability remain exact. This layer does not certify full hidden stack/BOM, connector insertion, touch calibration, firmware execution or all-angle visibility.",
+    "Current same-SKU V1.0 PCB U19 attr smd,dnp and SCH dnp yes independently define the footprint unpopulated. Original native31 17x12 module corresponds to this footprint within.043763mm after outer-envelope registration; it remains original source/reference bytes, not default documented population. Restore actual27 PCB roundrect copper outlines with original centres/angles and.002mm outward render bias from native13front0. Source F.Cu thickness.035 is recorded but no whole PCB/copper/resin stack reconstruction asserted. Existing generic material polygonOffset factor0/units-4 is a display-only coplanar copper annotation treatment; no mesh coordinates, depthWrite, opacity or physical ray tolerance changes. This is a solder-pad observation area, not an installed LoRa module, electrical pin map or firmware feature. Source population is version-scoped, not every shipping batch.",
+    "Add the missing U21 host socket from this exact D1001 V1.0 PCB/SCH: ST-PC-002/SUNGTECH is the documented design value, SCH dnp no/on_board yes, not verified shipping PN or all-batch population. Own PCB Description gives nominal29.9x9.08x4.0mm; its54 SMT+2NPTH pads and sameSKU manufacturer rear overview establish XY region and approach toward native-Y. Source PCB/native127x110.5 outer registration is retained, prior U19 residual up to.043763mm; socket XY seating is estimated within.5mm. Whole56.4x30.01 F.Fab includes card/retainer area and is not a solid module. Own CAD62 solids have0 nominal-body intersection and no socket body here; the design archive references an unbundled MINI_PCIE.step and has no3D member, so this is a nominal/photo reconstruction. Two real geometric recesses have visual-estimate4mm depth,1.2mm height centredZ-2 and.9mm endwalls;3.2mm key approximates the source terminal-row gap. Two actual estimated cavity back faces are partitioned into a dark visual material, with every generated face retained exactly once; colour is illustrative, not measured optical material. Lip/slot/depth/contacts/mating tolerance remain unknown, not exact component drawing metrology. No optional LTE card, contact pin/electrical/firmware or physical insertion support is added. Existing geometry, AA9.92/full compatible source AA and cover remain exact; inherited37/42 hidden envelope overlap and shared screen slope-depth-offset diagnostic remain unresolved separately. Closed housing obstruction is retained; exploded inspection is not a verified disassembly procedure.",
+    "J5 is documented DNP in both ownV1.0 PCB and exact WiFi_ESP32-C6 SCH, so no populated header is invented. Five source2.54mm-pitch pads have1.0mm drill,1.651mm copperOD (pad1square/othersround). Original nativePCB13 was solid at all5 drill centres, front/mid/back ON/IN/ON. Replace only current active PCB13 with the same original native board plus5 exact source-sized cylinder cuts; source/nativeXY outer registration retains prior.043763mm residual qualification, not certified per-hole registration. Removed volume6.28318530718mm3 equals5*pi*.5^2*1.6; after all centres are genuine through voids, not painted dots. Original binary/nativeboard triangles remain source history and every other old active part/AA/anchor is exact. Add actualsource copper annuli on both faces with.002mm outward visual bias and existing generic polygonOffset0/-4; no assumed plated barrel/copper-stack thickness or electrical pin map. This sourceV1.0 unpopulated5hole observation area does not certify every batch, debug transport, mating/header installation or firmware. Inherited37/42 optical envelope intersection and production screen slope offset artifact remain separate unknown/pending; no LCD/cover move or occluder hide.",
+    "Attribute the already-present original nativeCAD32 battery socket as its own carrier, with the exact84 original packed vertices/normals kept once and all other original current geometry/AA/6anchors unchanged. Source cavity already exists: native32 face4 has outer+inner source wires, inner opening6.73242435189x3.30871805498mm atX-25.56175359232 toward-X; native face center isOUT while8actual rim samples are face-IN (inside trimmed face), not invented9point fallback. OwnV1 PCB/SCH J7 PH-3A-WT dnp=no/on_board=yes and sameSKU overview identify the region; F.Fab/native outer box residual.44056740768mm is retained, not snapped or promoted to measured shipping fit. Source design manufacturer is思拓展, not a certified JST shipping MPN. Original native body geometry is authority for the observed rim; no extra duplicate housing, hidden contacts, plating or slot reconstructed. Natural/white illustrative body colour follows ownPCBDescription, not an optical measurement. This is readonly observation only: no electrical pins, battery guest transport, mating/insertion or firmware change. Real housing obstruction and rigid exploded inspection are separate conditions, not a verified hardware service procedure. Inherited hidden37/42 envelope intersection/unknown optics and production screen slope-depth artifact are retained, no LCD/cover move or occluder hide.",
+    "Current ownD1001 V1.0 PCB/SCH place J6 1.25-2A-WT/SiTuoZhan at registered F.FabXY[22.985977,-.663829]..[26.585977,3.936171], source2signal lands1.25pitch at rear+X and90D descriptor infer wire approach-X. Nearby sourceCAD33 is a36vertex closed coarse box atX20..23.5526 rather than currentFabX22.986..26.586, no semanticMPN label; preserve its original byte history as nearby coarse-reference/association-version difference, not a claim every shipped CADbatch wrong. Render the documented currentPCB microphone interface region with explicit nominal visible body/cavities, retaining every other current old active triangle/AA/7anchor unchanged. Body3.6x4.6XY follows ownFab; family nominal height3.5+-1mm is an estimate against native coarse4.5 and candidatePDF3.5. CandidatePDF was listedCAX1.25-2A-WT but coverA2001/drawing1.25T-2-nP-WT, while ownsource supplierSiTuoZhan: no exact manufacturer/shippingPN transfer. Two .95wide/1.8high/2.2deep recesses, darkback material and profile+- .5mm are visual estimates, not precision mating/contact/channel metrology. No unknown contacts or optional electrical hardware rebuilt. Source currentPCB position uncertainty.5mm, outer-outline registration prior.043763mm difference retained; no snap-as-exact claim. This is readonly observation only, no electricalpins/audio guest/mating/firmware support; keep actual battery/reference/housing occluders and all source-native/production screen optical unknowns. No LCD/cover move or fixed product camera.",
+    "Same D1001 native assembly supplies exact original coarse outer boxes24/29/30 and coupled flex23/40/41. The coarse boxes previously intersected real native flex4.25/4.821199/1.414585mm3; retain native LCD/camera/touch/flex positions, outer bounds and all other old active triangles, refine only local entry slots around actual penetrating flex with .1mm illustrative clearance/profile uncertainty. New mouth surfaces are reconstructed estimates, not measured manufacturer lips/latch/contacts or mating certification. Current ownPCB/SCH names J2/J8 FPC0309-31RL-TAG(成祺) and J3 ST-FPC-W052006-2H(商旗), dnp=no/on_board=yes, are documented design references; native pose and currentPCB differences do not establish exact shipping population/version. LXWCONN candidate drawing differs manufacturer and1.05H vs native2H, not used to resize/move native bodies or flex. Original source coarse bytes remain immutable binary history, new slots remain onPCBA rigid carrier; flex keeps existing front-panel inspection group, no flexible-cable simulation. Retain real battery/housing occluders, full physical AA/cover/mask/contact and source overlap/optical/production slope-offset unknowns; no hiding meshes or forced product camera, pins, electrical guest or firmware support.",
+    "Same D1001 native36 provides exact13.5x12.3x1.5 coarse outer envelope and assembly pose. OwnPCB/SCH J4 ST-SIM-SP132/SUNGTECH describes self-eject NanoSIM holder, dnp=no/on_board=yes. Seven ownsource solder tails lie at native-X rear; opposite+X end is at PCB edge and sameSKUhardware.webp labels4G SIM Card Slot. Approach+X is source-layout inference, not measured factory mouth precision. Keep native body pose/envelope and all other old active triangles/11anchors/fullAA/cover/mask/contact. Replace only the coarse closed box with a local nominal cavity width9.2+-.5, height.9+-.2, depth10+-1mm; cavity centre follows own seven contact solder-land Yrange, actual card profile/latch/spring/contact shapes/shipping supplier or population remain unknown. Original36vertex coarse block stays in immutable binary history. Do not add an insertedSIM or optionalLTEcard, pins/electrical guest/firmware/mating support. Native36/F.Fab/source-version differences remain qualified; no exact allshippingMPN certification. Existing housing/battery occluders and rigid inspection grouping stay; no hidden meshes, fixed product camera, LCD move or optical/production screen slope artifact claim."
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        400
+      ],
+      "span": 271.89000000000004
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -400
+      ],
+      "span": 271.89000000000004
+    },
+    "side": {
+      "position": [
+        400,
+        0,
+        0
+      ],
+      "span": 271.89000000000004
+    }
+  },
+  "dimensionChecks": []
+}

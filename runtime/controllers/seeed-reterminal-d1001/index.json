@@ -93,6 +93,24 @@
       "title": "D1001 V1.0 PowerManagement schematic (original archive member)",
       "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
       "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "d1001-current-v1-board-audio-sch",
+      "title": "D1001 V1.0 Audio schematic (original archive member)",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "microphone-125-family-candidate-cax",
+      "title": "1.25-family candidate specification A2001/1.25T-2-nP-WT (not shipping PN proof)",
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/6f7a4b9ebf409b4de00af570122b7cf6.pdf?productCode=C722596",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "d1001-current-v1-board-lcd-cam-sch",
+      "title": "D1001 V1.0 LCD/CAM schematic (original archive member)",
+      "url": "https://files.seeedstudio.com/wiki/reTerminal_d10xx/res/reTerminal_D1001_main_board_V1.0_SCH&PCB_260715.zip",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {

@@ -204,12 +204,12 @@
     },
     {
       "path": "web/platform/assets/seeed-reterminal-d1001/model-plan.json",
-      "sha256": "9aa5ca3a9cd9b21664686aba54056064314d31a3bdf605d4e420b8c0c30e9e48",
-      "bytes": 42193,
+      "sha256": "0cdf2e4170ed72f405c72e1ec238e9f869160bf06450e7a4112f0ed91ed7c922",
+      "bytes": 76900,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "objects/9a/9aa5ca3a9cd9b21664686aba54056064314d31a3bdf605d4e420b8c0c30e9e48.json"
+        "path": "objects/0c/0cdf2e4170ed72f405c72e1ec238e9f869160bf06450e7a4112f0ed91ed7c922.json"
       },
       "migrationSource": {
         "sha256": "06001cb19e18dac633f1b7c8781b05b12e5d39827e6bf00ddd8d7768addecfa1",
@@ -227,6 +227,16 @@
           ],
           "finalPayloadSha256": "9aa5ca3a9cd9b21664686aba54056064314d31a3bdf605d4e420b8c0c30e9e48",
           "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
           "newFetchOrRuntimeCertification": false
         }
       ]
@@ -971,12 +981,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee04-p0154-mono/model-plan.json",
-      "sha256": "24ff0836f3209d5e503a187601c8f641dd09f057acebc002c0b7a0f3f95eeec8",
-      "bytes": 485611,
+      "sha256": "bfcac5f2a91968ea95f4638737e3be35b1f335536e3d3ae0625bcf98033ac388",
+      "bytes": 498718,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-xiao-epaper-ee04-p0154-mono/model-plan.json"
+        "path": "objects/bf/bfcac5f2a91968ea95f4638737e3be35b1f335536e3d3ae0625bcf98033ac388.json"
       },
       "migrationSource": {
         "sha256": "88ff916d16b6fd6c4f3ba8b21d1deebdfefe5812d10513e7d14daa308220d8ed",
@@ -989,6 +999,16 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee04-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -1280,12 +1300,12 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-ee05-p0154-mono/model-plan.json",
-      "sha256": "d3b9e8acebca7bed27a9f6a75b8af7269468be4c9658c5f9caba540b6c71f74d",
-      "bytes": 429793,
+      "sha256": "0222f76a3a43abf0aedffe4c4119414efa2cf7607bc3d99b79d59e26890dc872",
+      "bytes": 442937,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
-        "path": "models/seeed-xiao-epaper-ee05-p0154-mono/model-plan.json"
+        "path": "objects/02/0222f76a3a43abf0aedffe4c4119414efa2cf7607bc3d99b79d59e26890dc872.json"
       },
       "migrationSource": {
         "sha256": "db18426a61e89aa60adbd522fb403ca7cc8d1325136e5465e9ace37135dd436d",
@@ -1309,6 +1329,16 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-xiao-epaper-ee05-p0154-mono"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
         }
       ]
     },
@@ -2569,6 +2599,75 @@
         "module": "seeed-sources",
         "path": "objects/fa/fa87bd97dc7439759a3ee47c211bf5ee4d7ef05f23825289011fd5d2046a4e31.kicad_sch"
       }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1-audio.kicad_sch",
+      "addedAfterImport": true,
+      "sha256": "35dc9922c6fb20fedbbc90bd90b603883dd8650b8e1ff80444c775408a2ad2d9",
+      "bytes": 516116,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/35/35dc9922c6fb20fedbbc90bd90b603883dd8650b8e1ff80444c775408a2ad2d9.kicad_sch"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/microphone-125-family-candidate.pdf",
+      "addedAfterImport": true,
+      "sha256": "7bb56f276fb66c4157ede3e80e59cd9f706609584ed8974454c640a60a3bee03",
+      "bytes": 243343,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/7b/7bb56f276fb66c4157ede3e80e59cd9f706609584ed8974454c640a60a3bee03.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-board-v1-lcd-cam.kicad_sch",
+      "addedAfterImport": true,
+      "sha256": "944c5c252be958a6456aa210e8a00f77e5b53bd88f3e8917e941ab56242f630e",
+      "bytes": 394083,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/94/944c5c252be958a6456aa210e8a00f77e5b53bd88f3e8917e941ab56242f630e.kicad_sch"
+      }
     }
   ],
   "dependencies": [
@@ -2592,8 +2691,8 @@
     },
     {
       "path": "controllers/seeed-reterminal-d1001/index.json",
-      "sha256": "872485f3c22f6d9958cc1fd4a63593b79bfdab3eb68bcefd2d345045629cf4a8",
-      "bytes": 4044
+      "sha256": "dfb5fbc1280573b56f799c85cd16ee9ba86d3793ff1466851ceb2df6a5a7ef78",
+      "bytes": 4932
     },
     {
       "path": "controllers/seeed-reterminal-e1001/index.json",
@@ -2692,8 +2791,8 @@
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee04-p0154-mono/index.json",
-      "sha256": "483acef50ce248b8b973f6d3bc90fa63172e5db361a5281c956c257e9b938210",
-      "bytes": 1774
+      "sha256": "a09f9e29a8a506b8665555153b44a41feefe6b63359532d76f39d830a47e948f",
+      "bytes": 11429
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee04-p0213-flex/index.json",
@@ -2757,8 +2856,8 @@
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee05-p0154-mono/index.json",
-      "sha256": "e00693f696ab5272713c606f512cb99976a5ded94cf009c66a37625e8c8fb681",
-      "bytes": 1776
+      "sha256": "330208ce408c7db3149ff03ffa05ff01e623dc717d9a768086c9daf76a827172",
+      "bytes": 9125
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee05-p0213-flex/index.json",
@@ -2874,6 +2973,11 @@
       "path": "shared/source-archives-round16-37-role.json",
       "sha256": "b619454e0b9346af476680299c0f10f141f04203f5e4d412ec3b190ec2fbebbf",
       "bytes": 608796
+    },
+    {
+      "path": "shared/source-archives-round17-ready20-role.json",
+      "sha256": "6eda97cec6ca09e30e3e018d4a4e674e1e4233e3627f196b74d87192d5eb0175",
+      "bytes": 170207
     }
   ]
 }
