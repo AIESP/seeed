@@ -839,14 +839,14 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/model-plan.json",
-      "sha256": "efe2e986fcdf6632c3c9a0cd5617910cb3cf8befb44946606b0b689495af0324",
-      "bytes": 10238,
+      "sha256": "ae925962138322dc6ace3425b720c57acd576544e835e1c086efc7a9f20c2bbc",
+      "bytes": 19491,
       "mode": 420,
       "storage": {
         "module": "seeed-sources",
         "path": "models/seeed-xiao-epaper-75/model-plan.json"
       }
-    },
+    ,"migrationSource":{"sha256":"efe2e986fcdf6632c3c9a0cd5617910cb3cf8befb44946606b0b689495af0324","bytes":10238,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/press_board.stp",
       "sha256": "5698fefc6fe248af399edbe11e91985d964184fc73a5210ba3e59c278bcfb659",
@@ -2669,10 +2669,10 @@
         "path": "objects/94/944c5c252be958a6456aa210e8a00f77e5b53bd88f3e8917e941ab56242f630e.kicad_sch"
       }
     }
-  ],
+  ,{"path":"web/platform/assets/seeed-xiao-epaper-75/xiao75-own-exploded-208.jpg","addedAfterImport":true,"sha256":"44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025","bytes":219040,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"seeed-sources","path":"objects/44/44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025.jpg"}},{"path":"web/platform/assets/seeed-xiao-epaper-75/c3-v13-reference.kicad_pcb","addedAfterImport":true,"sha256":"a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db","bytes":697553,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"seeed-sources","path":"objects/a7/a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db.kicad_pcb"}}],
   "dependencies": [
     "seeed-runtime"
-  ],
+  ,"research-evidence"],
   "metadataFiles": [
     {
       "path": "README.md",
@@ -2766,8 +2766,8 @@
     },
     {
       "path": "controllers/seeed-xiao-epaper-75/index.json",
-      "sha256": "6896aac897053a78fcc7ecddb6fd9988d5203eebebbc7796318161561f6f5b90",
-      "bytes": 2932
+      "sha256": "8f0c75d5d317e0f9cefdb3698048fffe0e382c08730e94c5804c9ad1b2a1468f",
+      "bytes": 4043
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee02-p133-sp6/index.json",
@@ -2979,5 +2979,5 @@
       "sha256": "6eda97cec6ca09e30e3e018d4a4e674e1e4233e3627f196b74d87192d5eb0175",
       "bytes": 170207
     }
-  ]
+  ,{"path":"shared/source-archives-round20-three-candidates.json","sha256":"73c2abbffe9b4d2c6c318ae316370a14fd797ca6a4abd800753dc7deec449902","bytes":6487}]
 }

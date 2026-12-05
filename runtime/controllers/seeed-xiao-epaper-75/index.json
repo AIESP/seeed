@@ -76,7 +76,7 @@
       "url": "https://files.seeedstudio.com/Bazaar/product_pdf/114993635.pdf",
       "checkedAt": "2026-11-22"
     }
-  ],
+  ,{"id":"xiao75-c3-reference-pcb","title":"Official C3 V1.3 PCB mechanical reference, actual kit revision unknown","url":"https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip","checkedAt":"2026-12-04"},{"id":"official-s3-assembly-for-same-MPN-component-only","title":"Official S3 factory same-MPN USB component reference only","url":"https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip","checkedAt":"2026-12-04"},{"id":"xiao75-own-exploded-208","title":"ExactSKU114993635 official assembly reference","url":"https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg","checkedAt":"2026-12-04"},{"id":"xiao75-driver-schematic","title":"Own driver-board schematic, identity not mechanical coordinates","url":"https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf","checkedAt":"2026-12-04"},{"id":"source-zip","title":"Own official enclosure CAD, original molded power actuator","url":"https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/3D_model.zip","checkedAt":"2026-12-04"}],
   "model": {
     "type": "manufacturer-cad",
     "url": "./assets/seeed-xiao-epaper-75/model.json",

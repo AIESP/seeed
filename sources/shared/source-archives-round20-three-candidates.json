@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "scope": "Selected R20 source references; historical3af GPU only; no new product/runtime acceptance",
+  "baseCore": "fdd33b486ec517310d72022de4dbc09abfc39f49",
+  "aliases": [
+    {
+      "brand": "seeed",
+      "productId": "seeed-xiao-epaper-75",
+      "sourceRecord": {
+        "id": "xiao75-own-exploded-208",
+        "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+        "fetchedAt": "2026-12-04T23:40:20.595417Z",
+        "bytes": 219040,
+        "sha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "httpStatus": 200,
+        "firstRoundNewHTTPBodyBytes": 219040,
+        "firstRoundNewHTTPBodyCapBytes": 2097152,
+        "sourcePage": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
+        "sourceRole": "ExactSKU114993635 official own exploded assembly photo; not calibratedCAD or 3Dpositions",
+        "file": "xiao75-own-exploded-208.jpg",
+        "kind": "official-exact-SKU-assembly-reference"
+      },
+      "rawBytes": 219040,
+      "storedSha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+      "storedBytes": 219040,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/44/44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025.jpg"
+      },
+      "newLogicalArchivePath": null,
+      "originalOwnerKind": "Exact selected frozen asset body; not new fetch",
+      "originalRef": {
+        "assetPath": "web/platform/assets/seeed-xiao-epaper-75/xiao75-own-exploded-208.jpg"
+      }
+    },
+    {
+      "brand": "seeed",
+      "productId": "seeed-xiao-epaper-75",
+      "sourceRecord": {
+        "id": "xiao75-c3-reference-pcb",
+        "file": "c3-v13-reference.kicad_pcb",
+        "status": "extracted",
+        "archiveSourceId": "xiao-esp32c3-v13-kicad",
+        "archiveMember": "202003511_XIAO ESP32C3_v1.3_SCH&PCB_260116/XIAO ESP32C3_v1.3.kicad_pcb",
+        "bytes": 697553,
+        "sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+        "kind": "manufacturer-PCB-mechanical-reference",
+        "notes": "Exactbyte originalZIPmember, no newHTTP/acquisitiontimestamp. ExactC3stockkitrevision unconfirmed."
+      },
+      "rawBytes": 697553,
+      "storedSha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+      "storedBytes": 697553,
+      "encoding": "identity",
+      "storage": {
+        "module": "seeed-sources",
+        "path": "objects/a7/a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db.kicad_pcb"
+      },
+      "newLogicalArchivePath": null,
+      "originalOwnerKind": "Exact selected frozen asset body; not new fetch",
+      "originalRef": {
+        "assetPath": "web/platform/assets/seeed-xiao-epaper-75/c3-v13-reference.kicad_pcb"
+      }
+    },
+    {
+      "brand": "seeed",
+      "productId": "seeed-xiao-epaper-75",
+      "sourceRecord": {
+        "id": "xiao75-driver-schematic",
+        "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+        "mediaType": "application/pdf",
+        "bytes": 301773,
+        "sha256": "d3d039ef747e27e019ac99a3b627112e066cae01862f7aa5a227b55a88780c77",
+        "fetchedAt": "2026-12-01T11:24:10.084473Z",
+        "retention": "task-output-only; no mechanical coordinates inferred from schematic symbol positions",
+        "kind": "official-own-driver-schematic-identity-only"
+      },
+      "rawBytes": 301773,
+      "storedSha256": "d3d039ef747e27e019ac99a3b627112e066cae01862f7aa5a227b55a88780c77",
+      "storedBytes": 301773,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/d3/d3d039ef747e27e019ac99a3b627112e066cae01862f7aa5a227b55a88780c77.pdf"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/seeed-xiao-epaper-75/xiao75-driver-schematic.pdf",
+      "originalOwnerKind": "ignored local raw original; metadata Git owner separate",
+      "originalRef": {
+        "metadataCommit": "9fb2c40c1085a8ef9916bbdef8453ec4743ccff5",
+        "ownerReceiptSha256": "7e36c1ddec1316f53f323a9241dae74042d79e07877fa014c599f68eb128eb7c",
+        "rawGitOwner": null,
+        "rawModuleOwnerBefore": null
+      }
+    },
+    {
+      "brand": "seeed",
+      "productId": "seeed-xiao-epaper-75",
+      "sourceRecord": {
+        "id": "official-s3-assembly-for-same-MPN-component-only",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "fetchedAt": "2026-12-01T22:06:42.039344Z",
+        "status": "fetched",
+        "bytes": 4382912,
+        "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+        "mediaType": "application/zip",
+        "extractedMember": "XIAO-ESP32S3 v2.step",
+        "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+        "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
+      },
+      "rawBytes": 4382912,
+      "storedSha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+      "storedBytes": 4382912,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/0d/0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650.zip"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/seeed-xiao-epaper-75/official-s3-3d.zip",
+      "originalOwnerKind": "ignored local raw original; metadata Git owner separate",
+      "originalRef": {
+        "metadataCommit": "9fb2c40c1085a8ef9916bbdef8453ec4743ccff5",
+        "ownerReceiptSha256": "7e36c1ddec1316f53f323a9241dae74042d79e07877fa014c599f68eb128eb7c",
+        "rawGitOwner": null,
+        "rawModuleOwnerBefore": null
+      }
+    }
+  ],
+  "unlocatedInheritedRecords": [],
+  "linkedOrNoRawHashRecords": []
+}

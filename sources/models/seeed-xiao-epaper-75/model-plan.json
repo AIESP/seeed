@@ -127,6 +127,88 @@
       "url": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
       "kind": "manufacturer-specification",
       "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+    },
+    {
+      "id": "xiao75-device-demo",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+      "mediaType": "image/gif",
+      "bytes": 543600,
+      "sha256": "62566aaba7a74a0a5765854df9ad535aee09db08599c7f59a2fad14ab81bb754",
+      "fetchedAt": "2026-12-01T10:49:34.477633Z",
+      "kind": "official-reference-photo"
+    },
+    {
+      "id": "xiao75-usb-guide",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+      "mediaType": "image/jpeg",
+      "bytes": 159800,
+      "sha256": "be707e9ccba3de0ec48a4efc061036642e755ac05d488ff71d795c5412e56b52",
+      "fetchedAt": "2026-12-01T10:49:35.608862Z",
+      "kind": "official-reference-photo"
+    },
+    {
+      "id": "xiao-esp32c3-v13-kicad",
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+      "bytes": 339671,
+      "sha256": "477bc61cec652eaeefa887cb1f97abb1514e8a61ea9659240b88be7213c3b6ff",
+      "fetchedAt": "2026-12-01T10:52:32.715710Z",
+      "mediaType": "application/zip",
+      "kind": "official-pcb-mechanical-reference"
+    },
+    {
+      "id": "xiao75-own-exploded-208",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+      "fetchedAt": "2026-12-04T23:40:20.595417Z",
+      "bytes": 219040,
+      "sha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "firstRoundNewHTTPBodyBytes": 219040,
+      "firstRoundNewHTTPBodyCapBytes": 2097152,
+      "sourcePage": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
+      "sourceRole": "ExactSKU114993635 official own exploded assembly photo; not calibratedCAD or 3Dpositions",
+      "file": "xiao75-own-exploded-208.jpg",
+      "kind": "official-exact-SKU-assembly-reference"
+    },
+    {
+      "id": "xiao75-c3-reference-pcb",
+      "file": "c3-v13-reference.kicad_pcb",
+      "status": "extracted",
+      "archiveSourceId": "xiao-esp32c3-v13-kicad",
+      "archiveMember": "202003511_XIAO ESP32C3_v1.3_SCH&PCB_260116/XIAO ESP32C3_v1.3.kicad_pcb",
+      "bytes": 697553,
+      "sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+      "kind": "manufacturer-PCB-mechanical-reference",
+      "notes": "Exactbyte originalZIPmember, no newHTTP/acquisitiontimestamp. ExactC3stockkitrevision unconfirmed."
+    },
+    {
+      "id": "xiao75-driver-schematic",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+      "mediaType": "application/pdf",
+      "bytes": 301773,
+      "sha256": "d3d039ef747e27e019ac99a3b627112e066cae01862f7aa5a227b55a88780c77",
+      "fetchedAt": "2026-12-01T11:24:10.084473Z",
+      "retention": "task-output-only; no mechanical coordinates inferred from schematic symbol positions",
+      "kind": "official-own-driver-schematic-identity-only"
+    },
+    {
+      "id": "official-s3-assembly-for-same-MPN-component-only",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "fetchedAt": "2026-12-01T22:06:42.039344Z",
+      "status": "fetched",
+      "bytes": 4382912,
+      "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+      "mediaType": "application/zip",
+      "extractedMember": "XIAO-ESP32S3 v2.step",
+      "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+      "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
     }
   ],
   "parts": [
@@ -165,6 +247,39 @@
       ],
       "color": "#9fa99b",
       "role": "button"
+    },
+    {
+      "name": "xiao-c3-source-outline-unknown",
+      "role": "pcb",
+      "method": "source-qualified-additive-tessellation",
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb"
+      ],
+      "notes": "OwnreferenceC3V1.3 exact outline+2nativeEdgeCuts slots+34source circular pad drills. StockkitC3revision and oldcaseZ seating remain unspecified/estimated. DNP J1/J2 identify copper/holes only; no populated maleheaders. DriverPCB UNKNOWN remains separate unchanged."
+    },
+    {
+      "name": "xiao-c3-service-copper",
+      "role": "component",
+      "method": "source-qualified-additive-tessellation",
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb"
+      ],
+      "notes": "Ownsource J1/J2 28annular pads onbothfaces; pad1roundrect preserved, outerhalfholes clippedto nativeoutline.0.01mm coating is explicit visualization, not factoryplating/stackup thickness or new electrical route."
+    },
+    {
+      "name": "xiao-c3-usb-visual",
+      "role": "component",
+      "method": "source-qualified-additive-tessellation",
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb",
+        "official-s3-assembly-for-same-MPN-component-only",
+        "xiao75-usb-guide",
+        "archive-back_board-stp"
+      ],
+      "notes": "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed."
     }
   ],
   "derivedParts": [
@@ -191,6 +306,54 @@
         "official-specification",
         "archive-back_board-stp"
       ]
+    },
+    {
+      "id": "xiao-c3-boot-preview",
+      "kind": "box",
+      "color": "#353b39",
+      "geometry": {
+        "sizeMm": [
+          2.6,
+          3,
+          1.4
+        ],
+        "centerMm": [
+          -64.50000000002001,
+          -49.445003067650006,
+          -5.4
+        ]
+      },
+      "basis": "source-footprint-XY-with-height-estimate",
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "notes": "Noninteractive package envelope beneath the source molded flex button.3x2.6mm source silk envelope preserved at90deg;1.4mm height is an explicit estimate. No GPIO/reset binding."
+    },
+    {
+      "id": "xiao-c3-rst-preview",
+      "kind": "box",
+      "color": "#353b39",
+      "geometry": {
+        "sizeMm": [
+          2.6,
+          3,
+          1.4
+        ],
+        "centerMm": [
+          -64.50000000002001,
+          -40.555003067650006,
+          -5.4
+        ]
+      },
+      "basis": "source-footprint-XY-with-height-estimate",
+      "sourceIds": [
+        "xiao75-usb-guide",
+        "xiao-esp32c3-v13-kicad",
+        "archive-back_board-stp"
+      ],
+      "notes": "Noninteractive package envelope beneath the source molded flex button.3x2.6mm source silk envelope preserved at90deg;1.4mm height is an explicit estimate. No GPIO/reset binding."
     }
   ],
   "dimensions": {
@@ -257,6 +420,28 @@
           "official-specification"
         ],
         "notes": "The rear cover retains the stand on its hinge. The estimated board occupies its own layer between the separated covers."
+      },
+      {
+        "id": "pcba",
+        "parts": [
+          "pcb-unknown",
+          "xiao-c3-source-outline-unknown",
+          "xiao-c3-usb-visual",
+          "xiao-c3-boot-preview",
+          "xiao-c3-rst-preview",
+          "xiao-c3-service-copper"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          14
+        ],
+        "sourceIds": [
+          "xiao75-usb-guide",
+          "xiao-esp32c3-v13-kicad",
+          "archive-back_board-stp"
+        ],
+        "notes": "Unknown adapter, C3 outline and connector/button previews move together. This disassembly offset is a viewer convention, not a real hinged deployed pose."
       }
     ]
   },
@@ -289,7 +474,11 @@
     "Original CAD colors are used where available; other surface colors are approximate. Electrical connector insertion and pin order are not certified by these meshes.",
     "Archive contains enclosure parts, not an electronic board assembly. UNKNOWN placeholder does not assert a real PCB layout.",
     "Source bracket is shown in its native folded position; no hinge animation or invented deployed pose.",
-    "Published178×131×19mm and CAD178.2×130.5×20.25mm differ; no automatic fit scaling is applied."
+    "Published178×131×19mm and CAD178.2×130.5×20.25mm differ; no automatic fit scaling is applied.",
+    "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed.",
+    "C3reference PCB34drills and28pads nowexplicit; unknownstockC3revision/estimatedcaseXYandZ/driverboardlayout/cableandbatterycontacts remain specificUNKNOWN. No C3sourcepadheader population fromDNP.",
+    "Originalnative4parts/AA/sourceTransform/foldedstand/source dimensions and unknownadapterplaceholder unchanged. Poweronlyreadonly surfaceobservation; no new GPIO/runtime/controls or wholeproduct completion.",
+    "Ownsource schematic labels CN4 ESP32S3 while exactSKUwiki specifies C3; this discrepancy remains, not a changed MCUidentity or a reason to borrow TRMNL S3 PCB."
   ],
   "reviewViews": {
     "front": {

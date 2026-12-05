@@ -96,6 +96,84 @@
           3.8251004219055176
         ]
       ]
+    },
+    {
+      "name": "xiao-c3-source-outline-unknown",
+      "role": "pcb",
+      "color": "#3d6551",
+      "basis": "source-C3-reference-and-qualified-component-reconstruction",
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb"
+      ],
+      "notes": "OwnreferenceC3V1.3 exact outline+2nativeEdgeCuts slots+34source circular pad drills. StockkitC3revision and oldcaseZ seating remain unspecified/estimated. DNP J1/J2 identify copper/holes only; no populated maleheaders. DriverPCB UNKNOWN remains separate unchanged.",
+      "byteOffset": 1413072,
+      "vertexCount": 18396,
+      "boundsMm": [
+        [
+          -83.93099975585938,
+          -53.8900032043457,
+          -4.699999809265137
+        ],
+        [
+          -62.97600173950195,
+          -36.11000442504883,
+          -3.0999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "xiao-c3-service-copper",
+      "role": "component",
+      "color": "#b99c52",
+      "basis": "source-C3-reference-and-qualified-component-reconstruction",
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb"
+      ],
+      "notes": "Ownsource J1/J2 28annular pads onbothfaces; pad1roundrect preserved, outerhalfholes clippedto nativeoutline.0.01mm coating is explicit visualization, not factoryplating/stackup thickness or new electrical route.",
+      "byteOffset": 1854576,
+      "vertexCount": 53280,
+      "boundsMm": [
+        [
+          -81.76000213623047,
+          -53.8900032043457,
+          -4.710000038146973
+        ],
+        [
+          -65.0199966430664,
+          -36.11000442504883,
+          -3.0899999141693115
+        ]
+      ]
+    },
+    {
+      "name": "xiao-c3-usb-visual",
+      "role": "component",
+      "color": "#adb5b6",
+      "basis": "source-C3-reference-and-qualified-component-reconstruction",
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb",
+        "official-s3-assembly-for-same-MPN-component-only",
+        "xiao75-usb-guide",
+        "archive-back_board-stp"
+      ],
+      "notes": "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed.",
+      "byteOffset": 3133296,
+      "vertexCount": 74736,
+      "boundsMm": [
+        [
+          -85.43900299072266,
+          -49.470001220703125,
+          -7.909999847412109
+        ],
+        [
+          -77.53900146484375,
+          -40.53000259399414,
+          -3.7100000381469727
+        ]
+      ]
     }
   ],
   "derivedParts": [
@@ -122,311 +200,6 @@
         "official-specification",
         "archive-back_board-stp"
       ]
-    },
-    {
-      "id": "xiao-c3-source-outline-unknown",
-      "kind": "pcb-placeholder",
-      "color": "#4c6256",
-      "geometry": {
-        "shape": "polygon",
-        "sizeMm": [
-          20.955000000000013,
-          17.78,
-          1.6
-        ],
-        "centerMm": [
-          -73.45350000002001,
-          -45.00000306765,
-          -3.9000000000000004
-        ],
-        "outlineMm": [
-          [
-            8.572500000000005,
-            8.89
-          ],
-          [
-            8.996402263398423,
-            8.842237409989423
-          ],
-          [
-            9.39904826605401,
-            8.701345286489612
-          ],
-          [
-            9.760247694460602,
-            8.474388535460776
-          ],
-          [
-            10.061888535461023,
-            8.172747694460469
-          ],
-          [
-            10.288845286489973,
-            7.811548266053947
-          ],
-          [
-            10.429737409989897,
-            7.408902263398389
-          ],
-          [
-            10.477500000000006,
-            6.984999999999999
-          ],
-          [
-            10.477500000000006,
-            -6.984999999999999
-          ],
-          [
-            10.429737409989556,
-            -7.408902263398346
-          ],
-          [
-            10.288845286489774,
-            -7.81154826605389
-          ],
-          [
-            10.061888535460938,
-            -8.172747694460384
-          ],
-          [
-            9.760247694460546,
-            -8.474388535460633
-          ],
-          [
-            9.399048266053953,
-            -8.701345286489342
-          ],
-          [
-            8.996402263398366,
-            -8.842237409988954
-          ],
-          [
-            8.572500000000005,
-            -8.89
-          ],
-          [
-            -8.572500000000005,
-            -8.89
-          ],
-          [
-            -8.996402263398735,
-            -8.84223740999002
-          ],
-          [
-            -9.399048266054749,
-            -8.70134528649055
-          ],
-          [
-            -9.760247694461711,
-            -8.474388535461813
-          ],
-          [
-            -10.061888535462359,
-            -8.172747694461378
-          ],
-          [
-            -10.288845286491394,
-            -7.8115482660545865
-          ],
-          [
-            -10.429737409991176,
-            -7.408902263398701
-          ],
-          [
-            -10.477500000000006,
-            -6.984999999999999
-          ],
-          [
-            -10.477500000000006,
-            6.984999999999999
-          ],
-          [
-            -10.429737409989272,
-            7.408902263398332
-          ],
-          [
-            -10.288845286489376,
-            7.8115482660538476
-          ],
-          [
-            -10.061888535460511,
-            8.172747694460355
-          ],
-          [
-            -9.760247694460233,
-            8.474388535460733
-          ],
-          [
-            -9.399048266053782,
-            8.701345286489712
-          ],
-          [
-            -8.996402263398338,
-            8.842237409989735
-          ],
-          [
-            -8.572500000000005,
-            8.89
-          ]
-        ],
-        "holesMm": [
-          [
-            [
-              6.032499999999985,
-              6.222999999999999
-            ],
-            [
-              5.998470326904098,
-              6.096000088324743
-            ],
-            [
-              5.905499911674255,
-              6.003029673092129
-            ],
-            [
-              5.778499999999994,
-              5.968999999999994
-            ],
-            [
-              5.0164999999999935,
-              5.968999999999994
-            ],
-            [
-              4.889500088331843,
-              6.0030296731032
-            ],
-            [
-              4.796529673104672,
-              6.096000088331465
-            ],
-            [
-              4.762500000000003,
-              6.222999999999999
-            ],
-            [
-              4.796529673097368,
-              6.349999911671745
-            ],
-            [
-              4.889500088327495,
-              6.442970326899797
-            ],
-            [
-              5.0164999999999935,
-              6.47699999999999
-            ],
-            [
-              5.778499999999994,
-              6.47699999999999
-            ],
-            [
-              5.905499911674028,
-              6.4429703269040886
-            ],
-            [
-              5.998470326904609,
-              6.349999911673876
-            ]
-          ],
-          [
-            [
-              4.762500000000003,
-              -6.222999999999999
-            ],
-            [
-              4.796529673101745,
-              -6.096000088329944
-            ],
-            [
-              4.889500088330166,
-              -6.003029673100855
-            ],
-            [
-              5.0164999999999935,
-              -5.969000000000008
-            ],
-            [
-              5.778499999999994,
-              -5.969000000000008
-            ],
-            [
-              5.905499911671697,
-              -6.0030296730991495
-            ],
-            [
-              5.998470326901227,
-              -6.09600008832841
-            ],
-            [
-              6.032499999999985,
-              -6.222999999999999
-            ],
-            [
-              5.998470326897731,
-              -6.349999911669229
-            ],
-            [
-              5.90549991166931,
-              -6.442970326897395
-            ],
-            [
-              5.778499999999994,
-              -6.477000000000004
-            ],
-            [
-              5.0164999999999935,
-              -6.477000000000004
-            ],
-            [
-              4.889500088329456,
-              -6.442970326899911
-            ],
-            [
-              4.796529673101034,
-              -6.349999911670778
-            ]
-          ]
-        ],
-        "labelSide": "back",
-        "labelSizeMm": [
-          8,
-          2
-        ]
-      },
-      "basis": "official-C3-V1.3-outline-on-case-registration-estimate",
-      "sourceIds": [
-        "xiao75-usb-guide",
-        "xiao-esp32c3-v13-kicad",
-        "archive-back_board-stp"
-      ],
-      "notes": "Official C3 V1.3 PCB Edge.Cuts and 1.6mm thickness preserved. Kit revision unspecified. Component layout, copper, Z seating and underside adapter are UNKNOWN; no exact-version or pin map claim."
-    },
-    {
-      "id": "xiao-c3-usb-visual",
-      "kind": "connector-visual",
-      "connectorType": "USB-C",
-      "housingVariant": "recessed",
-      "allowConnections": false,
-      "geometry": {
-        "centerMm": [
-          -85.43900000002,
-          -45.00000306765,
-          -6.300000000000001
-        ],
-        "rotation": [
-          0,
-          -1.5707963267948966,
-          1.5707963267948966
-        ],
-        "depthMm": 7.35
-      },
-      "basis": "source-footprint-XY-with-estimated-standard-USB-shell-and-Z",
-      "sourceIds": [
-        "xiao75-usb-guide",
-        "xiao-esp32c3-v13-kicad",
-        "archive-back_board-stp"
-      ],
-      "notes": "Outward root-X, mouth under the folded rear stand. Native footprint envelope9x7.35mm gives XY/depth; generic sleeve width8.9mm and height3.2mm are visual estimates. No contacts/pin1/mating dimensions certified. Access requires lifting the real stand; no parts are hidden by this model."
     },
     {
       "id": "xiao-c3-boot-preview",
@@ -549,7 +322,8 @@
           "xiao-c3-source-outline-unknown",
           "xiao-c3-usb-visual",
           "xiao-c3-boot-preview",
-          "xiao-c3-rst-preview"
+          "xiao-c3-rst-preview",
+          "xiao-c3-service-copper"
         ],
         "offsetMm": [
           0,
@@ -774,6 +548,58 @@
         "fetchedAt": "2026-12-01T10:52:32.715710Z",
         "mediaType": "application/zip",
         "kind": "official-pcb-mechanical-reference"
+      },
+      {
+        "id": "xiao75-own-exploded-208",
+        "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+        "fetchedAt": "2026-12-04T23:40:20.595417Z",
+        "bytes": 219040,
+        "sha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "httpStatus": 200,
+        "firstRoundNewHTTPBodyBytes": 219040,
+        "firstRoundNewHTTPBodyCapBytes": 2097152,
+        "sourcePage": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
+        "sourceRole": "ExactSKU114993635 official own exploded assembly photo; not calibratedCAD or 3Dpositions",
+        "file": "xiao75-own-exploded-208.jpg",
+        "kind": "official-exact-SKU-assembly-reference"
+      },
+      {
+        "id": "xiao75-c3-reference-pcb",
+        "file": "c3-v13-reference.kicad_pcb",
+        "status": "extracted",
+        "archiveSourceId": "xiao-esp32c3-v13-kicad",
+        "archiveMember": "202003511_XIAO ESP32C3_v1.3_SCH&PCB_260116/XIAO ESP32C3_v1.3.kicad_pcb",
+        "bytes": 697553,
+        "sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+        "kind": "manufacturer-PCB-mechanical-reference",
+        "notes": "Exactbyte originalZIPmember, no newHTTP/acquisitiontimestamp. ExactC3stockkitrevision unconfirmed."
+      },
+      {
+        "id": "xiao75-driver-schematic",
+        "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+        "mediaType": "application/pdf",
+        "bytes": 301773,
+        "sha256": "d3d039ef747e27e019ac99a3b627112e066cae01862f7aa5a227b55a88780c77",
+        "fetchedAt": "2026-12-01T11:24:10.084473Z",
+        "retention": "task-output-only; no mechanical coordinates inferred from schematic symbol positions",
+        "kind": "official-own-driver-schematic-identity-only"
+      },
+      {
+        "id": "official-s3-assembly-for-same-MPN-component-only",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+        "fetchedAt": "2026-12-01T22:06:42.039344Z",
+        "status": "fetched",
+        "bytes": 4382912,
+        "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+        "mediaType": "application/zip",
+        "extractedMember": "XIAO-ESP32S3 v2.step",
+        "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+        "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
       }
     ],
     "generator": "tools/build-seeed-models.py",
@@ -798,7 +624,11 @@
     "USB shell height3.2mm, button height1.4mm and board frontZ=-4.7mm are explicit estimates constrained by the cover and folded stand. They do not certify manufacturing clearance, mating depth, electrical pins or cable insertion.",
     "Official 205.jpg shows the USB under the lifted rear stand. Native folded stand remains in the assembled preview. No fixed camera, hidden shell or invented deployed stand pose is used to make it appear accessible.",
     "The actual framebuffer remains seated in its source CAD aperture. Its active dimensions remain aperture-derived rather than independently panel-certified.",
-    "Published source GIF/JPEG required tolerant Pillow decoding of truncated trailers for visual review; raw bytes/hashes remain unchanged. No metric photo overlay is claimed."
+    "Published source GIF/JPEG required tolerant Pillow decoding of truncated trailers for visual review; raw bytes/hashes remain unchanged. No metric photo overlay is claimed.",
+    "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed.",
+    "C3reference PCB34drills and28pads nowexplicit; unknownstockC3revision/estimatedcaseXYandZ/driverboardlayout/cableandbatterycontacts remain specificUNKNOWN. No C3sourcepadheader population fromDNP.",
+    "Originalnative4parts/AA/sourceTransform/foldedstand/source dimensions and unknownadapterplaceholder unchanged. Poweronlyreadonly surfaceobservation; no new GPIO/runtime/controls or wholeproduct completion.",
+    "Ownsource schematic labels CN4 ESP32S3 while exactSKUwiki specifies C3; this discrepancy remains, not a changed MCUidentity or a reason to borrow TRMNL S3 PCB."
   ],
   "artifacts": {
     "source.zip": "593e7150927d226df19089b947ded2b81bb0ed3c69011c16fad912ac38f953d8",
@@ -809,10 +639,12 @@
     "press_board.stp": "5698fefc6fe248af399edbe11e91985d964184fc73a5210ba3e59c278bcfb659",
     "reference-1.jpg": "67f7f353a720959afa0fdefffa4e3a143502583f4ee837e6384c3a2e5a2e42be",
     "reference-2.jpg": "ccc9e98b07dbafe4462b883a9ac1edc9e4d17fba5a336dd6272c7ddbc5236648",
-    "geometry.bin": "b34719261d76d044b42b339e5d864bba17b65a6321bcc5c292a5c2dd12a7f608",
+    "geometry.bin": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
     "SOURCE-RIGHTS.txt": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
-    "model-plan.json": "efe2e986fcdf6632c3c9a0cd5617910cb3cf8befb44946606b0b689495af0324",
-    "source-manifest.json": "0e6dc4ad7e25ed1c8187ce448fcddc9f017b06bbf39f1897ef72989536058e50"
+    "model-plan.json": "ae925962138322dc6ace3425b720c57acd576544e835e1c086efc7a9f20c2bbc",
+    "source-manifest.json": "8a2c6c5aed3ec408efe71b11a50962e24aad597a8261577d348c0a06b9cfd69f",
+    "xiao75-own-exploded-208.jpg": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+    "c3-v13-reference.kicad_pcb": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db"
   },
   "connectorAnchors": [
     {
@@ -820,14 +652,71 @@
       "type": "USB-C",
       "parentPart": "xiao-c3-usb-visual",
       "positionMm": [
-        0,
-        0,
-        0
+        -85.43900000002,
+        -45.00000306765,
+        -6.305
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb",
+        "official-s3-assembly-for-same-MPN-component-only",
+        "xiao75-usb-guide",
+        "archive-back_board-stp"
+      ],
+      "allowConnections": false,
+      "basis": "ownC3-NP-pattern-seating-estimate-sameMPN-nativeUSB",
+      "notes": "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed.",
+      "mouthViewSamplesMm": [
+        [
+          -85.43900000002,
+          -45.00000306765,
+          -6.305
+        ],
+        [
+          -85.43900000002,
+          -41.50000306765,
+          -6.305
+        ],
+        [
+          -85.43900000002,
+          -48.50000306765,
+          -6.305
+        ],
+        [
+          -85.43900000002,
+          -45.00000306765,
+          -5.2
+        ],
+        [
+          -85.43900000002,
+          -45.00000306765,
+          -7.4
+        ]
+      ]
+    },
+    {
+      "id": "power-slider",
+      "type": "slide-switch-observation",
+      "parentPart": "bottom-button",
+      "positionMm": [
+        -54.54999923706055,
+        -65.5,
+        0.47513386607170105
       ],
       "normal": [
         0,
-        0,
-        1
+        -1,
+        0
       ],
       "tangent": [
         1,
@@ -835,13 +724,241 @@
         0
       ],
       "sourceIds": [
-        "xiao75-usb-guide",
-        "xiao-esp32c3-v13-kicad",
-        "archive-back_board-stp"
+        "archive-button-step",
+        "official-specification",
+        "xiao75-driver-schematic",
+        "xiao75-own-exploded-208"
       ],
       "allowConnections": false,
-      "basis": "official-case-and-C3-footprint-registered-estimate",
-      "notes": "Root outward-X. Hidden by native folded stand; actual official photo demonstrates lifted stand access. Kit revision, vertical seating, exact lip and mechanical insertion remain unverified."
+      "basis": "own-native-actuator-surface-official-power-identity",
+      "notes": "Actual molded power-slider exterior nativebutton.step remains unmoved. Anchor is centroid of largest actual outward-Yminus triangle, not electricalCN6placement or pin1. Official ownwiki/photo identify power actuator; schematicnamesCN6MSK12C02-SZ but supplier/installedbody/mating dimensions remain unknown. Observationonly, no newcontrol/GPIO/battery behavior.",
+      "mouthViewSamplesMm": [
+        [
+          -54.54999923706055,
+          -65.5,
+          0.47513386607170105
+        ],
+        [
+          -53.54999923706055,
+          -65.5,
+          1.6750669479370117
+        ],
+        [
+          -55.883331298828125,
+          -65.5,
+          0.8084672093391418
+        ],
+        [
+          -52.2166633605957,
+          -65.5,
+          1.3417335748672485
+        ],
+        [
+          -56.2166633605957,
+          -65.5,
+          1.6750669479370117
+        ]
+      ]
+    },
+    {
+      "id": "c3-j1-service-pads",
+      "type": "plated-hole-pad-row",
+      "parentPart": "xiao-c3-source-outline-unknown",
+      "positionMm": [
+        -73.39000000002002,
+        -36.745003067650025,
+        -4.71
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb",
+        "xiao75-own-exploded-208"
+      ],
+      "allowConnections": false,
+      "basis": "own-referencePCB-source-pad-row-caseZ-estimate",
+      "notes": "Disassembly/service observation only.14source pads perrow (7throughholes+7edgehalfholes), sourceDNP does not populateheaders. Stockrevision/Z and exactdriverboard contacts remain unknown. Closedcase access not claimed; no GPIO or wiring enabled.",
+      "mouthViewSamplesMm": [
+        [
+          -65.77000000002002,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -68.31000000002001,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -70.85000000002003,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -73.39000000002002,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -75.93000000002002,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -78.47000000002004,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -81.01000000002003,
+          -37.38000306765001,
+          -4.71
+        ],
+        [
+          -65.77000000002002,
+          -36.11000306765001,
+          -4.71
+        ],
+        [
+          -68.31000000002001,
+          -36.11000306765001,
+          -4.71
+        ],
+        [
+          -70.85000000002003,
+          -36.11000306765001,
+          -4.71
+        ],
+        [
+          -73.39000000002002,
+          -36.11000306765001,
+          -4.71
+        ],
+        [
+          -75.93000000002002,
+          -36.11000306765001,
+          -4.71
+        ],
+        [
+          -78.47000000002004,
+          -36.11000306765001,
+          -4.71
+        ],
+        [
+          -81.01000000002003,
+          -36.11000306765001,
+          -4.71
+        ]
+      ]
+    },
+    {
+      "id": "c3-j2-service-pads",
+      "type": "plated-hole-pad-row",
+      "parentPart": "xiao-c3-source-outline-unknown",
+      "positionMm": [
+        -73.39000000002001,
+        -53.255003067650016,
+        -4.71
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "xiao-esp32c3-v13-kicad",
+        "xiao75-c3-reference-pcb",
+        "xiao75-own-exploded-208"
+      ],
+      "allowConnections": false,
+      "basis": "own-referencePCB-source-pad-row-caseZ-estimate",
+      "notes": "Disassembly/service observation only.14source pads perrow (7throughholes+7edgehalfholes), sourceDNP does not populateheaders. Stockrevision/Z and exactdriverboard contacts remain unknown. Closedcase access not claimed; no GPIO or wiring enabled.",
+      "mouthViewSamplesMm": [
+        [
+          -81.01000000002003,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -78.47000000002004,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -75.93000000002002,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -73.39000000002002,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -70.85000000002003,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -68.31000000002001,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -65.77000000002002,
+          -52.62000306765,
+          -4.71
+        ],
+        [
+          -81.01000000002003,
+          -53.89000306765,
+          -4.71
+        ],
+        [
+          -78.47000000002004,
+          -53.89000306765,
+          -4.71
+        ],
+        [
+          -75.93000000002002,
+          -53.89000306765,
+          -4.71
+        ],
+        [
+          -73.39000000002002,
+          -53.89000306765,
+          -4.71
+        ],
+        [
+          -70.85000000002003,
+          -53.89000306765,
+          -4.71
+        ],
+        [
+          -68.31000000002001,
+          -53.89000306765,
+          -4.71
+        ],
+        [
+          -65.77000000002002,
+          -53.89000306765,
+          -4.71
+        ]
+      ]
     }
   ]
 }

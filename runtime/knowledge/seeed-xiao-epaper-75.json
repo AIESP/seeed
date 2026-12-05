@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "official-wiki"
   ],
-  "updatedAt": "2026-11-22T09:17:02Z",
+  "updatedAt": "2026-12-05T01:08:47.941379Z",
   "hardwareRevision": "unspecified",
   "identity": {
     "manufacturer": "Seeed Studio",
@@ -154,6 +154,2227 @@
       "sourceIds": [
         "commercial-sku-spec"
       ]
+    },
+    {
+      "id": "c3-pcb-native-usb-power-observations-20261205",
+      "label": "C3参考PCB孔/铜盘、同MPN原生USB与原生电源滑块观察",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "official-wiki",
+        "mechanical-ref-8c3e30629d",
+        "mechanical-ref-023950c03f",
+        "mechanical-ref-390f83143c",
+        "factory-source-1",
+        "mechanical-ref-bdd7119584",
+        "mechanical-ref-c50df0a5b6",
+        "mechanical-ref-e6df851157",
+        "xiao75-own-exploded-208",
+        "mechanical-ref-38f39786aa",
+        "mechanical-ref-e2e922d2b2"
+      ],
+      "method": "Read exact retained C3v1.3 KiCad drill/pad footprints and exact own enclosure CAD; tessellate same-MPN official factoryUSB only, retain source version/assembly uncertainty and actual negative checks.",
+      "value": {
+        "modelSHA256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+        "geometrySHA256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+        "sourceArtifacts": [
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/source.zip",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "source.zip",
+            "sha256": "593e7150927d226df19089b947ded2b81bb0ed3c69011c16fad912ac38f953d8",
+            "bytes": 386170
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/back_board.stp",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "back_board.stp",
+            "sha256": "60f68de1a3a282f5cfa060e6994f7303490739c3af17a56e8fe834f56d0f93a8",
+            "bytes": 523826
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/bracket.stp",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "bracket.stp",
+            "sha256": "bc861f2be85de59b6372ee58deabfaf17d5546b8733d39503c2de5a32ee73108",
+            "bytes": 616492
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/button.step",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "button.step",
+            "sha256": "c71ea9f48dad934cafdb202d269889f4d62af14cfee5a4c27eb32c9786192244",
+            "bytes": 45259
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/front_board.step",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "front_board.step",
+            "sha256": "164e5d286705c56a1f61d7235e62acd8d4144099678712ad5cd7fd6139bdaaba",
+            "bytes": 700427
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/press_board.stp",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "press_board.stp",
+            "sha256": "5698fefc6fe248af399edbe11e91985d964184fc73a5210ba3e59c278bcfb659",
+            "bytes": 235275
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/reference-1.jpg",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "reference-1.jpg",
+            "sha256": "67f7f353a720959afa0fdefffa4e3a143502583f4ee837e6384c3a2e5a2e42be",
+            "bytes": 117421
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/reference-2.jpg",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "reference-2.jpg",
+            "sha256": "ccc9e98b07dbafe4462b883a9ac1edc9e4d17fba5a336dd6272c7ddbc5236648",
+            "bytes": 212417
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/geometry.bin",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "geometry.bin",
+            "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "bytes": 4926960
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/SOURCE-RIGHTS.txt",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "SOURCE-RIGHTS.txt",
+            "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
+            "bytes": 648
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/model-plan.json",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "model-plan.json",
+            "sha256": "ae925962138322dc6ace3425b720c57acd576544e835e1c086efc7a9f20c2bbc",
+            "bytes": 19491
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/source-manifest.json",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "source-manifest.json",
+            "sha256": "8a2c6c5aed3ec408efe71b11a50962e24aad597a8261577d348c0a06b9cfd69f",
+            "bytes": 8043
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/xiao75-own-exploded-208.jpg",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "xiao75-own-exploded-208.jpg",
+            "sha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+            "bytes": 219040
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/c3-v13-reference.kicad_pcb",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "c3-v13-reference.kicad_pcb",
+            "sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+            "bytes": 697553
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/model.json",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "model.json",
+            "sha256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+            "bytes": 32024
+          },
+          {
+            "path": "web/platform/assets/seeed-xiao-epaper-75/build-check.json",
+            "ownerProductId": "seeed-xiao-epaper-75",
+            "file": "build-check.json",
+            "sha256": "c85c75266bfe6293517213ed8aade26abf2f4e1448df1b8b214cc1d0cfdd1e48",
+            "bytes": 4420
+          }
+        ],
+        "readonlyPorts": [
+          {
+            "id": "usb",
+            "type": "USB-C",
+            "parentPart": "xiao-c3-usb-visual",
+            "positionMm": [
+              -85.43900000002,
+              -45.00000306765,
+              -6.305
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "sourceIds": [
+              "xiao-esp32c3-v13-kicad",
+              "xiao75-c3-reference-pcb",
+              "official-s3-assembly-for-same-MPN-component-only",
+              "xiao75-usb-guide",
+              "archive-back_board-stp"
+            ],
+            "allowConnections": false,
+            "basis": "ownC3-NP-pattern-seating-estimate-sameMPN-nativeUSB",
+            "notes": "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed.",
+            "mouthViewSamplesMm": [
+              [
+                -85.43900000002,
+                -45.00000306765,
+                -6.305
+              ],
+              [
+                -85.43900000002,
+                -41.50000306765,
+                -6.305
+              ],
+              [
+                -85.43900000002,
+                -48.50000306765,
+                -6.305
+              ],
+              [
+                -85.43900000002,
+                -45.00000306765,
+                -5.2
+              ],
+              [
+                -85.43900000002,
+                -45.00000306765,
+                -7.4
+              ]
+            ]
+          },
+          {
+            "id": "power-slider",
+            "type": "slide-switch-observation",
+            "parentPart": "bottom-button",
+            "positionMm": [
+              -54.54999923706055,
+              -65.5,
+              0.47513386607170105
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "sourceIds": [
+              "archive-button-step",
+              "official-specification",
+              "xiao75-driver-schematic",
+              "xiao75-own-exploded-208"
+            ],
+            "allowConnections": false,
+            "basis": "own-native-actuator-surface-official-power-identity",
+            "notes": "Actual molded power-slider exterior nativebutton.step remains unmoved. Anchor is centroid of largest actual outward-Yminus triangle, not electricalCN6placement or pin1. Official ownwiki/photo identify power actuator; schematicnamesCN6MSK12C02-SZ but supplier/installedbody/mating dimensions remain unknown. Observationonly, no newcontrol/GPIO/battery behavior.",
+            "mouthViewSamplesMm": [
+              [
+                -54.54999923706055,
+                -65.5,
+                0.47513386607170105
+              ],
+              [
+                -53.54999923706055,
+                -65.5,
+                1.6750669479370117
+              ],
+              [
+                -55.883331298828125,
+                -65.5,
+                0.8084672093391418
+              ],
+              [
+                -52.2166633605957,
+                -65.5,
+                1.3417335748672485
+              ],
+              [
+                -56.2166633605957,
+                -65.5,
+                1.6750669479370117
+              ]
+            ]
+          },
+          {
+            "id": "c3-j1-service-pads",
+            "type": "plated-hole-pad-row",
+            "parentPart": "xiao-c3-source-outline-unknown",
+            "positionMm": [
+              -73.39000000002002,
+              -36.745003067650025,
+              -4.71
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "sourceIds": [
+              "xiao-esp32c3-v13-kicad",
+              "xiao75-c3-reference-pcb",
+              "xiao75-own-exploded-208"
+            ],
+            "allowConnections": false,
+            "basis": "own-referencePCB-source-pad-row-caseZ-estimate",
+            "notes": "Disassembly/service observation only.14source pads perrow (7throughholes+7edgehalfholes), sourceDNP does not populateheaders. Stockrevision/Z and exactdriverboard contacts remain unknown. Closedcase access not claimed; no GPIO or wiring enabled.",
+            "mouthViewSamplesMm": [
+              [
+                -65.77000000002002,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -68.31000000002001,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -70.85000000002003,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -73.39000000002002,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -75.93000000002002,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -78.47000000002004,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -81.01000000002003,
+                -37.38000306765001,
+                -4.71
+              ],
+              [
+                -65.77000000002002,
+                -36.11000306765001,
+                -4.71
+              ],
+              [
+                -68.31000000002001,
+                -36.11000306765001,
+                -4.71
+              ],
+              [
+                -70.85000000002003,
+                -36.11000306765001,
+                -4.71
+              ],
+              [
+                -73.39000000002002,
+                -36.11000306765001,
+                -4.71
+              ],
+              [
+                -75.93000000002002,
+                -36.11000306765001,
+                -4.71
+              ],
+              [
+                -78.47000000002004,
+                -36.11000306765001,
+                -4.71
+              ],
+              [
+                -81.01000000002003,
+                -36.11000306765001,
+                -4.71
+              ]
+            ]
+          },
+          {
+            "id": "c3-j2-service-pads",
+            "type": "plated-hole-pad-row",
+            "parentPart": "xiao-c3-source-outline-unknown",
+            "positionMm": [
+              -73.39000000002001,
+              -53.255003067650016,
+              -4.71
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "sourceIds": [
+              "xiao-esp32c3-v13-kicad",
+              "xiao75-c3-reference-pcb",
+              "xiao75-own-exploded-208"
+            ],
+            "allowConnections": false,
+            "basis": "own-referencePCB-source-pad-row-caseZ-estimate",
+            "notes": "Disassembly/service observation only.14source pads perrow (7throughholes+7edgehalfholes), sourceDNP does not populateheaders. Stockrevision/Z and exactdriverboard contacts remain unknown. Closedcase access not claimed; no GPIO or wiring enabled.",
+            "mouthViewSamplesMm": [
+              [
+                -81.01000000002003,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -78.47000000002004,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -75.93000000002002,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -73.39000000002002,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -70.85000000002003,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -68.31000000002001,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -65.77000000002002,
+                -52.62000306765,
+                -4.71
+              ],
+              [
+                -81.01000000002003,
+                -53.89000306765,
+                -4.71
+              ],
+              [
+                -78.47000000002004,
+                -53.89000306765,
+                -4.71
+              ],
+              [
+                -75.93000000002002,
+                -53.89000306765,
+                -4.71
+              ],
+              [
+                -73.39000000002002,
+                -53.89000306765,
+                -4.71
+              ],
+              [
+                -70.85000000002003,
+                -53.89000306765,
+                -4.71
+              ],
+              [
+                -68.31000000002001,
+                -53.89000306765,
+                -4.71
+              ],
+              [
+                -65.77000000002002,
+                -53.89000306765,
+                -4.71
+              ]
+            ]
+          }
+        ],
+        "sourceReceipts": [
+          {
+            "modelSourceId": "source-zip",
+            "modelRecordCanonicalSHA256": "4bfe580e7ea98fa13afaeb6bd86e72dab21896f6bec3b4f54493470b5ab947fb",
+            "knowledgeSourceId": "mechanical-ref-8c3e30629d",
+            "knowledgeRecordCanonicalSHA256": "20d8c9b8612c83d92c4bdd72d4496f26b6ea108934a695f959d6ec9817875eec",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "source-zip",
+              "file": "source.zip",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/3D_model.zip",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/3D_model.zip",
+              "status": "fetched",
+              "fetchedAt": "2026-11-22T06:53:50.932977Z",
+              "mediaType": "application/zip",
+              "bytes": 386170,
+              "sha256": "593e7150927d226df19089b947ded2b81bb0ed3c69011c16fad912ac38f953d8",
+              "kind": "manufacturer-cad-archive"
+            }
+          },
+          {
+            "modelSourceId": "archive-back_board-stp",
+            "modelRecordCanonicalSHA256": "49b371ef9ce3d93e0155a334a9730876d36ca583ef69d608548f335a5d6d137e",
+            "knowledgeSourceId": "mechanical-ref-8c3e30629d",
+            "knowledgeRecordCanonicalSHA256": "20d8c9b8612c83d92c4bdd72d4496f26b6ea108934a695f959d6ec9817875eec",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "archive-back_board-stp",
+              "file": "back_board.stp",
+              "status": "extracted",
+              "archiveSourceId": "source-zip",
+              "archiveMember": "back_board.stp",
+              "bytes": 523826,
+              "sha256": "60f68de1a3a282f5cfa060e6994f7303490739c3af17a56e8fe834f56d0f93a8",
+              "kind": "manufacturer-cad",
+              "notes": "Extracted byte-for-byte from the retained official ZIP; no independent HTTP retrieval is claimed."
+            }
+          },
+          {
+            "modelSourceId": "archive-bracket-stp",
+            "modelRecordCanonicalSHA256": "6e298f55ac6e63dda0949e4dc2bc8817795b5fa64ec753727c863c7dae1a07a3",
+            "knowledgeSourceId": "mechanical-ref-8c3e30629d",
+            "knowledgeRecordCanonicalSHA256": "20d8c9b8612c83d92c4bdd72d4496f26b6ea108934a695f959d6ec9817875eec",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "archive-bracket-stp",
+              "file": "bracket.stp",
+              "status": "extracted",
+              "archiveSourceId": "source-zip",
+              "archiveMember": "bracket.stp",
+              "bytes": 616492,
+              "sha256": "bc861f2be85de59b6372ee58deabfaf17d5546b8733d39503c2de5a32ee73108",
+              "kind": "manufacturer-cad",
+              "notes": "Extracted byte-for-byte from the retained official ZIP; no independent HTTP retrieval is claimed."
+            }
+          },
+          {
+            "modelSourceId": "archive-button-step",
+            "modelRecordCanonicalSHA256": "036be9164ef80386e08e0f3779043d130537e8d900396c67cd5bfc31b1472ca7",
+            "knowledgeSourceId": "mechanical-ref-8c3e30629d",
+            "knowledgeRecordCanonicalSHA256": "20d8c9b8612c83d92c4bdd72d4496f26b6ea108934a695f959d6ec9817875eec",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "archive-button-step",
+              "file": "button.step",
+              "status": "extracted",
+              "archiveSourceId": "source-zip",
+              "archiveMember": "button.step",
+              "bytes": 45259,
+              "sha256": "c71ea9f48dad934cafdb202d269889f4d62af14cfee5a4c27eb32c9786192244",
+              "kind": "manufacturer-cad",
+              "notes": "Extracted byte-for-byte from the retained official ZIP; no independent HTTP retrieval is claimed."
+            }
+          },
+          {
+            "modelSourceId": "archive-front_board-step",
+            "modelRecordCanonicalSHA256": "1ef2fac08e506ccd2aa4a305974c98d67b285afb199550ebf5619ed3ea76b897",
+            "knowledgeSourceId": "mechanical-ref-8c3e30629d",
+            "knowledgeRecordCanonicalSHA256": "20d8c9b8612c83d92c4bdd72d4496f26b6ea108934a695f959d6ec9817875eec",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "archive-front_board-step",
+              "file": "front_board.step",
+              "status": "extracted",
+              "archiveSourceId": "source-zip",
+              "archiveMember": "front_board.step",
+              "bytes": 700427,
+              "sha256": "164e5d286705c56a1f61d7235e62acd8d4144099678712ad5cd7fd6139bdaaba",
+              "kind": "manufacturer-cad",
+              "notes": "Extracted byte-for-byte from the retained official ZIP; no independent HTTP retrieval is claimed."
+            }
+          },
+          {
+            "modelSourceId": "archive-press_board-stp",
+            "modelRecordCanonicalSHA256": "f3a9e13e0bad9ac79c76cad47b1c4629abfcb5d9cebfd6b8b4f071d7f905bd01",
+            "knowledgeSourceId": "mechanical-ref-8c3e30629d",
+            "knowledgeRecordCanonicalSHA256": "20d8c9b8612c83d92c4bdd72d4496f26b6ea108934a695f959d6ec9817875eec",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "archive-press_board-stp",
+              "file": "press_board.stp",
+              "status": "extracted",
+              "archiveSourceId": "source-zip",
+              "archiveMember": "press_board.stp",
+              "bytes": 235275,
+              "sha256": "5698fefc6fe248af399edbe11e91985d964184fc73a5210ba3e59c278bcfb659",
+              "kind": "manufacturer-cad",
+              "notes": "Extracted byte-for-byte from the retained official ZIP; no independent HTTP retrieval is claimed."
+            }
+          },
+          {
+            "modelSourceId": "reference-1-jpg",
+            "modelRecordCanonicalSHA256": "38316d42eb8d8aa40580997fdb05d15f06657d5072c4115cd6f955dae0981050",
+            "knowledgeSourceId": "mechanical-ref-023950c03f",
+            "knowledgeRecordCanonicalSHA256": "288a94c0d6ea5ef8f602889eb8a9132f79369284de1690fa8033b193c37a61f3",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "reference-1-jpg",
+              "file": "reference-1.jpg",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/100.jpg",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/100.jpg",
+              "status": "fetched",
+              "fetchedAt": "2026-11-22T07:00:18.015811Z",
+              "mediaType": "image/jpeg",
+              "bytes": 117421,
+              "sha256": "67f7f353a720959afa0fdefffa4e3a143502583f4ee837e6384c3a2e5a2e42be",
+              "kind": "product-photo"
+            }
+          },
+          {
+            "modelSourceId": "reference-2-jpg",
+            "modelRecordCanonicalSHA256": "87ee305e31ed0446e011c5809a7fdd74419630d90294191caf90f330fff640f4",
+            "knowledgeSourceId": "mechanical-ref-390f83143c",
+            "knowledgeRecordCanonicalSHA256": "eeeb987e44a7fdf9c86a3f68784a4aaff03a35c3870f8eeb8c38a30a4d14c98f",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "reference-2-jpg",
+              "file": "reference-2.jpg",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/207.jpg",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/207.jpg",
+              "status": "fetched",
+              "fetchedAt": "2026-11-22T07:00:18.080901Z",
+              "mediaType": "image/jpeg",
+              "bytes": 212417,
+              "sha256": "ccc9e98b07dbafe4462b883a9ac1edc9e4d17fba5a336dd6272c7ddbc5236648",
+              "kind": "product-photo"
+            }
+          },
+          {
+            "modelSourceId": "official-specification",
+            "modelRecordCanonicalSHA256": "200d7e499817588d24ac585b6db36ac3de66b019e7ba564476329200b0531916",
+            "knowledgeSourceId": "factory-source-1",
+            "knowledgeRecordCanonicalSHA256": "f75b80227a6c78de086f9a06de93a7eaef67973d77ee9eb6f1bcf3e2ee9a1d3c",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "official-specification",
+              "status": "linked",
+              "url": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
+              "kind": "manufacturer-specification",
+              "notes": "Specification was consulted during product research; this model source list does not assert a separate raw-download receipt."
+            }
+          },
+          {
+            "modelSourceId": "xiao75-device-demo",
+            "modelRecordCanonicalSHA256": "6f162420cb93fb07b2637ec8edd122ec374d7f22c128c78eeca677586d6de688",
+            "knowledgeSourceId": "mechanical-ref-bdd7119584",
+            "knowledgeRecordCanonicalSHA256": "d4075220178d05d351d3b3a01b760a4b0db3b6ca090310bd71a9416572b9b575",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "xiao75-device-demo",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+              "mediaType": "image/gif",
+              "bytes": 543600,
+              "sha256": "62566aaba7a74a0a5765854df9ad535aee09db08599c7f59a2fad14ab81bb754",
+              "fetchedAt": "2026-12-01T10:49:34.477633Z",
+              "kind": "official-reference-photo"
+            }
+          },
+          {
+            "modelSourceId": "xiao75-usb-guide",
+            "modelRecordCanonicalSHA256": "cf5fde44696fd40061da8ec277c59bfd1e173cbdc970d18e7453f1e862510ef6",
+            "knowledgeSourceId": "mechanical-ref-c50df0a5b6",
+            "knowledgeRecordCanonicalSHA256": "408a107f1c4f10906a913cdd065a5dd257a301268bbc8038b18d44151d66c11b",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "xiao75-usb-guide",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+              "mediaType": "image/jpeg",
+              "bytes": 159800,
+              "sha256": "be707e9ccba3de0ec48a4efc061036642e755ac05d488ff71d795c5412e56b52",
+              "fetchedAt": "2026-12-01T10:49:35.608862Z",
+              "kind": "official-reference-photo"
+            }
+          },
+          {
+            "modelSourceId": "xiao-esp32c3-v13-kicad",
+            "modelRecordCanonicalSHA256": "73acfa857f8f915414e86d62df63a572fe148108d75e36439e1fe1b634feb5db",
+            "knowledgeSourceId": "mechanical-ref-e6df851157",
+            "knowledgeRecordCanonicalSHA256": "138ec4b77825d3b33dd5eabe4091773573c76cde88f3109a06c8b29dd0ba4494",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "xiao-esp32c3-v13-kicad",
+              "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+              "bytes": 339671,
+              "sha256": "477bc61cec652eaeefa887cb1f97abb1514e8a61ea9659240b88be7213c3b6ff",
+              "fetchedAt": "2026-12-01T10:52:32.715710Z",
+              "mediaType": "application/zip",
+              "kind": "official-pcb-mechanical-reference"
+            }
+          },
+          {
+            "modelSourceId": "xiao75-own-exploded-208",
+            "modelRecordCanonicalSHA256": "7064bcc1b6478c98e3f089c95c6886514b5b60b80521e00a0fd043df03e9273b",
+            "knowledgeSourceId": "xiao75-own-exploded-208",
+            "knowledgeRecordCanonicalSHA256": "d0d1c1fb85dbd114a21f61b7b2c3ad5a6cbb742604576e27c3f8dbde26e275dc",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": true,
+            "modelRecord": {
+              "id": "xiao75-own-exploded-208",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+              "fetchedAt": "2026-12-04T23:40:20.595417Z",
+              "bytes": 219040,
+              "sha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+              "mediaType": "image/jpeg",
+              "status": "fetched",
+              "httpStatus": 200,
+              "firstRoundNewHTTPBodyBytes": 219040,
+              "firstRoundNewHTTPBodyCapBytes": 2097152,
+              "sourcePage": "https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/",
+              "sourceRole": "ExactSKU114993635 official own exploded assembly photo; not calibratedCAD or 3Dpositions",
+              "file": "xiao75-own-exploded-208.jpg",
+              "kind": "official-exact-SKU-assembly-reference"
+            }
+          },
+          {
+            "modelSourceId": "xiao75-c3-reference-pcb",
+            "modelRecordCanonicalSHA256": "69d94a6ab18d1a13fcad6ae6aea6cf999043e917b92f485e88c4a77247665753",
+            "knowledgeSourceId": "mechanical-ref-e6df851157",
+            "knowledgeRecordCanonicalSHA256": "138ec4b77825d3b33dd5eabe4091773573c76cde88f3109a06c8b29dd0ba4494",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "xiao75-c3-reference-pcb",
+              "file": "c3-v13-reference.kicad_pcb",
+              "status": "extracted",
+              "archiveSourceId": "xiao-esp32c3-v13-kicad",
+              "archiveMember": "202003511_XIAO ESP32C3_v1.3_SCH&PCB_260116/XIAO ESP32C3_v1.3.kicad_pcb",
+              "bytes": 697553,
+              "sha256": "a761393935ff261a58fee3e3d7ecfb65152eaba8620de64ff7758fb0c043d1db",
+              "kind": "manufacturer-PCB-mechanical-reference",
+              "notes": "Exactbyte originalZIPmember, no newHTTP/acquisitiontimestamp. ExactC3stockkitrevision unconfirmed."
+            }
+          },
+          {
+            "modelSourceId": "xiao75-driver-schematic",
+            "modelRecordCanonicalSHA256": "ef4f39b108f71e3063630ed2fba0c52813d00b68c1f2dd62e97475abc3b4b31a",
+            "knowledgeSourceId": "mechanical-ref-38f39786aa",
+            "knowledgeRecordCanonicalSHA256": "fb092465b66a8f03b761a728209d02408330aac1266161760cf01b72de5f30d1",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "xiao75-driver-schematic",
+              "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+              "mediaType": "application/pdf",
+              "bytes": 301773,
+              "sha256": "d3d039ef747e27e019ac99a3b627112e066cae01862f7aa5a227b55a88780c77",
+              "fetchedAt": "2026-12-01T11:24:10.084473Z",
+              "retention": "task-output-only; no mechanical coordinates inferred from schematic symbol positions",
+              "kind": "official-own-driver-schematic-identity-only"
+            }
+          },
+          {
+            "modelSourceId": "official-s3-assembly-for-same-MPN-component-only",
+            "modelRecordCanonicalSHA256": "cb9ac305ebb1238239697add20a862c9a9c31882101785a43ac15f9c6c37f92c",
+            "knowledgeSourceId": "mechanical-ref-e2e922d2b2",
+            "knowledgeRecordCanonicalSHA256": "d2cfd41aee8a824d478e1f22af1d8d2f3aa0f726c5fdf36ad83bf62a25445d00",
+            "sameAcquisitionInferredFromHash": false,
+            "newHTTPThisSKU": false,
+            "modelRecord": {
+              "id": "official-s3-assembly-for-same-MPN-component-only",
+              "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+              "fetchedAt": "2026-12-01T22:06:42.039344Z",
+              "status": "fetched",
+              "bytes": 4382912,
+              "sha256": "0d552ed2cc7359ea132601f4f7fe2c9d816e2dfe4f58f6463e83f84a901d3650",
+              "mediaType": "application/zip",
+              "extractedMember": "XIAO-ESP32S3 v2.step",
+              "extractedMemberSha256": "870ad45c7af5d92324cec4c6ae65fbf86e3b049d5a97ab9ffd9039ebd73455dd",
+              "scope": "OnlyUSB locating-post and board seating numericdatum, no ordinaryPCB/components transferred. Versionidentity of CAD versus currentSCH not asserted."
+            }
+          }
+        ],
+        "sourcePartIdentity": "114993635 / XIAO ESP32-C3; exact stockC3 revision unspecified",
+        "sameMPNNativeComponentOnly": "UBF31-0171; no S3PCB/BOM/assembly transferred",
+        "actualC3ReferenceSourceDrills": [
+          {
+            "reference": "J1",
+            "pad": "1",
+            "type": "thru_hole",
+            "shape": "roundrect",
+            "centerXYmm": [
+              -65.77000000002002,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "2",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "3",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "4",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "5",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "6",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "7",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -81.01000000002003,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J1",
+            "pad": "13",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -65.77000000002002,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J1",
+            "pad": "14",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J1",
+            "pad": "15",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J1",
+            "pad": "16",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J1",
+            "pad": "17",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J1",
+            "pad": "18",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J1",
+            "pad": "19",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -81.01000000002003,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "1",
+            "type": "thru_hole",
+            "shape": "roundrect",
+            "centerXYmm": [
+              -81.01000000002003,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "2",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "3",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "4",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "5",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "6",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "7",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -65.77000000002002,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85
+          },
+          {
+            "reference": "J2",
+            "pad": "13",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -81.01000000002003,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "14",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "15",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "16",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "17",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "18",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "J2",
+            "pad": "19",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -65.77000000002002,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7
+          },
+          {
+            "reference": "USB0",
+            "pad": "",
+            "type": "np_thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -79.18900000002,
+              -42.12500306765
+            ],
+            "diameterMm": 0.58
+          },
+          {
+            "reference": "USB0",
+            "pad": "",
+            "type": "np_thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -79.18900000002,
+              -47.87500306765
+            ],
+            "diameterMm": 0.58
+          },
+          {
+            "reference": "USB0",
+            "pad": "S1",
+            "type": "thru_hole",
+            "shape": "oval",
+            "centerXYmm": [
+              -82.85150000002,
+              -40.68200306765
+            ],
+            "diameterMm": 0.508
+          },
+          {
+            "reference": "USB0",
+            "pad": "S2",
+            "type": "thru_hole",
+            "shape": "oval",
+            "centerXYmm": [
+              -82.85150000002,
+              -49.31800306765
+            ],
+            "diameterMm": 0.508
+          },
+          {
+            "reference": "USB0",
+            "pad": "S3",
+            "type": "thru_hole",
+            "shape": "oval",
+            "centerXYmm": [
+              -78.66050000002,
+              -40.68200306765
+            ],
+            "diameterMm": 0.508
+          },
+          {
+            "reference": "USB0",
+            "pad": "S4",
+            "type": "thru_hole",
+            "shape": "oval",
+            "centerXYmm": [
+              -78.66050000002002,
+              -49.31800306765
+            ],
+            "diameterMm": 0.508
+          }
+        ],
+        "actualC3ReferenceSourcePads": [
+          {
+            "reference": "J1",
+            "pad": "1",
+            "type": "thru_hole",
+            "shape": "roundrect",
+            "centerXYmm": [
+              -65.77000000002002,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "roundrect"
+          },
+          {
+            "reference": "J1",
+            "pad": "2",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "3",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "4",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "5",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "6",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "7",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -81.01000000002003,
+              -37.38000306765001
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "13",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -65.77000000002002,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "14",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "15",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "16",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "17",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "18",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J1",
+            "pad": "19",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -81.01000000002003,
+              -36.11000306765001
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "1",
+            "type": "thru_hole",
+            "shape": "roundrect",
+            "centerXYmm": [
+              -81.01000000002003,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "roundrect"
+          },
+          {
+            "reference": "J2",
+            "pad": "2",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "3",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "4",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "5",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "6",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "7",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -65.77000000002002,
+              -52.62000306765
+            ],
+            "diameterMm": 0.85,
+            "sizeMm": [
+              1.5,
+              1.5
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "13",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -81.01000000002003,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "14",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -78.47000000002004,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "15",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -75.93000000002002,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "16",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -73.39000000002002,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "17",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -70.85000000002003,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "18",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -68.31000000002001,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          },
+          {
+            "reference": "J2",
+            "pad": "19",
+            "type": "thru_hole",
+            "shape": "circle",
+            "centerXYmm": [
+              -65.77000000002002,
+              -53.89000306765
+            ],
+            "diameterMm": 0.7,
+            "sizeMm": [
+              1.27,
+              1.27
+            ],
+            "copperShape": "circle"
+          }
+        ],
+        "drillSourcePathsBeforeAfter": [
+          312,
+          0
+        ],
+        "drillSourcePathsTotal": 340,
+        "copperSourceCounts": [
+          168,
+          224
+        ],
+        "all56CopperNegativesRetained": true,
+        "analyticalCopperClassification": {
+          "inside": {
+            "points": 140,
+            "hits": 140,
+            "misses": 0
+          },
+          "boundary": {
+            "points": 56,
+            "hits": 28,
+            "misses": 28
+          },
+          "outside": {
+            "points": 28,
+            "hits": 0,
+            "misses": 28
+          }
+        },
+        "nominalCopperPreviewThicknessMm": 0.01,
+        "sameMPNNP_YResidualEachMm": 0.015,
+        "sameMPNNominalNPWorstRadialClearanceMm": 0.025,
+        "nativeMountLegDrillMaxResidualMm": 0.3883171485060203,
+        "nativeMountLegFitCertified": false,
+        "oldSourceManifestProjectionCount": 9,
+        "oldModelProvenanceProjectionCount": 12,
+        "currentCompleteModelSourceProjectionCount": 16,
+        "AA163_2x97_92ApertureEstimateUnchanged": true,
+        "AA324RayTransmittedBeforeAfter": [
+          321,
+          321
+        ],
+        "AAUnknownBeforeAfter": [
+          3,
+          3
+        ],
+        "allAAOrWholeOpticsPassClaimed": false,
+        "power30NativeActuatorFiniteEyeHits": 30,
+        "servicePadRowsClosedCaseStandObstructionPreserved": true,
+        "stockRevisionAndInstalledZKnown": false,
+        "driverPCBLayoutAndConnectorPositionsKnown": false,
+        "schematicCN4S3LabelVersusOfficialC3ConflictRetained": true,
+        "original4NativePartsAndBinaryPrefixExact": true,
+        "allOriginalUNKNOWNAndRawSourceUTCExact": true,
+        "historicalStaleBuildCheckModelSHA256Retained": "74034930814f340865aa4be277704db8054acdda1b6d7ea278febdaf12b4bb1b",
+        "sourceNumericSHA256": "9ea90dcbab405b469817d51d0b59bd9a12136bf984950f55450168bc479daa3e",
+        "sourceRuntimeHashes": {
+          "manufacturer-model.js": "56d6a1b716c0431546d886beb6aff0f4584e27bc41d8815ecb9137d59ba1ec34",
+          "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+          "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+          "viewer-camera.js": "768d2935f6620f0f37f3ae34150a4b904ae19f2c575caccda62eef67b93d4d3e",
+          "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+          "plate-geometry.js": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+          "display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+          "display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+          "pcb-placeholder.js": "70de8a90e80458ef5be1b3a3b828c6508b038d40e9c377810cbb6804d0fbd5ac",
+          "model-scale.js": "6efdfa919de3499def3edc5ed05d6de7c7c1c61fa113ad2e22d8a861f12d8ab8",
+          "brand-assets.js": "f654aba4220830c1a477713a1818757cc4e52e23d01f479849432f6ef2e7b0ee",
+          "vendor/three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+          "vendor/three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+        },
+        "newGPUOrBrowser": 0,
+        "oldGPUReassigned": false,
+        "newHTTPFetches": 1,
+        "newHTTPBodyBytes": 219040,
+        "newRawAliasesForOldSources": 0,
+        "GPIOControlsOrFirmwareChanged": false,
+        "wholeProductMechanicalComplete": false,
+        "limits": [
+          "OwnC3V1.3 USB0 namesUBF31-0171; only sameMPN officialS3 factoryUSB component is reused, not S3PCB/assembly. OwnC3 source pose preserves currentcase registration and estimatedfrontZ-4.7. NativeNP spacing5.78 versus ownC3drills5.75 yields +/-0.015Y, nominalpostradius.25/drillradius.29 leaves.025mm worst radialclearance; complete mountleg fit/version/stockrevision remain unverified. Nativefront inner8.64x2.91, outer8.94x3.21, depth7.90. No mating/firmware or standopened pose claimed.",
+          "C3reference PCB34drills and28pads nowexplicit; unknownstockC3revision/estimatedcaseXYandZ/driverboardlayout/cableandbatterycontacts remain specificUNKNOWN. No C3sourcepadheader population fromDNP.",
+          "Originalnative4parts/AA/sourceTransform/foldedstand/source dimensions and unknownadapterplaceholder unchanged. Poweronlyreadonly surfaceobservation; no new GPIO/runtime/controls or wholeproduct completion.",
+          "Ownsource schematic labels CN4 ESP32S3 while exactSKUwiki specifies C3; this discrepancy remains, not a changed MCUidentity or a reason to borrow TRMNL S3 PCB."
+        ]
+      }
+    },
+    {
+      "id": "c3-reference-bounded-gpu-witness-20261205",
+      "label": "限定模型的有限像素观察与原始负例",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "official-wiki",
+        "xiao75-own-exploded-208"
+      ],
+      "method": "One headless actualWebGL invocation on the exact3c model. Fixed4camera/inspection states, fixed32nativeUSB/5nativepower/224sourcecopper points; two targetcolors preserve depth/side/opacity and source materials restored for originalPNGs. Actual perHTTP-JS body disk/Git/browser binding and samewrapperfinally cleanup.",
+      "uncertainty": "512x384 finite raster and nominal reference contour samples, not physical metrology. Raw source nulls/copper edge/outside points/occlusion retained; no source-camera/model/threshold retries. StockC3revision/seat/nativeleg/drill fit and real optical stack remain unknown.",
+      "value": {
+        "modelSHA256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+        "geometrySHA256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+        "actualFormalSourceCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+        "actualOwnRunnerCommit": "412d6cd4a76e65870a78d614024be400236852a1",
+        "actualGPUToolTerminal": 66055,
+        "actualTerminalExitCode": 0,
+        "GPUFrameResults": [
+          {
+            "id": "usb",
+            "sourcePoints": 32,
+            "insideViewport": 32,
+            "nonzeroContributions": 29,
+            "diagnosticDeltaAtLeast10": 29,
+            "rawZeroOrOutside": 3,
+            "plannerClear": true,
+            "analyticFirstHits": {
+              "null": 12,
+              "xiao-c3-usb-visual": 20
+            }
+          },
+          {
+            "id": "power",
+            "sourcePoints": 5,
+            "insideViewport": 5,
+            "nonzeroContributions": 5,
+            "diagnosticDeltaAtLeast10": 5,
+            "rawZeroOrOutside": 0,
+            "plannerClear": true,
+            "analyticFirstHits": {
+              "bottom-button": 5
+            }
+          },
+          {
+            "id": "copper-front",
+            "sourcePoints": 112,
+            "insideViewport": 112,
+            "nonzeroContributions": 87,
+            "diagnosticDeltaAtLeast10": 87,
+            "rawZeroOrOutside": 25,
+            "plannerClear": true,
+            "analyticFirstHits": {
+              "xiao-c3-service-copper": 98,
+              "null": 14
+            }
+          },
+          {
+            "id": "copper-back",
+            "sourcePoints": 112,
+            "insideViewport": 112,
+            "nonzeroContributions": 0,
+            "diagnosticDeltaAtLeast10": 0,
+            "rawZeroOrOutside": 112,
+            "plannerClear": false,
+            "analyticFirstHits": {
+              "live-display": 112
+            }
+          }
+        ],
+        "actualViewport": [
+          512,
+          384
+        ],
+        "actualProvider": {
+          "renderer": "WebKit WebGL",
+          "vendor": "WebKit",
+          "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "unmaskedRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+          "unmaskedVendor": "Google Inc. (Apple)"
+        },
+        "fixedDeltaDiagnosticThreshold": 10,
+        "allRawRGBAPairsAndCameraFramesRetained": true,
+        "rawGPUJSON_SHA256": "65ace0cf79cf19d753b005d2a907f1d89cc43e931dc2a170169af9d53019f96d",
+        "losslessPublicGPUJSONGzipSHA256": "16dffc5d47fe17f6c68701e15eb6c98619adfaa2e4ed945dc211dd11efbcb284",
+        "observedProjectHTTPJSBodies": [
+          {
+            "url": "http://127.0.0.1:62279/gpu-fixture.js",
+            "bytes": 9713,
+            "httpBodySHA256": "fa72850f3e96ebd0bee50a3ed7da6c6bbc3411c21c871e61e14dd3f55f3dab85",
+            "gitBlob": "01611bd79e2bd1c435bb939aed2f70c4d318d233",
+            "gitCommit": "412d6cd4a76e65870a78d614024be400236852a1",
+            "gitBodySHA256": "fa72850f3e96ebd0bee50a3ed7da6c6bbc3411c21c871e61e14dd3f55f3dab85",
+            "sourceRole": "own-Git-fixture"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/vendor/three.module.min.js",
+            "bytes": 338908,
+            "httpBodySHA256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+            "gitBlob": "20d3c112761a519c7780a5ccc9f72a40937fa83b",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/viewer-camera.js",
+            "bytes": 15509,
+            "httpBodySHA256": "768d2935f6620f0f37f3ae34150a4b904ae19f2c575caccda62eef67b93d4d3e",
+            "gitBlob": "e37706ed5f2feeee80be56f450fb94d5e682b694",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "768d2935f6620f0f37f3ae34150a4b904ae19f2c575caccda62eef67b93d4d3e",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/scene-interaction.js",
+            "bytes": 9124,
+            "httpBodySHA256": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "gitBlob": "7e9bac94bc9b69ee4558ff2b118d3f9e8fdbb72a",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/manufacturer-model.js",
+            "bytes": 42374,
+            "httpBodySHA256": "56d6a1b716c0431546d886beb6aff0f4584e27bc41d8815ecb9137d59ba1ec34",
+            "gitBlob": "4abb471585d6834bef37b202a2df847f11b2e96a",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "56d6a1b716c0431546d886beb6aff0f4584e27bc41d8815ecb9137d59ba1ec34",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/display-optics.js",
+            "bytes": 4896,
+            "httpBodySHA256": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "gitBlob": "def9cb6a8af5b5f147bb820eed0e412ad03f49e7",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/display-contact.js",
+            "bytes": 6113,
+            "httpBodySHA256": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "gitBlob": "53ede84a1eaac4e937e759ccaf0ef30a52ab7cd3",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/model-scale.js",
+            "bytes": 6585,
+            "httpBodySHA256": "6efdfa919de3499def3edc5ed05d6de7c7c1c61fa113ad2e22d8a861f12d8ab8",
+            "gitBlob": "3ba98a8d861533e0e5e8afdf046ea36241213981",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "6efdfa919de3499def3edc5ed05d6de7c7c1c61fa113ad2e22d8a861f12d8ab8",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/grove-geometry.js",
+            "bytes": 3862,
+            "httpBodySHA256": "fa5b69dfba9e272400a0ca3a980c9cbd547608a4e147a85ce9b7869ab837e639",
+            "gitBlob": "ad429180d898633bf54892a23852ea4808ffbc97",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "fa5b69dfba9e272400a0ca3a980c9cbd547608a4e147a85ce9b7869ab837e639",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/plate-geometry.js",
+            "bytes": 3497,
+            "httpBodySHA256": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "gitBlob": "2c47ba8b8c1669af976d869c836284602eed4520",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "469eae282df0bcfe61e2d5ae743ee564dcbd35c5e1257f75ade477aa826c6e08",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/pcb-placeholder.js",
+            "bytes": 1616,
+            "httpBodySHA256": "70de8a90e80458ef5be1b3a3b828c6508b038d40e9c377810cbb6804d0fbd5ac",
+            "gitBlob": "aeab61c99f8ceb030660863b5630c104805774a3",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "70de8a90e80458ef5be1b3a3b828c6508b038d40e9c377810cbb6804d0fbd5ac",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/rgb-led-view.js",
+            "bytes": 2995,
+            "httpBodySHA256": "2c55742bf5467a52a33586c3cdddf76a8f16f2ea8333ec346505ccbd270a3410",
+            "gitBlob": "1357fea1e0acb4c392dd03301259d4f5b4f80fe4",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "2c55742bf5467a52a33586c3cdddf76a8f16f2ea8333ec346505ccbd270a3410",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/servo-view.js",
+            "bytes": 3058,
+            "httpBodySHA256": "5d0f25f025262ccc32e681c2cdfbaacc04a4e508fd6479d17c18bce74a7c2aea",
+            "gitBlob": "7f461d767d88cc30e788a011bbb3dd8f30c43640",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "5d0f25f025262ccc32e681c2cdfbaacc04a4e508fd6479d17c18bce74a7c2aea",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/motor-view.js",
+            "bytes": 2268,
+            "httpBodySHA256": "9cc6735d94a720a4fea5b4ddc01e954b52378a0ed53b0b7440bd947c2501315a",
+            "gitBlob": "a29e432eef3401c9d04b5b48103b4d1256a7744a",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "9cc6735d94a720a4fea5b4ddc01e954b52378a0ed53b0b7440bd947c2501315a",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/model-inspection.js",
+            "bytes": 5450,
+            "httpBodySHA256": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "gitBlob": "455bf4f2b3a7ba9223a123dfda9607bca5163c0b",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/projected-texture.js",
+            "bytes": 1252,
+            "httpBodySHA256": "e31f8403669e728a2092bac56bac8e01827a5f121c112b9012b3dbc0e1819b2a",
+            "gitBlob": "a3030f75c6aec2d7b06a9a64c36f2103a9ba48a0",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "e31f8403669e728a2092bac56bac8e01827a5f121c112b9012b3dbc0e1819b2a",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/brand-assets.js",
+            "bytes": 11546,
+            "httpBodySHA256": "f654aba4220830c1a477713a1818757cc4e52e23d01f479849432f6ef2e7b0ee",
+            "gitBlob": "9015154a6eef761239d7a58f3a44bf1a7c63b03b",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "f654aba4220830c1a477713a1818757cc4e52e23d01f479849432f6ef2e7b0ee",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/geometry-transport.js",
+            "bytes": 1450,
+            "httpBodySHA256": "0f3174ef0cc464ddeb5b556931a1b85007da6b19218af1709a2484bf0bcffea2",
+            "gitBlob": "0c1dc010f93522ce942fc005c3e5146d0be8e63b",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "0f3174ef0cc464ddeb5b556931a1b85007da6b19218af1709a2484bf0bcffea2",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/model-port-anchors.js",
+            "bytes": 5601,
+            "httpBodySHA256": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "gitBlob": "47fc5251394dcbb62f04e24fab4f806839b2aae7",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/vendor/three.core.min.js",
+            "bytes": 381124,
+            "httpBodySHA256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+            "gitBlob": "70c40977daa0f6e1e312c6b58e9bfe49cb5a87a4",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/motor-state.js",
+            "bytes": 1373,
+            "httpBodySHA256": "628f42fbf29b26ca22d4f9a3ca3c0d08832918c4a201c516c7cb5aa5ed4519ac",
+            "gitBlob": "718af3b76e2d48871e3cc9170c5078ed5e66be5d",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "628f42fbf29b26ca22d4f9a3ca3c0d08832918c4a201c516c7cb5aa5ed4519ac",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/brand-asset-config.js",
+            "bytes": 119,
+            "httpBodySHA256": "f6043d6eafe2f8e9af58e77709653749ca0b31db8dbfb52a9e1ac2e01433ba67",
+            "gitBlob": "8d3926a4bc43caa89f83e9e13da8d6c9e720f501",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "f6043d6eafe2f8e9af58e77709653749ca0b31db8dbfb52a9e1ac2e01433ba67",
+            "sourceRole": "formal3af-readonly"
+          },
+          {
+            "url": "http://127.0.0.1:62279/platform/model-binary.js",
+            "bytes": 3498,
+            "httpBodySHA256": "cdcf4739f4e567d56a9a8cab122e787c3390cedea305e026dceee0f9339ac4c2",
+            "gitBlob": "6187abc253c64e4a42ab4ed9a7f5b0fd54ea1a38",
+            "gitCommit": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "gitBodySHA256": "cdcf4739f4e567d56a9a8cab122e787c3390cedea305e026dceee0f9339ac4c2",
+            "sourceRole": "formal3af-readonly"
+          }
+        ],
+        "observedApplicationModuleCount": 23,
+        "actualEvaluatedWrapperDriverBody": {
+          "path": "tools/fixtures/seeed-xiao75-c3-gpu-driver-20261205.js",
+          "diskSHA256": "1e3ad4e34db32787d410e29a23776e86c9c67b3e6a75490f4205f4ded609c0aa",
+          "gitBodySHA256": "1e3ad4e34db32787d410e29a23776e86c9c67b3e6a75490f4205f4ded609c0aa",
+          "gitBlob": "5aa256bbebe3240252cbe2937f01b3b2b4ae9248",
+          "gitCommit": "412d6cd4a76e65870a78d614024be400236852a1",
+          "bytes": 1060,
+          "actualRunCodeArgumentSHA256": "1e3ad4e34db32787d410e29a23776e86c9c67b3e6a75490f4205f4ded609c0aa"
+        },
+        "projectGraphScope": "Only23actuallyobserved HTTP JS/MJS (22formal3af+1ownfixture), plus exact evaluateddriver; not allpossibleplatform modules or full CLI transitiveimplementation.",
+        "extraObservedToolingBoundary": {
+          "schemaVersion": 1,
+          "actualProjectHTTPJSBodiesPreServeDiskGitHTTPBound": 23,
+          "actualEvaluatedWrapperDriverPreExecDiskGitBound": true,
+          "extraExplicitObservedInstalledToolingScripts": [
+            {
+              "explicitObservedToolingScriptPath": "<HOME>/.npm/_npx/31e32ef8478fbf80/node_modules/playwright-core/lib/entry/cliDaemon.js",
+              "observedPIDs": [
+                97329
+              ],
+              "readAtUTC": "2026-12-05T01:03:10.720528Z",
+              "diskBodySHA256": "062f256fb29a7bf91793a014b9c3f1f9cf2dc6b12e40a8a2ebba88a630ae16a0",
+              "bytes": 197,
+              "diskMtimeNS": 1795048682829165063,
+              "package": {
+                "name": "playwright-core",
+                "version": "1.66.0-alpha-2026-11-18",
+                "packageJSON_SHA256": "dfde272f6408969baaf3ca21841902351aca3128b9406f66f6ce71bf657f4466"
+              },
+              "formalOrOwnProjectGitBodyBound": false,
+              "scope": "Installed Playwright transport tooling explicitly visible in process command, not a project HTTP JS module. Post-run disk/package receipt only; Git source provenance and all transitive CLI implementation bodies not claimed.",
+              "archiveSnapshotFile": "tooling-snapshot/cliDaemon.js.txt",
+              "ownArchiveGitBlobIdentifier": "480f3b99788264ba4f8047ef38cf0933c7ef7b4c",
+              "ownArchiveGitBindingIsPostRunNotUpstreamOrPreExecutionProvenance": true
+            }
+          ],
+          "wholeInstalledToolchainOrAllUnobservedModulesGitBoundClaimed": false
+        },
+        "originalCaptureFiles": [
+          {
+            "mode": "usb",
+            "camera": {
+              "positionMm": [
+                -0.028734350098559958,
+                0,
+                403.7636234510809
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "aspect": 1.3333333333333333,
+              "near": 147.66870371440376,
+              "far": 3000,
+              "view": {
+                "enabled": true,
+                "fullWidth": 2.6666666666666665,
+                "fullHeight": 2,
+                "offsetX": -0.12456547499622209,
+                "offsetY": 0.12064267985684929,
+                "width": 2.6666666666666665,
+                "height": 2
+              }
+            },
+            "productId": "seeed-xiao-epaper-75",
+            "candidateModelSHA256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+            "candidateGeometrySHA256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "sourceMaterialRestored": true,
+            "file": "usb.png",
+            "sha256": "57f72f861323652b6e98ce2fdb650d69f9193e3aa1826e29fddc2124e23c5c29",
+            "bytes": 17408,
+            "pixelSize": [
+              512,
+              414
+            ]
+          },
+          {
+            "mode": "power",
+            "camera": {
+              "positionMm": [
+                -0.09999847412109375,
+                0,
+                335.2356758968759
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "aspect": 1.3333333333333333,
+              "near": 135.49213152246492,
+              "far": 3000,
+              "view": {
+                "enabled": true,
+                "fullWidth": 2.6666666666666665,
+                "fullHeight": 2,
+                "offsetX": 0.0012869238940053465,
+                "offsetY": 0.05999366400114145,
+                "width": 2.6666666666666665,
+                "height": 2
+              }
+            },
+            "productId": "seeed-xiao-epaper-75",
+            "candidateModelSHA256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+            "candidateGeometrySHA256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "sourceMaterialRestored": true,
+            "file": "power.png",
+            "sha256": "12c5d8831ee40234eab3fbabe6f799abf15cd8b849f15ab0e69c7fffd634e8f5",
+            "bytes": 12047,
+            "pixelSize": [
+              512,
+              414
+            ]
+          },
+          {
+            "mode": "copper-front",
+            "camera": {
+              "positionMm": [
+                0,
+                0,
+                405.60395383348646
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "aspect": 1.3333333333333333,
+              "near": 147.97087920704578,
+              "far": 3000,
+              "view": {
+                "enabled": true,
+                "fullWidth": 2.6666666666666665,
+                "fullHeight": 2,
+                "offsetX": 0.05236392216872199,
+                "offsetY": 0.12215254222740518,
+                "width": 2.6666666666666665,
+                "height": 2
+              }
+            },
+            "productId": "seeed-xiao-epaper-75",
+            "candidateModelSHA256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+            "candidateGeometrySHA256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "sourceMaterialRestored": true,
+            "file": "copper-front.png",
+            "sha256": "c0f6c3e02eccf3c31bb1283737a885ff3bf5eb2d84494394079dd782a81ac0fa",
+            "bytes": 19006,
+            "pixelSize": [
+              512,
+              424
+            ]
+          },
+          {
+            "mode": "copper-back",
+            "camera": {
+              "positionMm": [
+                -0.09999847412109375,
+                0,
+                336.87403629158064
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "aspect": 1.3333333333333333,
+              "near": 136.68567906525132,
+              "far": 3000,
+              "view": {
+                "enabled": true,
+                "fullWidth": 2.6666666666666665,
+                "fullHeight": 2,
+                "offsetX": 0.0012756863974222967,
+                "offsetY": 0.061233532335352225,
+                "width": 2.6666666666666665,
+                "height": 2
+              }
+            },
+            "productId": "seeed-xiao-epaper-75",
+            "candidateModelSHA256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+            "candidateGeometrySHA256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "sourceMaterialRestored": true,
+            "file": "copper-back.png",
+            "sha256": "104e07990f14cbf5301522b9722a9c2821d6d6e9f65c98b821f00d021dc7fde4",
+            "bytes": 10595,
+            "pixelSize": [
+              512,
+              424
+            ]
+          }
+        ],
+        "sourceOriginalNativeOpacityVisibilityGeometryAndRayThresholdUnchanged": true,
+        "CPUOriginal3AAUNKNOWNAnd56CopperMissesStillPreserved": true,
+        "AAWasNotRetestedOrUpgraded": true,
+        "nativeMountLeg0_388317mmResidualStillUnresolved": true,
+        "USBAnalytic12NullAndGPU3ZeroRetained": true,
+        "copperBack112LiveDisplayObstructionsAndZeroGPUCountRetained": true,
+        "elapsedSecondsIncludingFinally": 12.911235583946109,
+        "finallySeconds": 0.9217364580836147,
+        "all126ObservedOwnPIDIdentitiesAbsentIndependently": true,
+        "ownPort62279Closed": true,
+        "ownSessionClosedBySameWrapperAndAbsentIndependently": true,
+        "cleanupScope": "Only actual recorded owncontroller/server/gitworkers/CLI/Chrome/observedutilityPIDs; no re-certification of oldunobservedprocesses or otherlanes.",
+        "actualExecReceipt": {
+          "actualToolTerminalId": 66055,
+          "initialToolChunkId": "61023c",
+          "completionToolChunkId": "b1d6ca",
+          "actualTerminalExitCode": 0,
+          "completionToolOutputOriginalTokenCount": 8454,
+          "APIOutputTruncated": true,
+          "originalRawControllerStdoutDirectlyTeeCaptured": false,
+          "all4EmittedStatementObjectsAndOrderRetained": true,
+          "allOriginalWrapperStepLogsRetained": true,
+          "reconstructionFile": "controller-stdout-reconstruction.txt",
+          "reconstructionSHA256": "e5b7ae86531767c80a754fbc735d6219a883d37b75f1a4da15d465634883c7ea",
+          "reconstructionBytes": 34256,
+          "method": "Deterministic compact json.dumps of original handle, union of first-observed PID events through browser-opened, originalGPU result summary, originalclosed object. Actual runner source emits exactly these4 stdout statements on its successful path. This reconstruction is NOT labelled as direct raw stdout capture or an independently reopened terminal.",
+          "actualRunnerCommit": "412d6cd4a76e65870a78d614024be400236852a1",
+          "firstBrowserObservedPIDCount": 56,
+          "originalWrapperFiles": [
+            {
+              "file": "open.txt",
+              "sha256": "02ee400c65a42e616d5586614e298577c10c3aa60b291561c981c896feda2572",
+              "bytes": 358
+            },
+            {
+              "file": "driver-output.txt",
+              "sha256": "c4063d16c52b8a0db7d5ec74c32f9ba86c90a25aa73e5ff696bc05b075b1ce7d",
+              "bytes": 4312
+            },
+            {
+              "file": "close.txt",
+              "sha256": "3d4564485782dd11f76778c18062ff41e4c0c59d82d106ea3b501be6a8e1dc2c",
+              "bytes": 64
+            },
+            {
+              "file": "post-close-list.txt",
+              "sha256": "6647de393c2c5e6970e604190212b0ce790ec11a9c5a0f7d91b14714cb9544d7",
+              "bytes": 629
+            }
+          ]
+        },
+        "terminalRawStdoutDirectTeeCaptured": false,
+        "terminalAPITruncationAndReconstructionQualificationRetained": true,
+        "newHTTPSourceBodies": 0,
+        "oldOrFutureOtherGPUReassigned": false,
+        "newFirmwareGuestOrControlBehavior": false,
+        "wholeProductMechanicalComplete": false
+      }
     }
   ],
   "revisions": [],
@@ -356,6 +2577,75 @@
       "bytes": 1656771,
       "mediaType": "application/pdf",
       "archiveName": "scope-54ddf687eafd2be9.pdf"
+    },
+    {
+      "id": "mechanical-ref-8c3e30629d",
+      "title": "Existing published mechanical source reference: source-zip",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/3D_model.zip",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "mechanical-ref-023950c03f",
+      "title": "Existing published mechanical source reference: reference-1-jpg",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/100.jpg",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "mechanical-ref-390f83143c",
+      "title": "Existing published mechanical source reference: reference-2-jpg",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/207.jpg",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "mechanical-ref-bdd7119584",
+      "title": "Existing published mechanical source reference: xiao75-device-demo",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/206.gif",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "mechanical-ref-c50df0a5b6",
+      "title": "Existing published mechanical source reference: xiao75-usb-guide",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/205.jpg",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "mechanical-ref-e6df851157",
+      "title": "Existing published mechanical source reference: xiao-esp32c3-v13-kicad",
+      "url": "https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_KiCad_260116.zip",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "xiao75-own-exploded-208",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+      "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/208.jpg",
+      "fetchedAt": "2026-12-04T23:40:20.595417Z",
+      "sha256": "44c9ff7341608f72fe62e22864b99a9f3120dbf55d5a1946201f46b17b2fe025",
+      "bytes": 219040,
+      "mediaType": "image/jpeg",
+      "archiveName": "xiao75-own-exploded-208.jpg",
+      "title": "ExactSKU114993635 own official exploded assembly reference",
+      "kind": "official-reference-photo",
+      "status": "fetched"
+    },
+    {
+      "id": "mechanical-ref-38f39786aa",
+      "title": "Existing published mechanical source reference: xiao75-driver-schematic",
+      "url": "https://files.seeedstudio.com/wiki/xiao_075inch_epaper_panel/ePaper_Driver_Board.pdf",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
+    },
+    {
+      "id": "mechanical-ref-e2e922d2b2",
+      "title": "Existing published mechanical source reference: official-s3-assembly-for-same-MPN-component-only",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "kind": "official-mechanical-reference",
+      "status": "linked"
     }
   ],
   "assets": [],
@@ -440,6 +2730,8 @@
     "第三方固件二进制只在临时审计目录中校验；仓库保存远程链接、清单与元信息。",
     "模型加载器 type 为 manufacturer-cad；实际模型依据为 manufacturer-cad，细节与误差见模型 provenance。",
     "尚未完成本产品的板级运行适配；3D 模型和官方固件资料不表示模拟器可执行该设备。",
-    "精确整机为 XIAO ESP32-C3，不能按同尺寸屏幕推导为 XIAO ESP32-S3 TRMNL 套件。"
+    "精确整机为 XIAO ESP32-C3，不能按同尺寸屏幕推导为 XIAO ESP32-S3 TRMNL 套件。",
+    "Append-only own114993635 mechanical candidate. Existing rawfacts/source/UNKNOWN/runtime/identity preserved; new208body is one explicit acquisition. Source-reference and assembly estimates remain bounded, not a physical-fit/GPU/firmware/whole-product pass.",
+    "GPUbounded successor only. CPUfact/source/UNKNOWN/acquisition prefixes remain exact; original3AAUNKNOWN/56coppernegative/0.388317legfit conflict preserved. ActualCuBack0/112 is occluded, not green. Raw exec API stdout was truncated; original wrapper/log/result/lifecycle objects retained, reconstructed stdout labelled as such. Not adoption/full optics/native/whole-product acceptance."
   ]
 }

@@ -2520,28 +2520,28 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/build-check.json",
-      "sha256": "6087acf299642514c5bceba6c6efa5c6ea8dcc71c96d827e69d722d963b9e7a2",
-      "bytes": 3127,
+      "sha256": "c85c75266bfe6293517213ed8aade26abf2f4e1448df1b8b214cc1d0cfdd1e48",
+      "bytes": 4420,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-75/build-check.json"
       }
-    },
+    ,"migrationSource":{"sha256":"6087acf299642514c5bceba6c6efa5c6ea8dcc71c96d827e69d722d963b9e7a2","bytes":3127,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/geometry.bin",
-      "sha256": "b34719261d76d044b42b339e5d864bba17b65a6321bcc5c292a5c2dd12a7f608",
-      "bytes": 1413072,
+      "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+      "bytes": 4926960,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/b3/b34719261d76d044b42b339e5d864bba17b65a6321bcc5c292a5c2dd12a7f608.bin"
+        "path": "objects/f1/f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779.bin"
       }
-    },
+    ,"migrationSource":{"sha256":"b34719261d76d044b42b339e5d864bba17b65a6321bcc5c292a5c2dd12a7f608","bytes":1413072,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/model.json",
-      "sha256": "d5bc9f538fa6f7645cde0af55fb332ff9330ad90a6fef89e07ba48f5ecc03171",
-      "bytes": 25271,
+      "sha256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+      "bytes": 32024,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
@@ -2559,7 +2559,7 @@
           "sha256": "d5bc9f538fa6f7645cde0af55fb332ff9330ad90a6fef89e07ba48f5ecc03171",
           "scope": "Explicit estimated service-port reconstruction or rebound export receipt; no mating/firmware certification"
         }
-      ]
+      ,{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/reference-1.jpg",
@@ -2603,14 +2603,14 @@
     },
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/source-manifest.json",
-      "sha256": "0e6dc4ad7e25ed1c8187ce448fcddc9f017b06bbf39f1897ef72989536058e50",
-      "bytes": 3894,
+      "sha256": "8a2c6c5aed3ec408efe71b11a50962e24aad597a8261577d348c0a06b9cfd69f",
+      "bytes": 8043,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-75/source-manifest.json"
       }
-    },
+    ,"migrationSource":{"sha256":"0e6dc4ad7e25ed1c8187ce448fcddc9f017b06bbf39f1897ef72989536058e50","bytes":3894,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
     {
       "path": "web/platform/assets/seeed-xiao-epaper-75/source.zip.receipt.json",
       "sha256": "812f767f8fdb72edd09bdd563a9621dbe7f9bc5ce9ea645c62325da99fd4fd9f",
@@ -7728,14 +7728,14 @@
     },
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-75.json",
-      "sha256": "cddc507b56dc8c02f1a574b235bba8717d12fcc98c4265d1fc0d5c5b5cf41968",
-      "bytes": 16593,
+      "sha256": "ceb6e939db87bc9fa0c188c7992c9c37067bc787b23c12759e2a1b6e2b75643b",
+      "bytes": 105294,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
         "path": "knowledge/seeed-xiao-epaper-75.json"
       }
-    },
+    ,"migrationSource":{"sha256":"cddc507b56dc8c02f1a574b235bba8717d12fcc98c4265d1fc0d5c5b5cf41968","bytes":16593,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
     {
       "path": "web/platform/knowledge/seeed-xiao-epaper-ee02-p133-sp6.json",
       "sha256": "8dee8359cbd2a092aa56f8b64f4ec76e4a81cfaf38f42c5d0fce27d5e5a3d316",
@@ -8946,8 +8946,8 @@
     },
     {
       "path": "controllers/seeed-xiao-epaper-75/index.json",
-      "sha256": "6896aac897053a78fcc7ecddb6fd9988d5203eebebbc7796318161561f6f5b90",
-      "bytes": 2932
+      "sha256": "8f0c75d5d317e0f9cefdb3698048fffe0e382c08730e94c5804c9ad1b2a1468f",
+      "bytes": 4043
     },
     {
       "path": "controllers/seeed-xiao-epaper-ee02-p133-sp6/index.json",
