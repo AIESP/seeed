@@ -92,6 +92,64 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/0489ce749ab330f2694b0a9463715cc36a84310c7fd875bcdfd123fd6de22684.bin.gz",
+      "wire": {
+        "sha256": "0489ce749ab330f2694b0a9463715cc36a84310c7fd875bcdfd123fd6de22684",
+        "bytes": 915311,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
+        "bytes": 9879624
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-ips-096/geometry.bin",
+          "logicalSource": {
+            "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
+            "bytes": 9879624,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "13f65cd0386304bb888c5d836e4f2a635d61b887",
+            "path": "runtime/objects/c4/c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d.bin",
+            "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
+            "bytes": 9879624
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/055b22db50155b594719af0866518cde42ca6372884f8acbbd09ba277b53b512.bin.gz",
+      "wire": {
+        "sha256": "055b22db50155b594719af0866518cde42ca6372884f8acbbd09ba277b53b512",
+        "bytes": 1101858,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a",
+        "bytes": 13487472
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-ips-147/geometry.bin",
+          "logicalSource": {
+            "sha256": "24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a",
+            "bytes": 13487472,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/24/24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a.bin",
+            "sha256": "24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a",
+            "bytes": 13487472
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/0c03f457dd0804595d023f557a9117a3d6570c90953b499afcc61bdab9d33faa.bin.gz",
       "wire": {
         "sha256": "0c03f457dd0804595d023f557a9117a3d6570c90953b499afcc61bdab9d33faa",
@@ -444,6 +502,64 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/3ab4d794cf8b166f4c83b5c94655ab33afdbeec59f67a4257c6824028ddcdd64.bin.gz",
+      "wire": {
+        "sha256": "3ab4d794cf8b166f4c83b5c94655ab33afdbeec59f67a4257c6824028ddcdd64",
+        "bytes": 841728,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
+        "bytes": 10026000
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-reterminal-d1001/geometry.bin",
+          "logicalSource": {
+            "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
+            "bytes": 10026000,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/f3/f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec.bin",
+            "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
+            "bytes": 10026000
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/46c993c7b6ad5de6fb76b1a838d72b1f60887687f2abdc3c52b5e31262711954.bin.gz",
+      "wire": {
+        "sha256": "46c993c7b6ad5de6fb76b1a838d72b1f60887687f2abdc3c52b5e31262711954",
+        "bytes": 1388506,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282",
+        "bytes": 10563696
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-sensecap-indicator/geometry.bin",
+          "logicalSource": {
+            "sha256": "6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282",
+            "bytes": 10563696,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/66/6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282.bin",
+            "sha256": "6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282",
+            "bytes": 10563696
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/493d4c5d0d956ea69f8fb36c6fb54e14aec8cbee37c5f9c2015cffcb819b6a40.bin.gz",
       "wire": {
         "sha256": "493d4c5d0d956ea69f8fb36c6fb54e14aec8cbee37c5f9c2015cffcb819b6a40",
@@ -586,6 +702,35 @@
             "path": "runtime/objects/5f/5fa1a891ac5fc1b8811e0779f6e75656b1135fa0b584cf24c7383c3e87c3b048.bin",
             "sha256": "5fa1a891ac5fc1b8811e0779f6e75656b1135fa0b584cf24c7383c3e87c3b048",
             "bytes": 5157072
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/5bc9d77f8383a6841d0ebfdeb99c72dc85fbc05b71d35ecc0bcb2714b77efe44.bin.gz",
+      "wire": {
+        "sha256": "5bc9d77f8383a6841d0ebfdeb99c72dc85fbc05b71d35ecc0bcb2714b77efe44",
+        "bytes": 1454599,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
+        "bytes": 9893664
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-reterminal-sticky/geometry.bin",
+          "logicalSource": {
+            "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
+            "bytes": 9893664,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/1c/1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad.bin",
+            "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
+            "bytes": 9893664
           }
         }
       ]
@@ -752,6 +897,35 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/68b9a69af41fcffaa3d26659f6a678921bf913380dbef61a9cdd8fd17e694371.bin.gz",
+      "wire": {
+        "sha256": "68b9a69af41fcffaa3d26659f6a678921bf913380dbef61a9cdd8fd17e694371",
+        "bytes": 538093,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8",
+        "bytes": 6582960
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-epaper-ee05-p0154-mono/geometry.bin",
+          "logicalSource": {
+            "sha256": "85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8",
+            "bytes": 6582960,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "734265b962e0bf0d17159389228554c40964fe6b",
+            "path": "runtime/objects/85/85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8.bin",
+            "sha256": "85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8",
+            "bytes": 6582960
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/6a122bbb93c05dcb794a2797a8b03a179b7eaef0c3a44da9f3003c5e127cd423.bin.gz",
       "wire": {
         "sha256": "6a122bbb93c05dcb794a2797a8b03a179b7eaef0c3a44da9f3003c5e127cd423",
@@ -796,6 +970,65 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/6b212fa8cbc044870c0570564af9a664eed9661a6727409d8f7d6917446af455.bin.gz",
+      "wire": {
+        "sha256": "6b212fa8cbc044870c0570564af9a664eed9661a6727409d8f7d6917446af455",
+        "bytes": 1376832,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+        "bytes": 8487936
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-sensecap-watcher/geometry.bin",
+          "logicalSource": {
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/34/3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd.bin",
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936
+          }
+        },
+        {
+          "logicalPath": "seeed-sensecap-watcher-w1-a/geometry.bin",
+          "logicalSource": {
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/34/3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd.bin",
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936
+          }
+        },
+        {
+          "logicalPath": "seeed-sensecap-watcher-xiaozhi/geometry.bin",
+          "logicalSource": {
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/34/3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd.bin",
+            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
+            "bytes": 8487936
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/6dbb1bddb02a92ab6dcbe2892a0e48e418a4f0ab86b178788a39abe165ccfba6.bin.gz",
       "wire": {
         "sha256": "6dbb1bddb02a92ab6dcbe2892a0e48e418a4f0ab86b178788a39abe165ccfba6",
@@ -835,6 +1068,35 @@
             "path": "runtime/objects/9f/9f44ed5b0cb3b9d5d411ff00c9d845bf0ef3262d817ce2ff0ad4aef8b32041ea.bin",
             "sha256": "9f44ed5b0cb3b9d5d411ff00c9d845bf0ef3262d817ce2ff0ad4aef8b32041ea",
             "bytes": 6224256
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/6ed729124af316b5cea719fbdf6845e3dd0c5c073d5e0c0b929ee5c9358a95f0.bin.gz",
+      "wire": {
+        "sha256": "6ed729124af316b5cea719fbdf6845e3dd0c5c073d5e0c0b929ee5c9358a95f0",
+        "bytes": 1484776,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "99e692d395e55629542dc326413450c444379e39f47e90648a8be37a01bd7f02",
+        "bytes": 10895832
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-reterminal-sticky/geometry.bin",
+          "logicalSource": {
+            "sha256": "99e692d395e55629542dc326413450c444379e39f47e90648a8be37a01bd7f02",
+            "bytes": 10895832,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "c7bc97f95d65b35328e96ae25e6bed3d64466fb2",
+            "path": "runtime/objects/99/99e692d395e55629542dc326413450c444379e39f47e90648a8be37a01bd7f02.bin",
+            "sha256": "99e692d395e55629542dc326413450c444379e39f47e90648a8be37a01bd7f02",
+            "bytes": 10895832
           }
         }
       ]
@@ -1089,6 +1351,35 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/958d176da09e753aba892d6fe0851da735eb19ad9452d87e5434df936ffb3340.bin.gz",
+      "wire": {
+        "sha256": "958d176da09e753aba892d6fe0851da735eb19ad9452d87e5434df936ffb3340",
+        "bytes": 1066288,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d",
+        "bytes": 12544704
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-ips-114/geometry.bin",
+          "logicalSource": {
+            "sha256": "cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d",
+            "bytes": 12544704,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/ca/cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d.bin",
+            "sha256": "cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d",
+            "bytes": 12544704
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/968c512cc50553900c7170d1888e482428ccd6e581a7edc337fa3a138ba756e8.bin.gz",
       "wire": {
         "sha256": "968c512cc50553900c7170d1888e482428ccd6e581a7edc337fa3a138ba756e8",
@@ -1231,6 +1522,114 @@
             "path": "runtime/objects/cc/cceabd44ab8e4635cdad775e2a1347ed1401e358243fadb4c8ca6d8256ca3477.bin",
             "sha256": "cceabd44ab8e4635cdad775e2a1347ed1401e358243fadb4c8ca6d8256ca3477",
             "bytes": 6224256
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/a2f5e98e5efe17214d4b2a5549d2ff5c4925fcf8d4787cd9161b256162a54f47.bin.gz",
+      "wire": {
+        "sha256": "a2f5e98e5efe17214d4b2a5549d2ff5c4925fcf8d4787cd9161b256162a54f47",
+        "bytes": 910758,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+        "bytes": 6620256
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-sensecap-indicator-d1l/geometry.bin",
+          "logicalSource": {
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256
+          }
+        },
+        {
+          "logicalPath": "seeed-sensecap-indicator-d1pro/geometry.bin",
+          "logicalSource": {
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256
+          }
+        },
+        {
+          "logicalPath": "seeed-sensecap-indicator-d1s/geometry.bin",
+          "logicalSource": {
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256
+          }
+        },
+        {
+          "logicalPath": "seeed-sensecap-indicator-meshtastic/geometry.bin",
+          "logicalSource": {
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
+            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
+            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
+            "bytes": 6620256
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/a68ac9e3d99630276baa57339347fb415a4e90945f0e4ed05fd81173468c7f28.bin.gz",
+      "wire": {
+        "sha256": "a68ac9e3d99630276baa57339347fb415a4e90945f0e4ed05fd81173468c7f28",
+        "bytes": 426008,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+        "bytes": 4926960
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-epaper-75/geometry.bin",
+          "modelPath": "seeed-xiao-epaper-75/model.json",
+          "modelMetadata": {
+            "sha256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
+            "bytes": 32024
+          },
+          "logicalSource": {
+            "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "bytes": 4926960,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "8d388c59e6395dc9d066dcb166c71028324c4a55",
+            "path": "runtime/objects/f1/f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779.bin",
+            "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
+            "bytes": 4926960
           }
         }
       ]
@@ -1530,6 +1929,35 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/d0fdb792901249f0984160f15e466f04c7e16867d0e9bb047f3a9b8868e1d4fc.bin.gz",
+      "wire": {
+        "sha256": "d0fdb792901249f0984160f15e466f04c7e16867d0e9bb047f3a9b8868e1d4fc",
+        "bytes": 525415,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408",
+        "bytes": 6247872
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-epaper-ee04-p0154-mono/geometry.bin",
+          "logicalSource": {
+            "sha256": "54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408",
+            "bytes": 6247872,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "734265b962e0bf0d17159389228554c40964fe6b",
+            "path": "runtime/objects/54/54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408.bin",
+            "sha256": "54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408",
+            "bytes": 6247872
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/d10759e2cfec8ed2c65d351b7cdfc19528b9697d1b4bf60594a24566757a7ddb.bin.gz",
       "wire": {
         "sha256": "d10759e2cfec8ed2c65d351b7cdfc19528b9697d1b4bf60594a24566757a7ddb",
@@ -1701,6 +2129,35 @@
             "path": "runtime/objects/0c/0c6bd70b5bc8a7914cfa64780a42fe9bf60cc695db0ed43e665be54a3fae62bc.bin",
             "sha256": "0c6bd70b5bc8a7914cfa64780a42fe9bf60cc695db0ed43e665be54a3fae62bc",
             "bytes": 2718288
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/ef874e0b1f0a88fab2f052faed9492270192705a84a05c0120388597efa9ec63.bin.gz",
+      "wire": {
+        "sha256": "ef874e0b1f0a88fab2f052faed9492270192705a84a05c0120388597efa9ec63",
+        "bytes": 992126,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201",
+        "bytes": 13722624
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-reterminal-d1001/geometry.bin",
+          "logicalSource": {
+            "sha256": "0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201",
+            "bytes": 13722624,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "734265b962e0bf0d17159389228554c40964fe6b",
+            "path": "runtime/objects/0b/0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201.bin",
+            "sha256": "0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201",
+            "bytes": 13722624
           }
         }
       ]
@@ -1921,347 +2378,6 @@
             "path": "runtime/objects/06/0671e72ac7ef3a25283deacb7708f709e59b6e26a15a02d48c11557d9ece0c87.bin",
             "sha256": "0671e72ac7ef3a25283deacb7708f709e59b6e26a15a02d48c11557d9ece0c87",
             "bytes": 13248
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/0489ce749ab330f2694b0a9463715cc36a84310c7fd875bcdfd123fd6de22684.bin.gz",
-      "wire": {
-        "sha256": "0489ce749ab330f2694b0a9463715cc36a84310c7fd875bcdfd123fd6de22684",
-        "bytes": 915311,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
-        "bytes": 9879624
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-xiao-ips-096/geometry.bin",
-          "logicalSource": {
-            "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
-            "bytes": 9879624,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "13f65cd0386304bb888c5d836e4f2a635d61b887",
-            "path": "runtime/objects/c4/c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d.bin",
-            "sha256": "c4d11886582390c62958f693d3a57b01194ecb0fc081ebcf4ecfe3bed91ce42d",
-            "bytes": 9879624
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/055b22db50155b594719af0866518cde42ca6372884f8acbbd09ba277b53b512.bin.gz",
-      "wire": {
-        "sha256": "055b22db50155b594719af0866518cde42ca6372884f8acbbd09ba277b53b512",
-        "bytes": 1101858,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a",
-        "bytes": 13487472
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-xiao-ips-147/geometry.bin",
-          "logicalSource": {
-            "sha256": "24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a",
-            "bytes": 13487472,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/24/24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a.bin",
-            "sha256": "24e3cce4982b53ce648cb70b32cd1d2501d6b3cfc940286f41a1858615c0eb0a",
-            "bytes": 13487472
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/3ab4d794cf8b166f4c83b5c94655ab33afdbeec59f67a4257c6824028ddcdd64.bin.gz",
-      "wire": {
-        "sha256": "3ab4d794cf8b166f4c83b5c94655ab33afdbeec59f67a4257c6824028ddcdd64",
-        "bytes": 841728,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
-        "bytes": 10026000
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-reterminal-d1001/geometry.bin",
-          "logicalSource": {
-            "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
-            "bytes": 10026000,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/f3/f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec.bin",
-            "sha256": "f37629db77df5723feefc9eadb5578bd049f7653b20655e1e8f5d1750c0c96ec",
-            "bytes": 10026000
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/46c993c7b6ad5de6fb76b1a838d72b1f60887687f2abdc3c52b5e31262711954.bin.gz",
-      "wire": {
-        "sha256": "46c993c7b6ad5de6fb76b1a838d72b1f60887687f2abdc3c52b5e31262711954",
-        "bytes": 1388506,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282",
-        "bytes": 10563696
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-sensecap-indicator/geometry.bin",
-          "logicalSource": {
-            "sha256": "6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282",
-            "bytes": 10563696,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/66/6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282.bin",
-            "sha256": "6677ce80653622429748c8b8bcdd6da20c0bc34fe33ad99dafeff3f204eaf282",
-            "bytes": 10563696
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/5bc9d77f8383a6841d0ebfdeb99c72dc85fbc05b71d35ecc0bcb2714b77efe44.bin.gz",
-      "wire": {
-        "sha256": "5bc9d77f8383a6841d0ebfdeb99c72dc85fbc05b71d35ecc0bcb2714b77efe44",
-        "bytes": 1454599,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
-        "bytes": 9893664
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-reterminal-sticky/geometry.bin",
-          "logicalSource": {
-            "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
-            "bytes": 9893664,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/1c/1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad.bin",
-            "sha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
-            "bytes": 9893664
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/6b212fa8cbc044870c0570564af9a664eed9661a6727409d8f7d6917446af455.bin.gz",
-      "wire": {
-        "sha256": "6b212fa8cbc044870c0570564af9a664eed9661a6727409d8f7d6917446af455",
-        "bytes": 1376832,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-        "bytes": 8487936
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-sensecap-watcher/geometry.bin",
-          "logicalSource": {
-            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-            "bytes": 8487936,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/34/3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd.bin",
-            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-            "bytes": 8487936
-          }
-        },
-        {
-          "logicalPath": "seeed-sensecap-watcher-w1-a/geometry.bin",
-          "logicalSource": {
-            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-            "bytes": 8487936,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/34/3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd.bin",
-            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-            "bytes": 8487936
-          }
-        },
-        {
-          "logicalPath": "seeed-sensecap-watcher-xiaozhi/geometry.bin",
-          "logicalSource": {
-            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-            "bytes": 8487936,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/34/3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd.bin",
-            "sha256": "3428f53829c4b694b979455681888542c6ab3e43d65252c89c7b1ff3fe0eaccd",
-            "bytes": 8487936
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/958d176da09e753aba892d6fe0851da735eb19ad9452d87e5434df936ffb3340.bin.gz",
-      "wire": {
-        "sha256": "958d176da09e753aba892d6fe0851da735eb19ad9452d87e5434df936ffb3340",
-        "bytes": 1066288,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d",
-        "bytes": 12544704
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-xiao-ips-114/geometry.bin",
-          "logicalSource": {
-            "sha256": "cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d",
-            "bytes": 12544704,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/ca/cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d.bin",
-            "sha256": "cadc42abda50f4ebaf0cd9d05c02f0a05daba253936d6c486c5d5b61f51e329d",
-            "bytes": 12544704
-          }
-        }
-      ]
-    },
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/a2f5e98e5efe17214d4b2a5549d2ff5c4925fcf8d4787cd9161b256162a54f47.bin.gz",
-      "wire": {
-        "sha256": "a2f5e98e5efe17214d4b2a5549d2ff5c4925fcf8d4787cd9161b256162a54f47",
-        "bytes": 910758,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-        "bytes": 6620256
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-sensecap-indicator-d1l/geometry.bin",
-          "logicalSource": {
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256
-          }
-        },
-        {
-          "logicalPath": "seeed-sensecap-indicator-d1pro/geometry.bin",
-          "logicalSource": {
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256
-          }
-        },
-        {
-          "logicalPath": "seeed-sensecap-indicator-d1s/geometry.bin",
-          "logicalSource": {
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256
-          }
-        },
-        {
-          "logicalPath": "seeed-sensecap-indicator-meshtastic/geometry.bin",
-          "logicalSource": {
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "7e492785dfc465045a37a6301676e8bb377a9656",
-            "path": "runtime/objects/82/82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7.bin",
-            "sha256": "82339e390f43eb02dc82584a6242d437793c1132bb85ffbfad95b7778ecc14f7",
-            "bytes": 6620256
-          }
-        }
-      ]
-    },{"path":"distribution/v1/geometry/gzip-split-indexed-12/ef874e0b1f0a88fab2f052faed9492270192705a84a05c0120388597efa9ec63.bin.gz","wire":{"sha256":"ef874e0b1f0a88fab2f052faed9492270192705a84a05c0120388597efa9ec63","bytes":992126,"compression":"gzip-split-indexed-12"},"decoded":{"sha256":"0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201","bytes":13722624},"sources":[{"logicalPath":"seeed-reterminal-d1001/geometry.bin","logicalSource":{"sha256":"0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201","bytes":13722624,"compression":null},"materialSource":{"brand":"seeed","commit":"734265b962e0bf0d17159389228554c40964fe6b","path":"runtime/objects/0b/0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201.bin","sha256":"0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201","bytes":13722624}}]},{"path":"distribution/v1/geometry/gzip-split-indexed-12/d0fdb792901249f0984160f15e466f04c7e16867d0e9bb047f3a9b8868e1d4fc.bin.gz","wire":{"sha256":"d0fdb792901249f0984160f15e466f04c7e16867d0e9bb047f3a9b8868e1d4fc","bytes":525415,"compression":"gzip-split-indexed-12"},"decoded":{"sha256":"54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408","bytes":6247872},"sources":[{"logicalPath":"seeed-xiao-epaper-ee04-p0154-mono/geometry.bin","logicalSource":{"sha256":"54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408","bytes":6247872,"compression":null},"materialSource":{"brand":"seeed","commit":"734265b962e0bf0d17159389228554c40964fe6b","path":"runtime/objects/54/54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408.bin","sha256":"54b3096b71d727a61adface648337fc1ccf6fd86e97486978641ddc8e2b09408","bytes":6247872}}]},{"path":"distribution/v1/geometry/gzip-split-indexed-12/68b9a69af41fcffaa3d26659f6a678921bf913380dbef61a9cdd8fd17e694371.bin.gz","wire":{"sha256":"68b9a69af41fcffaa3d26659f6a678921bf913380dbef61a9cdd8fd17e694371","bytes":538093,"compression":"gzip-split-indexed-12"},"decoded":{"sha256":"85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8","bytes":6582960},"sources":[{"logicalPath":"seeed-xiao-epaper-ee05-p0154-mono/geometry.bin","logicalSource":{"sha256":"85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8","bytes":6582960,"compression":null},"materialSource":{"brand":"seeed","commit":"734265b962e0bf0d17159389228554c40964fe6b","path":"runtime/objects/85/85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8.bin","sha256":"85b9d0241029407f17fbce03564597b29eacdaca6f4a035b584feb3f057e7ce8","bytes":6582960}}]},
-    {
-      "path": "distribution/v1/geometry/gzip-split-indexed-12/a68ac9e3d99630276baa57339347fb415a4e90945f0e4ed05fd81173468c7f28.bin.gz",
-      "wire": {
-        "sha256": "a68ac9e3d99630276baa57339347fb415a4e90945f0e4ed05fd81173468c7f28",
-        "bytes": 426008,
-        "compression": "gzip-split-indexed-12"
-      },
-      "decoded": {
-        "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
-        "bytes": 4926960
-      },
-      "sources": [
-        {
-          "logicalPath": "seeed-xiao-epaper-75/geometry.bin",
-          "modelPath": "seeed-xiao-epaper-75/model.json",
-          "modelMetadata": {
-            "sha256": "3c8ba28c1eba2a83545345d47234a8ebe84d300af8623d4799c7ce968df3617d",
-            "bytes": 32024
-          },
-          "logicalSource": {
-            "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
-            "bytes": 4926960,
-            "compression": null
-          },
-          "materialSource": {
-            "brand": "seeed",
-            "commit": "8d388c59e6395dc9d066dcb166c71028324c4a55",
-            "path": "runtime/objects/f1/f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779.bin",
-            "sha256": "f1f9e31e06a02baca48d7630563373ede84a27b09a345aac809a90556d99f779",
-            "bytes": 4926960
           }
         }
       ]
