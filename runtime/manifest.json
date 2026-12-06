@@ -7486,12 +7486,12 @@
     },
     {
       "path": "web/platform/knowledge/seeed-reterminal-sticky.json",
-      "sha256": "dc4231f92bd2610a187f4f458a1f2f04e36fd5938b98955ffc8bc40d12f37254",
-      "bytes": 67986,
+      "sha256": "a9cea66a485e0583ca4a489b9bcf5a33726743631cd8f466797cebed705c52f3",
+      "bytes": 68028,
       "mode": 420,
       "storage": {
         "module": "seeed-runtime",
-        "path": "objects/dc/dc4231f92bd2610a187f4f458a1f2f04e36fd5938b98955ffc8bc40d12f37254.json"
+        "path": "objects/a9/a9cea66a485e0583ca4a489b9bcf5a33726743631cd8f466797cebed705c52f3.json"
       },
       "migrationSource": {
         "sha256": "7215a514d17b0b616047659965d136418dd793a22535d73332b402e288991555",
@@ -7518,6 +7518,11 @@
           "sourcePlanSha256": "989be3a897b20107c632c3769bb934f1df1922f916db0d3a5bedb7f2e5e9ee16",
           "scope": "Source coordinates preserved; upright viewer pose, non-AA opaque support border and native USB surface rendering. Estimated seal dimensions explicit; no firmware compatibility promotion.",
           "rootDelta": "Updated knowledge timestamp; explicit historical old asset fact, sourced U17 Flash fact; no old numerical proof rebound."
+        },
+        {
+          "kind": "knowledge-receipt-format-normalization",
+          "source": "official-sticky-rev01-schematic-53b67d85",
+          "scope": "Same fetched instant, bytes and SHA; normalize UTC offset to Z and name the retained source file."
         }
       ]
     },
