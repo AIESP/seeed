@@ -45,6 +45,143 @@
       "title": "Official exact panel SKU PDF",
       "url": "https://files.seeedstudio.com/Bazaar/product_pdf/104990847.pdf",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "ee04-fpc-connect-gif",
+      "title": "EE04 FPC插接演示",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/Connect.gif",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ee04-front-jpg",
+      "title": "EE04 官方正面照片",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/EE04_1.jpg",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "ee04-jumper-36-png",
+      "title": "EE04 官方布局/跳线来源",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/36.png",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ee04-jumper-37-png",
+      "title": "EE04 官方布局/跳线来源",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/37.png",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ee04-jumper-wiki",
+      "title": "EE04 官方布局/跳线来源",
+      "url": "https://wiki.seeedstudio.com/epaper_ee04/",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ee04-overview-png",
+      "title": "EE04 官方接口总览图",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/hardwareoview.png",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "fpc24-native-cad",
+      "title": "厂家 CAD：同料号24针FPC",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_sticky/res/reTerminal_Sticky_3D.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-s3-UBF31-schematic-crosscheck",
+      "title": "厂家 UBF31-0171 型号旁证",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "official-s3-assembly-for-same-MPN-component-only",
+      "title": "厂家 USB 定位柱与板面基准",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "checkedAt": "2026-12-01",
+      "notes": "Only same-MPN USB locating-post/board-seat numeric datum; ordinary S3 wholeboard not transferred. Published-version protrusion difference retained."
+    },
+    {
+      "id": "pcb-layout",
+      "title": "厂家 PCB 图纸（归档成员）",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE04/XIAO_ePaper_Display_Board_EE04_V1.2_SCH&PCB.zip",
+      "checkedAt": "2026-11-22",
+      "notes": "Extracted member 202004537_XIAO ePaper Display Board EE04_V1.2_SCH & PCB/XIAO ePaper Display Board EE04_V1.2.kicad_pcb; memberSHA256 3c1286b5a55b7bd63a3c5f6d82555cb3aab8bd277d1460d128e459cee68d36a2. URL identifies the original archive, whose actual receipt SHA256 is d5ec038db3124fe158b45e894fc055957187c72536af30a6250500e46b2a2ea3; the extracted member is not a new HTTP response."
+    },
+    {
+      "id": "ubf31-native-cad",
+      "title": "UBF31-0171 原生CAD零件",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "checkedAt": "2026-12-01",
+      "notes": "Only exact same-MPN J14 native USB component; CC-BY-4.0 attribution retained in frozen modelsource. No other Beagleboard geometry transferred."
+    },
+    {
+      "id": "ubf31-reference-bom",
+      "title": "原始BOM：UBF31-0171 身份对应",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "xiao-plus-native-pcb",
+      "title": "XIAO ESP32S3 Plus V1.1 官方PCB",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "xiao-series-mechanical-datasheet-261103",
+      "title": "XIAO ESP32-S3 系列机械尺寸（版本差异保留）",
+      "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+      "checkedAt": "2026-12-01",
+      "notes": "Family table1.80+/-0.10mm USB protrusion conflicts with feature-registered Plus1.5084mm and factory standardCAD1.526981mm; version difference retained."
+    },
+    {
+      "id": "lxw-lbf-header-drawing",
+      "title": "LXW LBF header manufacturer drawing",
+      "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+      "checkedAt": "2026-12-02",
+      "notes": "Actual fetched source, exact rawSHA/fetchedAt in model provenance/source manifest; this catalogentry does not contain derivedmodel hashes."
+    },
+    {
+      "id": "plus-shield-front-photo",
+      "title": "Seeed XIAO ESP32S3 Plus actual front photograph",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+      "checkedAt": "2026-12-01",
+      "notes": "Actual fetched source, exact rawSHA/fetchedAt in model provenance/source manifest; this catalogentry does not contain derivedmodel hashes."
+    },
+    {
+      "id": "ufl-native-reference-component",
+      "title": "Seeed S3 manufacturer CAD: U.FL family component reference only",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "checkedAt": "2026-12-01",
+      "notes": "Only published native U.FL component family; actual Plus supplier unknown. Actual original raw URL/SHA/fetchedAt preserved in this supplement source-records.json; no derived model SHA or fabricated archiveName."
+    },
+    {
+      "id": "plus-antenna-front-illustration",
+      "title": "Seeed XIAO ESP32S3 Plus official front pinout illustration",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+      "checkedAt": "2026-12-01",
+      "notes": "Official illustration, not calibrated actual photograph. Actual original raw URL/SHA/fetchedAt preserved in this supplement source-records.json; no derived model SHA or fabricated archiveName."
+    },
+    {
+      "id": "jst-ph-manufacturer-family-drawing",
+      "title": "JST PH manufacturer family catalog reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "checkedAt": "2026-12-02",
+      "notes": "Actually fetched primary family/alternate drawing; exact raw SHA and original fetchedAt in source-manifest/model provenance. Different supplier identity retained; no derived model SHA in raw source."
+    },
+    {
+      "id": "a2001-alternate-manufacturer-drawing",
+      "title": "Alternate A2001WF manufacturer drawing with supplier and width mismatch",
+      "url": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+      "checkedAt": "2026-12-02",
+      "notes": "Actually fetched primary family/alternate drawing; exact raw SHA and original fetchedAt in source-manifest/model provenance. Different supplier identity retained; no derived model SHA in raw source."
+    },
+    {
+      "id": "e1001-fpc50-component-reference",
+      "title": "Seeed E1001 CAD connector-sized reference; EE04 exact MPN identity unknown",
+      "url": "https://files.seeedstudio.com/wiki/reterminal_e10xx/res/reTerminal_E1001_E1002_3D.stp",
+      "checkedAt": "2026-11-22",
+      "notes": "EE04 ownJ1 declaresCHW05200-501TAPE-2W/XUNPU, no STEP reference; F.Fab28.6x4.9 differs Description29.4x5.12x2 and filter29.4x5.35x2. Declared EE04 controller photos/PCB do not prove every kit shipment identical. Exact MPN engineeringdrawing/CAD not obtained, linkedGrabCAD retrieval403 preserved. Official E1001/E1002 CAD has an unlabelled29.4x4.9x2 eleven-face connector-sized sourcebody with real rectangular sourcecavity; ownlibraryStatusR2E1001 is a clue, not partidentity proof. Only this unique dimension/volume/face fingerprint sourcecomponent is referenced; no E1001board/case/otherparts transferred, no scaling/solidtrim. Source cavity27.7449853wide/.9045457high/3.8deep and asymmetriccenter are preserved as-source, not claimed preciseEE04manufacturer mouth metrology. OwnEE04 fourhole photo-plane fit measures outerclipspan29.468/whitefrontbar28.490/blackrearbar26.949/depth4.803mm; +/-0.5mm visual/parallax estimate, feature semantics differ and noexactMPN/supplierrevision established. Whole nativehull is unchanged; topplane is partitioned without duplicate area to approximate27x1.1mm darkrear region from ownphoto, not a separatelymodeled actuator/hinge. NativeCAD coarseprofile/materialdivision/50 internalcontacts/clipdetail and actualelectrical pin1 remain UNKNOWN; no fake50contact geometry is added. Stablej1 observation anchor on true sourcecavity plane, canonical catalogepaper-fpc-50, five actualfocuspoints, outward normal. Other geometry/anchors/AA/UNKNOWN/presentation/input unchanged; no new firmware/mating or completeassembly claim."
     }
   ],
   "model": {

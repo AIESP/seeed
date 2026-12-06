@@ -1,0 +1,20 @@
+{
+  "productId": "seeed-reterminal-sticky",
+  "modelSha256": "2ee593d97f4c6849fc97a76a79a912ba9202ab2c2a08920001f10f5979d3e6f4",
+  "geometrySha256": "99e692d395e55629542dc326413450c444379e39f47e90648a8be37a01bd7f02",
+  "originalGeometryPrefixSha256": "1ceb4cd372d64dafca84ae217154e60d4dea733b71336895acce7e852cda1dad",
+  "nativeUSBPartitionVertices": {
+    "metal": 39867,
+    "polymer": 138,
+    "total": 40005
+  },
+  "originalNativeUSBTrianglesUnchanged": true,
+  "allAnchorsUnchanged": true,
+  "screenAndDisplayContactUnchanged": true,
+  "sourceCADsha256": "19d0d37e4771eb76e0b922b6f39a329d82af4e2d68c67803099171d263f7808e",
+  "estimatedSealGapMm": 0.15,
+  "historicalBuildCheckSha256": "5842ccc4051a0c579c04ffa50e3bf5042dde12547693532957faa582e7b2c8dd",
+  "limits": [
+    "Native USB sheet orientation/material partition is visually repaired, not a connector compliance or mating calibration. The .15mm peripheral adhesive/support ring closes a source assembly gap; exact hidden adhesive/BOM is unknown. Default portrait pose rotates the complete assembly only, without framebuffer rotation."
+  ]
+}

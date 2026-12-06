@@ -39,6 +39,107 @@
       "title": "Official exact product PDF",
       "url": "https://files.seeedstudio.com/Bazaar/product_pdf/100067144.pdf",
       "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "ee02-front-jpg",
+      "title": "EE02 官方正面照片",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE02/1.jpg",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "official-s3-UBF31-schematic-crosscheck",
+      "title": "厂家 UBF31-0171 型号旁证",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "official-s3-assembly-for-same-MPN-component-only",
+      "title": "厂家 USB 定位柱与板面基准",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "checkedAt": "2026-12-01",
+      "notes": "Only same-MPN USB locating-post/board-seat numeric datum; ordinary S3 wholeboard not transferred. Published-version protrusion difference retained."
+    },
+    {
+      "id": "pcb-layout",
+      "title": "厂家 PCB 图纸（归档成员）",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE02/XIAO_ePaper_Display_Board_EE02_V1.0_final_SCH_and_PCB_251202.zip",
+      "checkedAt": "2026-11-22",
+      "notes": "Extracted member XIAO ePaper Display Board EE02_V1.0_final_SCH&PCB_251202/XIAO ePaper Display Board EE02_V1.0.kicad_pcb; memberSHA256 f28734de89b5e0452bfd2d56cd1eb2868c11a84d9a2fde0dee7e740f5eca45dd. URL identifies the original archive, whose actual receipt SHA256 is 97661cf8ac1af4d6e95e30373c7d4bc1b1bb8a842af1362f5082db431eadf9ac; the extracted member is not a new HTTP response."
+    },
+    {
+      "id": "ubf31-native-cad",
+      "title": "UBF31-0171 原生CAD零件",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/beagleplayv10_a2_board_3D_20221219.stp",
+      "checkedAt": "2026-12-01",
+      "notes": "Only exact same-MPN J14 native USB component; CC-BY-4.0 attribution retained in frozen modelsource. No other Beagleboard geometry transferred."
+    },
+    {
+      "id": "ubf31-reference-bom",
+      "title": "原始BOM：UBF31-0171 身份对应",
+      "url": "https://raw.githubusercontent.com/beagleboard/beagleplay/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_bom.csv",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "xiao-plus-native-pcb",
+      "title": "XIAO ESP32S3 Plus V1.1 官方PCB",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "xiao-series-mechanical-datasheet-261103",
+      "title": "XIAO ESP32-S3 系列机械尺寸（版本差异保留）",
+      "url": "https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf",
+      "checkedAt": "2026-12-01",
+      "notes": "Family table1.80+/-0.10mm USB protrusion conflicts with feature-registered Plus1.5084mm and factory standardCAD1.526981mm; version difference retained."
+    },
+    {
+      "id": "lxw-lbf-header-drawing",
+      "title": "LXW LBF header manufacturer drawing",
+      "url": "https://www.lxwco.com/uploads/sfile/20250929/d40eb83fe1b475bd4ed11b34c7605b92.pdf",
+      "checkedAt": "2026-12-02",
+      "notes": "Actual fetched source, exact rawSHA/fetchedAt in model provenance/source manifest; this catalogentry does not contain derivedmodel hashes."
+    },
+    {
+      "id": "plus-shield-front-photo",
+      "title": "Seeed XIAO ESP32S3 Plus actual front photograph",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+      "checkedAt": "2026-12-01",
+      "notes": "Actual fetched source, exact rawSHA/fetchedAt in model provenance/source manifest; this catalogentry does not contain derivedmodel hashes."
+    },
+    {
+      "id": "ufl-native-reference-component",
+      "title": "Seeed S3 manufacturer CAD: U.FL family component reference only",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-3d_model.zip",
+      "checkedAt": "2026-12-01",
+      "notes": "Only published native U.FL component family; actual Plus supplier unknown. Actual original raw URL/SHA/fetchedAt preserved in this supplement source-records.json; no derived model SHA or fabricated archiveName."
+    },
+    {
+      "id": "plus-antenna-front-illustration",
+      "title": "Seeed XIAO ESP32S3 Plus official front pinout illustration",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/XIAO_ESP32-S3_Plus_front_pinout.png",
+      "checkedAt": "2026-12-01",
+      "notes": "Official illustration, not calibrated actual photograph. Actual original raw URL/SHA/fetchedAt preserved in this supplement source-records.json; no derived model SHA or fabricated archiveName."
+    },
+    {
+      "id": "jst-ph-manufacturer-family-drawing",
+      "title": "JST PH manufacturer family catalog reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "checkedAt": "2026-12-02",
+      "notes": "Actually fetched primary family/alternate drawing; exact raw SHA and original fetchedAt in source-manifest/model provenance. Different supplier identity retained; no derived model SHA in raw source."
+    },
+    {
+      "id": "a2001-alternate-manufacturer-drawing",
+      "title": "Alternate A2001WF manufacturer drawing with supplier and width mismatch",
+      "url": "https://www.qc-zc.com/uploadfile/2023/0203/20230203054348894.jpg",
+      "checkedAt": "2026-12-02",
+      "notes": "Actually fetched primary family/alternate drawing; exact raw SHA and original fetchedAt in source-manifest/model provenance. Different supplier identity retained; no derived model SHA in raw source."
+    },
+    {
+      "id": "ee02-overview-png",
+      "title": "Official seeed-xiao-epaper-ee02 declared-controller overview photo",
+      "url": "https://files.seeedstudio.com/wiki/Epaper/EE02/overview.png",
+      "checkedAt": "2026-11-22",
+      "notes": "Actual original controller overview source record; SHA/bytes/original fetchedAt preserved in fixed model manifest and this staged source proof. Declared controller photo, not proof of every kit shipment revision."
     }
   ],
   "model": {
