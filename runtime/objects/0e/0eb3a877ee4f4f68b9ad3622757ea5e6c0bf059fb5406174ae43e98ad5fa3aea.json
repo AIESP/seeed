@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "productId": "seeed-xiao-epaper-ee03-p103-mono",
+  "sourcePDF": {
+    "sha256": "0d07e9e1df0c602e0d874d53cade1f307b33a675778579ba4aff1b1f4b9da592",
+    "bytes": 2001650,
+    "pageOneBased": 5
+  },
+  "contourMap": {
+    "file": "ed103tc2-flat-fpc-reference.json",
+    "sha256": "8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075",
+    "bytes": 45516,
+    "mode": "0o644"
+  },
+  "sourceFrames": [
+    {
+      "id": "ed103tc2-flat-free-end-reference",
+      "positionMm": [
+        11.04994316911381,
+        -132.56425514193833,
+        0
+      ],
+      "outwardDirection": [
+        0,
+        -1,
+        0
+      ],
+      "rowDirection": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "100071485-mechanical",
+        "ed103tc2-flat-fpc-source-reference-20261207"
+      ],
+      "sourcePageOneBased": 5,
+      "basis": "Own PDF flat-reference XY and nominal reference midplane; not an installed pose",
+      "observationOnly": true,
+      "notes": "Not a renderer anchor, catalog interface, physical socket or connection permission. Copper face normal, contact-side/pin1 mapping, stiffener side, installed Z, route and folds remain UNKNOWN."
+    }
+  ],
+  "nominalReferenceSectionsMm": {
+    "rootSS": 0.09,
+    "mainDD": 0.15,
+    "tailSS": 0.09
+  },
+  "referenceThicknessToleranceMm": 0.033,
+  "sourceStiffenerMm": 0.3,
+  "physicalStiffenerSide": "UNKNOWN",
+  "referenceContactCount": 40,
+  "referenceContactPitchMm": 0.5,
+  "referenceContactSegmentLengthMm": 4.0,
+  "independentSourceControls": {
+    "tipWidthMm": 20.467546769024366,
+    "tipWidthNominalMm": 20.5,
+    "tipWidthToleranceMm": 0.1,
+    "tipProjectionMm": 45.36425514193833,
+    "tipProjectionNominalMm": 45.32,
+    "tipProjectionToleranceMm": 0.5,
+    "tipRightGlassOffsetMm": 39.56628344637401,
+    "tipRightGlassOffsetNominalMm": 39.52,
+    "tipRightGlassOffsetToleranceMm": 0.5
+  },
+  "notes": "ED103TC2 source-PDF flat FPC outline and free-end observation are retained as documentary reference data only. No FPC part, derived label or port is added to the assembly scene. Reference midplane Z=0 is not mounting depth; contact side, pin1, folds, route, root installation Z, stiffener side and optical depths remain UNKNOWN. Original native assembly geometry/AA and five anchors are unchanged.",
+  "previousFlatMeshNegative": {
+    "modelSHA256": "624336b179f70e9c7cc6a5498a6549e27ceb740bc051312eea63542cd2a1b658",
+    "decodedGeometrySHA256": "80db5beb801dfaf61555bf1b0da2bfe4dba656327ac96495397c9483ddf35eab",
+    "defaultVisibleRootGlassIntersectionMm3": 18.757234115850583,
+    "status": "HOLD_UNCHANGED_NOT_ADOPTED",
+    "notPartOfThisAssemblyPayload": true
+  }
+}
