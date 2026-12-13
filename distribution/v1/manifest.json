@@ -2002,6 +2002,35 @@
       ]
     },
     {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/d2014fc29b2a2b7c2fdb389bc49ecfce8d4aa08e565f4a9de960e313c7fe8405.bin.gz",
+      "wire": {
+        "sha256": "d2014fc29b2a2b7c2fdb389bc49ecfce8d4aa08e565f4a9de960e313c7fe8405",
+        "bytes": 859265,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b",
+        "bytes": 10130472
+      },
+      "sources": [
+        {
+          "logicalPath": "seeed-xiao-esp32s3-plus/geometry.bin",
+          "logicalSource": {
+            "sha256": "d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b",
+            "bytes": 10130472,
+            "compression": null
+          },
+          "materialSource": {
+            "brand": "seeed",
+            "commit": "f1d94700bff781b394e5ff2f5b5ba30e85569064",
+            "path": "runtime/objects/d2/d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b.bin",
+            "sha256": "d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b",
+            "bytes": 10130472
+          }
+        }
+      ]
+    },
+    {
       "path": "distribution/v1/geometry/gzip-split-indexed-12/da7e289e37c71a50bac829cf66ab750b6c97b3c63447da151da1c604771f56c8.bin.gz",
       "wire": {
         "sha256": "da7e289e37c71a50bac829cf66ab750b6c97b3c63447da151da1c604771f56c8",
