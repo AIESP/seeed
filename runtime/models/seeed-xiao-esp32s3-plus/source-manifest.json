@@ -1,0 +1,76 @@
+[
+  {
+    "id": "plus-wiki",
+    "title": "XIAO ESP32-S3 系列官方文档",
+    "kind": "official-documentation",
+    "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+    "status": "fetched",
+    "resolvedUrl": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+    "fetchedAt": "2026-12-13T14:29:36Z",
+    "sha256": "a58c179fc25e676dea6fea07ab2ea79625cac621d14102188977b46469970722",
+    "bytes": 151593,
+    "mediaType": "text/html; charset=utf-8",
+    "archiveName": "plus.html"
+  },
+  {
+    "id": "plus-store",
+    "title": "XIAO ESP32-S3 Plus · SKU 102010671",
+    "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Plus-p-6361.html",
+    "kind": "official-product",
+    "status": "linked"
+  },
+  {
+    "id": "plus-kicad",
+    "title": "XIAO ESP32-S3 Plus V1.1 KiCad",
+    "kind": "official-kicad",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "status": "fetched",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+    "fetchedAt": "2026-12-13T14:29:41Z",
+    "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+    "bytes": 678481,
+    "mediaType": "application/zip",
+    "archiveName": "XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip"
+  },
+  {
+    "id": "plus-schematic",
+    "title": "XIAO ESP32-S3 Plus V1.1 原理图",
+    "kind": "official-schematic",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf",
+    "status": "fetched",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf",
+    "fetchedAt": "2026-12-13T14:29:40Z",
+    "sha256": "5d0213b6258b2658e5edae4d4ee166f6f852e1d0c304bddff5006f6ec6a7d9b9",
+    "bytes": 671135,
+    "mediaType": "application/pdf",
+    "archiveName": "XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf"
+  },
+  {
+    "id": "plus-photo",
+    "title": "XIAO ESP32-S3 Plus 外观",
+    "kind": "official-photo",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+    "status": "fetched",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+    "fetchedAt": "2026-12-13T14:29:39Z",
+    "sha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+    "bytes": 252656,
+    "mediaType": "image/png",
+    "archiveName": "xiaoesp32s3plus.png"
+  },
+  {
+    "id": "official-cad",
+    "file": "source.stp",
+    "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+    "status": "fetched",
+    "fetchedAt": "2026-11-22T06:52:12.952547Z",
+    "mediaType": "application/octet-stream",
+    "bytes": 27038524,
+    "sha256": "b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b",
+    "kind": "manufacturer-cad",
+    "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+    "title": "XIAO IPS 1.14 STEP · XIAO-ESP32S3-Plus 子装配",
+    "archiveName": "source.stp"
+  }
+]

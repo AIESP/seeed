@@ -1,0 +1,87 @@
+{
+  "id": "seeed-xiao-esp32s3-plus",
+  "name": "Seeed Studio XIAO ESP32-S3 Plus",
+  "sku": "102010671",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "seeed-xiao-esp32s3-plus",
+    "seeed-xiao-robot-kit"
+  ],
+  "knowledgeUrl": "./knowledge/seeed-xiao-esp32s3-plus.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "seeed-xiao-esp32s3-plus",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "plus-wiki",
+      "title": "XIAO ESP32-S3 系列官方文档",
+      "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "plus-store",
+      "title": "XIAO ESP32-S3 Plus · SKU 102010671",
+      "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Plus-p-6361.html",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "plus-kicad",
+      "title": "XIAO ESP32-S3 Plus V1.1 KiCad",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "plus-schematic",
+      "title": "XIAO ESP32-S3 Plus V1.1 原理图",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "plus-photo",
+      "title": "XIAO ESP32-S3 Plus 外观",
+      "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "official-cad",
+      "title": "XIAO IPS 1.14 STEP · XIAO-ESP32S3-Plus 子装配",
+      "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "kit-wiki",
+      "title": "XIAO Robot Kit 官方文档与示例",
+      "url": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "kit-kicad",
+      "title": "XIAO Robot Board V1.0 KiCad",
+      "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_KICAD_261111.zip",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "id": "kit-step",
+      "title": "XIAO Robot Kit 0924 优化版总成",
+      "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Kit_3D_Print_Files_0924_Optimized.stp",
+      "checkedAt": "2026-12-13"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/seeed-xiao-esp32s3-plus/model.json",
+    "status": "partial",
+    "provenance": "manufacturer-cad"
+  }
+}

@@ -1,0 +1,943 @@
+{
+  "schemaVersion": 1,
+  "id": "seeed-xiao-esp32s3-plus",
+  "unit": "mm",
+  "binary": "geometry.bin",
+  "strideFloats": 6,
+  "dimensions": {
+    "width": 17.78,
+    "height": 22.6726,
+    "depth": 4.45,
+    "unit": "mm",
+    "basis": "manufacturer-cad"
+  },
+  "presentation": {
+    "bodySizeMm": [
+      17.78,
+      22.6726,
+      4.45
+    ]
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.0127
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -35.9889
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -3.745
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "parts": [
+    {
+      "name": "passive-1",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.1",
+      "sourceLabel": "C_0201_0603Metric",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 0,
+      "vertexCount": 1428,
+      "boundsMm": [
+        [
+          -3.221,
+          -3.1969,
+          -0.955
+        ],
+        [
+          -2.621,
+          -2.8969,
+          -0.655
+        ]
+      ]
+    },
+    {
+      "name": "passive-2",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.2",
+      "sourceLabel": "L_0201_0603Metric",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 34272,
+      "vertexCount": 1428,
+      "boundsMm": [
+        [
+          -3.1656,
+          -3.9335,
+          -0.955
+        ],
+        [
+          -2.5656,
+          -3.6335,
+          -0.655
+        ]
+      ]
+    },
+    {
+      "name": "pads",
+      "color": "#e4b97b",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.4",
+      "sourceLabel": "XIAO ESP32S3 Plus_V1.1_250724_pad",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 68544,
+      "vertexCount": 164040,
+      "boundsMm": [
+        [
+          -8.89,
+          -10.5272,
+          -2.19
+        ],
+        [
+          8.89,
+          10.4915,
+          -1.0
+        ]
+      ],
+      "material": {
+        "metalness": 0.32,
+        "roughness": 0.45
+      }
+    },
+    {
+      "name": "top-print",
+      "color": "#e5ecee",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.6",
+      "sourceLabel": "XIAO ESP32S3 Plus_V1.1_250724_silkscreen",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 4005504,
+      "vertexCount": 17040,
+      "boundsMm": [
+        [
+          -7.79789,
+          -10.2016,
+          -0.965
+        ],
+        [
+          8.001508,
+          9.853449,
+          -0.965
+        ]
+      ]
+    },
+    {
+      "name": "bottom-print",
+      "color": "#e5ecee",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.7",
+      "sourceLabel": "XIAO ESP32S3 Plus_V1.1_250724_silkscreen (1)",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 4414464,
+      "vertexCount": 15585,
+      "boundsMm": [
+        [
+          -6.549985,
+          -9.467913,
+          -2.225
+        ],
+        [
+          6.44392,
+          9.854173,
+          -2.225
+        ]
+      ]
+    },
+    {
+      "name": "mask-top",
+      "color": "#1c2028",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.8",
+      "sourceLabel": "XIAO ESP32S3 Plus_V1.1_250724_soldermask",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 4788504,
+      "vertexCount": 22746,
+      "boundsMm": [
+        [
+          -8.89,
+          -10.5675,
+          -0.99
+        ],
+        [
+          8.89,
+          10.5675,
+          -0.99
+        ]
+      ]
+    },
+    {
+      "name": "mask-bottom",
+      "color": "#1c2028",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.9",
+      "sourceLabel": "XIAO ESP32S3 Plus_V1.1_250724_soldermask (1)",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 5334408,
+      "vertexCount": 4158,
+      "boundsMm": [
+        [
+          -8.89,
+          -10.5675,
+          -2.2
+        ],
+        [
+          8.89,
+          10.5675,
+          -2.2
+        ]
+      ]
+    },
+    {
+      "name": "pcb",
+      "color": "#343932",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.10",
+      "sourceLabel": "XIAO ESP32S3 Plus_V1.1_250724_PCB",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 5434200,
+      "vertexCount": 14820,
+      "boundsMm": [
+        [
+          -8.89,
+          -10.5675,
+          -2.15
+        ],
+        [
+          8.89,
+          10.5675,
+          -1.04
+        ]
+      ]
+    },
+    {
+      "name": "usb-c",
+      "color": "#b6bfc8",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.11",
+      "sourceLabel": "USB-TYPE-C-16PIN v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 5789880,
+      "vertexCount": 34482,
+      "boundsMm": [
+        [
+          -4.4827,
+          4.3551,
+          -1.935
+        ],
+        [
+          4.4573,
+          12.1051,
+          2.225
+        ]
+      ],
+      "material": {
+        "metalness": 0.32,
+        "roughness": 0.45
+      }
+    },
+    {
+      "name": "reset",
+      "color": "#a4aab3",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.12",
+      "sourceLabel": "T1B v2",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 6617448,
+      "vertexCount": 14694,
+      "boundsMm": [
+        [
+          -6.641835,
+          7.528119,
+          -1.032464
+        ],
+        [
+          -5.041035,
+          10.329519,
+          -0.568232
+        ]
+      ],
+      "material": {
+        "metalness": 0.32,
+        "roughness": 0.45
+      }
+    },
+    {
+      "name": "charge-led",
+      "color": "#e0daca",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.13",
+      "sourceLabel": "LED_0402 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 6970104,
+      "vertexCount": 1272,
+      "boundsMm": [
+        [
+          -6.332243,
+          6.4561,
+          -1.0
+        ],
+        [
+          -5.332243,
+          6.9561,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "name": "passive-14",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.14",
+      "sourceLabel": "R0201 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 7000632,
+      "vertexCount": 1020,
+      "boundsMm": [
+        [
+          -6.1427,
+          5.6161,
+          -1.0
+        ],
+        [
+          -5.5427,
+          5.9161,
+          -0.77
+        ]
+      ]
+    },
+    {
+      "name": "passive-15",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.15",
+      "sourceLabel": "C0201 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 7025112,
+      "vertexCount": 5133,
+      "boundsMm": [
+        [
+          -6.1427,
+          5.0331,
+          -1.0
+        ],
+        [
+          -5.5427,
+          5.3331,
+          -0.7
+        ]
+      ]
+    },
+    {
+      "name": "passive-16",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.16",
+      "sourceLabel": "C0201 v1 (1)",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 7148304,
+      "vertexCount": 5133,
+      "boundsMm": [
+        [
+          5.5673,
+          5.5911,
+          -1.0
+        ],
+        [
+          6.1673,
+          5.8911,
+          -0.7
+        ]
+      ]
+    },
+    {
+      "name": "expansion",
+      "color": "#292732",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.17",
+      "sourceLabel": "DF40C-30DP v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 7271496,
+      "vertexCount": 18852,
+      "boundsMm": [
+        [
+          -1.6027,
+          -10.325089,
+          -0.999811
+        ],
+        [
+          5.9173,
+          -7.355089,
+          0.140189
+        ]
+      ]
+    },
+    {
+      "name": "antenna",
+      "color": "#d7b376",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.18",
+      "sourceLabel": "IPEX-001 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 7723944,
+      "vertexCount": 23490,
+      "boundsMm": [
+        [
+          -6.3427,
+          -10.3389,
+          -0.999787
+        ],
+        [
+          -3.2427,
+          -7.3389,
+          0.250213
+        ]
+      ],
+      "material": {
+        "metalness": 0.32,
+        "roughness": 0.45
+      }
+    },
+    {
+      "name": "shield",
+      "color": "#c3c7cb",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.19",
+      "sourceLabel": "COMPOUND (1)",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 8287704,
+      "vertexCount": 53472,
+      "boundsMm": [
+        [
+          -6.5127,
+          -7.0237,
+          -2.16
+        ],
+        [
+          6.4508,
+          3.867702,
+          1.32
+        ]
+      ],
+      "texture": {
+        "file": "reference.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -24.73427419354839,
+          -17.959233870967743,
+          25.451209677419357,
+          19.679879032258068
+        ],
+        "zPlanesMm": [
+          1.32
+        ],
+        "zToleranceMm": 0.012,
+        "minNormalZ": 0.99,
+        "sourceIds": [
+          "plus-photo"
+        ],
+        "mode": "decal"
+      },
+      "material": {
+        "metalness": 0.32,
+        "roughness": 0.45
+      }
+    },
+    {
+      "name": "passive-20",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.20",
+      "sourceLabel": "C_0201_0603Metric",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 9571032,
+      "vertexCount": 1428,
+      "boundsMm": [
+        [
+          -2.2277,
+          -6.4049,
+          -0.955
+        ],
+        [
+          -1.9277,
+          -5.8049,
+          -0.655
+        ]
+      ]
+    },
+    {
+      "name": "passive-21",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.21",
+      "sourceLabel": "C_0201_0603Metric",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 9605304,
+      "vertexCount": 1428,
+      "boundsMm": [
+        [
+          -1.0474,
+          -5.8993,
+          -0.955
+        ],
+        [
+          -0.4474,
+          -5.5993,
+          -0.655
+        ]
+      ]
+    },
+    {
+      "name": "passive-22",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.22",
+      "sourceLabel": "C_0201_0603Metric",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 9639576,
+      "vertexCount": 1428,
+      "boundsMm": [
+        [
+          -3.165,
+          -4.4625,
+          -0.955
+        ],
+        [
+          -2.565,
+          -4.1625,
+          -0.655
+        ]
+      ]
+    },
+    {
+      "name": "boot",
+      "color": "#a4aab3",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.23",
+      "sourceLabel": "T1B v2",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 9673848,
+      "vertexCount": 14694,
+      "boundsMm": [
+        [
+          5.038165,
+          7.528119,
+          -1.032464
+        ],
+        [
+          6.638965,
+          10.329519,
+          -0.568232
+        ]
+      ],
+      "controlId": "boot",
+      "material": {
+        "metalness": 0.32,
+        "roughness": 0.45
+      }
+    },
+    {
+      "name": "user-led",
+      "color": "#ecce87",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.24",
+      "sourceLabel": "LED_0402 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 10026504,
+      "vertexCount": 1272,
+      "boundsMm": [
+        [
+          5.392757,
+          6.4561,
+          -1.0
+        ],
+        [
+          6.392757,
+          6.9561,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "name": "passive-25",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.25",
+      "sourceLabel": "R0201 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 10057032,
+      "vertexCount": 1020,
+      "boundsMm": [
+        [
+          -6.1427,
+          4.4241,
+          -1.0
+        ],
+        [
+          -5.5427,
+          4.7241,
+          -0.77
+        ]
+      ]
+    },
+    {
+      "name": "passive-26",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.26",
+      "sourceLabel": "R0201 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 10081512,
+      "vertexCount": 1020,
+      "boundsMm": [
+        [
+          5.5673,
+          4.4491,
+          -1.0
+        ],
+        [
+          6.1673,
+          4.7491,
+          -0.77
+        ]
+      ]
+    },
+    {
+      "name": "passive-27",
+      "color": "#655c56",
+      "role": "component",
+      "sourceFile": "source.stp",
+      "sourceNode": "1.8.27",
+      "sourceLabel": "R0201 v1",
+      "sourceIds": [
+        "official-cad"
+      ],
+      "byteOffset": 10105992,
+      "vertexCount": 1020,
+      "boundsMm": [
+        [
+          5.5673,
+          5.0071,
+          -1.0
+        ],
+        [
+          6.1673,
+          5.3071,
+          -0.77
+        ]
+      ]
+    }
+  ],
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "file": "reference.png",
+      "sourceId": "plus-photo",
+      "sourceSha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+      "view": "front"
+    }
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        180
+      ],
+      "span": 30
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -180
+      ],
+      "span": 30
+    },
+    "left": {
+      "position": [
+        -180,
+        0,
+        0
+      ],
+      "span": 30
+    },
+    "right": {
+      "position": [
+        180,
+        0,
+        0
+      ],
+      "span": 30
+    },
+    "top": {
+      "position": [
+        0,
+        180,
+        0
+      ],
+      "span": 30
+    },
+    "bottom": {
+      "position": [
+        0,
+        -180,
+        0
+      ],
+      "span": 30
+    }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb",
+      "type": "USB-C",
+      "parentPart": "usb-c",
+      "positionMm": [
+        -0.0127,
+        12.1051,
+        0.145
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "plus-photo"
+      ],
+      "allowConnections": false,
+      "basis": "Visual centre of front CAD envelope, not a mating datum."
+    }
+  ],
+  "provenance": {
+    "kind": "manufacturer-cad",
+    "sources": [
+      {
+        "id": "plus-wiki",
+        "title": "XIAO ESP32-S3 系列官方文档",
+        "kind": "official-documentation",
+        "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+        "status": "fetched",
+        "resolvedUrl": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+        "fetchedAt": "2026-12-13T14:29:36Z",
+        "sha256": "a58c179fc25e676dea6fea07ab2ea79625cac621d14102188977b46469970722",
+        "bytes": 151593,
+        "mediaType": "text/html; charset=utf-8",
+        "archiveName": "plus.html"
+      },
+      {
+        "id": "plus-store",
+        "title": "XIAO ESP32-S3 Plus · SKU 102010671",
+        "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Plus-p-6361.html",
+        "kind": "official-product",
+        "status": "linked"
+      },
+      {
+        "id": "plus-kicad",
+        "title": "XIAO ESP32-S3 Plus V1.1 KiCad",
+        "kind": "official-kicad",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+        "status": "fetched",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip",
+        "fetchedAt": "2026-12-13T14:29:41Z",
+        "sha256": "8a90aa5990a835e97bc1e74afdd36f6a84dc32ad2eee2c423a6818157e1e65cd",
+        "bytes": 678481,
+        "mediaType": "application/zip",
+        "archiveName": "XIAO_ESP32S3_Plus_V1.1_KiCad_260115.zip"
+      },
+      {
+        "id": "plus-schematic",
+        "title": "XIAO ESP32-S3 Plus V1.1 原理图",
+        "kind": "official-schematic",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf",
+        "status": "fetched",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf",
+        "fetchedAt": "2026-12-13T14:29:40Z",
+        "sha256": "5d0213b6258b2658e5edae4d4ee166f6f852e1d0c304bddff5006f6ec6a7d9b9",
+        "bytes": 671135,
+        "mediaType": "application/pdf",
+        "archiveName": "XIAO_ESP32S3_Plus_V1.1_SCH_260115.pdf"
+      },
+      {
+        "id": "plus-photo",
+        "title": "XIAO ESP32-S3 Plus 外观",
+        "kind": "official-photo",
+        "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+        "status": "fetched",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/img/xiaoesp32s3plus.png",
+        "fetchedAt": "2026-12-13T14:29:39Z",
+        "sha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+        "bytes": 252656,
+        "mediaType": "image/png",
+        "archiveName": "xiaoesp32s3plus.png"
+      },
+      {
+        "id": "official-cad",
+        "file": "source.stp",
+        "url": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+        "resolvedUrl": "https://files.seeedstudio.com/wiki/Display_Gadgets/resources/3d-model/XIAO%201.14%27%27%20IPS%20Display.step",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T06:52:12.952547Z",
+        "mediaType": "application/octet-stream",
+        "bytes": 27038524,
+        "sha256": "b727ca6e440cea4a238a4921f7d0f86ed76b42399d788f045e6293f2e420582b",
+        "kind": "manufacturer-cad",
+        "license": "Official Seeed download; no separate model redistribution license was provided by the source endpoint. Manufacturer rights retained.",
+        "title": "XIAO IPS 1.14 STEP · XIAO-ESP32S3-Plus 子装配",
+        "archiveName": "source.stp"
+      }
+    ],
+    "sourceNode": "1.8",
+    "sourceProductId": "seeed-xiao-ips-114"
+  },
+  "omittedComponents": [
+    {
+      "sourceFile": "source.stp",
+      "reason": "Only STEP subtree 1.8 belongs to this module.",
+      "nodes": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.9",
+        "1.10",
+        "1.11",
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15",
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21",
+        "1.22",
+        "1.23",
+        "1.24",
+        "1.25",
+        "1.26",
+        "1.27",
+        "1.28",
+        "1.29",
+        "1.30",
+        "1.31",
+        "1.32"
+      ]
+    },
+    {
+      "sourceFile": "source.stp",
+      "reason": "Concealed copper tracks and via barrels; retain surface pads.",
+      "nodes": [
+        "1.8.3",
+        "1.8.5"
+      ]
+    }
+  ],
+  "limitations": [
+    "Visual dimensions only. No fit certification. Reset, USB and charge electronics not modeled."
+  ],
+  "artifacts": {
+    "geometry.bin": "d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b",
+    "reference.png": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b"
+  }
+}

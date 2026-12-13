@@ -1,0 +1,18 @@
+Seeed Studio XIAO Robot Kit, XIAO Robot Board V1.0, STEP edition 0924
+https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/#resources
+
+Seeed documentation, supplied photo and KiCad schematic are attributed to
+Seeed Studio under https://creativecommons.org/licenses/by-sa/4.0/ per
+https://wiki.seeedstudio.com/License/ and the embedded schematic notices.
+Attribution and share-alike apply to the covered material and adaptations.
+Seeed and third-party marks, datasheets and CAD retain their original rights.
+The STEP download supplied no separate licence statement. The raw assembly and
+third-party datasheets are referenced by their official links and hashes only.
+
+robot.glb.gz is a gzip-compressed, indexed visualization of the 0924 assembly
+with node grouping, display colours and axis conversions by AIESP. See
+assembly.json for the XCAF paths, omissions, original coordinate frame, bound
+U3 seat and wheel/arm pivots. It is not a manufacturing drawing. The separate
+XIAO controller, phone and power bank are not part of this mesh. The printable
+parts shown here must be printed separately. The kit contents photo is not a
+claim that a completed robot, battery or phone is supplied.

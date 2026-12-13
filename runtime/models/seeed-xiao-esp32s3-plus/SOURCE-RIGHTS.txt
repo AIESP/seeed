@@ -1,0 +1,17 @@
+Seeed Studio XIAO ESP32-S3 Plus, V1.1
+https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/
+
+The original product photo and Seeed documentation are attributed to Seeed Studio
+under https://creativecommons.org/licenses/by-sa/4.0/ as described in
+https://wiki.seeedstudio.com/License/. The photo is unchanged. The rendering
+projects part of it on the shield to display the factory markings.
+Seeed's KiCad schematics are marked CC BY-SA 4.0. Attribution and share-alike
+apply to the covered material and adaptations. Names and marks identify the product.
+
+The isolated preview uses XIAO-ESP32S3-Plus subtree 1.8 from the original Seeed
+display kit STEP. Source receipt and name are in source-manifest.json. Original
+bytes are already available as seeed-xiao-ips-114/source.stp in seeed-sources.
+Display board, its connectors, buried module routing and via barrels are excluded.
+The view preserves the module's CAD dimensions. Finishes are illustrative.
+No separate CAD redistribution licence was identified at the download endpoint.
+Original rights are retained. No repository licence is asserted over vendor CAD.

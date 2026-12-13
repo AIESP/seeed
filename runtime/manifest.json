@@ -222,6 +222,31 @@
       ]
     },
     {
+      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-current-wiki.md",
+      "addedAfterImport": true,
+      "sha256": "214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8",
+      "bytes": 12714,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-d1001"
+          ],
+          "finalPayloadSha256": "214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/21/214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8.md"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-reterminal-d1001/geometry.bin",
       "sha256": "0b50e49003772d2a0f09caa7f11e620f1cefed4d1ee47f69a8a54c1eb1ed0201",
       "bytes": 13722624,
@@ -622,6 +647,31 @@
       }
     },
     {
+      "path": "web/platform/assets/seeed-reterminal-e1002/seeed-gxepd2-readme.md",
+      "addedAfterImport": true,
+      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+      "bytes": 39285,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-e1002"
+          ],
+          "finalPayloadSha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/6b/6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558.md"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-reterminal-e1002/source-manifest.json",
       "sha256": "4d938c55befb4b03281383a442a5e640b1ed231559afb469c8e0cd2475b1763a",
       "bytes": 4035,
@@ -904,6 +954,31 @@
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-reterminal-e1004/reference-overview.png.receipt.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-reterminal-e1004/seeed-gxepd2-readme.md",
+      "addedAfterImport": true,
+      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+      "bytes": 39285,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-reterminal-e1004"
+          ],
+          "finalPayloadSha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/6b/6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558.md"
       }
     },
     {
@@ -1746,6 +1821,31 @@
       ]
     },
     {
+      "path": "web/platform/assets/seeed-sensecap-indicator/indicator-panel-choice.txt",
+      "addedAfterImport": true,
+      "sha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
+      "bytes": 4739,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-indicator"
+          ],
+          "finalPayloadSha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/c9/c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe.txt"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-sensecap-indicator/model.json",
       "sha256": "beb1423305754c0d05f3ced3e6c11bfd5f3c8ba4af23b1f1fa4dad81fa5abd31",
       "bytes": 25903,
@@ -2262,6 +2362,31 @@
           "newFetchOrRuntimeCertification": false
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-sensecap-watcher/hardware-overview.md",
+      "addedAfterImport": true,
+      "sha256": "9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519",
+      "bytes": 15832,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "seeed-sensecap-watcher"
+          ],
+          "finalPayloadSha256": "9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/94/9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519.md"
+      }
     },
     {
       "path": "web/platform/assets/seeed-sensecap-watcher/model.json",
@@ -2955,6 +3080,44 @@
       "storage": {
         "module": "seeed-runtime",
         "path": "models/seeed-xiao-epaper-ee03-p103-mono/build-check.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/ed103tc2-flat-fpc-reference.json",
+      "addedAfterImport": true,
+      "sha256": "8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075",
+      "bytes": 45516,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "seeed-source-only-35503df5",
+          "sourceBodySha256": "8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/83/8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/ed103tc2-flat-fpc-sourceframes.json",
+      "addedAfterImport": true,
+      "sha256": "0eb3a877ee4f4f68b9ad3622757ea5e6c0bf059fb5406174ae43e98ad5fa3aea",
+      "bytes": 2704,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "seeed-source-only-35503df5",
+          "sourceBodySha256": "0eb3a877ee4f4f68b9ad3622757ea5e6c0bf059fb5406174ae43e98ad5fa3aea",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/0e/0eb3a877ee4f4f68b9ad3622757ea5e6c0bf059fb5406174ae43e98ad5fa3aea.json"
       }
     },
     {
@@ -6712,6 +6875,96 @@
       }
     },
     {
+      "path": "web/platform/assets/seeed-xiao-esp32s3-plus/SOURCE-RIGHTS.txt",
+      "addedAfterImport": true,
+      "sha256": "e1faf07f5385284fdd446613431d988d149caf0d820e1562b662196bf60df0ac",
+      "bytes": 1116,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+          "revision": "XIAO ESP32S3 Plus V1.1_250724",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-esp32s3-plus/SOURCE-RIGHTS.txt"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-esp32s3-plus/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b",
+      "bytes": 10130472,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+          "revision": "XIAO ESP32S3 Plus V1.1_250724",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/d2/d2a4f02ec365dbed06b60fd190465f171451e284c621d45c73ea9e16ad4b5f9b.bin"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-esp32s3-plus/model.json",
+      "addedAfterImport": true,
+      "sha256": "926f1ca0603eb339df8815d70189f3e90f82ab5e8d4e93498fd49a0147d44de3",
+      "bytes": 20161,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+          "revision": "XIAO ESP32S3 Plus V1.1_250724",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-esp32s3-plus/model.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-esp32s3-plus/reference.png",
+      "addedAfterImport": true,
+      "sha256": "584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b",
+      "bytes": 252656,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+          "revision": "XIAO ESP32S3 Plus V1.1_250724",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/58/584843d408c0e40d1d086c641c3b2bca3e6dcb1c7df12e902cf5ca67bf74e91b.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-esp32s3-plus/source-manifest.json",
+      "addedAfterImport": true,
+      "sha256": "9350b8e279ae0e57d4f70932faeb25cc8404d7ebf37885ec2b1141e549a10f8a",
+      "bytes": 3358,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+          "revision": "XIAO ESP32S3 Plus V1.1_250724",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-esp32s3-plus/source-manifest.json"
+      }
+    },
+    {
       "path": "web/platform/assets/seeed-xiao-ips-096/SOURCE-RIGHTS.txt",
       "sha256": "9b6034c700dfcc5bd0ddc880f69b93f923dc668ceb1c14a649f82ce927e1d9a1",
       "bytes": 648,
@@ -7351,6 +7604,78 @@
           "newFirmwareOrElectricalPermissions": false
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-robot-kit/SOURCE-RIGHTS.txt",
+      "addedAfterImport": true,
+      "sha256": "666ee4695bdeb63aeae1e3a8965b488a0aa82ed0b986af45ff197c81ae446b06",
+      "bytes": 1194,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+          "revision": "0924 STEP / Robot Board V1.0",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-robot-kit/SOURCE-RIGHTS.txt"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-robot-kit/assembly.json",
+      "addedAfterImport": true,
+      "sha256": "2bb1202dbc30ef2d8e255ec9bf4bc700df8b551c6e2f1afb9ee81f054609108b",
+      "bytes": 15652,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+          "revision": "0924 STEP / Robot Board V1.0",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-robot-kit/assembly.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-robot-kit/robot.glb.gz",
+      "addedAfterImport": true,
+      "sha256": "6f02a5a6f3c501a689c3771618552264fa0b205f7371dc5acf9c027b3df10e0d",
+      "bytes": 14981989,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+          "revision": "0924 STEP / Robot Board V1.0",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "objects/6f/6f02a5a6f3c501a689c3771618552264fa0b205f7371dc5acf9c027b3df10e0d.glb.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/seeed-xiao-robot-kit/source-manifest.json",
+      "addedAfterImport": true,
+      "sha256": "9e3d551169ca48744fefa2d928d02861e291f2178bee894208c5555eb4f358ce",
+      "bytes": 5303,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+          "revision": "0924 STEP / Robot Board V1.0",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "models/seeed-xiao-robot-kit/source-manifest.json"
+      }
     },
     {
       "path": "web/platform/knowledge/seeed-reterminal-d1001.json",
@@ -8649,6 +8974,24 @@
       ]
     },
     {
+      "path": "web/platform/knowledge/seeed-xiao-esp32s3-plus.json",
+      "addedAfterImport": true,
+      "sha256": "dc4c2241000b9b9153e00d7f45747ea838216972a897808c1f5ce6cef059d329",
+      "bytes": 9788,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "repository": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+          "revision": "XIAO ESP32S3 Plus V1.1_250724",
+          "basis": "Source identities and rights in source-manifest.json and SOURCE-RIGHTS.txt. Isolated controller and optional kit assembly."
+        }
+      ],
+      "storage": {
+        "module": "seeed-runtime",
+        "path": "knowledge/seeed-xiao-esp32s3-plus.json"
+      }
+    },
+    {
       "path": "web/platform/knowledge/seeed-xiao-ips-096.json",
       "sha256": "d3b539f47c35288d7b14f04ab6d88f52df4749fcfbff67385f72dd0032d02c6e",
       "bytes": 278586,
@@ -8830,169 +9173,6 @@
           "newFetchOrRuntimeCertification": false
         }
       ]
-    },
-    {
-      "path": "web/platform/assets/seeed-sensecap-indicator/indicator-panel-choice.txt",
-      "addedAfterImport": true,
-      "sha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
-      "bytes": 4739,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "fixed37-guarded-composition",
-          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
-          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
-          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
-          "roles": [
-            "seeed-sensecap-indicator"
-          ],
-          "finalPayloadSha256": "c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe",
-          "historicalStages": "role-stage-order.json in frozen402",
-          "newFetchOrRuntimeCertification": false
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/c9/c98d6e5506d471630e3a8b8a154956c20a57b8ebcf793932c75bdf930ac214fe.txt"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-reterminal-e1002/seeed-gxepd2-readme.md",
-      "addedAfterImport": true,
-      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
-      "bytes": 39285,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "fixed37-guarded-composition",
-          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
-          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
-          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
-          "roles": [
-            "seeed-reterminal-e1002"
-          ],
-          "finalPayloadSha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
-          "historicalStages": "role-stage-order.json in frozen402",
-          "newFetchOrRuntimeCertification": false
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/6b/6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558.md"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-reterminal-e1004/seeed-gxepd2-readme.md",
-      "addedAfterImport": true,
-      "sha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
-      "bytes": 39285,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "fixed37-guarded-composition",
-          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
-          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
-          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
-          "roles": [
-            "seeed-reterminal-e1004"
-          ],
-          "finalPayloadSha256": "6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558",
-          "historicalStages": "role-stage-order.json in frozen402",
-          "newFetchOrRuntimeCertification": false
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/6b/6bc9c8a5f22ede7fedabe389d2aa4c1c336704fd37bd2e7c5b99d190202ab558.md"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-sensecap-watcher/hardware-overview.md",
-      "addedAfterImport": true,
-      "sha256": "9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519",
-      "bytes": 15832,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "fixed37-guarded-composition",
-          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
-          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
-          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
-          "roles": [
-            "seeed-sensecap-watcher"
-          ],
-          "finalPayloadSha256": "9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519",
-          "historicalStages": "role-stage-order.json in frozen402",
-          "newFetchOrRuntimeCertification": false
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/94/9427f04494410a0546832baa6cc30223a5eec7bae95204e074410b404a773519.md"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-reterminal-d1001/d1001-current-wiki.md",
-      "addedAfterImport": true,
-      "sha256": "214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8",
-      "bytes": 12714,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "fixed37-guarded-composition",
-          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
-          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
-          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
-          "roles": [
-            "seeed-reterminal-d1001"
-          ],
-          "finalPayloadSha256": "214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8",
-          "historicalStages": "role-stage-order.json in frozen402",
-          "newFetchOrRuntimeCertification": false
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/21/214e71dca5596c1ca383992d395f233a25aa3452e518b9ec8308e5185410d3b8.md"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/ed103tc2-flat-fpc-reference.json",
-      "addedAfterImport": true,
-      "sha256": "8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075",
-      "bytes": 45516,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "requested-three-selected-source-adoption",
-          "sourcePacket": "seeed-source-only-35503df5",
-          "sourceBodySha256": "8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075",
-          "unknownsAndNegativesRetained": true
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/83/8313c57797df431162da7ac6a1c8e5ff8c820f2117b29a88c685b4308a747075.json"
-      }
-    },
-    {
-      "path": "web/platform/assets/seeed-xiao-epaper-ee03-p103-mono/ed103tc2-flat-fpc-sourceframes.json",
-      "addedAfterImport": true,
-      "sha256": "0eb3a877ee4f4f68b9ad3622757ea5e6c0bf059fb5406174ae43e98ad5fa3aea",
-      "bytes": 2704,
-      "mode": 420,
-      "updateProvenance": [
-        {
-          "kind": "requested-three-selected-source-adoption",
-          "sourcePacket": "seeed-source-only-35503df5",
-          "sourceBodySha256": "0eb3a877ee4f4f68b9ad3622757ea5e6c0bf059fb5406174ae43e98ad5fa3aea",
-          "unknownsAndNegativesRetained": true
-        }
-      ],
-      "storage": {
-        "module": "seeed-runtime",
-        "path": "objects/0e/0eb3a877ee4f4f68b9ad3622757ea5e6c0bf059fb5406174ae43e98ad5fa3aea.json"
-      }
     }
   ],
   "dependencies": [],
@@ -9009,7 +9189,7 @@
     },
     {
       "path": "controllers/README.md",
-      "sha256": "bb80aae4f7c63386dc01a1074aea620e602f1d050af8c64718f2e5cc0baaaee1",
+      "sha256": "3145cd26fdbd10ae3cac0563e6a8f2b6b71e2b846909cee9170585f48b554b81",
       "bytes": 196
     },
     {
@@ -9238,6 +9418,11 @@
       "bytes": 7906
     },
     {
+      "path": "controllers/seeed-xiao-esp32s3-plus/index.json",
+      "sha256": "90f3f33d298d0ccb859322b48fc78601e5a0231aa7f679b030519af03da1e44f",
+      "bytes": 2875
+    },
+    {
       "path": "controllers/seeed-xiao-ips-096/index.json",
       "sha256": "d08fa11a5b8d0abe6d0c2c582f25f6b57a825f7f30a5615a452e282f74707f2f",
       "bytes": 4060
@@ -9254,8 +9439,8 @@
     },
     {
       "path": "shared/model-owners.json",
-      "sha256": "43ed2bcc2864ca779b07a1aa14d321ec8f8ebf11de3671dafd6d3cf4166dfd87",
-      "bytes": 7197
+      "sha256": "f8aeccce0dbb235b116fa1d5ad780570cf7d03b60b61a614f3b5a317c3326169",
+      "bytes": 7472
     }
   ]
 }

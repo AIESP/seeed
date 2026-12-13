@@ -315,6 +315,13 @@
       "id": "seeed-xiao-epaper-ee05-p075-mono"
     }
   ],
+  "seeed-xiao-esp32s3-plus": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-esp32s3-plus"
+    }
+  ],
   "seeed-xiao-ips-096": [
     {
       "brand": "seeed",
@@ -334,6 +341,13 @@
       "brand": "seeed",
       "role": "controllers",
       "id": "seeed-xiao-ips-147"
+    }
+  ],
+  "seeed-xiao-robot-kit": [
+    {
+      "brand": "seeed",
+      "role": "controllers",
+      "id": "seeed-xiao-esp32s3-plus"
     }
   ]
 }

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "kit-wiki",
+    "kind": "official-documentation",
+    "url": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+    "resolvedUrl": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+    "fetchedAt": "2026-12-13T14:25:21Z",
+    "status": "fetched",
+    "sha256": "894565e8ac3d8d8e6753ff3f8bd333c1b261271a03c659656762fc5094a93bab",
+    "bytes": 261711,
+    "mediaType": "text/html; charset=utf-8",
+    "archiveName": "wiki.html"
+  },
+  {
+    "id": "wiki-license",
+    "kind": "rights",
+    "url": "https://wiki.seeedstudio.com/License/",
+    "resolvedUrl": "https://wiki.seeedstudio.com/License/",
+    "fetchedAt": "2026-12-13T14:29:57Z",
+    "status": "fetched",
+    "sha256": "5d023ad8b74386e29ac06c8c783f7750b473e2e12600ba59bd49e10c647dd5e6",
+    "bytes": 53375,
+    "mediaType": "text/html; charset=utf-8",
+    "archiveName": "license.html"
+  },
+  {
+    "id": "kit-step",
+    "kind": "manufacturer-cad",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Kit_3D_Print_Files_0924_Optimized.stp",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Kit_3D_Print_Files_0924_Optimized.stp",
+    "fetchedAt": "2026-12-13T14:27:01Z",
+    "status": "fetched",
+    "sha256": "cd6af3298d736a4d69e7d267e73ee6708fecf93eaadd9fecae88fb7d465ebbc4",
+    "bytes": 37619607,
+    "mediaType": "application/octet-stream",
+    "archiveName": "XIAO_Robot_Kit_3D_Print_Files_0924_Optimized.stp"
+  },
+  {
+    "id": "kit-kicad",
+    "kind": "official-kicad",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_KICAD_261111.zip",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_KICAD_261111.zip",
+    "fetchedAt": "2026-12-13T14:26:21Z",
+    "status": "fetched",
+    "sha256": "479dfc167bdf4759843e66c70e327618d4e92345ce2941594dc481fb2254c266",
+    "bytes": 1430376,
+    "mediaType": "application/zip",
+    "archiveName": "XIAO_Robot_Board_V1_0_KICAD_261111.zip"
+  },
+  {
+    "id": "kit-schematic",
+    "kind": "official-schematic",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_SCH_261111.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_SCH_261111.pdf",
+    "fetchedAt": "2026-12-13T14:26:20Z",
+    "status": "fetched",
+    "sha256": "1c0cfd6150477ea11f188f5f60ace8df6b40f9a2297388308dc8a9b9ae786de8",
+    "bytes": 614449,
+    "mediaType": "application/pdf",
+    "archiveName": "XIAO_Robot_Board_V1_0_SCH_261111.pdf"
+  },
+  {
+    "id": "n20",
+    "kind": "datasheet",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/HR-N20-1218-5V-170-101_Encoder_Motor_with_Cable_Spec_261111.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/HR-N20-1218-5V-170-101_Encoder_Motor_with_Cable_Spec_261111.pdf",
+    "fetchedAt": "2026-12-13T14:26:22Z",
+    "status": "fetched",
+    "sha256": "2f7aae4ae973dde0f5865013148dba02bf0b9ffece2f24eb66c1b4dfd209673d",
+    "bytes": 1811929,
+    "mediaType": "application/pdf",
+    "archiveName": "HR-N20-1218-5V-170-101_Encoder_Motor_with_Cable_Spec_261111.pdf"
+  },
+  {
+    "id": "ft1190m",
+    "kind": "datasheet",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/FT-1190-C016_Servo_6V_1.8kgcm_Spec_261111.pdf",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/FT-1190-C016_Servo_6V_1.8kgcm_Spec_261111.pdf",
+    "fetchedAt": "2026-12-13T14:26:24Z",
+    "status": "fetched",
+    "sha256": "b0d966ef9139c089de36783bad8ad8db8f3eadb3d5e180fe8f73a38a7d306f1c",
+    "bytes": 633749,
+    "mediaType": "application/pdf",
+    "archiveName": "FT-1190-C016_Servo_6V_1.8kgcm_Spec_261111.pdf"
+  },
+  {
+    "id": "kit-contents",
+    "kind": "official-photo",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Image/xiao_robot_kit.jpg",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Image/xiao_robot_kit.jpg",
+    "fetchedAt": "2026-12-13T14:26:15Z",
+    "status": "fetched",
+    "sha256": "0561f5bf2d93594dd5828111a64edab142929152f1a996e07b0cdd7b9eb1aad8",
+    "bytes": 174148,
+    "mediaType": "image/jpeg",
+    "archiveName": "xiao_robot_kit.jpg"
+  },
+  {
+    "id": "kit-pin-map",
+    "kind": "official-photo",
+    "url": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Image/XIAO_Robot_Board_Overview_all_annotated_261126.png",
+    "resolvedUrl": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Image/XIAO_Robot_Board_Overview_all_annotated_261126.png",
+    "fetchedAt": "2026-12-13T14:26:27Z",
+    "status": "fetched",
+    "sha256": "ab3a5e2deaec6ed6e8347ffbc170293bd2b3c400f7a842772e5acd61690a7e1a",
+    "bytes": 3075218,
+    "mediaType": "image/png",
+    "archiveName": "XIAO_Robot_Board_Overview_all_annotated_261126.png"
+  }
+]
